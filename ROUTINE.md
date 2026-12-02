@@ -74,7 +74,10 @@ images must be served from here).
    - `items[].value`: short display strings (`"17.10M"`, `"193"`, `"$84.2K"`, `"7.74"`), max ~7 chars.
    - `caption`: a hook + question that invites comments, e.g.
      `"Which passport gets you the furthest? 🛂 Is yours in the top 30? 👇"`.
-   - `extra_hashtags`: 3 topic hashtags (the base ones come from `config.json`).
+   - `extra_hashtags`: **4–5 hashtags about this video's topic** (e.g. passports →
+     `#passport #travel #visafree #travelhacks #countries`). These are required — never leave them
+     out. render.py puts them first, then adds the owner's viral set from `config.json`
+     (`#fyp #viral #foryou #foryoupage #xyzbca` + general tags). Check `caption.txt` contains both.
 
 4. **Render.** Run `python3 render.py <slug>`.
    - Known issue in the cloud image: the system Pillow is broken (`cannot import name '_imaging'`).

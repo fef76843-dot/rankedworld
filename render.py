@@ -104,7 +104,8 @@ def main():
     render("chart", data_json, config_json, os.path.join(out, "2.jpg"))
 
     tags = []
-    for t in config.get("hashtags", []) + data.get("extra_hashtags", []):
+    # Topic-specific tags first so they're visible before TikTok's "more" cut-off, then the viral set
+    for t in data.get("extra_hashtags", []) + config.get("hashtags", []):
         if t and t not in tags:
             tags.append(t)
     caption = f"{data['caption']}\n\nSource: {data['source']}\n\n{' '.join(tags)}"
