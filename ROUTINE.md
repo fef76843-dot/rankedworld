@@ -96,7 +96,9 @@ images must be served from here).
    return HTTP 200 (e.g. `curl -sI`), checking every 20 s for up to 6 minutes.
 
 6. **Send to TikTok drafts via Composio.** Use the Composio connector tools: search for the
-   TikTok tools if needed, then execute `TIKTOK_POST_PHOTO` with:
+   TikTok tools if needed, then execute `TIKTOK_POST_PHOTO` **with `account: "rankedworld"`**
+   (several TikTok accounts are connected; never use any other account, and pass the same
+   `account` to `TIKTOK_FETCH_PUBLISH_STATUS`) and these arguments:
    - `post_mode`: `"MEDIA_UPLOAD"` — **never** `DIRECT_POST`
    - `photo_images`: the two GitHub Pages URLs, 1.jpg first
    - `photo_cover_index`: 0
