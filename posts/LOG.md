@@ -4,3 +4,4 @@
 |---|---|---|---|---|
 | 2026-12-02 01:11 | largest-countries-by-area | UN Statistics Division / CIA World Factbook | p_inbox_url~v2.7714508009992521741 | SEND_TO_USER_INBOX |
 | 2026-12-02 01:54 | most-lgbt-friendly-countries | Equaldex Equality Index (Sep 2026) via Wikipedia | p_inbox_url~v2.7714518930924046350 | SEND_TO_USER_INBOX |
+| 2026-12-02 19:43 | strongest-passports | Henley Passport Index (2026) via Wikipedia | p_inbox_url~v2.7714794319760230414 | SEND_TO_USER_INBOX |
