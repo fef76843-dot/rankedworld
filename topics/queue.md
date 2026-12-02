@@ -52,3 +52,102 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [ ] Countries with the biggest military budgets
 - [ ] Countries with the most female political representation
 - [ ] Countries where people report the highest life satisfaction
+- [ ] Countries with the most active volcanoes
+- [ ] Countries hit by the most earthquakes
+- [ ] Countries with the most lakes
+- [ ] Countries with the most neighboring countries
+- [ ] Countries with the longest land borders
+- [ ] Highest countries by average elevation
+- [ ] Lowest-lying countries
+- [ ] Hottest countries (average temperature)
+- [ ] Coldest countries (average temperature)
+- [ ] Rainiest countries
+- [ ] Driest countries
+- [ ] Sunniest countries (sunshine hours)
+- [ ] Countries with the most Nobel Prize winners
+- [ ] Countries with the most FIFA World Cup appearances
+- [ ] Best countries in the FIFA world ranking
+- [ ] Countries with the most chess grandmasters
+- [ ] Countries with the most Michelin-starred restaurants
+- [ ] Countries that drink the most tea
+- [ ] Countries that drink the most beer
+- [ ] Countries that drink the most wine
+- [ ] Countries that eat the most meat
+- [ ] Countries that eat the most rice
+- [ ] Countries that eat the most fish and seafood
+- [ ] Countries that produce the most coffee
+- [ ] Countries that produce the most cocoa
+- [ ] Countries that produce the most bananas
+- [ ] Countries that produce the most wine
+- [ ] Countries with the most cattle
+- [ ] Countries with the most sheep
+- [ ] Countries with the tallest people
+- [ ] Countries with the shortest people
+- [ ] Countries with the highest birth rates
+- [ ] Countries with the lowest birth rates
+- [ ] Countries with the biggest diaspora abroad
+- [ ] Countries with the most immigrants
+- [ ] Countries with the highest share of immigrants
+- [ ] Countries hosting the most refugees
+- [ ] Countries with the most top-ranked universities
+- [ ] Countries sending the most students abroad
+- [ ] Countries with the best English skills (non-native)
+- [ ] Countries publishing the most scientific research
+- [ ] Countries filing the most patents
+- [ ] Countries with the most unicorn startups
+- [ ] Countries with the highest electric car sales share
+- [ ] Countries with the most cars per person
+- [ ] Countries with the longest railway networks
+- [ ] Countries with the most airports
+- [ ] Busiest airports in the world
+- [ ] Countries with the most skyscrapers
+- [ ] Tallest buildings in the world
+- [ ] Countries with the most nuclear reactors
+- [ ] Countries with the biggest oil reserves
+- [ ] Countries that produce the most oil
+- [ ] Countries with the most gold reserves
+- [ ] Countries with the biggest natural gas reserves
+- [ ] Countries with the most expensive electricity
+- [ ] Countries with the cheapest gas (petrol) prices
+- [ ] Countries with the most expensive gas (petrol) prices
+- [ ] Countries with the highest minimum wage
+- [ ] Countries with the highest top income tax rates
+- [ ] Countries with zero income tax
+- [ ] Countries with the highest national debt (% of GDP)
+- [ ] Countries with the highest GDP per person
+- [ ] Countries with the most millionaires
+- [ ] Countries with the highest unemployment
+- [ ] Countries with the lowest unemployment
+- [ ] Countries with the highest inflation
+- [ ] Most competitive economies in the world
+- [ ] Countries with the most paid vacation days
+- [ ] Countries with the most public holidays
+- [ ] Countries with the most doctors per person
+- [ ] Countries with the highest obesity rates
+- [ ] Countries with the lowest obesity rates
+- [ ] Countries with the most smokers
+- [ ] Countries with the most Winter Olympic medals
+- [ ] Countries with the most Paralympic medals
+- [ ] Countries with the most golf courses
+- [ ] Countries with the most Starbucks stores
+- [ ] Countries with the most IKEA stores
+- [ ] Countries with the most YouTube users
+- [ ] Countries with the most smartphone users
+- [ ] Countries with the most internet users
+- [ ] Countries with the slowest internet
+- [ ] Most visited cities in the world
+- [ ] Most expensive cities to live in
+- [ ] Most livable cities in the world
+- [ ] Largest cities in the world by population
+- [ ] Safest cities in the world
+- [ ] Countries with the most official languages
+- [ ] Countries with the most women in the workforce
+- [ ] Countries closest to gender equality
+- [ ] Countries with the most press freedom
+- [ ] Least corrupt countries
+- [ ] Most corrupt countries
+- [ ] Most democratic countries
+- [ ] Countries with the highest voter turnout
+- [ ] Countries with the most volunteers and charitable giving
+- [ ] Countries with the most rail passengers per person
+- [ ] Countries with the most bikes per person

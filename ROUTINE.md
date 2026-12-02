@@ -12,8 +12,18 @@ images must be served from here).
 
 1. **Pick the topic.** Open `topics/queue.md` and take the first line marked `- [ ]`.
    Make a short kebab-case slug for it (e.g. `strongest-passports`).
-   If no `- [ ]` lines are left, append 10 new topic ideas in the same style (country rankings
-   with reliable public data, no repeats of anything in the file), then take the first one.
+   **Keep the queue topped up:** if fewer than 10 `- [ ]` lines remain, first append 30 new topics
+   to the end of the file, then continue. New topics must be **unique**:
+   - Compare against EVERY line in the file (posted `[x]`, skipped `[~]` and pending `[ ]`).
+     No repeats, no rewordings of an existing topic ("largest populations" = "most populous"),
+     and no narrower/wider version of an existing one.
+   - An opposite ranking is fine only if it's a genuinely different list (e.g. "cheapest gas
+     prices" next to "most expensive gas prices" is OK; don't add both "safest" and "least safe"
+     variants of every topic).
+   - Each one must have reliable, public, ranked data (a named index or official statistics with
+     at least 10 entries). Mix it up: geography, nature, food & drink, money, sport, tech,
+     culture, cities, travel, records. Surprising/fun ones do best on TikTok.
+   - Commit the queue update together with this run's post.
 
 2. **Research the data. Accuracy matters more than anything else.**
    - Use web search / web fetch to find the most recent ranking from a reputable, citable source
@@ -76,6 +86,8 @@ images must be served from here).
    Commit and push to `main`.
 
 ## Rules
+- Always `git pull --rebase origin main` right before every push (the owner may edit the queue
+  between runs); resolve conflicts in `topics/queue.md` by keeping both sides' lines.
 - One topic per run. Never post publicly, never change TikTok account settings.
 - Don't edit `templates/`, `assets/`, `render.py` or the site pages unless a render is broken and
   a minimal fix is clearly needed; if you change them, say why in the commit message.
