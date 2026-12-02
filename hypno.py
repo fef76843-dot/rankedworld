@@ -90,10 +90,22 @@ def cmd_login_request(args):
 
 def cmd_login_confirm(args):
     link = args[0].strip()
-    host = urllib.parse.urlparse(link).hostname or ""
-    if urllib.parse.urlparse(link).scheme != "https" or not (host == "hypnoclip.app" or host.endswith(".hypnoclip.app")):
+    u = urllib.parse.urlparse(link.replace("&amp;", "&"))
+    host = u.hostname or ""
+    q = urllib.parse.parse_qs(u.query)
+    if u.scheme != "https" or host not in ("hypnoclip-bd94b.firebaseapp.com", "app.hypnoclip.app", "hypnoclip.app"):
         raise SystemExit(f"Refusing to open a non-HypnoClip link: {host}")
-    call("GET", link, raw=True)                       # sets the session cookie (same session as the request)
+    # HypnoClip emails a Firebase action link whose continueUrl is app.hypnoclip.app/auth/verify?ref=...;
+    # its confirm page POSTs {ref, code=oobCode} to /api/auth/verify. Do the same, without a browser.
+    cont = urllib.parse.urlparse(q.get("continueUrl", [link])[0])
+    if cont.hostname != "app.hypnoclip.app":
+        raise SystemExit(f"Unexpected continueUrl host: {cont.hostname}")
+    ref = (urllib.parse.parse_qs(cont.query).get("ref") or q.get("ref") or [""])[0]
+    code = (q.get("oobCode") or [""])[0]
+    if not (ref and code):
+        raise SystemExit("Link has no ref/oobCode")
+    call("POST", "/api/auth/peek", {"ref": ref, "code": code})
+    call("POST", "/api/auth/verify", {"ref": ref, "code": code})
     for _ in range(10):
         if me().get("user"):
             break
