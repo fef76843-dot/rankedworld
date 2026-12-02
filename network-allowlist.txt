@@ -100,3 +100,4 @@ security.ubuntu.com
 deb.debian.org
 hypnoclip.app
 app.hypnoclip.app
+amp.shazam.com

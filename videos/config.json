@@ -8,9 +8,9 @@
   },
   "themes": {
     "free": ["neon", "pastel", "sunset", "ocean"],
-    "all": ["neon", "pastel", "sunset", "ocean", "synthwave", "candy", "forest", "lava", "luxe", "glace", "mono", "aurore", "cosmos", "toxique"]
+    "all": ["sunset", "ocean", "synthwave", "candy", "forest", "lava", "aurore", "cosmos", "toxique"]
   },
-  "duration": {"free": 20, "creator": 30, "studio": 30},
+  "duration": {"free": 30, "creator": 60, "studio": 120},
   "render_timeout_s": 900,
   "defaults": {
     "material": "plat", "glow": "fort", "hook_mode": "random", "hook_text": "", "counter": true, "trail": true,

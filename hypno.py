@@ -138,10 +138,13 @@ def cmd_render(args):
     template = opt(args, "--template") or random.choice(pool)
     themes = cfg["themes"]["free" if plan == "free" else "all"]
     theme = opt(args, "--theme") or random.choice(themes)
-    duration = int(opt(args, "--duration", cfg["duration"][plan if plan in cfg["duration"] else "free"]))
+    max_d = cfg["duration"].get(plan, cfg["duration"]["free"])
+    duration = min(max_d, max(5, int(float(opt(args, "--duration", max_d)))))
     music = opt(args, "--music", "generated")
     body = dict(cfg["defaults"])
     body.update({"template": template, "theme": theme, "duration": duration, "variants": 1})
+    if opt(args, "--rings"):
+        body["rings"] = int(opt(args, "--rings"))
     if music in ("generated", "none"):
         body.update({"music": music, "music_upload": ""})
     else:                                             # an upload id from `hypno.py upload`

@@ -1,62 +1,94 @@
 #!/usr/bin/env python3
 """
-Pick a random track from the private sound vault (repo fef76843-dot/loopify-sounds, folder sounds/).
+Sound vault helper (private repo fef76843-dot/loopify-sounds, folder sounds/).
 
-    python3 vault_pick.py [vault-dir]
+    python3 vault_pick.py pick          -> JSON {file, key, song} for the next track, or {file: null}
+    python3 vault_pick.py mark <key>    -> records one use of <key> today (call only after a successful post)
 
-Prints JSON {"file": <path>, "name": <track name>, "start": <seconds>} or {"file": null} when the vault
-is empty / not found. A name ending in "@m-ss" (e.g. "Song@0-45.mp3") starts at that time.
-Skips the last 5 tracks named in videos/LOG.md when there are enough others.
+Rules: every track is used exactly 3 times in total, never twice on the same day (Pacific time).
+Least-used tracks go first. Usage is stored in videos/sounds_used.json; Shazam song names are cached
+in videos/song_names.json (fallback: the file name).
 """
+import asyncio
+import datetime
 import glob
 import json
 import os
 import random
-import re
 import sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
+USED = os.path.join(ROOT, "videos", "sounds_used.json")
+NAMES = os.path.join(ROOT, "videos", "song_names.json")
 EXTS = (".mp3", ".m4a", ".wav", ".ogg", ".aac")
-MAX_BYTES = 15 * 1024 * 1024
+MAX_USES = 3
 
 
-def find_vault():
-    if len(sys.argv) > 1:
-        return sys.argv[1]
-    for base in (os.path.dirname(ROOT), os.path.expanduser("~"), "/home/user", "/workspace", "/repos", "/"):
-        for cand in glob.glob(os.path.join(base, "**", "loopify-sounds", "sounds"), recursive=False) + \
-                    glob.glob(os.path.join(base, "loopify-sounds", "sounds")) + \
-                    glob.glob(os.path.join(base, "*", "loopify-sounds", "sounds")):
-            if os.path.isdir(cand):
-                return cand
+def load(p):
+    return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
+
+
+def save(p, d):
+    with open(p, "w", encoding="utf-8") as f:
+        json.dump(d, f, indent=1, ensure_ascii=False, sort_keys=True)
+
+
+def today():
+    return (datetime.datetime.utcnow() - datetime.timedelta(hours=8)).date().isoformat()
+
+
+def vault():
+    for pat in ("../loopify-sounds/sounds", "/home/*/loopify-sounds/sounds", "/*/loopify-sounds/sounds",
+                "/*/*/loopify-sounds/sounds", "/*/*/*/loopify-sounds/sounds"):
+        for c in glob.glob(os.path.join(ROOT, pat) if pat.startswith("..") else pat):
+            if os.path.isdir(c):
+                return c
     return None
 
 
-def main():
-    vault = find_vault()
-    if not vault or not os.path.isdir(vault):
-        print(json.dumps({"file": None, "reason": "vault not found"}))
+def shazam(path):
+    try:
+        from shazamio import Shazam
+        r = asyncio.run(Shazam().recognize(path))
+        t = r.get("track") or {}
+        if t.get("title"):
+            return f"{t['title']} - {t.get('subtitle', '').strip()}".strip(" -")
+    except Exception:
+        pass
+    return None
+
+
+def pick():
+    v = vault()
+    files = sorted(p for p in glob.glob(os.path.join(v, "*")) if p.lower().endswith(EXTS)) if v else []
+    used, day = load(USED), today()
+    ok = [p for p in files if len(used.get(os.path.basename(p), [])) < MAX_USES
+          and day not in used.get(os.path.basename(p), [])]
+    if not ok:
+        print(json.dumps({"file": None, "reason": "no track left for today" if files else "vault empty/not found"}))
         return
-    tracks = [p for p in glob.glob(os.path.join(vault, "*"))
-              if p.lower().endswith(EXTS) and os.path.getsize(p) <= MAX_BYTES]
-    if not tracks:
-        print(json.dumps({"file": None, "reason": "vault empty"}))
-        return
-    recent = []
-    log = os.path.join(ROOT, "videos", "LOG.md")
-    if os.path.exists(log):
-        with open(log, encoding="utf-8") as f:
-            recent = re.findall(r"♪ ([^|/]+?) *[|/]", f.read())[-5:]
-    names = {p: os.path.splitext(os.path.basename(p))[0] for p in tracks}
-    fresh = [p for p in tracks if names[p].split("@")[0].strip() not in recent] or tracks
-    pick = random.choice(fresh)
-    name, start = names[pick], 0
-    m = re.search(r"@(\d+)-(\d{1,2})$", name)
-    if m:
-        start = int(m.group(1)) * 60 + int(m.group(2))
-        name = name[:m.start()]
-    print(json.dumps({"file": pick, "name": name.strip(), "start": start}))
+    low = min(len(used.get(os.path.basename(p), [])) for p in ok)
+    path = random.choice([p for p in ok if len(used.get(os.path.basename(p), [])) == low])
+    key = os.path.basename(path)
+    names = load(NAMES)
+    if key not in names:
+        names[key] = shazam(path) or os.path.splitext(key)[0].replace("_", " ").strip()
+        save(NAMES, names)
+    left = sum(MAX_USES - len(used.get(os.path.basename(p), [])) for p in files)
+    print(json.dumps({"file": path, "key": key, "song": names[key], "uses_left_in_vault": left}, ensure_ascii=False))
+
+
+def mark(key):
+    used = load(USED)
+    used.setdefault(key, []).append(today())
+    save(USED, used)
+    print(json.dumps({"key": key, "uses": len(used[key])}))
 
 
 if __name__ == "__main__":
-    main()
+    if len(sys.argv) >= 2 and sys.argv[1] == "pick":
+        pick()
+    elif len(sys.argv) >= 3 and sys.argv[1] == "mark":
+        mark(sys.argv[2])
+    else:
+        sys.exit(__doc__)
