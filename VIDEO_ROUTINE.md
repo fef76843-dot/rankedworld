@@ -33,11 +33,12 @@ auto hook) — don't pass other options.
 4. **Host.** Commit `videos/<slug>.mp4`, `git pull --rebase origin main`, push; poll
    `https://fef76843-dot.github.io/rankedworld/videos/<slug>.mp4` until 200 (20 s steps, max 6 min).
 5. **Post** (Composio TikTok, **account `satisfy` only**, never `rankedworld`):
-   - `TIKTOK_QUERY_CREATOR_INFO` (account satisfy): privacy = `PUBLIC_TO_EVERYONE` if offered, else the
-     first offered option (unaudited apps only get `SELF_ONLY`; the owner then flips it to public).
-   - In `COMPOSIO_REMOTE_WORKBENCH`: download the Pages URL, `upload_local_file(...)` → s3key, then run
-     `TIKTOK_UPLOAD_VIDEO` with `file_to_upload` {name, mimetype "video/mp4", s3key}, `publish: true`,
-     `privacy_level`, `caption` (below). Check `TIKTOK_FETCH_PUBLISH_STATUS`. One retry max.
+   - **Drafts mode (until TikTok approves the app):** in `COMPOSIO_REMOTE_WORKBENCH` download the Pages URL,
+     `upload_local_file(...)` → s3key, run `TIKTOK_UPLOAD_VIDEO` with `file_to_upload` {name, mimetype
+     "video/mp4", s3key} and **`publish: false`** (inbox draft). Never publish publicly until this file says so.
+     Check `TIKTOK_FETCH_PUBLISH_STATUS` (expect `SEND_TO_USER_INBOX`). One retry max.
+   - Drafts carry no caption, so put the ready-to-paste caption at the **top** of `videos/CAPTIONS.md`
+     (newest first): `## <PT date time> — <template>` then the caption in a ```text block.
    - **Caption** (≤ 300 chars):
      - Rings / Piano Roll: `Comment your song requests! | Song name: <song>` + blank line + hashtags.
      - Elimination / Color Race: a fresh short catchy line (e.g. `Who will be the last to survive?`,
@@ -47,7 +48,7 @@ auto hook) — don't pass other options.
 6. **Finish.** Only if the post succeeded: `python3 vault_pick.py mark "<key>"`. `git rm videos/<slug>.mp4`.
    Append to `videos/LOG.md`:
    `| <UTC time> | <slug> | <template>/<theme>/♪ <song> | <publish_id or -> | <status, privacy or error> |`
-   Commit (`videos/LOG.md`, `videos/sounds_used.json`, `videos/song_names.json`), pull --rebase, push.
+   Commit (`videos/CAPTIONS.md`, `videos/LOG.md`, `videos/sounds_used.json`, `videos/song_names.json`), pull --rebase, push.
 
 ## Rules
 Never buy/upgrade anything or change TikTok/HypnoClip settings. Never commit cookies, emails, links from
