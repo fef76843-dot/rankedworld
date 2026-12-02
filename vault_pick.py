@@ -15,6 +15,7 @@ import glob
 import json
 import os
 import random
+import re
 import sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -72,7 +73,7 @@ def pick():
     key = os.path.basename(path)
     names = load(NAMES)
     if key not in names:
-        names[key] = shazam(path) or os.path.splitext(key)[0].replace("_", " ").strip()
+        names[key] = shazam(path) or re.sub(r"(?i)[ _-]*(mp3|m4a|wav|ogg|aac)$", "", os.path.splitext(key)[0]).replace("_", " ").strip()
         save(NAMES, names)
     left = sum(MAX_USES - len(used.get(os.path.basename(p), [])) for p in files)
     print(json.dumps({"file": path, "key": key, "song": names[key], "uses_left_in_vault": left}, ensure_ascii=False))

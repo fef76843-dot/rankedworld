@@ -45,7 +45,7 @@ auto hook) — don't pass other options.
      - Elimination / Color Race: a fresh short catchy line (e.g. `Who will be the last to survive?`,
        `Which color wins? 👀`, `Pick your color before it starts!`) + blank line + hashtags.
      - Hashtags: 3–4 relevant to the template (e.g. #rings #ballescape / #pianotiles #piano #music /
-       #colorrace #elimination #marblerace) + `videos/config.json` → `hashtags`.
+       #colorrace #elimination #marblerace) + **all** of `videos/config.json` → `hashtags` (never drop the viral ones #fyp #viral #foryou #foryoupage #xyzbca).
 6. **Finish.** Only if the post succeeded: `python3 vault_pick.py mark "<key>"`. `git rm videos/<slug>.mp4`.
    Append to `videos/LOG.md`:
    `| <UTC time> | <slug> | <template>/<theme>/♪ <song> | <publish_id or -> | <status, privacy or error> |`
