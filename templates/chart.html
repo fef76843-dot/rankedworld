@@ -1,0 +1,89 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="../assets/fonts.css" rel="stylesheet"><link href="../assets/emoji.css" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1080px; height:1440px; overflow:hidden; }
+  body { font-family:'Inter','Segoe UI',sans-serif; background:#fff; color:#111; display:flex; flex-direction:column; }
+  :root { --accent:#e3262f; --ink:#111; --muted:#6b6b6b; --row:#f1f1f1; }
+
+  header { background:#0f0f10; color:#fff; padding:44px 54px 36px; position:relative; overflow:hidden; }
+  header { border-bottom:10px solid var(--accent); }
+  header h1 { position:relative; z-index:1; font-size:var(--h1,62px); font-weight:900; line-height:1.02;
+              text-transform:uppercase; letter-spacing:-.5px; max-width:900px; }
+  header h1 .hl { color:var(--accent); }
+  header p { position:relative; z-index:1; margin-top:14px; font-size:26px; font-weight:600; color:#d6d6d6; }
+
+  .intro { padding:20px 54px 8px; font-size:21px; font-weight:600; color:#333; }
+
+  .grid { flex:1; display:grid; grid-template-columns:1fr 1fr; grid-auto-flow:column;
+          grid-template-rows:repeat(var(--rows,15),1fr); column-gap:22px; row-gap:7px; padding:12px 40px 16px; }
+  .row { display:flex; align-items:center; background:var(--row); border-radius:12px; padding:0 14px 0 10px; gap:14px; min-height:0; }
+  .row:nth-child(odd) { background:#e9e9e9; }
+  .rank { width:46px; flex:none; text-align:center; font-size:30px; font-weight:900; color:var(--ink); }
+  .row.top .rank { color:var(--accent); }
+  .badge { flex:none; width:70px; height:46px; border-radius:6px; overflow:hidden; background:#111; color:#fff;
+           display:flex; align-items:center; justify-content:center; font-weight:900; font-size:20px; letter-spacing:.5px;
+           box-shadow:0 0 0 1px rgba(0,0,0,.12); }
+  .badge img { width:100%; height:100%; object-fit:cover; display:block; }
+  .name { flex:1; min-width:0; font-size:var(--nfs,25px); font-weight:700; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .val { flex:none; font-size:24px; font-weight:800; border-left:2px solid #c9c9c9; padding-left:14px; min-width:120px; text-align:right; }
+
+  .note { margin:0 40px; background:#0f0f10; color:#fff; border-radius:14px; padding:16px 22px; font-size:20px; line-height:1.35; font-weight:500; }
+  .note b { color:#f5b33f; }
+  .source { text-align:center; font-size:17px; color:var(--muted); padding:10px 40px 0; }
+  footer { margin:12px 0 0; background:#0f0f10; color:#fff; height:74px; display:flex; align-items:center; justify-content:center; gap:14px;
+           font-size:28px; font-weight:800; }
+  footer svg { width:30px; height:30px; }
+</style></head>
+<body>
+<header><h1 id="h1"></h1><p id="sub"></p></header>
+<div class="intro" id="intro"></div>
+<div class="grid" id="grid"></div>
+<div class="note" id="note"></div>
+<div class="source" id="source"></div>
+<footer>
+  <svg viewBox="0 0 48 48"><path fill="#fff" d="M34 6c.6 4.6 3.6 7.6 8 8v6c-3 .1-5.7-.8-8-2.4V31c0 6.6-5.4 12-12 12S10 37.6 10 31s5.4-12 12-12c.7 0 1.3 0 2 .2v6.3a6 6 0 1 0 4 5.6V6h6z"/></svg>
+  <span id="handle"></span>
+</footer>
+<script>
+/*DATA*/
+const D = window.DATA, C = window.CONFIG, ch = D.chart;
+if (C.accent) document.documentElement.style.setProperty('--accent', C.accent);
+const esc = s => String(s).replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+// Text wrapped in [brackets] in the headline is drawn in the accent colour
+document.getElementById('h1').innerHTML = esc(ch.headline).replace(/\[(.+?)\]/g, '<span class="hl">$1</span>');
+document.getElementById('sub').textContent = ch.subtitle || '';
+document.getElementById('intro').textContent = ch.intro || '';
+if (!ch.intro) document.getElementById('intro').style.display = 'none';
+document.getElementById('note').innerHTML = ch.note ? esc(ch.note).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>') : '';
+if (!ch.note) document.getElementById('note').style.display = 'none';
+document.getElementById('source').textContent = 'Source: ' + D.source;
+document.getElementById('handle').textContent = C.handle;
+
+const items = D.items;
+const grid = document.getElementById('grid');
+grid.style.setProperty('--rows', Math.ceil(items.length / 2));
+for (const it of items) {
+  const row = document.createElement('div');
+  row.className = 'row' + (it.rank <= 3 ? ' top' : '');
+  let badge;
+  if (D.badge === 'flag' && it.code) {
+    badge = `<div class="badge"><img src="../assets/flags/${it.code.toLowerCase()}.png" alt=""></div>`;
+  } else {
+    badge = `<div class="badge">${esc(it.code || '')}</div>`;
+  }
+  row.innerHTML = `<div class="rank">${it.rank}</div>${badge}<div class="name">${esc(it.name)}</div><div class="val">${esc(it.value)}</div>`;
+  grid.appendChild(row);
+}
+// Shrink names that don't fit
+document.fonts.ready.then(() => {
+  document.querySelectorAll('.name').forEach(n => {
+    let fs = 25;
+    while (n.scrollWidth > n.clientWidth && fs > 17) { fs--; n.style.fontSize = fs + 'px'; }
+  });
+  const h1 = document.getElementById('h1'); let hs = 62;
+  while (h1.scrollHeight > 150 && hs > 40) { hs -= 2; h1.style.setProperty('--h1', hs + 'px'); }
+});
+</script>
+</body></html>

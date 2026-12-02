@@ -1,0 +1,2 @@
+templates/_build_*.html
+__pycache__/

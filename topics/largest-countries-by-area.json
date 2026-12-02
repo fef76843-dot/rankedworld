@@ -1,0 +1,48 @@
+{
+  "title_card": {
+    "text": "🌍 TOP 30 BIGGEST COUNTRIES IN THE WORLD 📏",
+    "mascot": "🗺️"
+  },
+  "chart": {
+    "headline": "Top 30 [biggest countries] in the world",
+    "subtitle": "Total area (land + inland water), km²",
+    "intro": "",
+    "note": "**Did you know?** Russia alone covers about 11% of all land on Earth. Greenland (2.17M km²) is left out because it's part of Denmark, not an independent country."
+  },
+  "badge": "flag",
+  "source": "UN Statistics Division Demographic Yearbook / CIA World Factbook (total area)",
+  "caption": "The 30 biggest countries on Earth 🌍 Did your country make the list? 👇",
+  "extra_hashtags": ["#countries", "#maps", "#worldmap"],
+  "items": [
+    { "rank": 1,  "name": "Russia",       "code": "RU", "value": "17.10M" },
+    { "rank": 2,  "name": "Canada",       "code": "CA", "value": "9.98M" },
+    { "rank": 3,  "name": "United States","code": "US", "value": "9.83M" },
+    { "rank": 4,  "name": "China",        "code": "CN", "value": "9.60M" },
+    { "rank": 5,  "name": "Brazil",       "code": "BR", "value": "8.52M" },
+    { "rank": 6,  "name": "Australia",    "code": "AU", "value": "7.69M" },
+    { "rank": 7,  "name": "India",        "code": "IN", "value": "3.29M" },
+    { "rank": 8,  "name": "Argentina",    "code": "AR", "value": "2.78M" },
+    { "rank": 9,  "name": "Kazakhstan",   "code": "KZ", "value": "2.72M" },
+    { "rank": 10, "name": "Algeria",      "code": "DZ", "value": "2.38M" },
+    { "rank": 11, "name": "DR Congo",     "code": "CD", "value": "2.34M" },
+    { "rank": 12, "name": "Saudi Arabia", "code": "SA", "value": "2.15M" },
+    { "rank": 13, "name": "Mexico",       "code": "MX", "value": "1.96M" },
+    { "rank": 14, "name": "Indonesia",    "code": "ID", "value": "1.90M" },
+    { "rank": 15, "name": "Sudan",        "code": "SD", "value": "1.86M" },
+    { "rank": 16, "name": "Libya",        "code": "LY", "value": "1.76M" },
+    { "rank": 17, "name": "Iran",         "code": "IR", "value": "1.65M" },
+    { "rank": 18, "name": "Mongolia",     "code": "MN", "value": "1.56M" },
+    { "rank": 19, "name": "Peru",         "code": "PE", "value": "1.29M" },
+    { "rank": 20, "name": "Chad",         "code": "TD", "value": "1.28M" },
+    { "rank": 21, "name": "Niger",        "code": "NE", "value": "1.27M" },
+    { "rank": 22, "name": "Angola",       "code": "AO", "value": "1.25M" },
+    { "rank": 23, "name": "Mali",         "code": "ML", "value": "1.24M" },
+    { "rank": 24, "name": "South Africa", "code": "ZA", "value": "1.22M" },
+    { "rank": 25, "name": "Colombia",     "code": "CO", "value": "1.14M" },
+    { "rank": 26, "name": "Ethiopia",     "code": "ET", "value": "1.10M" },
+    { "rank": 27, "name": "Bolivia",      "code": "BO", "value": "1.10M" },
+    { "rank": 28, "name": "Mauritania",   "code": "MR", "value": "1.03M" },
+    { "rank": 29, "name": "Egypt",        "code": "EG", "value": "1.00M" },
+    { "rank": 30, "name": "Tanzania",     "code": "TZ", "value": "945K" }
+  ]
+}

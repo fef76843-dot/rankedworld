@@ -1,0 +1,54 @@
+# Topic queue
+
+Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in brackets).
+
+- [x] Countries with the largest land area (largest-countries-by-area)
+- [ ] Most LGBT+-friendly countries
+- [ ] Countries with the strongest passports
+- [ ] Safest countries to visit
+- [ ] Happiest countries
+- [ ] Most expensive countries
+- [ ] Cheapest countries to live in
+- [ ] Countries with the highest life expectancy
+- [ ] Countries with the lowest crime rates
+- [ ] Most visited countries
+- [ ] Countries with the best public transport
+- [ ] Countries with the fastest internet
+- [ ] Countries with the highest salaries
+- [ ] Countries with the longest working hours
+- [ ] Countries with the best healthcare
+- [ ] Countries with the best education systems
+- [ ] Countries where people speak the most languages
+- [ ] Countries with the largest populations
+- [ ] Least-populated countries
+- [ ] Most densely populated countries
+- [ ] Countries with the most islands
+- [ ] Countries with the most time zones
+- [ ] Countries with the tallest mountains
+- [ ] Countries with the longest coastlines
+- [ ] Greenest countries
+- [ ] Countries using the most renewable energy
+- [ ] Countries with the cleanest air
+- [ ] Countries with the most polluted air
+- [ ] Countries with the most forests
+- [ ] Countries with the most national parks
+- [ ] Countries with the most UNESCO World Heritage Sites
+- [ ] Countries with the most Olympic medals
+- [ ] Countries that consume the most coffee
+- [ ] Countries that consume the most chocolate
+- [ ] Countries that eat the spiciest food
+- [ ] Countries with the most McDonald's locations
+- [ ] Countries with the biggest movie industries
+- [ ] Countries producing the most music streams
+- [ ] Countries with the most TikTok users
+- [ ] Countries with the most Instagram users
+- [ ] Countries with the most gamers
+- [ ] Countries with the fastest-growing cities
+- [ ] Countries with the youngest populations
+- [ ] Countries with the oldest populations
+- [ ] Countries with the highest literacy rates
+- [ ] Countries with the most billionaires
+- [ ] Countries with the highest GDP
+- [ ] Countries with the biggest military budgets
+- [ ] Countries with the most female political representation
+- [ ] Countries where people report the highest life satisfaction

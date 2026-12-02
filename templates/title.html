@@ -1,0 +1,47 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="../assets/fonts.css" rel="stylesheet"><link href="../assets/emoji.css" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1080px; height:1440px; overflow:hidden; background:#1c1c1e; }
+  body { font-family: 'Inter','Segoe UI',sans-serif; color:#fff; position:relative; }
+  .bar { height:130px; display:flex; align-items:center; padding:0 48px; border-bottom:2px solid #2c2c2e; }
+  .back { color:#f5b33f; font-size:44px; font-weight:600; display:flex; align-items:center; gap:22px; }
+  .back svg { width:26px; height:44px; }
+  .icons { margin-left:auto; display:flex; gap:44px; align-items:center; }
+  .icons svg { width:50px; height:50px; }
+  .title { position:absolute; left:100px; right:90px; top:270px;
+           font-size:var(--fs,112px); font-weight:900; line-height:1.18; letter-spacing:-1px; }
+  .emo { font-family:'Noto Color Emoji','Segoe UI Emoji','Apple Color Emoji',sans-serif; font-weight:400; }
+  .mascot { position:absolute; right:130px; bottom:170px; font-size:190px;
+            font-family:'Noto Color Emoji','Segoe UI Emoji','Apple Color Emoji',sans-serif; }
+</style></head>
+<body>
+<div class="bar">
+  <div class="back">
+    <svg viewBox="0 0 26 44"><path d="M22 4 L5 22 L22 40" stroke="#f5b33f" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span id="noteName"></span>
+  </div>
+  <div class="icons">
+    <svg viewBox="0 0 50 50" fill="none" stroke="#f5b33f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M25 5v26M16 14l9-9 9 9"/><path d="M14 22h-4v23h30V22h-4"/></svg>
+    <svg viewBox="0 0 50 50" fill="none" stroke="#f5b33f" stroke-width="3.5"><circle cx="25" cy="25" r="21"/><circle cx="15" cy="25" r="2.6" fill="#f5b33f"/><circle cx="25" cy="25" r="2.6" fill="#f5b33f"/><circle cx="35" cy="25" r="2.6" fill="#f5b33f"/></svg>
+  </div>
+</div>
+<div class="title" id="title"></div>
+<div class="mascot" id="mascot"></div>
+<script>
+/*DATA*/
+const D = window.DATA, C = window.CONFIG;
+document.getElementById('noteName').textContent = C.noteName || 'Notes';
+const esc = s => s.replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+// Wrap emoji in a span so they use the color emoji font
+const emojiRe = /(\p{Extended_Pictographic}(️|‍\p{Extended_Pictographic})*)/gu;
+const t = D.title_card;
+document.getElementById('title').innerHTML = esc(t.text).replace(emojiRe, '<span class="emo">$1</span>');
+document.getElementById('mascot').textContent = t.mascot || '';
+// Shrink font if the title is long
+const el = document.getElementById('title');
+let fs = 112; el.style.setProperty('--fs', fs + 'px');
+while (el.scrollHeight > 820 && fs > 60) { fs -= 4; el.style.setProperty('--fs', fs + 'px'); }
+</script>
+</body></html>
