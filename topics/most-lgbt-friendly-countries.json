@@ -1,0 +1,202 @@
+{
+  "title_card": {
+    "text": "🏳️‍🌈 TOP 30 MOST LGBT+-FRIENDLY COUNTRIES IN THE WORLD — 2026 ❤️",
+    "mascot": "🌈"
+  },
+  "chart": {
+    "headline": "Top 30 [most LGBT+-friendly countries] in the world",
+    "subtitle": "Equaldex Equality Index (0–100), Sep 2026",
+    "intro": "",
+    "note": "**How it works:** the Equality Index is the average of a Legal Index (laws) and a Public Opinion Index (attitudes). Territories like Guernsey and New Caledonia are left out."
+  },
+  "badge": "flag",
+  "source": "Equaldex, Equality Index (Sep 2026) via Wikipedia",
+  "caption": "The 30 most LGBT+-friendly countries on Earth 🏳️‍🌈 Is your country in the top 30? 👇",
+  "extra_hashtags": [
+    "#lgbt",
+    "#pride",
+    "#countries"
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "name": "Iceland",
+      "code": "IS",
+      "value": "93"
+    },
+    {
+      "rank": 2,
+      "name": "Norway",
+      "code": "NO",
+      "value": "89"
+    },
+    {
+      "rank": 3,
+      "name": "Uruguay",
+      "code": "UY",
+      "value": "87"
+    },
+    {
+      "rank": 4,
+      "name": "Spain",
+      "code": "ES",
+      "value": "83"
+    },
+    {
+      "rank": 5,
+      "name": "Denmark",
+      "code": "DK",
+      "value": "82"
+    },
+    {
+      "rank": 6,
+      "name": "Malta",
+      "code": "MT",
+      "value": "80"
+    },
+    {
+      "rank": 7,
+      "name": "Chile",
+      "code": "CL",
+      "value": "80"
+    },
+    {
+      "rank": 8,
+      "name": "Andorra",
+      "code": "AD",
+      "value": "80"
+    },
+    {
+      "rank": 9,
+      "name": "Germany",
+      "code": "DE",
+      "value": "80"
+    },
+    {
+      "rank": 10,
+      "name": "New Zealand",
+      "code": "NZ",
+      "value": "78"
+    },
+    {
+      "rank": 11,
+      "name": "Australia",
+      "code": "AU",
+      "value": "78"
+    },
+    {
+      "rank": 12,
+      "name": "Canada",
+      "code": "CA",
+      "value": "78"
+    },
+    {
+      "rank": 13,
+      "name": "Belgium",
+      "code": "BE",
+      "value": "78"
+    },
+    {
+      "rank": 14,
+      "name": "Portugal",
+      "code": "PT",
+      "value": "77"
+    },
+    {
+      "rank": 15,
+      "name": "Netherlands",
+      "code": "NL",
+      "value": "77"
+    },
+    {
+      "rank": 16,
+      "name": "Finland",
+      "code": "FI",
+      "value": "76"
+    },
+    {
+      "rank": 17,
+      "name": "Cuba",
+      "code": "CU",
+      "value": "76"
+    },
+    {
+      "rank": 18,
+      "name": "Sweden",
+      "code": "SE",
+      "value": "75"
+    },
+    {
+      "rank": 19,
+      "name": "Argentina",
+      "code": "AR",
+      "value": "75"
+    },
+    {
+      "rank": 20,
+      "name": "Brazil",
+      "code": "BR",
+      "value": "75"
+    },
+    {
+      "rank": 21,
+      "name": "France",
+      "code": "FR",
+      "value": "74"
+    },
+    {
+      "rank": 22,
+      "name": "Austria",
+      "code": "AT",
+      "value": "74"
+    },
+    {
+      "rank": 23,
+      "name": "Czechia",
+      "code": "CZ",
+      "value": "72"
+    },
+    {
+      "rank": 24,
+      "name": "Mexico",
+      "code": "MX",
+      "value": "71"
+    },
+    {
+      "rank": 25,
+      "name": "Colombia",
+      "code": "CO",
+      "value": "71"
+    },
+    {
+      "rank": 26,
+      "name": "Nepal",
+      "code": "NP",
+      "value": "71"
+    },
+    {
+      "rank": 27,
+      "name": "Switzerland",
+      "code": "CH",
+      "value": "70"
+    },
+    {
+      "rank": 28,
+      "name": "Ireland",
+      "code": "IE",
+      "value": "70"
+    },
+    {
+      "rank": 29,
+      "name": "Costa Rica",
+      "code": "CR",
+      "value": "69"
+    },
+    {
+      "rank": 30,
+      "name": "Liechtenstein",
+      "code": "LI",
+      "value": "69"
+    }
+  ]
+}

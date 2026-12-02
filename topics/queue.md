@@ -3,7 +3,7 @@
 Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in brackets).
 
 - [x] Countries with the largest land area (largest-countries-by-area)
-- [ ] Most LGBT+-friendly countries
+- [x] Most LGBT+-friendly countries (most-lgbt-friendly-countries)
 - [ ] Countries with the strongest passports
 - [ ] Safest countries to visit
 - [ ] Happiest countries
