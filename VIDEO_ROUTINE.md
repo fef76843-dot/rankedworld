@@ -33,13 +33,17 @@ The owner's HypnoClip email address is given in the run prompt. Never write it i
    - If the login fails twice, log `LOGIN_FAILED` and stop.
    - Check `quota` in the output: if `used >= limit`, log `QUOTA_REACHED (<label>)` and stop.
 
-2. **Pick the music.** Default: `generated` (HypnoClip's royalty-free soundtrack).
-   If the owner's sound vault is set up (`videos/config.json` → `"sound_vault"`), follow the
-   instructions there to pick a random track, then `python3 hypno.py upload <file>` and use the
-   returned id as `--music <id>`.
+2. **Pick the music from the owner's sound vault** (private repo `fef76843-dot/loopify-sounds`,
+   cloned next to this repo as a second source).
+   - `python3 vault_pick.py` → JSON `{file, name, start}` (it finds the vault itself; pass the
+     `sounds/` path as an argument if it can't).
+   - If `file` is set: `python3 hypno.py upload "<file>"` → use the returned `id` as
+     `--music <id> --music-start <start>` in step 3, and log the music as `♪ <name>`.
+   - If `file` is null (vault empty or not cloned): use `--music generated` and log `generated`.
+   - Never copy vault files into this public repo.
 
 3. **Render.** Slug: `loop-YYYYMMDD-HHMM` (UTC). Run
-   `python3 hypno.py render <slug> [--music <id>]` — it picks a random template and theme allowed
+   `python3 hypno.py render <slug> --music <id|generated> [--music-start <s>]` — it picks a random template and theme allowed
    on the current plan, waits for the render and saves `videos/<slug>.mp4`. Takes up to 15 min;
    run it in the foreground with a long timeout and don't poll anything else meanwhile.
 
@@ -62,7 +66,7 @@ The owner's HypnoClip email address is given in the run prompt. Never write it i
 
 6. **Clean up and log.** Delete `videos/<slug>.mp4` (`git rm`) once TikTok accepted it — the repo
    has a size limit. Keep `videos/<slug>.txt`. Append to `videos/LOG.md`:
-   `| <UTC date-time> | <slug> | <template>/<theme>/<music> | <publish_id or "-"> | <status or error> |`
+   `| <UTC date-time> | <slug> | <template>/<theme>/<♪ name or generated> | <publish_id or "-"> | <status or error> |`
    Commit, `git pull --rebase origin main`, push.
 
 ## Rules
