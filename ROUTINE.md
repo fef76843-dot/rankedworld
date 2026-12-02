@@ -26,6 +26,11 @@ images must be served from here).
    - Commit the queue update together with this run's post.
 
 2. **Research the data. Accuracy matters more than anything else.**
+   - The cloud session can only open the websites in `network-allowlist.txt`. Start with
+     **en.wikipedia.org** (its ranking tables cite the original source; cite that original source,
+     e.g. "World Bank (2025) via Wikipedia") or **ourworldindata.org**, then the primary source
+     sites in the list. If a site fails with ENOTFOUND, it isn't allowed: try another allowed site,
+     and note the domain you wanted in `posts/LOG.md` so the owner can add it.
    - Use web search / web fetch to find the most recent ranking from a reputable, citable source
      (e.g. UN, World Bank, OECD, WHO, IMF, World Happiness Report, Henley Passport Index, Global
      Peace Index, Numbeo, Ookla Speedtest Global Index, UNESCO, IQAir, Statista citing a named
