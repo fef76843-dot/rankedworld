@@ -1,0 +1,174 @@
+{
+ "title_card": {
+  "text": "🌍 TOP 25 STRONGEST PASSPORTS IN THE WORLD — 2026 ✈️",
+  "mascot": "🛂"
+ },
+ "chart": {
+  "headline": "Top 25 [strongest passports] in the world",
+  "subtitle": "Visa-free destinations, 2026",
+  "intro": "",
+  "note": "**Did you know?** Ties share the same score: 12 countries are tied at 185 destinations, just 7 behind Singapore's 192."
+ },
+ "badge": "flag",
+ "source": "Henley & Partners, Henley Passport Index (2026) via Wikipedia",
+ "caption": "Which passport gets you the furthest? 🛂 Is yours in the top 25? 👇",
+ "extra_hashtags": [
+  "#passport",
+  "#travel",
+  "#visafree",
+  "#travelhacks",
+  "#countries"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Singapore",
+   "code": "SG",
+   "value": "192"
+  },
+  {
+   "rank": 2,
+   "name": "Japan",
+   "code": "JP",
+   "value": "187"
+  },
+  {
+   "rank": 3,
+   "name": "South Korea",
+   "code": "KR",
+   "value": "187"
+  },
+  {
+   "rank": 4,
+   "name": "UAE",
+   "code": "AE",
+   "value": "187"
+  },
+  {
+   "rank": 5,
+   "name": "Sweden",
+   "code": "SE",
+   "value": "186"
+  },
+  {
+   "rank": 6,
+   "name": "Belgium",
+   "code": "BE",
+   "value": "185"
+  },
+  {
+   "rank": 7,
+   "name": "Denmark",
+   "code": "DK",
+   "value": "185"
+  },
+  {
+   "rank": 8,
+   "name": "Finland",
+   "code": "FI",
+   "value": "185"
+  },
+  {
+   "rank": 9,
+   "name": "France",
+   "code": "FR",
+   "value": "185"
+  },
+  {
+   "rank": 10,
+   "name": "Germany",
+   "code": "DE",
+   "value": "185"
+  },
+  {
+   "rank": 11,
+   "name": "Ireland",
+   "code": "IE",
+   "value": "185"
+  },
+  {
+   "rank": 12,
+   "name": "Italy",
+   "code": "IT",
+   "value": "185"
+  },
+  {
+   "rank": 13,
+   "name": "Luxembourg",
+   "code": "LU",
+   "value": "185"
+  },
+  {
+   "rank": 14,
+   "name": "Netherlands",
+   "code": "NL",
+   "value": "185"
+  },
+  {
+   "rank": 15,
+   "name": "Norway",
+   "code": "NO",
+   "value": "185"
+  },
+  {
+   "rank": 16,
+   "name": "Spain",
+   "code": "ES",
+   "value": "185"
+  },
+  {
+   "rank": 17,
+   "name": "Switzerland",
+   "code": "CH",
+   "value": "185"
+  },
+  {
+   "rank": 18,
+   "name": "Austria",
+   "code": "AT",
+   "value": "184"
+  },
+  {
+   "rank": 19,
+   "name": "Greece",
+   "code": "GR",
+   "value": "184"
+  },
+  {
+   "rank": 20,
+   "name": "Malta",
+   "code": "MT",
+   "value": "184"
+  },
+  {
+   "rank": 21,
+   "name": "Portugal",
+   "code": "PT",
+   "value": "184"
+  },
+  {
+   "rank": 22,
+   "name": "Hungary",
+   "code": "HU",
+   "value": "183"
+  },
+  {
+   "rank": 23,
+   "name": "Malaysia",
+   "code": "MY",
+   "value": "183"
+  },
+  {
+   "rank": 24,
+   "name": "Poland",
+   "code": "PL",
+   "value": "183"
+  },
+  {
+   "rank": 25,
+   "name": "UK",
+   "code": "GB",
+   "value": "183"
+  }
+ ]
+}
