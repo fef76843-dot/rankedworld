@@ -64,6 +64,9 @@ images must be served from here).
    - `extra_hashtags`: 3 topic hashtags (the base ones come from `config.json`).
 
 4. **Render.** Run `python3 render.py <slug>`.
+   - Known issue in the cloud image: the system Pillow is broken (`cannot import name '_imaging'`).
+     Go straight to a venv: `python3 -m venv /tmp/v && /tmp/v/bin/pip install -q pillow playwright`
+     then `/tmp/v/bin/python render.py <slug>`.
    - It needs a Chromium-based browser and Pillow. If it says no browser was found, install one:
      `pip install playwright && python3 -m playwright install --with-deps chromium`
      (fallback: `apt-get install -y chromium` or `chromium-browser`). Then run it again.
