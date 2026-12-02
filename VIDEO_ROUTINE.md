@@ -10,9 +10,9 @@ The owner's HypnoClip email is in the run prompt — never write it to any repo.
 ## Which video (by the UTC hour this run started)
 | UTC hour | Template | Extra |
 |---|---|---|
-| 04 | `anneaux3000` (3,000 Rings) | `--rings 3000`; 1 run in 4 (random) use `--rings 5000` |
-| 17 | `pianoroll` (Piano Roll) | — |
-| 23 | `elimination` on even day-of-year, `course` (Color Race) on odd | — |
+| 01 | `anneaux3000` (3,000 Rings) | `--rings 3000`; 1 run in 4 (random) use `--rings 5000` |
+| 15 | `pianoroll` (Piano Roll) | — |
+| 19 | `elimination` on even day-of-year, `course` (Color Race) on odd | — |
 Other hours (manual test): use the next slot in that order.
 Theme: random from `videos/config.json` → `themes.all`, but **not** the theme of the previous line in
 `videos/LOG.md`. Everything else stays at the defaults in `hypno.py`/config (flat material, strong glow,
