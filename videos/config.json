@@ -14,7 +14,7 @@
   "render_timeout_s": 900,
   "defaults": {
     "material": "plat", "glow": "fort", "hook_mode": "random", "hook_text": "", "counter": true, "trail": true,
-    "effects": null, "names": "", "handle": "", "rings": 3000, "ring_colors": false, "vortex_palette": "random",
+    "effects": ["eclairs", "ondes", "etincelles"], "names": "", "handle": "", "rings": 3000, "ring_colors": false, "vortex_palette": "random",
     "watermark": true, "music": "generated", "music_upload": "", "music_start": 0, "drop_at": null,
     "flow_after_drop": false, "impacts": false, "keep_sfx": true, "rights": false
   },
