@@ -13,7 +13,7 @@ The owner's HypnoClip email is in the run prompt — never write it to any repo.
 | 01 | `anneaux3000` (3,000 Rings) | `--rings 3000`; 1 run in 4 (random) use `--rings 5000` |
 | 15 | `pianoroll` (Piano Roll) | — |
 | 19 | `elimination` on even day-of-year, `course` (Color Race) on odd | — |
-Other hours (manual test): use the next slot in that order.
+Other hours (manual test): `anneaux3000` with `--rings 3000`.
 Theme: random from `videos/config.json` → `themes.all`, but **not** the theme of the previous line in
 `videos/LOG.md`. Everything else stays at the defaults in `hypno.py`/config (flat material, strong glow,
 auto hook) — don't pass other options.
