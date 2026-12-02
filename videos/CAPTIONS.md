@@ -2,6 +2,14 @@
 
 Copy the caption for each draft and paste it when posting.
 
+## 2026-12-02 11:20 PT — elimination
+
+```text
+Who will be the last to survive?
+
+#elimination #marblerace #survival #satisfying #oddlysatisfying #asmr #satisfyingvideo #loop #relaxing #fyp #viral #foryou #foryoupage #xyzbca
+```
+
 ## 2026-12-02 07:12 PT — pianoroll
 
 ```text
