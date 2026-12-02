@@ -1,0 +1,23 @@
+{
+  "handle": "@satisfy.loopz",
+  "composio_account": "satisfy",
+  "templates": {
+    "free": ["anneaux", "colorsort", "plinko", "retrecit", "spirographe", "sable", "polyrythme", "mandala", "presse", "spectre"],
+    "all": ["anneaux", "colorsort", "plinko", "retrecit", "spirographe", "sable", "polyrythme", "mandala", "presse", "spectre",
+            "anneaux3000", "vortex", "pilons", "broyeur", "machoires", "lames", "machine"]
+  },
+  "themes": {
+    "free": ["neon", "pastel", "sunset", "ocean"],
+    "all": ["neon", "pastel", "sunset", "ocean", "synthwave", "candy", "forest", "lava", "luxe", "glace", "mono", "aurore", "cosmos", "toxique"]
+  },
+  "duration": {"free": 20, "creator": 30, "studio": 30},
+  "render_timeout_s": 900,
+  "defaults": {
+    "material": "plat", "glow": "fort", "hook_mode": "random", "hook_text": "", "counter": true, "trail": true,
+    "effects": null, "names": "", "handle": "", "rings": 3000, "ring_colors": false, "vortex_palette": "random",
+    "watermark": true, "music": "generated", "music_upload": "", "music_start": 0, "drop_at": null,
+    "flow_after_drop": false, "impacts": false, "keep_sfx": true, "rights": false
+  },
+  "hashtags": ["#satisfying", "#oddlysatisfying", "#asmr", "#satisfyingvideo", "#loop", "#relaxing",
+               "#fyp", "#viral", "#foryou", "#foryoupage", "#xyzbca"]
+}

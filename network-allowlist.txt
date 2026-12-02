@@ -98,3 +98,5 @@ playwright.download.prss.microsoft.com
 archive.ubuntu.com
 security.ubuntu.com
 deb.debian.org
+hypnoclip.app
+app.hypnoclip.app
