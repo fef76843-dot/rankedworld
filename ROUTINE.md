@@ -8,6 +8,19 @@ Repo: https://github.com/fef76843-dot/rankedworld (served by GitHub Pages at
 https://fef76843-dot.github.io/rankedworld/ — this URL prefix is verified in TikTok, which is why the
 images must be served from here).
 
+## Efficiency rules (the owner is on a usage-limited plan — be lean)
+- **Hard time budget: 10 minutes.** If the draft isn't sent by then, log why in `posts/LOG.md`,
+  push, and stop. Don't loop on retries.
+- Don't `cat` whole files. Get the next topic with
+  `grep -m1 -n '^- \[ \]' topics/queue.md`; only read `topics/queue.md` fully when topping it up.
+  Don't read `network-allowlist.txt`, `templates/` or `render.py` unless something breaks.
+- Research: at most **3 web fetches** and 2 searches per topic. Go straight to the Wikipedia list
+  article (e.g. `https://en.wikipedia.org/wiki/List_of_countries_by_...`) with a precise fetch prompt
+  asking for the top 30 rows exactly. If 3 fetches don't give a clean table, skip the topic.
+- Write the JSON in one go; render once; look at each image once. Re-render only if something is
+  visibly broken.
+- Keep the final reply to 3 short lines. No extra summaries, no push notifications.
+
 ## Steps
 
 1. **Pick the topic.** Open `topics/queue.md` and take the first line marked `- [ ]`.
