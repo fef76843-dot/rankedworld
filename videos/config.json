@@ -8,7 +8,7 @@
   },
   "themes": {
     "free": ["neon", "pastel", "sunset", "ocean"],
-    "all": ["sunset", "ocean", "synthwave", "candy", "forest", "lava", "aurore", "cosmos", "toxique"]
+    "all": ["sunset", "ocean", "synthwave", "candy", "forest", "lava", "aurore", "cosmos", "toxique", "neon", "pastel", "rubis", "amethyste", "rosegold", "cyber", "holo", "arctique", "glace"]
   },
   "duration": {"free": 30, "creator": 60, "studio": 120},
   "render_timeout_s": 900,

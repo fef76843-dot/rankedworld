@@ -142,7 +142,7 @@ def opt(args, name, default=None):
     return default
 
 
-def submit(template=None, theme=None, duration=None, music="generated", music_start=0, rings=None):
+def submit(template=None, theme=None, duration=None, music="generated", music_start=0, rings=None, extra=None):
     """Starts one render on HypnoClip and returns at once: {render_id, template, theme, duration, plan}."""
     cfg = config()
     m = me()
@@ -155,6 +155,7 @@ def submit(template=None, theme=None, duration=None, music="generated", music_st
     duration = min(max_d, max(5, int(float(duration or max_d))))
     body = dict(cfg["defaults"])
     body.update({"template": template, "theme": theme, "duration": duration, "variants": 1})
+    body.update(extra or {})
     if rings:
         body["rings"] = int(rings)
     if music in ("generated", "none"):

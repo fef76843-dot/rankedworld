@@ -1,17 +1,20 @@
 #!/usr/bin/env python3
 """
-Ready-video queue for Loopify (@satisfy.loopz). Videos are pre-rendered on HypnoClip (which keeps them
-7 days on Studio) and wait there until posted. State: videos/queue.json, readable copy: videos/QUEUE.md.
+Loopify (@satisfy.loopz) video vault. Every sound becomes 4 videos, rendered on HypnoClip in batches
+(no waiting between them): 2x 3,000 Rings (different designs), 1x Elimination (random country names),
+1x Thread clash (countries not used last time). Finished renders are compressed into the private repo
+loopify-videos under ready/, posted at the regular times, then moved to uploaded/ (never deleted).
+State: videos/queue.json (+ readable videos/QUEUE.md) in this repo.
 
-    python3 loopq.py refresh             -> update render statuses; deletes a sound from the vault once all
-                                            of its videos are ready (commit the loopify-sounds checkout after)
-    python3 loopq.py pregen [target]     -> keeps `target` (default config buffer) videos ready/rendering:
-                                            takes the next vault sound, renders its remaining uses at once
-                                            (3 per sound: 2x Rings + 1x Elimination or Color Race)
-    python3 loopq.py next rings|race [--wait S]
-                                         -> picks a ready video (sound not posted today), downloads
-                                            videos/<slug>.mp4, prints JSON incl. caption title
-    python3 loopq.py done <slug> <publish_id>   -> marks it UPLOADED (kept in the list, never deleted)
+    python3 loopq.py pregen                -> submits renders for the next vault sounds (<= 90 a day,
+                                              <= `max_pending` waiting to be harvested)
+    python3 loopq.py harvest [minutes]     -> downloads + compresses finished renders into ready/
+                                              (default 8 min of work); removes fully harvested sounds
+                                              from the sound vault. Prints how many are still pending.
+    python3 loopq.py next [--wait S]       -> picks the video to post (mix follows the vault: the template
+                                              with the most ready videos; sound not posted today), prints
+                                              JSON {file, slug, label, song, title, countries}
+    python3 loopq.py done <slug> <publish_id>  -> moves ready/<slug>.mp4 to uploaded/ and marks it UPLOADED
 """
 import asyncio
 import datetime
@@ -19,37 +22,52 @@ import glob
 import json
 import os
 import random
-import re
+import subprocess
 import sys
+import time
 
 import hypno
-from vault_pick import EXTS, MAX_USES, USED, load, save, today, vault
+from vault_pick import EXTS, load, save, today, vault
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 QUEUE = os.path.join(ROOT, "videos", "queue.json")
 QUEUE_MD = os.path.join(ROOT, "videos", "QUEUE.md")
-RINGS, RACES = "anneaux3000", ("elimination", "course")
-LABEL = {"anneaux3000": "3,000 Rings", "elimination": "Elimination", "course": "Color Race"}
+RINGS = "anneaux3000"
+PER_SOUND = [RINGS, RINGS, "elimination", "threadclash"]
+LABEL = {RINGS: "Rings", "elimination": "Elimination", "threadclash": "Thread Clash"}
+DAILY_CAP, MAX_PENDING = 90, 40
 
 
 def now():
     return datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M")
 
 
+def videos_repo():
+    for pat in (os.path.join(ROOT, "../loopify-videos"), "/home/*/loopify-videos", "/*/loopify-videos",
+                "/*/*/loopify-videos"):
+        for c in glob.glob(pat):
+            if os.path.isdir(os.path.join(c, ".git")):
+                return os.path.abspath(c)
+    raise SystemExit("loopify-videos checkout not found")
+
+
 def qload():
     q = load(QUEUE)
-    q.setdefault("videos", [])
-    q.setdefault("sounds", {})
+    for k, d in (("videos", []), ("sounds", {}), ("flags_used", [])):
+        q.setdefault(k, d)
     return q
 
 
 def qsave(q):
     save(QUEUE, q)
-    rows = ["# Loopify video queue", "", "READY = rendered on HypnoClip, waiting to be posted. "
-            "UPLOADED = sent to TikTok (kept here, never deleted).", "",
+    rows = ["# Loopify video vault", "",
+            "RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting for its slot. "
+            "UPLOADED = sent to TikTok, moved to loopify-videos/uploaded (never deleted).", "",
             "| Slug | Video | Sound | Status | Posted (UTC) |", "|---|---|---|---|---|"]
     for v in reversed(q["videos"]):
-        kind = LABEL.get(v["template"], v["template"]) + (f" ({v['rings']})" if v.get("rings") else "")
+        kind = LABEL.get(v["template"], v["template"]) + (f" {v['rings']}" if v.get("rings") else "")
+        if v.get("countries"):
+            kind += " (" + ", ".join(v["countries"][:5]) + ("…" if len(v["countries"]) > 5 else "") + ")"
         rows.append(f"| {v['slug']} | {kind} / {v['theme']} | {v.get('song') or v['sound']} | "
                     f"{v['status'].upper()} | {v.get('posted_at') or ''} |")
     with open(QUEUE_MD, "w", encoding="utf-8") as f:
@@ -68,126 +86,186 @@ def shazam(path):
         return None, f"{type(e).__name__}: {e}"[:120]
 
 
-def posted_today(q):
-    return {v["sound"] for v in q["videos"] if v.get("posted_day") == today()}
+def flags():
+    return hypno.call("GET", "/api/catalog")["fight"]["flags"]        # [{key, label, color}]
 
 
-def cmd_refresh(_):
+def ffmpeg():
+    try:
+        import imageio_ffmpeg
+    except ImportError:
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "imageio-ffmpeg"], check=False)
+        import imageio_ffmpeg
+    return imageio_ffmpeg.get_ffmpeg_exe()
+
+
+def compress(src, dst):
+    # Same resolution/fps; TikTok re-encodes to about this bitrate anyway, so no visible loss after posting.
+    subprocess.run([ffmpeg(), "-y", "-loglevel", "error", "-i", src, "-c:v", "libx264", "-preset", "veryfast",
+                    "-crf", "26", "-maxrate", "3M", "-bufsize", "6M", "-pix_fmt", "yuv420p",
+                    "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", dst], check=True)
+
+
+# ---------------------------------------------------------------- pregen
+def cmd_pregen(_):
     q = qload()
-    js = hypno.jobs()
-    for v in q["videos"]:
-        if v["status"] not in ("rendering", "ready"):
-            continue
-        st = (js.get(v["render_id"]) or {}).get("status")
-        if v["status"] == "ready":
-            if st in (None, "expired"):
-                v["status"] = "expired"
-        elif st == "done":
-            v["status"] = "ready"
-        elif st in ("error", "failed", "expired") or (st is None and v.get("retries", 0) < 1):
-            s = q["sounds"].get(v["sound"], {})
-            if v.get("retries", 0) < 1 and s.get("upload_id"):
-                v["render_id"] = hypno.submit(v["template"], v["theme"], s["duration"], s["upload_id"],
-                                              0, v.get("rings"))["render_id"]
-                v["retries"] = v.get("retries", 0) + 1
-            else:
-                v["status"] = "failed"
-    removed = []
-    vdir = vault()
-    for key, s in q["sounds"].items():
-        vs = [v for v in q["videos"] if v["sound"] == key]
-        if vs and all(v["status"] in ("ready", "uploaded") for v in vs) and vdir:
-            p = os.path.join(vdir, key)
-            if os.path.exists(p):
-                os.remove(p)                     # all its videos exist now: the sound leaves the vault
-                removed.append(key)
-            s["status"] = "rendered"
-    qsave(q)
-    c = {}
-    for v in q["videos"]:
-        c[v["status"]] = c.get(v["status"], 0) + 1
-    print(json.dumps({"counts": c, "removed_from_vault": removed}, ensure_ascii=False))
-
-
-def cmd_pregen(args):
-    q = qload()
-    target = int(args[0]) if args else int(hypno.config().get("buffer", 9))
-    have = sum(v["status"] in ("ready", "rendering") for v in q["videos"])
-    legacy = load(USED)
+    m = hypno.me()
+    used = int(((m.get("quota") or {}).get("used")) or 0)
+    budget = min(DAILY_CAP - used, MAX_PENDING - sum(v["status"] == "rendering" for v in q["videos"]))
     vdir = vault()
     files = sorted(p for p in glob.glob(os.path.join(vdir, "*")) if p.lower().endswith(EXTS)) if vdir else []
     fresh = [p for p in files if os.path.basename(p) not in q["sounds"]]
     random.shuffle(fresh)
     themes = hypno.config()["themes"]["all"]
+    fl = flags() if fresh else []
     added, notes = [], []
-    while have < target and fresh:
+    while fresh and budget >= len(PER_SOUND):
         path = fresh.pop()
         key = os.path.basename(path)
-        left = MAX_USES - len(legacy.get(key, []))
-        if left <= 0:
-            continue
         up = hypno.upload(path)
         song, err = shazam(path)
         if err:
-            notes.append(f"shazam {key}: {err}")
-        q["sounds"][key] = {"upload_id": up["id"], "duration": up["duration"], "song": song, "status": "rendering"}
-        for tpl in [RINGS, RINGS, "race"][-left:]:
-            if tpl == "race":
-                tpl = RACES[sum(v["template"] in RACES for v in q["videos"]) % 2]   # alternate per video
-            rings = (5000 if random.random() < 0.25 else 3000) if tpl == RINGS else None
+            notes.append(f"shazam {os.path.splitext(key)[0]}: {err}")
+        q["sounds"][key] = {"upload_id": up["id"], "duration": up["duration"], "song": song}
+        picked = []
+        for tpl in PER_SOUND:
             prev = q["videos"][-1]["theme"] if q["videos"] else None
-            theme = random.choice([t for t in themes if t != prev])
-            s = hypno.submit(tpl, theme, up["duration"], up["id"], 0, rings)
+            theme = random.choice([t for t in themes if t != prev and t not in picked])   # 2 rings: 2 designs
+            picked.append(theme)
+            extra, countries = {}, None
+            if tpl == RINGS:
+                extra["rings"] = random.choices([3000, 5000, 1000], weights=[70, 10, 20])[0]
+            elif tpl == "elimination":
+                countries = [f["label"] for f in random.sample(fl, 12)]
+                extra["names"] = ", ".join(countries)
+            else:                                                   # threadclash: countries not used lately
+                pool = [f for f in fl if f["key"] not in q["flags_used"]]
+                if len(pool) < 4:
+                    q["flags_used"], pool = [], list(fl)
+                balls = random.sample(pool, 4)
+                q["flags_used"] += [b["key"] for b in balls]
+                countries = [b["label"] for b in balls]
+                extra.update(balls=[{"kind": "flag", "value": b["key"], "label": "", "color": ""} for b in balls],
+                             slow_motion="strong", image_rights=False)
+            s = hypno.submit(tpl, theme, up["duration"], up["id"], 0, extra=extra)
             slug = f"loop-{datetime.datetime.utcnow():%Y%m%d}-{len(q['videos']) + 1:03d}"
             q["videos"].append({"slug": slug, "render_id": s["render_id"], "sound": key, "song": song,
-                                "template": tpl, "rings": rings, "theme": theme, "duration": s["duration"],
-                                "status": "rendering", "created": now()})
+                                "template": tpl, "rings": extra.get("rings"), "countries": countries,
+                                "theme": theme, "duration": s["duration"], "status": "rendering",
+                                "created": now(), "extra": extra})
             added.append(slug)
-            have += 1
+            budget -= 1
         qsave(q)
-    print(json.dumps({"submitted": added, "ready_or_rendering": have,
+    print(json.dumps({"submitted": len(added), "hypnoclip_used_today": used + len(added),
                       "sounds_left_in_vault": len(fresh), "notes": notes}, ensure_ascii=False))
 
 
-def cmd_next(args):
-    kind = args[0]
-    wait = int(args[args.index("--wait") + 1]) if "--wait" in args else 0
-    q = qload()
-    busy = posted_today(q)
-    race_today = RACES[datetime.date.today().timetuple().tm_yday % 2]     # elimination on even days
+# ---------------------------------------------------------------- harvest
+def harvest_one(q, v, repo, js, wait_s=0):
+    """Finished render -> ready/<slug>.mp4. Returns True if harvested."""
+    deadline = time.time() + wait_s
+    while True:
+        st = (js.get(v["render_id"]) or {}).get("status")
+        if st in ("done", "error", "failed", "expired") or time.time() >= deadline:
+            break
+        time.sleep(15)
+        js = hypno.jobs()
+    if st == "done":
+        raw = hypno.download(v["render_id"], v["slug"])
+        os.makedirs(os.path.join(repo, "ready"), exist_ok=True)
+        compress(raw, os.path.join(repo, "ready", f"{v['slug']}.mp4"))
+        os.remove(raw)
+        v["status"] = "ready"
+        return True
+    lost = st is None and v["created"] < (datetime.datetime.utcnow() - datetime.timedelta(days=1)).strftime("%Y-%m-%d %H:%M")
+    if st in ("error", "failed", "expired") or lost:
+        s = q["sounds"].get(v["sound"], {})
+        if v.get("retries", 0) < 1 and s.get("upload_id"):
+            v["render_id"] = hypno.submit(v["template"], v["theme"], s["duration"], s["upload_id"], 0,
+                                          extra=v.get("extra") or {})["render_id"]
+            v["retries"] = v.get("retries", 0) + 1
+        else:
+            v["status"] = "failed"
+    return False
 
-    def rank(v):
-        want = (v["template"] == RINGS) if kind == "rings" else (v["template"] in RACES)
-        return (not want, kind == "race" and v["template"] != race_today, v["status"] != "ready", v["created"])
 
-    cands = sorted((v for v in q["videos"] if v["status"] in ("ready", "rendering") and v["sound"] not in busy),
-                   key=rank)
-    if not cands:
-        print(json.dumps({"file": None, "reason": "no ready video (vault empty or all sounds used today)"}))
-        return
-    v = cands[0]
-    path = hypno.download(v["render_id"], v["slug"], wait if v["status"] == "rendering" else 0)
-    v["status"] = "ready"
+def drop_finished_sounds(q):
+    removed, vdir = [], vault()
+    for key in q["sounds"]:
+        vs = [v for v in q["videos"] if v["sound"] == key]
+        if vdir and vs and all(v["status"] in ("ready", "uploaded", "failed") for v in vs):
+            p = os.path.join(vdir, key)
+            if os.path.exists(p):
+                os.remove(p)                     # all its videos are in the vault: the sound leaves
+                removed.append(key)
+    return removed
+
+
+def cmd_harvest(args):
+    stop = time.time() + 60 * float(args[0] if args else 8)
+    q, repo, done = qload(), videos_repo(), 0
+    js = hypno.jobs()
+    for v in sorted((v for v in q["videos"] if v["status"] == "rendering"), key=lambda v: v["created"]):
+        if time.time() > stop:
+            break
+        if harvest_one(q, v, repo, js):
+            done += 1
+            qsave(q)
+    removed = drop_finished_sounds(q)
     qsave(q)
+    c = {}
+    for v in q["videos"]:
+        c[v["status"]] = c.get(v["status"], 0) + 1
+    finished_waiting = sum(1 for v in q["videos"] if v["status"] == "rendering"
+                           and (js.get(v["render_id"]) or {}).get("status") == "done")
+    print(json.dumps({"harvested": done, "finished_renders_still_waiting": finished_waiting, "counts": c,
+                      "removed_from_sound_vault": len(removed)}))
+
+
+# ---------------------------------------------------------------- next / done
+def cmd_next(args):
+    wait = int(args[args.index("--wait") + 1]) if "--wait" in args else 0
+    q, repo = qload(), videos_repo()
+    busy = {v["sound"] for v in q["videos"] if v.get("posted_day") == today()}
+    ready = [v for v in q["videos"] if v["status"] == "ready" and v["sound"] not in busy
+             and os.path.exists(os.path.join(repo, "ready", f"{v['slug']}.mp4"))]
+    if not ready and wait:                       # empty vault (first run): harvest the oldest render now
+        for v in sorted((v for v in q["videos"] if v["status"] == "rendering" and v["sound"] not in busy),
+                        key=lambda v: v["created"])[:1]:
+            if harvest_one(q, v, repo, hypno.jobs(), wait):
+                ready = [v]
+        qsave(q)
+    if not ready:
+        print(json.dumps({"file": None, "reason": "nothing ready in the vault (or all sounds posted today)"}))
+        return
+    count = {}
+    for v in ready:
+        count[v["template"]] = count.get(v["template"], 0) + 1
+    tpl = max(count, key=lambda t: (count[t], t == RINGS))      # keeps the posted mix = the vault mix
+    v = min((v for v in ready if v["template"] == tpl), key=lambda v: v["created"])
     song = v.get("song")
     title = None
-    if v["template"] == RINGS:
+    if tpl == RINGS:
         title = f"Comment your song requests! | Song name: {song}" if song else "Comment your song requests! 🎵"
-    print(json.dumps({"file": os.path.relpath(path, ROOT), "slug": v["slug"], "template": v["template"],
-                      "label": LABEL[v["template"]], "theme": v["theme"], "song": song,
-                      "title": title}, ensure_ascii=False))
+    print(json.dumps({"file": os.path.join(repo, "ready", f"{v['slug']}.mp4"), "slug": v["slug"],
+                      "template": tpl, "label": LABEL[tpl], "theme": v["theme"], "song": song,
+                      "countries": v.get("countries"), "title": title}, ensure_ascii=False))
 
 
 def cmd_done(args):
     slug, pid = args[0], args[1]
-    q = qload()
+    q, repo = qload(), videos_repo()
     v = next(v for v in q["videos"] if v["slug"] == slug)
+    os.makedirs(os.path.join(repo, "uploaded"), exist_ok=True)
+    src = os.path.join(repo, "ready", f"{slug}.mp4")
+    if os.path.exists(src):
+        os.replace(src, os.path.join(repo, "uploaded", f"{slug}.mp4"))
     v.update({"status": "uploaded", "publish_id": pid, "posted_at": now(), "posted_day": today()})
     qsave(q)
     print(json.dumps({"slug": slug, "status": "uploaded"}))
 
 
-CMDS = {"refresh": cmd_refresh, "pregen": cmd_pregen, "next": cmd_next, "done": cmd_done}
+CMDS = {"pregen": cmd_pregen, "harvest": cmd_harvest, "next": cmd_next, "done": cmd_done}
 
 if __name__ == "__main__":
     if len(sys.argv) < 2 or sys.argv[1] not in CMDS:
