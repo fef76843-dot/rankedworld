@@ -3,7 +3,11 @@
   "th",
   "us",
   "cr",
-  "cm"
+  "cm",
+  "ch",
+  "gb",
+  "cl",
+  "bg"
  ],
  "sounds": {
   "Lirik_Soul_mp3.mp3": {
@@ -1758,7 +1762,7 @@
    "slug": "loop-20261203-061",
    "song": "High Hopes - Panic! At the Disco",
    "sound": "Music_World_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "candy"
   },
@@ -1774,7 +1778,7 @@
    "slug": "loop-20261203-062",
    "song": "High Hopes - Panic! At the Disco",
    "sound": "Music_World_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "rubis"
   },
@@ -1803,7 +1807,7 @@
    "slug": "loop-20261203-063",
    "song": "High Hopes - Panic! At the Disco",
    "sound": "Music_World_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "pastel"
   },
@@ -1851,7 +1855,7 @@
    "slug": "loop-20261203-064",
    "song": "High Hopes - Panic! At the Disco",
    "sound": "Music_World_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "toxique"
   },
@@ -1867,7 +1871,7 @@
    "slug": "loop-20261203-065",
    "song": "Dancin (feat. Luvli) [Krono Remix] - Aaron Smith",
    "sound": "your_personal_music_mp3 (2).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "sunset"
   },
@@ -1883,7 +1887,7 @@
    "slug": "loop-20261203-066",
    "song": "Dancin (feat. Luvli) [Krono Remix] - Aaron Smith",
    "sound": "your_personal_music_mp3 (2).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "pastel"
   },
@@ -1912,7 +1916,7 @@
    "slug": "loop-20261203-067",
    "song": "Dancin (feat. Luvli) [Krono Remix] - Aaron Smith",
    "sound": "your_personal_music_mp3 (2).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "amethyste"
   },
@@ -1960,7 +1964,7 @@
    "slug": "loop-20261203-068",
    "song": "Dancin (feat. Luvli) [Krono Remix] - Aaron Smith",
    "sound": "your_personal_music_mp3 (2).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "candy"
   },
@@ -1976,7 +1980,7 @@
    "slug": "loop-20261203-069",
    "song": "Demons (Slow + Reverb) - Ashton Wolf",
    "sound": "lyricstiktok_mp3 (22).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "rosegold"
   },
@@ -1992,9 +1996,86 @@
    "slug": "loop-20261203-070",
    "song": "Demons (Slow + Reverb) - Ashton Wolf",
    "sound": "lyricstiktok_mp3 (22).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "glace"
+  },
+  {
+   "countries": [
+    "Bulgaria",
+    "Pakistan",
+    "Estonia",
+    "Japan",
+    "Peru",
+    "Nigeria",
+    "Turkey",
+    "China",
+    "Tunisia",
+    "DR Congo",
+    "Canada",
+    "South Korea"
+   ],
+   "created": "2026-12-03 17:11",
+   "duration": 60,
+   "extra": {
+    "names": "Bulgaria, Pakistan, Estonia, Japan, Peru, Nigeria, Turkey, China, Tunisia, DR Congo, Canada, South Korea"
+   },
+   "render_id": "60af2dd2604340c69777b4be7bbae492",
+   "rings": null,
+   "slug": "loop-20261203-071",
+   "song": "Demons (Slow + Reverb) - Ashton Wolf",
+   "sound": "lyricstiktok_mp3 (22).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "pastel"
+  },
+  {
+   "countries": [
+    "Switzerland",
+    "UK",
+    "Chile",
+    "Bulgaria"
+   ],
+   "created": "2026-12-03 17:11",
+   "duration": 60,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ch"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "gb"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cl"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "bg"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "14b613c1b10041219c1c001382f60dc3",
+   "rings": null,
+   "slug": "loop-20261203-072",
+   "song": "Demons (Slow + Reverb) - Ashton Wolf",
+   "sound": "lyricstiktok_mp3 (22).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "rubis"
   }
  ]
 }

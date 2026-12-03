@@ -15,3 +15,4 @@
 | 10:15 UTC | - | fill | - | submitted ~10 (429 cap); harvested 10; stopped_by in-progress cap; notes |
 | 13:16 | - | fill | - | submitted 0; harvested 10; stopped_by 429 10 in progress; notes: audioop-lts pip failed |
 | 15:22 | loop-20261203-002 | Rings/lava/♪ - | v_inbox_file~v2.7715096560614557709 | draft ok; harvested 10; notes - |
+| 17:16 | - | fill | - | submitted 0 (upload cap 20 files); harvested 10; stopped_by upload_limit; 2 sounds removed |

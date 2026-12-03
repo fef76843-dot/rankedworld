@@ -4,16 +4,18 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261203-070 | Rings 1000 / glace | Demons (Slow + Reverb) - Ashton Wolf | RENDERING |  |
-| loop-20261203-069 | Rings 3000 / rosegold | Demons (Slow + Reverb) - Ashton Wolf | RENDERING |  |
-| loop-20261203-068 | Thread Clash (Thailand, USA, Costa Rica, Cameroon) / candy | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RENDERING |  |
-| loop-20261203-067 | Elimination (Mexico, Iceland, Netherlands, Costa Rica, Thailand…) / amethyste | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RENDERING |  |
-| loop-20261203-066 | Rings 3000 / pastel | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RENDERING |  |
-| loop-20261203-065 | Rings 3000 / sunset | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RENDERING |  |
-| loop-20261203-064 | Thread Clash (Jamaica, Madagascar, Spain, Lithuania) / toxique | High Hopes - Panic! At the Disco | RENDERING |  |
-| loop-20261203-063 | Elimination (Madagascar, Ghana, Netherlands, Mali, Germany…) / pastel | High Hopes - Panic! At the Disco | RENDERING |  |
-| loop-20261203-062 | Rings 3000 / rubis | High Hopes - Panic! At the Disco | RENDERING |  |
-| loop-20261203-061 | Rings 3000 / candy | High Hopes - Panic! At the Disco | RENDERING |  |
+| loop-20261203-072 | Thread Clash (Switzerland, UK, Chile, Bulgaria) / rubis | Demons (Slow + Reverb) - Ashton Wolf | RENDERING |  |
+| loop-20261203-071 | Elimination (Bulgaria, Pakistan, Estonia, Japan, Peru…) / pastel | Demons (Slow + Reverb) - Ashton Wolf | RENDERING |  |
+| loop-20261203-070 | Rings 1000 / glace | Demons (Slow + Reverb) - Ashton Wolf | READY |  |
+| loop-20261203-069 | Rings 3000 / rosegold | Demons (Slow + Reverb) - Ashton Wolf | READY |  |
+| loop-20261203-068 | Thread Clash (Thailand, USA, Costa Rica, Cameroon) / candy | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | READY |  |
+| loop-20261203-067 | Elimination (Mexico, Iceland, Netherlands, Costa Rica, Thailand…) / amethyste | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | READY |  |
+| loop-20261203-066 | Rings 3000 / pastel | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | READY |  |
+| loop-20261203-065 | Rings 3000 / sunset | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | READY |  |
+| loop-20261203-064 | Thread Clash (Jamaica, Madagascar, Spain, Lithuania) / toxique | High Hopes - Panic! At the Disco | READY |  |
+| loop-20261203-063 | Elimination (Madagascar, Ghana, Netherlands, Mali, Germany…) / pastel | High Hopes - Panic! At the Disco | READY |  |
+| loop-20261203-062 | Rings 3000 / rubis | High Hopes - Panic! At the Disco | READY |  |
+| loop-20261203-061 | Rings 3000 / candy | High Hopes - Panic! At the Disco | READY |  |
 | loop-20261203-060 | Thread Clash (Cameroon, Switzerland, Austria, Brazil) / forest | Another Love (slowed down) - Tom Odell | READY |  |
 | loop-20261203-059 | Elimination (Nigeria, England, Vietnam, Argentina, Philippines…) / toxique | Another Love (slowed down) - Tom Odell | READY |  |
 | loop-20261203-058 | Rings 3000 / lava | Another Love (slowed down) - Tom Odell | READY |  |
