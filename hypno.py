@@ -121,15 +121,18 @@ def cmd_login_confirm(args):
     print(json.dumps({"logged_in": True, "plan": m["user"].get("plan"), "quota": m.get("quota")}))
 
 
-def cmd_upload(args):
-    path = args[0]
+def upload(path):
     with open(path, "rb") as f:
         data = f.read()
     if len(data) > 15 * 1024 * 1024:
         raise SystemExit("Track is over HypnoClip's 15 MB limit")
     up = call("POST", "/api/uploads", data, {"X-Filename": urllib.parse.quote(os.path.basename(path)),
                                              "Content-Type": "application/octet-stream"})
-    print(json.dumps({"id": up.get("id"), "name": up.get("name"), "duration": up.get("duration")}))
+    return {"id": up.get("id"), "name": up.get("name"), "duration": up.get("duration")}
+
+
+def cmd_upload(args):
+    print(json.dumps(upload(args[0])))
 
 
 def opt(args, name, default=None):
@@ -139,28 +142,25 @@ def opt(args, name, default=None):
     return default
 
 
-def cmd_render(args):
-    slug = args[0]
+def submit(template=None, theme=None, duration=None, music="generated", music_start=0, rings=None):
+    """Starts one render on HypnoClip and returns at once: {render_id, template, theme, duration, plan}."""
     cfg = config()
     m = me()
     if not m.get("user"):
         raise SystemExit("NOT_LOGGED_IN")
     plan = m["user"].get("plan", "free")
-    pool = cfg["templates"]["free" if plan == "free" else "all"]
-    template = opt(args, "--template") or random.choice(pool)
-    themes = cfg["themes"]["free" if plan == "free" else "all"]
-    theme = opt(args, "--theme") or random.choice(themes)
+    template = template or random.choice(cfg["templates"]["free" if plan == "free" else "all"])
+    theme = theme or random.choice(cfg["themes"]["free" if plan == "free" else "all"])
     max_d = cfg["duration"].get(plan, cfg["duration"]["free"])
-    duration = min(max_d, max(5, int(float(opt(args, "--duration", max_d)))))
-    music = opt(args, "--music", "generated")
+    duration = min(max_d, max(5, int(float(duration or max_d))))
     body = dict(cfg["defaults"])
     body.update({"template": template, "theme": theme, "duration": duration, "variants": 1})
-    if opt(args, "--rings"):
-        body["rings"] = int(opt(args, "--rings"))
+    if rings:
+        body["rings"] = int(rings)
     if music in ("generated", "none"):
         body.update({"music": music, "music_upload": ""})
     else:                                             # an upload id from `hypno.py upload`
-        body.update({"music": "upload", "music_upload": music, "music_start": float(opt(args, "--music-start", 0)),
+        body.update({"music": "upload", "music_upload": music, "music_start": float(music_start or 0),
                      "rights": True})                 # the owner confirmed they may use the vault tracks
     if plan != "free":
         body["watermark"] = False
@@ -168,16 +168,24 @@ def cmd_render(args):
     rid = (r.get("ids") or [None])[0]
     if not rid:
         raise SystemExit(f"No render id returned: {r}")
-    deadline = time.time() + int(cfg.get("render_timeout_s", 900))
-    job = None
-    while time.time() < deadline:
-        jobs = call("GET", "/api/renders").get("renders", [])
-        job = next((j for j in jobs if j.get("id") == rid), None)
-        if job and job.get("status") in ("done", "error", "failed"):
+    return {"render_id": rid, "template": template, "theme": theme, "duration": duration, "plan": plan}
+
+
+def jobs():
+    """{render_id: job} for everything HypnoClip still keeps (Studio keeps videos 7 days)."""
+    return {j.get("id"): j for j in call("GET", "/api/renders").get("renders", [])}
+
+
+def download(rid, slug, wait_s=0):
+    """Waits up to wait_s for render rid, then saves videos/<slug>.mp4. Returns the path."""
+    deadline = time.time() + wait_s
+    while True:
+        job = jobs().get(rid)
+        if (job and job.get("status") in ("done", "error", "failed", "expired")) or time.time() >= deadline:
             break
         time.sleep(15)
     if not job or job.get("status") != "done":
-        raise SystemExit(f"Render {rid} not finished: {job}")
+        raise SystemExit(f"Render {rid} not ready: {(job or {}).get('status')}")
     os.makedirs(os.path.join(ROOT, "videos"), exist_ok=True)
     out = os.path.join(ROOT, "videos", f"{slug}.mp4")
     status, data = call("GET", job["video"], raw=True)
@@ -185,8 +193,15 @@ def cmd_render(args):
         raise SystemExit(f"Download failed: HTTP {status}, {len(data)} bytes")
     with open(out, "wb") as f:
         f.write(data)
-    print(json.dumps({"file": f"videos/{slug}.mp4", "bytes": len(data), "render_id": rid,
-                      "template": template, "theme": theme, "duration": duration, "music": music, "plan": plan}))
+    return out
+
+
+def cmd_render(args):
+    slug = args[0]
+    s = submit(opt(args, "--template"), opt(args, "--theme"), opt(args, "--duration"),
+               opt(args, "--music", "generated"), opt(args, "--music-start", 0), opt(args, "--rings"))
+    out = download(s["render_id"], slug, int(config().get("render_timeout_s", 900)))
+    print(json.dumps(dict(s, file=os.path.relpath(out, ROOT), bytes=os.path.getsize(out))))
 
 
 CMDS = {"me": cmd_me, "login-request": cmd_login_request, "login-confirm": cmd_login_confirm,
