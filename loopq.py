@@ -116,22 +116,33 @@ def cmd_pregen(_):
     files = sorted(p for p in glob.glob(os.path.join(vdir, "*")) if p.lower().endswith(EXTS)) if vdir else []
     fresh = [p for p in files if os.path.basename(p) not in q["sounds"]]
     random.shuffle(fresh)
+    # sounds whose 4 videos were not all accepted last time come first
+    todo = []
+    for key in q["sounds"]:
+        missing = list(PER_SOUND)
+        for v in q["videos"]:
+            if v["sound"] == key and v["template"] in missing:
+                missing.remove(v["template"])
+        if missing:
+            todo.append((key, None, missing))
+    todo += [(os.path.basename(p), p, list(PER_SOUND)) for p in fresh]
     themes = hypno.config()["themes"]["all"]
-    fl = flags() if fresh else []
-    added, notes = [], []
-    while fresh and budget >= len(PER_SOUND):
-        path = fresh.pop()
-        key = os.path.basename(path)
-        up = hypno.upload(path)
-        song, err = shazam(path)
-        if err:
-            notes.append(f"shazam {os.path.splitext(key)[0]}: {err}")
-        q["sounds"][key] = {"upload_id": up["id"], "duration": up["duration"], "song": song}
-        picked = []
-        for tpl in PER_SOUND:
+    fl = flags() if todo else []
+    added, notes, stopped = [], [], None
+    for key, path, missing in todo:
+        if budget < len(missing) or stopped:
+            break
+        if path:
+            up = hypno.upload(path)
+            song, err = shazam(path)
+            if err:
+                notes.append(f"shazam {os.path.splitext(key)[0]}: {err}")
+            q["sounds"][key] = {"upload_id": up["id"], "duration": up["duration"], "song": song}
+        s0 = q["sounds"][key]
+        picked = [v["theme"] for v in q["videos"] if v["sound"] == key]
+        for tpl in missing:
             prev = q["videos"][-1]["theme"] if q["videos"] else None
             theme = random.choice([t for t in themes if t != prev and t not in picked])   # 2 rings: 2 designs
-            picked.append(theme)
             extra, countries = {}, None
             if tpl == RINGS:
                 extra["rings"] = random.choices([3000, 5000, 1000], weights=[70, 10, 20])[0]
@@ -143,13 +154,19 @@ def cmd_pregen(_):
                 if len(pool) < 4:
                     q["flags_used"], pool = [], list(fl)
                 balls = random.sample(pool, 4)
-                q["flags_used"] += [b["key"] for b in balls]
                 countries = [b["label"] for b in balls]
                 extra.update(balls=[{"kind": "flag", "value": b["key"], "label": "", "color": ""} for b in balls],
                              slow_motion="strong", image_rights=False)
-            s = hypno.submit(tpl, theme, up["duration"], up["id"], 0, extra=extra)
+            try:
+                s = hypno.submit(tpl, theme, s0["duration"], s0["upload_id"], 0, extra=extra)
+            except SystemExit as e:               # HypnoClip refused (e.g. its queue is full): stop, try next run
+                stopped = str(e)[:200]
+                break
+            if tpl == "threadclash":
+                q["flags_used"] += [b["value"] for b in extra["balls"]]
+            picked.append(theme)
             slug = f"loop-{datetime.datetime.utcnow():%Y%m%d}-{len(q['videos']) + 1:03d}"
-            q["videos"].append({"slug": slug, "render_id": s["render_id"], "sound": key, "song": song,
+            q["videos"].append({"slug": slug, "render_id": s["render_id"], "sound": key, "song": s0.get("song"),
                                 "template": tpl, "rings": extra.get("rings"), "countries": countries,
                                 "theme": theme, "duration": s["duration"], "status": "rendering",
                                 "created": now(), "extra": extra})
@@ -157,7 +174,8 @@ def cmd_pregen(_):
             budget -= 1
         qsave(q)
     print(json.dumps({"submitted": len(added), "hypnoclip_used_today": used + len(added),
-                      "sounds_left_in_vault": len(fresh), "notes": notes}, ensure_ascii=False))
+                      "stopped_by": stopped, "sounds_left_in_vault": len(fresh), "notes": notes},
+                     ensure_ascii=False))
 
 
 # ---------------------------------------------------------------- harvest
