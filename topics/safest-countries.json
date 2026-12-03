@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🛡️ TOP 30 SAFEST COUNTRIES IN THE WORLD — 2026 ✈️",
+  "mascot": "🕊️"
+ },
+ "chart": {
+  "headline": "Top 30 [safest countries] in the world",
+  "subtitle": "Global Peace Index score, 2026",
+  "intro": "",
+  "note": "**Lower score = more peaceful.** The 2026 index found the world became less peaceful for the 15th time in the last 18 years."
+ },
+ "badge": "flag",
+ "source": "Institute for Economics & Peace, Global Peace Index (2026) via Wikipedia",
+ "caption": "Where would you feel safest? 🛡️ Is your country in the top 30? 👇",
+ "extra_hashtags": [
+  "#safestcountries",
+  "#travel",
+  "#peace",
+  "#countries",
+  "#travelsafe"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Iceland",
+   "code": "IS",
+   "value": "1.161"
+  },
+  {
+   "rank": 2,
+   "name": "New Zealand",
+   "code": "NZ",
+   "value": "1.343"
+  },
+  {
+   "rank": 3,
+   "name": "Switzerland",
+   "code": "CH",
+   "value": "1.363"
+  },
+  {
+   "rank": 4,
+   "name": "Slovenia",
+   "code": "SI",
+   "value": "1.369"
+  },
+  {
+   "rank": 5,
+   "name": "Ireland",
+   "code": "IE",
+   "value": "1.371"
+  },
+  {
+   "rank": 6,
+   "name": "Austria",
+   "code": "AT",
+   "value": "1.421"
+  },
+  {
+   "rank": 7,
+   "name": "Portugal",
+   "code": "PT",
+   "value": "1.427"
+  },
+  {
+   "rank": 8,
+   "name": "Singapore",
+   "code": "SG",
+   "value": "1.435"
+  },
+  {
+   "rank": 9,
+   "name": "Finland",
+   "code": "FI",
+   "value": "1.478"
+  },
+  {
+   "rank": 10,
+   "name": "Japan",
+   "code": "JP",
+   "value": "1.489"
+  },
+  {
+   "rank": 11,
+   "name": "Denmark",
+   "code": "DK",
+   "value": "1.504"
+  },
+  {
+   "rank": 12,
+   "name": "Malaysia",
+   "code": "MY",
+   "value": "1.513"
+  },
+  {
+   "rank": 13,
+   "name": "Czech Republic",
+   "code": "CZ",
+   "value": "1.517"
+  },
+  {
+   "rank": 14,
+   "name": "Canada",
+   "code": "CA",
+   "value": "1.525"
+  },
+  {
+   "rank": 15,
+   "name": "Hungary",
+   "code": "HU",
+   "value": "1.538"
+  },
+  {
+   "rank": 16,
+   "name": "Bhutan",
+   "code": "BT",
+   "value": "1.546"
+  },
+  {
+   "rank": 17,
+   "name": "Netherlands",
+   "code": "NL",
+   "value": "1.566"
+  },
+  {
+   "rank": 18,
+   "name": "Mauritius",
+   "code": "MU",
+   "value": "1.586"
+  },
+  {
+   "rank": 19,
+   "name": "Latvia",
+   "code": "LV",
+   "value": "1.589"
+  },
+  {
+   "rank": 20,
+   "name": "Australia",
+   "code": "AU",
+   "value": "1.602"
+  },
+  {
+   "rank": 21,
+   "name": "Belgium",
+   "code": "BE",
+   "value": "1.608"
+  },
+  {
+   "rank": 22,
+   "name": "Poland",
+   "code": "PL",
+   "value": "1.615"
+  },
+  {
+   "rank": 23,
+   "name": "Croatia",
+   "code": "HR",
+   "value": "1.619"
+  },
+  {
+   "rank": 24,
+   "name": "Lithuania",
+   "code": "LT",
+   "value": "1.62"
+  },
+  {
+   "rank": 25,
+   "name": "Estonia",
+   "code": "EE",
+   "value": "1.623"
+  },
+  {
+   "rank": 26,
+   "name": "Bulgaria",
+   "code": "BG",
+   "value": "1.628"
+  },
+  {
+   "rank": 27,
+   "name": "Spain",
+   "code": "ES",
+   "value": "1.654"
+  },
+  {
+   "rank": 28,
+   "name": "Germany",
+   "code": "DE",
+   "value": "1.657"
+  },
+  {
+   "rank": 29,
+   "name": "Slovakia",
+   "code": "SK",
+   "value": "1.661"
+  },
+  {
+   "rank": 30,
+   "name": "Montenegro",
+   "code": "ME",
+   "value": "1.672"
+  }
+ ]
+}
