@@ -4,8 +4,12 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261203-072 | Thread Clash (Switzerland, UK, Chile, Bulgaria) / rubis | Demons (Slow + Reverb) - Ashton Wolf | RENDERING |  |
-| loop-20261203-071 | Elimination (Bulgaria, Pakistan, Estonia, Japan, Peru…) / pastel | Demons (Slow + Reverb) - Ashton Wolf | RENDERING |  |
+| loop-20261203-076 | Thread Clash (Nigeria, Guinea, Iceland, France) / sunset | Headlock - Imogen Heap | RENDERING |  |
+| loop-20261203-075 | Elimination (England, DR Congo, Congo, Guinea, Morocco…) / pastel | Headlock - Imogen Heap | RENDERING |  |
+| loop-20261203-074 | Rings 1000 / cyber | Headlock - Imogen Heap | RENDERING |  |
+| loop-20261203-073 | Rings 3000 / forest | Headlock - Imogen Heap | RENDERING |  |
+| loop-20261203-072 | Thread Clash (Switzerland, UK, Chile, Bulgaria) / rubis | Demons (Slow + Reverb) - Ashton Wolf | READY |  |
+| loop-20261203-071 | Elimination (Bulgaria, Pakistan, Estonia, Japan, Peru…) / pastel | Demons (Slow + Reverb) - Ashton Wolf | READY |  |
 | loop-20261203-070 | Rings 1000 / glace | Demons (Slow + Reverb) - Ashton Wolf | READY |  |
 | loop-20261203-069 | Rings 3000 / rosegold | Demons (Slow + Reverb) - Ashton Wolf | READY |  |
 | loop-20261203-068 | Thread Clash (Thailand, USA, Costa Rica, Cameroon) / candy | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | READY |  |
@@ -71,7 +75,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-008 | Thread Clash (Iceland, Estonia, Germany, Costa Rica) / rubis | lyrics_4_u_mp3.mp3 | READY |  |
 | loop-20261203-007 | Elimination (Bulgaria, Hungary, Mali, Philippines, Costa Rica…) / rosegold | lyrics_4_u_mp3.mp3 | READY |  |
 | loop-20261203-006 | Rings 3000 / lava | lyrics_4_u_mp3.mp3 | READY |  |
-| loop-20261203-005 | Rings 3000 / sunset | lyrics_4_u_mp3.mp3 | READY |  |
+| loop-20261203-005 | Rings 3000 / sunset | lyrics_4_u_mp3.mp3 | UPLOADED | 2026-12-03 19:15 |
 | loop-20261203-004 | Thread Clash (Italy, Gabon, Philippines, Chile) / glace | axhvsx_mp3.mp3 | READY |  |
 | loop-20261203-003 | Elimination (Czechia, Algeria, DR Congo, Denmark, Colombia…) / rubis | axhvsx_mp3.mp3 | READY |  |
 | loop-20261203-002 | Rings 1000 / lava | axhvsx_mp3.mp3 | UPLOADED | 2026-12-03 15:15 |

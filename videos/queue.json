@@ -7,7 +7,11 @@
   "ch",
   "gb",
   "cl",
-  "bg"
+  "bg",
+  "ng",
+  "gn",
+  "is",
+  "fr"
  ],
  "sounds": {
   "Lirik_Soul_mp3.mp3": {
@@ -106,6 +110,11 @@
    "duration": 32.86,
    "song": "Dancin (feat. Luvli) [Krono Remix] - Aaron Smith",
    "upload_id": "41c9491c4e4548ac913e8ce79784ce4f"
+  },
+  "your_personal_music_mp3 (4).mp3": {
+   "duration": 20.3,
+   "song": "Headlock - Imogen Heap",
+   "upload_id": "65c35607b8944f8ca4959f60477dfe8a"
   }
  },
  "videos": [
@@ -231,12 +240,15 @@
    "extra": {
     "rings": 3000
    },
+   "posted_at": "2026-12-03 19:15",
+   "posted_day": "2026-12-03",
+   "publish_id": "v_inbox_file~v2.7715158340422191134",
    "render_id": "ded7ae74603d4cf49639dae0a3cf606d",
    "rings": 3000,
    "slug": "loop-20261203-005",
    "song": null,
    "sound": "lyrics_4_u_mp3.mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "sunset"
   },
@@ -2025,7 +2037,7 @@
    "slug": "loop-20261203-071",
    "song": "Demons (Slow + Reverb) - Ashton Wolf",
    "sound": "lyricstiktok_mp3 (22).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "pastel"
   },
@@ -2073,9 +2085,118 @@
    "slug": "loop-20261203-072",
    "song": "Demons (Slow + Reverb) - Ashton Wolf",
    "sound": "lyricstiktok_mp3 (22).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "rubis"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-03 19:14",
+   "duration": 20,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "a868b9bf3115416eb4fd9698f83fe3e4",
+   "rings": 3000,
+   "slug": "loop-20261203-073",
+   "song": "Headlock - Imogen Heap",
+   "sound": "your_personal_music_mp3 (4).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "forest"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-03 19:14",
+   "duration": 20,
+   "extra": {
+    "rings": 1000
+   },
+   "render_id": "d3e7330047d942869a22ba30ad36ef3c",
+   "rings": 1000,
+   "slug": "loop-20261203-074",
+   "song": "Headlock - Imogen Heap",
+   "sound": "your_personal_music_mp3 (4).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "cyber"
+  },
+  {
+   "countries": [
+    "England",
+    "DR Congo",
+    "Congo",
+    "Guinea",
+    "Morocco",
+    "Thailand",
+    "Argentina",
+    "Pakistan",
+    "Bangladesh",
+    "Ghana",
+    "Portugal",
+    "Turkey"
+   ],
+   "created": "2026-12-03 19:14",
+   "duration": 20,
+   "extra": {
+    "names": "England, DR Congo, Congo, Guinea, Morocco, Thailand, Argentina, Pakistan, Bangladesh, Ghana, Portugal, Turkey"
+   },
+   "render_id": "5219cecbfa4e4d75bd3f99f357b66b3c",
+   "rings": null,
+   "slug": "loop-20261203-075",
+   "song": "Headlock - Imogen Heap",
+   "sound": "your_personal_music_mp3 (4).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "pastel"
+  },
+  {
+   "countries": [
+    "Nigeria",
+    "Guinea",
+    "Iceland",
+    "France"
+   ],
+   "created": "2026-12-03 19:14",
+   "duration": 20,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ng"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "gn"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "is"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "fr"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "b36aae38b834489c908cf4f52df82956",
+   "rings": null,
+   "slug": "loop-20261203-076",
+   "song": "Headlock - Imogen Heap",
+   "sound": "your_personal_music_mp3 (4).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "sunset"
   }
  ]
 }
