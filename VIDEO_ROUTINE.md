@@ -24,7 +24,7 @@ Final reply: 3 short lines.
    never read other emails or modify the mailbox. Login fails twice → log `LOGIN_FAILED`, skip `pregen`
    and step 6, but **still post** from the vault (`next` without `--wait`) — the vault must keep working
    even after the HypnoClip subscription ends.
-2. **Prepare.** `pip install -q shazamio imageio-ffmpeg` (ignore failure). `python3 loopq.py pregen`.
+2. **Prepare.** `python3 -m pip install -q shazamio audioop-lts imageio-ffmpeg` (ignore failure). `python3 loopq.py pregen`.
    **Max 3 drafts a day:** if `videos/queue.json` has a video with `posted_at` within the last 3 hours
    (UTC), this run only fills the vault: skip steps 3–5 and log `SKIPPED_POST (recent draft)`.
 3. **Pick.** `python3 loopq.py next --wait 900` → `{file, slug, label, song, countries, title}`.

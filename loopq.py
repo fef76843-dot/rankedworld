@@ -74,16 +74,34 @@ def qsave(q):
         f.write("\n".join(rows) + "\n")
 
 
-def shazam(path):
+def _shazam_cls():
+    """Imports shazamio, installing it (and audioop-lts, which pydub needs on Python 3.13+) for THIS
+    interpreter if missing."""
     try:
         from shazamio import Shazam
+        return Shazam
+    except ImportError:
+        pkgs = ["shazamio"] + (["audioop-lts"] if sys.version_info >= (3, 13) else [])
+        p = subprocess.run([sys.executable, "-m", "pip", "install", "-q", *pkgs],
+                           capture_output=True, text=True)
+        if p.returncode:
+            raise ImportError(f"pip install {' '.join(pkgs)} failed: {(p.stderr or p.stdout).strip()[-150:]}")
+        import importlib
+        importlib.invalidate_caches()
+        from shazamio import Shazam
+        return Shazam
+
+
+def shazam(path):
+    try:
+        Shazam = _shazam_cls()
         r = asyncio.run(Shazam().recognize(path))
         t = r.get("track") or {}
         if t.get("title"):
             return f"{t['title']} - {t.get('subtitle', '').strip()}".strip(" -"), None
         return None, "no match"
     except Exception as e:                       # report why, so a broken Shazam shows up in the log
-        return None, f"{type(e).__name__}: {e}"[:120]
+        return None, f"{type(e).__name__}: {e}"[:200]
 
 
 def flags():
@@ -116,6 +134,15 @@ def cmd_pregen(_):
     files = sorted(p for p in glob.glob(os.path.join(vdir, "*")) if p.lower().endswith(EXTS)) if vdir else []
     fresh = [p for p in files if os.path.basename(p) not in q["sounds"]]
     random.shuffle(fresh)
+    # sounds stored before Shazam worked: look the song up again while the file is still in the vault
+    for p in files:
+        s = q["sounds"].get(os.path.basename(p))
+        if s and not s.get("song") and not s.get("shazam_retried"):
+            s["shazam_retried"] = True
+            s["song"] = shazam(p)[0]
+            for v in q["videos"]:
+                if v["sound"] == os.path.basename(p) and s["song"]:
+                    v["song"] = s["song"]
     # sounds whose 4 videos were not all accepted last time come first
     todo = []
     for key in q["sounds"]:
@@ -173,6 +200,7 @@ def cmd_pregen(_):
             added.append(slug)
             budget -= 1
         qsave(q)
+    qsave(q)
     print(json.dumps({"submitted": len(added), "hypnoclip_used_today": used + len(added),
                       "stopped_by": stopped, "sounds_left_in_vault": len(fresh), "notes": notes},
                      ensure_ascii=False))
