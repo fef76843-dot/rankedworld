@@ -4,16 +4,28 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261203-018 | Rings 3000 / toxique | lyricstiktok_mp3.mp3 | RENDERING |  |
-| loop-20261203-017 | Rings 3000 / pastel | lyricstiktok_mp3.mp3 | RENDERING |  |
-| loop-20261203-016 | Thread Clash (France, Ghana, Mali, Vietnam) / aurore | Song_Lyrics_mp3.mp3 | RENDERING |  |
-| loop-20261203-015 | Elimination (Iceland, Denmark, England, Senegal, Estonia…) / toxique | Song_Lyrics_mp3.mp3 | RENDERING |  |
-| loop-20261203-014 | Rings 3000 / rubis | Song_Lyrics_mp3.mp3 | RENDERING |  |
-| loop-20261203-013 | Rings 1000 / rosegold | Song_Lyrics_mp3.mp3 | RENDERING |  |
-| loop-20261203-012 | Thread Clash (Norway, Guinea, Ukraine, India) / candy | lyricstiktok_mp3 (15).mp3 | RENDERING |  |
-| loop-20261203-011 | Elimination (Brazil, Czechia, Pakistan, Armenia, France…) / sunset | lyricstiktok_mp3 (15).mp3 | RENDERING |  |
-| loop-20261203-010 | Rings 3000 / rubis | lyricstiktok_mp3 (15).mp3 | RENDERING |  |
-| loop-20261203-009 | Rings 5000 / cosmos | lyricstiktok_mp3 (15).mp3 | RENDERING |  |
+| loop-20261203-030 | Rings 3000 / sunset | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | RENDERING |  |
+| loop-20261203-029 | Rings 3000 / glace | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | RENDERING |  |
+| loop-20261203-028 | Thread Clash (Ireland, Bulgaria, Indonesia, Bangladesh) / arctique | lyricstiktok_mp3 (2).mp3 | RENDERING |  |
+| loop-20261203-027 | Elimination (Bangladesh, Costa Rica, Italy, Denmark, Spain…) / glace | lyricstiktok_mp3 (2).mp3 | RENDERING |  |
+| loop-20261203-026 | Rings 5000 / amethyste | lyricstiktok_mp3 (2).mp3 | RENDERING |  |
+| loop-20261203-025 | Rings 1000 / aurore | lyricstiktok_mp3 (2).mp3 | RENDERING |  |
+| loop-20261203-024 | Thread Clash (South Korea, Pakistan, Turkey, Denmark) / glace | lyricstiktok_mp3 (7).mp3 | RENDERING |  |
+| loop-20261203-023 | Elimination (Costa Rica, Hungary, Bulgaria, Nigeria, Italy…) / pastel | lyricstiktok_mp3 (7).mp3 | RENDERING |  |
+| loop-20261203-022 | Rings 3000 / toxique | lyricstiktok_mp3 (7).mp3 | RENDERING |  |
+| loop-20261203-021 | Rings 1000 / rubis | lyricstiktok_mp3 (7).mp3 | RENDERING |  |
+| loop-20261203-020 | Thread Clash (Benin, China, Greece, Japan) / sunset | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | RENDERING |  |
+| loop-20261203-019 | Elimination (Netherlands, Peru, Japan, South Korea, China…) / synthwave | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | RENDERING |  |
+| loop-20261203-018 | Rings 3000 / toxique | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | READY |  |
+| loop-20261203-017 | Rings 3000 / pastel | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | READY |  |
+| loop-20261203-016 | Thread Clash (France, Ghana, Mali, Vietnam) / aurore | The One That Got Away - Katy Perry | READY |  |
+| loop-20261203-015 | Elimination (Iceland, Denmark, England, Senegal, Estonia…) / toxique | The One That Got Away - Katy Perry | READY |  |
+| loop-20261203-014 | Rings 3000 / rubis | The One That Got Away - Katy Perry | READY |  |
+| loop-20261203-013 | Rings 1000 / rosegold | The One That Got Away - Katy Perry | READY |  |
+| loop-20261203-012 | Thread Clash (Norway, Guinea, Ukraine, India) / candy | lyricstiktok_mp3 (15).mp3 | READY |  |
+| loop-20261203-011 | Elimination (Brazil, Czechia, Pakistan, Armenia, France…) / sunset | lyricstiktok_mp3 (15).mp3 | READY |  |
+| loop-20261203-010 | Rings 3000 / rubis | lyricstiktok_mp3 (15).mp3 | READY |  |
+| loop-20261203-009 | Rings 5000 / cosmos | lyricstiktok_mp3 (15).mp3 | READY |  |
 | loop-20261203-008 | Thread Clash (Iceland, Estonia, Germany, Costa Rica) / rubis | lyrics_4_u_mp3.mp3 | READY |  |
 | loop-20261203-007 | Elimination (Bulgaria, Hungary, Mali, Philippines, Costa Rica…) / rosegold | lyrics_4_u_mp3.mp3 | READY |  |
 | loop-20261203-006 | Rings 3000 / lava | lyrics_4_u_mp3.mp3 | READY |  |

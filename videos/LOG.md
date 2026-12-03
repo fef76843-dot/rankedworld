@@ -10,3 +10,4 @@
 | 19:20 | loop-20261202-1920 | elimination/lava/♪ lyricstiktok mp3 (16) | v_inbox_file~v2.7714788463291435038 | DRAFT uploaded to satisfy inbox (upload_completed) |
 | 2026-12-03 00:55 | loop-20261203-001 | Rings/sunset/♪ - | v_inbox_file~v2.7714874667785406495 | draft posted; harvested 3 | 
 | 2026-12-03 01:15 | - | - | - | SKIPPED_POST (recent draft); harvested 4; submitted 10 |
+| 04:11 | - | fill | - | submitted 2; harvested 10; stopped_by 429 (10 in progress); notes: login ok |
