@@ -4,16 +4,26 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261203-050 | Rings 1000 / aurore | Firstsight - RAWINTHEVOID | RENDERING |  |
-| loop-20261203-049 | Rings 3000 / synthwave | Firstsight - RAWINTHEVOID | RENDERING |  |
-| loop-20261203-048 | Thread Clash (Argentina, Netherlands, Sweden, Tunisia) / aurore | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RENDERING |  |
-| loop-20261203-047 | Elimination (Germany, South Korea, India, Iceland, Brazil…) / neon | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RENDERING |  |
-| loop-20261203-046 | Rings 3000 / toxique | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RENDERING |  |
-| loop-20261203-045 | Rings 1000 / glace | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RENDERING |  |
-| loop-20261203-044 | Thread Clash (Nigeria, UK, England, Portugal) / cosmos | Prom Queen - Beach Bunny | RENDERING |  |
-| loop-20261203-043 | Elimination (Thailand, Hungary, Greece, Algeria, Romania…) / arctique | Prom Queen - Beach Bunny | RENDERING |  |
-| loop-20261203-042 | Rings 3000 / candy | Prom Queen - Beach Bunny | RENDERING |  |
-| loop-20261203-041 | Rings 3000 / holo | Prom Queen - Beach Bunny | RENDERING |  |
+| loop-20261203-060 | Thread Clash (Cameroon, Switzerland, Austria, Brazil) / forest | Another Love (slowed down) - Tom Odell | RENDERING |  |
+| loop-20261203-059 | Elimination (Nigeria, England, Vietnam, Argentina, Philippines…) / toxique | Another Love (slowed down) - Tom Odell | RENDERING |  |
+| loop-20261203-058 | Rings 3000 / lava | Another Love (slowed down) - Tom Odell | RENDERING |  |
+| loop-20261203-057 | Rings 3000 / glace | Another Love (slowed down) - Tom Odell | RENDERING |  |
+| loop-20261203-056 | Thread Clash (Finland, Ivory Coast, Hungary, Canada) / aurore | Umbrella - Rihanna Feat. Jay-Z | RENDERING |  |
+| loop-20261203-055 | Elimination (Switzerland, Costa Rica, Colombia, Argentina, Hungary…) / lava | Umbrella - Rihanna Feat. Jay-Z | RENDERING |  |
+| loop-20261203-054 | Rings 3000 / rubis | Umbrella - Rihanna Feat. Jay-Z | RENDERING |  |
+| loop-20261203-053 | Rings 1000 / pastel | Umbrella - Rihanna Feat. Jay-Z | RENDERING |  |
+| loop-20261203-052 | Thread Clash (USA, Poland, Thailand, South Africa) / cyber | Firstsight - RAWINTHEVOID | RENDERING |  |
+| loop-20261203-051 | Elimination (Greece, Ukraine, Costa Rica, Portugal, Pakistan…) / arctique | Firstsight - RAWINTHEVOID | RENDERING |  |
+| loop-20261203-050 | Rings 1000 / aurore | Firstsight - RAWINTHEVOID | READY |  |
+| loop-20261203-049 | Rings 3000 / synthwave | Firstsight - RAWINTHEVOID | READY |  |
+| loop-20261203-048 | Thread Clash (Argentina, Netherlands, Sweden, Tunisia) / aurore | Just Give Me a Reason (feat. Nate Ruess) - P!nk | READY |  |
+| loop-20261203-047 | Elimination (Germany, South Korea, India, Iceland, Brazil…) / neon | Just Give Me a Reason (feat. Nate Ruess) - P!nk | READY |  |
+| loop-20261203-046 | Rings 3000 / toxique | Just Give Me a Reason (feat. Nate Ruess) - P!nk | READY |  |
+| loop-20261203-045 | Rings 1000 / glace | Just Give Me a Reason (feat. Nate Ruess) - P!nk | READY |  |
+| loop-20261203-044 | Thread Clash (Nigeria, UK, England, Portugal) / cosmos | Prom Queen - Beach Bunny | READY |  |
+| loop-20261203-043 | Elimination (Thailand, Hungary, Greece, Algeria, Romania…) / arctique | Prom Queen - Beach Bunny | READY |  |
+| loop-20261203-042 | Rings 3000 / candy | Prom Queen - Beach Bunny | READY |  |
+| loop-20261203-041 | Rings 3000 / holo | Prom Queen - Beach Bunny | READY |  |
 | loop-20261203-040 | Thread Clash (Mexico, Czechia, Armenia, Algeria) / toxique | lyricstiktok_mp3 (4).mp3 | READY |  |
 | loop-20261203-039 | Elimination (Estonia, Romania, Costa Rica, England, Thailand…) / rubis | lyricstiktok_mp3 (4).mp3 | READY |  |
 | loop-20261203-038 | Rings 3000 / glace | lyricstiktok_mp3 (4).mp3 | READY |  |

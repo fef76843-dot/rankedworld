@@ -47,13 +47,30 @@
   "ar",
   "nl",
   "se",
-  "tn"
+  "tn",
+  "us",
+  "pl",
+  "th",
+  "za",
+  "fi",
+  "ci",
+  "hu",
+  "ca",
+  "cm",
+  "ch",
+  "at",
+  "br"
  ],
  "sounds": {
   "Lirik_Soul_mp3.mp3": {
    "duration": 60.03,
    "song": "Just Give Me a Reason (feat. Nate Ruess) - P!nk",
    "upload_id": "88b381c9c0d34972b7164f8c974e92dd"
+  },
+  "Music_World_mp3.mp3": {
+   "duration": 188.89,
+   "song": "High Hopes - Panic! At the Disco",
+   "upload_id": "f3a1c1f1a8894e92ba8cf079db2a9851"
   },
   "Song_Lyrics_mp3.mp3": {
    "duration": 59.38,
@@ -75,6 +92,11 @@
    "duration": 60.55,
    "song": "Firstsight - RAWINTHEVOID",
    "upload_id": "f3ac48d04d5a4b17ab7dccf4da8671f0"
+  },
+  "lyricstiktok_mp3 (12).mp3": {
+   "duration": 60.53,
+   "song": "Another Love (slowed down) - Tom Odell",
+   "upload_id": "c345beab1613462491ef46a29045eb93"
   },
   "lyricstiktok_mp3 (15).mp3": {
    "duration": 60.55,
@@ -110,6 +132,11 @@
    "shazam_retried": true,
    "song": null,
    "upload_id": "34560077134f4eab9c0e252fd3f57c8e"
+  },
+  "lyricstiktok_mp3 (9).mp3": {
+   "duration": 60.55,
+   "song": "Umbrella - Rihanna Feat. Jay-Z",
+   "upload_id": "47c3f15a29af4d418908983b900d2264"
   },
   "lyricstiktok_mp3.mp3": {
    "duration": 61.13,
@@ -1229,7 +1256,7 @@
    "slug": "loop-20261203-041",
    "song": "Prom Queen - Beach Bunny",
    "sound": "tiktok_mp3 (1).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "holo"
   },
@@ -1245,7 +1272,7 @@
    "slug": "loop-20261203-042",
    "song": "Prom Queen - Beach Bunny",
    "sound": "tiktok_mp3 (1).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "candy"
   },
@@ -1274,7 +1301,7 @@
    "slug": "loop-20261203-043",
    "song": "Prom Queen - Beach Bunny",
    "sound": "tiktok_mp3 (1).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "arctique"
   },
@@ -1322,7 +1349,7 @@
    "slug": "loop-20261203-044",
    "song": "Prom Queen - Beach Bunny",
    "sound": "tiktok_mp3 (1).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "cosmos"
   },
@@ -1338,7 +1365,7 @@
    "slug": "loop-20261203-045",
    "song": "Just Give Me a Reason (feat. Nate Ruess) - P!nk",
    "sound": "Lirik_Soul_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "glace"
   },
@@ -1354,7 +1381,7 @@
    "slug": "loop-20261203-046",
    "song": "Just Give Me a Reason (feat. Nate Ruess) - P!nk",
    "sound": "Lirik_Soul_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "toxique"
   },
@@ -1383,7 +1410,7 @@
    "slug": "loop-20261203-047",
    "song": "Just Give Me a Reason (feat. Nate Ruess) - P!nk",
    "sound": "Lirik_Soul_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "neon"
   },
@@ -1431,7 +1458,7 @@
    "slug": "loop-20261203-048",
    "song": "Just Give Me a Reason (feat. Nate Ruess) - P!nk",
    "sound": "Lirik_Soul_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "aurore"
   },
@@ -1447,7 +1474,7 @@
    "slug": "loop-20261203-049",
    "song": "Firstsight - RAWINTHEVOID",
    "sound": "lyricstiktok_mp3 (11).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "synthwave"
   },
@@ -1463,9 +1490,304 @@
    "slug": "loop-20261203-050",
    "song": "Firstsight - RAWINTHEVOID",
    "sound": "lyricstiktok_mp3 (11).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "aurore"
+  },
+  {
+   "countries": [
+    "Greece",
+    "Ukraine",
+    "Costa Rica",
+    "Portugal",
+    "Pakistan",
+    "South Africa",
+    "Sweden",
+    "Gabon",
+    "Norway",
+    "Ivory Coast",
+    "DR Congo",
+    "Finland"
+   ],
+   "created": "2026-12-03 13:11",
+   "duration": 60,
+   "extra": {
+    "names": "Greece, Ukraine, Costa Rica, Portugal, Pakistan, South Africa, Sweden, Gabon, Norway, Ivory Coast, DR Congo, Finland"
+   },
+   "render_id": "c240c5af3797428d85fc12b4eaa7e1f9",
+   "rings": null,
+   "slug": "loop-20261203-051",
+   "song": "Firstsight - RAWINTHEVOID",
+   "sound": "lyricstiktok_mp3 (11).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "arctique"
+  },
+  {
+   "countries": [
+    "USA",
+    "Poland",
+    "Thailand",
+    "South Africa"
+   ],
+   "created": "2026-12-03 13:11",
+   "duration": 60,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "us"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "pl"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "th"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "za"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "cf2a945afdf44dbdb9c34cbe63f0bc77",
+   "rings": null,
+   "slug": "loop-20261203-052",
+   "song": "Firstsight - RAWINTHEVOID",
+   "sound": "lyricstiktok_mp3 (11).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "cyber"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-03 13:11",
+   "duration": 60,
+   "extra": {
+    "rings": 1000
+   },
+   "render_id": "8ee291cf9cc6492eb467b19d6ae21b08",
+   "rings": 1000,
+   "slug": "loop-20261203-053",
+   "song": "Umbrella - Rihanna Feat. Jay-Z",
+   "sound": "lyricstiktok_mp3 (9).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "pastel"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-03 13:11",
+   "duration": 60,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "9b86b6cc9599440ca4dc4d2afbd5392f",
+   "rings": 3000,
+   "slug": "loop-20261203-054",
+   "song": "Umbrella - Rihanna Feat. Jay-Z",
+   "sound": "lyricstiktok_mp3 (9).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "rubis"
+  },
+  {
+   "countries": [
+    "Switzerland",
+    "Costa Rica",
+    "Colombia",
+    "Argentina",
+    "Hungary",
+    "Ukraine",
+    "Nigeria",
+    "Congo",
+    "Germany",
+    "Netherlands",
+    "Bangladesh",
+    "Sweden"
+   ],
+   "created": "2026-12-03 13:11",
+   "duration": 60,
+   "extra": {
+    "names": "Switzerland, Costa Rica, Colombia, Argentina, Hungary, Ukraine, Nigeria, Congo, Germany, Netherlands, Bangladesh, Sweden"
+   },
+   "render_id": "299cf720fe5d498183848cb2abb5a31d",
+   "rings": null,
+   "slug": "loop-20261203-055",
+   "song": "Umbrella - Rihanna Feat. Jay-Z",
+   "sound": "lyricstiktok_mp3 (9).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "lava"
+  },
+  {
+   "countries": [
+    "Finland",
+    "Ivory Coast",
+    "Hungary",
+    "Canada"
+   ],
+   "created": "2026-12-03 13:11",
+   "duration": 60,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "fi"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ci"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "hu"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ca"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "fb6934be4cb44b088415fb5003a52e3d",
+   "rings": null,
+   "slug": "loop-20261203-056",
+   "song": "Umbrella - Rihanna Feat. Jay-Z",
+   "sound": "lyricstiktok_mp3 (9).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "aurore"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-03 13:11",
+   "duration": 60,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "846aee1c7e0b49249a4375f1fdbba74b",
+   "rings": 3000,
+   "slug": "loop-20261203-057",
+   "song": "Another Love (slowed down) - Tom Odell",
+   "sound": "lyricstiktok_mp3 (12).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "glace"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-03 13:11",
+   "duration": 60,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "752e0595bec2460ebcefe6b7608565d6",
+   "rings": 3000,
+   "slug": "loop-20261203-058",
+   "song": "Another Love (slowed down) - Tom Odell",
+   "sound": "lyricstiktok_mp3 (12).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "lava"
+  },
+  {
+   "countries": [
+    "Nigeria",
+    "England",
+    "Vietnam",
+    "Argentina",
+    "Philippines",
+    "Guinea",
+    "Congo",
+    "Costa Rica",
+    "Germany",
+    "Pakistan",
+    "Canada",
+    "Thailand"
+   ],
+   "created": "2026-12-03 13:11",
+   "duration": 60,
+   "extra": {
+    "names": "Nigeria, England, Vietnam, Argentina, Philippines, Guinea, Congo, Costa Rica, Germany, Pakistan, Canada, Thailand"
+   },
+   "render_id": "5f54afc225394feaa3cf7ed6b8485c9a",
+   "rings": null,
+   "slug": "loop-20261203-059",
+   "song": "Another Love (slowed down) - Tom Odell",
+   "sound": "lyricstiktok_mp3 (12).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "toxique"
+  },
+  {
+   "countries": [
+    "Cameroon",
+    "Switzerland",
+    "Austria",
+    "Brazil"
+   ],
+   "created": "2026-12-03 13:11",
+   "duration": 60,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cm"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ch"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "at"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "br"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "87ceef178b9d4263935ddb2c6d99c07a",
+   "rings": null,
+   "slug": "loop-20261203-060",
+   "song": "Another Love (slowed down) - Tom Odell",
+   "sound": "lyricstiktok_mp3 (12).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "forest"
   }
  ]
 }

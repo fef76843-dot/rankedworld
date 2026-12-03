@@ -13,3 +13,4 @@
 | 04:11 | - | fill | - | submitted 2; harvested 10; stopped_by 429 (10 in progress); notes: login ok |
 | 07:16 UTC | - | fill | - | submitted ≥10 (first pregen call); harvested 12; stopped_by 429 10 in progress; 28 sounds left |
 | 10:15 UTC | - | fill | - | submitted ~10 (429 cap); harvested 10; stopped_by in-progress cap; notes |
+| 13:16 | - | fill | - | submitted 0; harvested 10; stopped_by 429 10 in progress; notes: audioop-lts pip failed |
