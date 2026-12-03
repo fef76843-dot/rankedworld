@@ -4,16 +4,26 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261203-060 | Thread Clash (Cameroon, Switzerland, Austria, Brazil) / forest | Another Love (slowed down) - Tom Odell | RENDERING |  |
-| loop-20261203-059 | Elimination (Nigeria, England, Vietnam, Argentina, Philippines…) / toxique | Another Love (slowed down) - Tom Odell | RENDERING |  |
-| loop-20261203-058 | Rings 3000 / lava | Another Love (slowed down) - Tom Odell | RENDERING |  |
-| loop-20261203-057 | Rings 3000 / glace | Another Love (slowed down) - Tom Odell | RENDERING |  |
-| loop-20261203-056 | Thread Clash (Finland, Ivory Coast, Hungary, Canada) / aurore | Umbrella - Rihanna Feat. Jay-Z | RENDERING |  |
-| loop-20261203-055 | Elimination (Switzerland, Costa Rica, Colombia, Argentina, Hungary…) / lava | Umbrella - Rihanna Feat. Jay-Z | RENDERING |  |
-| loop-20261203-054 | Rings 3000 / rubis | Umbrella - Rihanna Feat. Jay-Z | RENDERING |  |
-| loop-20261203-053 | Rings 1000 / pastel | Umbrella - Rihanna Feat. Jay-Z | RENDERING |  |
-| loop-20261203-052 | Thread Clash (USA, Poland, Thailand, South Africa) / cyber | Firstsight - RAWINTHEVOID | RENDERING |  |
-| loop-20261203-051 | Elimination (Greece, Ukraine, Costa Rica, Portugal, Pakistan…) / arctique | Firstsight - RAWINTHEVOID | RENDERING |  |
+| loop-20261203-070 | Rings 1000 / glace | Demons (Slow + Reverb) - Ashton Wolf | RENDERING |  |
+| loop-20261203-069 | Rings 3000 / rosegold | Demons (Slow + Reverb) - Ashton Wolf | RENDERING |  |
+| loop-20261203-068 | Thread Clash (Thailand, USA, Costa Rica, Cameroon) / candy | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RENDERING |  |
+| loop-20261203-067 | Elimination (Mexico, Iceland, Netherlands, Costa Rica, Thailand…) / amethyste | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RENDERING |  |
+| loop-20261203-066 | Rings 3000 / pastel | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RENDERING |  |
+| loop-20261203-065 | Rings 3000 / sunset | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RENDERING |  |
+| loop-20261203-064 | Thread Clash (Jamaica, Madagascar, Spain, Lithuania) / toxique | High Hopes - Panic! At the Disco | RENDERING |  |
+| loop-20261203-063 | Elimination (Madagascar, Ghana, Netherlands, Mali, Germany…) / pastel | High Hopes - Panic! At the Disco | RENDERING |  |
+| loop-20261203-062 | Rings 3000 / rubis | High Hopes - Panic! At the Disco | RENDERING |  |
+| loop-20261203-061 | Rings 3000 / candy | High Hopes - Panic! At the Disco | RENDERING |  |
+| loop-20261203-060 | Thread Clash (Cameroon, Switzerland, Austria, Brazil) / forest | Another Love (slowed down) - Tom Odell | READY |  |
+| loop-20261203-059 | Elimination (Nigeria, England, Vietnam, Argentina, Philippines…) / toxique | Another Love (slowed down) - Tom Odell | READY |  |
+| loop-20261203-058 | Rings 3000 / lava | Another Love (slowed down) - Tom Odell | READY |  |
+| loop-20261203-057 | Rings 3000 / glace | Another Love (slowed down) - Tom Odell | READY |  |
+| loop-20261203-056 | Thread Clash (Finland, Ivory Coast, Hungary, Canada) / aurore | Umbrella - Rihanna Feat. Jay-Z | READY |  |
+| loop-20261203-055 | Elimination (Switzerland, Costa Rica, Colombia, Argentina, Hungary…) / lava | Umbrella - Rihanna Feat. Jay-Z | READY |  |
+| loop-20261203-054 | Rings 3000 / rubis | Umbrella - Rihanna Feat. Jay-Z | READY |  |
+| loop-20261203-053 | Rings 1000 / pastel | Umbrella - Rihanna Feat. Jay-Z | READY |  |
+| loop-20261203-052 | Thread Clash (USA, Poland, Thailand, South Africa) / cyber | Firstsight - RAWINTHEVOID | READY |  |
+| loop-20261203-051 | Elimination (Greece, Ukraine, Costa Rica, Portugal, Pakistan…) / arctique | Firstsight - RAWINTHEVOID | READY |  |
 | loop-20261203-050 | Rings 1000 / aurore | Firstsight - RAWINTHEVOID | READY |  |
 | loop-20261203-049 | Rings 3000 / synthwave | Firstsight - RAWINTHEVOID | READY |  |
 | loop-20261203-048 | Thread Clash (Argentina, Netherlands, Sweden, Tunisia) / aurore | Just Give Me a Reason (feat. Nate Ruess) - P!nk | READY |  |
@@ -62,5 +72,5 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-005 | Rings 3000 / sunset | lyrics_4_u_mp3.mp3 | READY |  |
 | loop-20261203-004 | Thread Clash (Italy, Gabon, Philippines, Chile) / glace | axhvsx_mp3.mp3 | READY |  |
 | loop-20261203-003 | Elimination (Czechia, Algeria, DR Congo, Denmark, Colombia…) / rubis | axhvsx_mp3.mp3 | READY |  |
-| loop-20261203-002 | Rings 1000 / lava | axhvsx_mp3.mp3 | READY |  |
+| loop-20261203-002 | Rings 1000 / lava | axhvsx_mp3.mp3 | UPLOADED | 2026-12-03 15:15 |
 | loop-20261203-001 | Rings 5000 / sunset | axhvsx_mp3.mp3 | UPLOADED | 2026-12-03 00:54 |

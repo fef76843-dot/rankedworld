@@ -1,65 +1,9 @@
 {
  "flags_used": [
-  "it",
-  "ga",
-  "ph",
-  "cl",
-  "is",
-  "ee",
-  "de",
-  "cr",
-  "no",
-  "gn",
-  "ua",
-  "in",
-  "fr",
-  "gh",
-  "ml",
-  "vn",
-  "bj",
-  "cn",
-  "gr",
-  "jp",
-  "kr",
-  "pk",
-  "tr",
-  "dk",
-  "ie",
-  "bg",
-  "id",
-  "bd",
-  "cg",
-  "cd",
-  "sn",
-  "co",
-  "be",
-  "ro",
-  "pe",
-  "ma",
-  "mx",
-  "cz",
-  "am",
-  "dz",
-  "ng",
-  "gb",
-  "eng",
-  "pt",
-  "ar",
-  "nl",
-  "se",
-  "tn",
-  "us",
-  "pl",
   "th",
-  "za",
-  "fi",
-  "ci",
-  "hu",
-  "ca",
-  "cm",
-  "ch",
-  "at",
-  "br"
+  "us",
+  "cr",
+  "cm"
  ],
  "sounds": {
   "Lirik_Soul_mp3.mp3": {
@@ -121,6 +65,11 @@
    "song": null,
    "upload_id": "db536cb9bf5140538e9769a956cc0327"
   },
+  "lyricstiktok_mp3 (22).mp3": {
+   "duration": 60.84,
+   "song": "Demons (Slow + Reverb) - Ashton Wolf",
+   "upload_id": "31b0bb7f5d6344dcb22eb34fbe46c597"
+  },
   "lyricstiktok_mp3 (4).mp3": {
    "duration": 60.55,
    "shazam_retried": true,
@@ -148,6 +97,11 @@
    "duration": 42.93,
    "song": "Prom Queen - Beach Bunny",
    "upload_id": "8c9c5ad4a3824ab3b6446a9cf07a29de"
+  },
+  "your_personal_music_mp3 (2).mp3": {
+   "duration": 32.86,
+   "song": "Dancin (feat. Luvli) [Krono Remix] - Aaron Smith",
+   "upload_id": "41c9491c4e4548ac913e8ce79784ce4f"
   }
  },
  "videos": [
@@ -177,12 +131,15 @@
    "extra": {
     "rings": 1000
    },
+   "posted_at": "2026-12-03 15:15",
+   "posted_day": "2026-12-03",
+   "publish_id": "v_inbox_file~v2.7715096560614557709",
    "render_id": "125f251cd5d945d6b63580fea1cc14ec",
    "rings": 1000,
    "slug": "loop-20261203-002",
    "song": null,
    "sound": "axhvsx_mp3.mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "lava"
   },
@@ -1519,7 +1476,7 @@
    "slug": "loop-20261203-051",
    "song": "Firstsight - RAWINTHEVOID",
    "sound": "lyricstiktok_mp3 (11).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "arctique"
   },
@@ -1567,7 +1524,7 @@
    "slug": "loop-20261203-052",
    "song": "Firstsight - RAWINTHEVOID",
    "sound": "lyricstiktok_mp3 (11).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "cyber"
   },
@@ -1583,7 +1540,7 @@
    "slug": "loop-20261203-053",
    "song": "Umbrella - Rihanna Feat. Jay-Z",
    "sound": "lyricstiktok_mp3 (9).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "pastel"
   },
@@ -1599,7 +1556,7 @@
    "slug": "loop-20261203-054",
    "song": "Umbrella - Rihanna Feat. Jay-Z",
    "sound": "lyricstiktok_mp3 (9).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "rubis"
   },
@@ -1628,7 +1585,7 @@
    "slug": "loop-20261203-055",
    "song": "Umbrella - Rihanna Feat. Jay-Z",
    "sound": "lyricstiktok_mp3 (9).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "lava"
   },
@@ -1676,7 +1633,7 @@
    "slug": "loop-20261203-056",
    "song": "Umbrella - Rihanna Feat. Jay-Z",
    "sound": "lyricstiktok_mp3 (9).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "aurore"
   },
@@ -1692,7 +1649,7 @@
    "slug": "loop-20261203-057",
    "song": "Another Love (slowed down) - Tom Odell",
    "sound": "lyricstiktok_mp3 (12).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "glace"
   },
@@ -1708,7 +1665,7 @@
    "slug": "loop-20261203-058",
    "song": "Another Love (slowed down) - Tom Odell",
    "sound": "lyricstiktok_mp3 (12).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "lava"
   },
@@ -1737,7 +1694,7 @@
    "slug": "loop-20261203-059",
    "song": "Another Love (slowed down) - Tom Odell",
    "sound": "lyricstiktok_mp3 (12).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "toxique"
   },
@@ -1785,9 +1742,259 @@
    "slug": "loop-20261203-060",
    "song": "Another Love (slowed down) - Tom Odell",
    "sound": "lyricstiktok_mp3 (12).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "forest"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-03 15:14",
+   "duration": 120,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "d926d350a5bb408385abb02f777a0fa9",
+   "rings": 3000,
+   "slug": "loop-20261203-061",
+   "song": "High Hopes - Panic! At the Disco",
+   "sound": "Music_World_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "candy"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-03 15:14",
+   "duration": 120,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "70094a99cd2744eb9d6c42c88c818799",
+   "rings": 3000,
+   "slug": "loop-20261203-062",
+   "song": "High Hopes - Panic! At the Disco",
+   "sound": "Music_World_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "rubis"
+  },
+  {
+   "countries": [
+    "Madagascar",
+    "Ghana",
+    "Netherlands",
+    "Mali",
+    "Germany",
+    "Italy",
+    "Philippines",
+    "Ireland",
+    "Cameroon",
+    "Benin",
+    "Armenia",
+    "Norway"
+   ],
+   "created": "2026-12-03 15:14",
+   "duration": 120,
+   "extra": {
+    "names": "Madagascar, Ghana, Netherlands, Mali, Germany, Italy, Philippines, Ireland, Cameroon, Benin, Armenia, Norway"
+   },
+   "render_id": "a7b8fa41b8754d9db42d15bd678c3243",
+   "rings": null,
+   "slug": "loop-20261203-063",
+   "song": "High Hopes - Panic! At the Disco",
+   "sound": "Music_World_mp3.mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "pastel"
+  },
+  {
+   "countries": [
+    "Jamaica",
+    "Madagascar",
+    "Spain",
+    "Lithuania"
+   ],
+   "created": "2026-12-03 15:14",
+   "duration": 120,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "jm"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "mg"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "es"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "lt"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "cd594ab241c84770a17435c16fb7be6a",
+   "rings": null,
+   "slug": "loop-20261203-064",
+   "song": "High Hopes - Panic! At the Disco",
+   "sound": "Music_World_mp3.mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "toxique"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-03 15:14",
+   "duration": 32,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "0b65e6d8f226423a9d1e63038a2ea992",
+   "rings": 3000,
+   "slug": "loop-20261203-065",
+   "song": "Dancin (feat. Luvli) [Krono Remix] - Aaron Smith",
+   "sound": "your_personal_music_mp3 (2).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "sunset"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-03 15:14",
+   "duration": 32,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "339f6efea6dd4141be24a5730fc37309",
+   "rings": 3000,
+   "slug": "loop-20261203-066",
+   "song": "Dancin (feat. Luvli) [Krono Remix] - Aaron Smith",
+   "sound": "your_personal_music_mp3 (2).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "pastel"
+  },
+  {
+   "countries": [
+    "Mexico",
+    "Iceland",
+    "Netherlands",
+    "Costa Rica",
+    "Thailand",
+    "Cameroon",
+    "Gabon",
+    "Pakistan",
+    "Greece",
+    "Japan",
+    "Lithuania",
+    "Czechia"
+   ],
+   "created": "2026-12-03 15:14",
+   "duration": 32,
+   "extra": {
+    "names": "Mexico, Iceland, Netherlands, Costa Rica, Thailand, Cameroon, Gabon, Pakistan, Greece, Japan, Lithuania, Czechia"
+   },
+   "render_id": "51880ca4fd2d4b84bf2c96a9c4940f0e",
+   "rings": null,
+   "slug": "loop-20261203-067",
+   "song": "Dancin (feat. Luvli) [Krono Remix] - Aaron Smith",
+   "sound": "your_personal_music_mp3 (2).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "amethyste"
+  },
+  {
+   "countries": [
+    "Thailand",
+    "USA",
+    "Costa Rica",
+    "Cameroon"
+   ],
+   "created": "2026-12-03 15:14",
+   "duration": 32,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "th"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "us"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cr"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cm"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "6d6ede40f3dc4090a4eb5c787be2d442",
+   "rings": null,
+   "slug": "loop-20261203-068",
+   "song": "Dancin (feat. Luvli) [Krono Remix] - Aaron Smith",
+   "sound": "your_personal_music_mp3 (2).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "candy"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-03 15:14",
+   "duration": 60,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "d4f94911a57e4e8cbb310fef611f3e23",
+   "rings": 3000,
+   "slug": "loop-20261203-069",
+   "song": "Demons (Slow + Reverb) - Ashton Wolf",
+   "sound": "lyricstiktok_mp3 (22).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "rosegold"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-03 15:14",
+   "duration": 60,
+   "extra": {
+    "rings": 1000
+   },
+   "render_id": "b3b3682af4154e6ca066ae3325e7f4fb",
+   "rings": 1000,
+   "slug": "loop-20261203-070",
+   "song": "Demons (Slow + Reverb) - Ashton Wolf",
+   "sound": "lyricstiktok_mp3 (22).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "glace"
   }
  ]
 }

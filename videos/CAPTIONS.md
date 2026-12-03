@@ -2,6 +2,13 @@
 
 Copy the caption for each draft and paste it when posting.
 
+## 2026-12-03 07:20 PT — Rings
+```text
+Comment your song requests! 🎵
+
+#rings #ballescape #satisfying #oddlysatisfying #asmr #satisfyingvideo #loop #relaxing #fyp #viral #foryou #foryoupage #xyzbca
+```
+
 ## 2026-12-02 16:55 PT — Rings
 
 ```text
