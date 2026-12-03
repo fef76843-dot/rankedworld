@@ -7,9 +7,22 @@
   "is",
   "ee",
   "de",
-  "cr"
+  "cr",
+  "no",
+  "gn",
+  "ua",
+  "in",
+  "fr",
+  "gh",
+  "ml",
+  "vn"
  ],
  "sounds": {
+  "Song_Lyrics_mp3.mp3": {
+   "duration": 59.38,
+   "song": null,
+   "upload_id": "63c3fd1671cc43e9b7e93bc85ec998bd"
+  },
   "axhvsx_mp3.mp3": {
    "duration": 21.6,
    "song": null,
@@ -19,6 +32,16 @@
    "duration": 33.52,
    "song": null,
    "upload_id": "4828610a022a4e8395ffb0e5a36e1d77"
+  },
+  "lyricstiktok_mp3 (15).mp3": {
+   "duration": 60.55,
+   "song": null,
+   "upload_id": "8e03f79b5fae4e37ac5137a48bd7e5a6"
+  },
+  "lyricstiktok_mp3.mp3": {
+   "duration": 61.13,
+   "song": null,
+   "upload_id": "900537fa8c7441fc9211ad04bb496364"
   }
  },
  "videos": [
@@ -146,7 +169,7 @@
    "slug": "loop-20261203-005",
    "song": null,
    "sound": "lyrics_4_u_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "sunset"
   },
@@ -162,7 +185,7 @@
    "slug": "loop-20261203-006",
    "song": null,
    "sound": "lyrics_4_u_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "lava"
   },
@@ -191,7 +214,7 @@
    "slug": "loop-20261203-007",
    "song": null,
    "sound": "lyrics_4_u_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "rosegold"
   },
@@ -239,9 +262,259 @@
    "slug": "loop-20261203-008",
    "song": null,
    "sound": "lyrics_4_u_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "rubis"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-03 01:13",
+   "duration": 60,
+   "extra": {
+    "rings": 5000
+   },
+   "render_id": "efeaaf9a8c1a43d48b916e322fe8bb6b",
+   "rings": 5000,
+   "slug": "loop-20261203-009",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (15).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "cosmos"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-03 01:13",
+   "duration": 60,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "e67952532a164f3eb5015d45b362fa89",
+   "rings": 3000,
+   "slug": "loop-20261203-010",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (15).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "rubis"
+  },
+  {
+   "countries": [
+    "Brazil",
+    "Czechia",
+    "Pakistan",
+    "Armenia",
+    "France",
+    "Tunisia",
+    "Congo",
+    "UK",
+    "China",
+    "Senegal",
+    "Algeria",
+    "Cameroon"
+   ],
+   "created": "2026-12-03 01:13",
+   "duration": 60,
+   "extra": {
+    "names": "Brazil, Czechia, Pakistan, Armenia, France, Tunisia, Congo, UK, China, Senegal, Algeria, Cameroon"
+   },
+   "render_id": "d4bff3983e3a42bca7358a2f80abf7d5",
+   "rings": null,
+   "slug": "loop-20261203-011",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (15).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "sunset"
+  },
+  {
+   "countries": [
+    "Norway",
+    "Guinea",
+    "Ukraine",
+    "India"
+   ],
+   "created": "2026-12-03 01:13",
+   "duration": 60,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "no"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "gn"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ua"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "in"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "7ee673c5b7da4e3fb692a7d1794ee3c2",
+   "rings": null,
+   "slug": "loop-20261203-012",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (15).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "candy"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-03 01:13",
+   "duration": 59,
+   "extra": {
+    "rings": 1000
+   },
+   "render_id": "fc0c4a35bda24386bc0288a49ff1f88e",
+   "rings": 1000,
+   "slug": "loop-20261203-013",
+   "song": null,
+   "sound": "Song_Lyrics_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "rosegold"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-03 01:13",
+   "duration": 59,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "9119654a4ca443e3847616fc668d9e0b",
+   "rings": 3000,
+   "slug": "loop-20261203-014",
+   "song": null,
+   "sound": "Song_Lyrics_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "rubis"
+  },
+  {
+   "countries": [
+    "Iceland",
+    "Denmark",
+    "England",
+    "Senegal",
+    "Estonia",
+    "Philippines",
+    "Costa Rica",
+    "Bangladesh",
+    "Peru",
+    "Cameroon",
+    "Thailand",
+    "Italy"
+   ],
+   "created": "2026-12-03 01:13",
+   "duration": 59,
+   "extra": {
+    "names": "Iceland, Denmark, England, Senegal, Estonia, Philippines, Costa Rica, Bangladesh, Peru, Cameroon, Thailand, Italy"
+   },
+   "render_id": "9b2eeb682e894026841792b467237700",
+   "rings": null,
+   "slug": "loop-20261203-015",
+   "song": null,
+   "sound": "Song_Lyrics_mp3.mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "toxique"
+  },
+  {
+   "countries": [
+    "France",
+    "Ghana",
+    "Mali",
+    "Vietnam"
+   ],
+   "created": "2026-12-03 01:13",
+   "duration": 59,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "fr"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "gh"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ml"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "vn"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "11a2586a3ae5438e89f34893767b81b7",
+   "rings": null,
+   "slug": "loop-20261203-016",
+   "song": null,
+   "sound": "Song_Lyrics_mp3.mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "aurore"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-03 01:13",
+   "duration": 61,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "97287e83e5b942e880f91fc85d960229",
+   "rings": 3000,
+   "slug": "loop-20261203-017",
+   "song": null,
+   "sound": "lyricstiktok_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "pastel"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-03 01:13",
+   "duration": 61,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "c730417fc1a54d96ac7677cf353760b6",
+   "rings": 3000,
+   "slug": "loop-20261203-018",
+   "song": null,
+   "sound": "lyricstiktok_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "toxique"
   }
  ]
 }
