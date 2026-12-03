@@ -2101,7 +2101,7 @@
    "slug": "loop-20261203-073",
    "song": "Headlock - Imogen Heap",
    "sound": "your_personal_music_mp3 (4).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "forest"
   },
@@ -2117,7 +2117,7 @@
    "slug": "loop-20261203-074",
    "song": "Headlock - Imogen Heap",
    "sound": "your_personal_music_mp3 (4).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "cyber"
   },
@@ -2146,7 +2146,7 @@
    "slug": "loop-20261203-075",
    "song": "Headlock - Imogen Heap",
    "sound": "your_personal_music_mp3 (4).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "pastel"
   },
@@ -2194,7 +2194,7 @@
    "slug": "loop-20261203-076",
    "song": "Headlock - Imogen Heap",
    "sound": "your_personal_music_mp3 (4).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "sunset"
   }
