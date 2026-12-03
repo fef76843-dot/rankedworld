@@ -6,3 +6,4 @@
 | 2026-12-02 01:54 | most-lgbt-friendly-countries | Equaldex Equality Index (Sep 2026) via Wikipedia | p_inbox_url~v2.7714518930924046350 | SEND_TO_USER_INBOX |
 | 2026-12-02 19:43 | strongest-passports | Henley Passport Index (2026) via Wikipedia | p_inbox_url~v2.7714794319760230414 | SEND_TO_USER_INBOX |
 | 2026-12-03 01:42 | safest-countries | Global Peace Index (2026) via Wikipedia | p_inbox_url~v2.7714887185379411982 | SEND_TO_USER_INBOX |
+| 2026-12-03 19:43 | happiest-countries | World Happiness Report 2026 via Wikipedia | p_inbox_url~v2.7715165472072960014 | SEND_TO_USER_INBOX |
