@@ -4,16 +4,26 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261203-040 | Thread Clash (Mexico, Czechia, Armenia, Algeria) / toxique | lyricstiktok_mp3 (4).mp3 | RENDERING |  |
-| loop-20261203-039 | Elimination (Estonia, Romania, Costa Rica, England, Thailand…) / rubis | lyricstiktok_mp3 (4).mp3 | RENDERING |  |
-| loop-20261203-038 | Rings 3000 / glace | lyricstiktok_mp3 (4).mp3 | RENDERING |  |
-| loop-20261203-037 | Rings 3000 / rosegold | lyricstiktok_mp3 (4).mp3 | RENDERING |  |
-| loop-20261203-036 | Thread Clash (Belgium, Romania, Peru, Morocco) / cosmos | lyricstiktok_mp3 (17).mp3 | RENDERING |  |
-| loop-20261203-035 | Elimination (USA, Turkey, India, Belgium, Congo…) / pastel | lyricstiktok_mp3 (17).mp3 | RENDERING |  |
-| loop-20261203-034 | Rings 3000 / toxique | lyricstiktok_mp3 (17).mp3 | RENDERING |  |
-| loop-20261203-033 | Rings 3000 / synthwave | lyricstiktok_mp3 (17).mp3 | RENDERING |  |
-| loop-20261203-032 | Thread Clash (Congo, DR Congo, Senegal, Colombia) / cosmos | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | RENDERING |  |
-| loop-20261203-031 | Elimination (Romania, Philippines, Lithuania, Mali, Benin…) / cyber | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | RENDERING |  |
+| loop-20261203-050 | Rings 1000 / aurore | Firstsight - RAWINTHEVOID | RENDERING |  |
+| loop-20261203-049 | Rings 3000 / synthwave | Firstsight - RAWINTHEVOID | RENDERING |  |
+| loop-20261203-048 | Thread Clash (Argentina, Netherlands, Sweden, Tunisia) / aurore | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RENDERING |  |
+| loop-20261203-047 | Elimination (Germany, South Korea, India, Iceland, Brazil…) / neon | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RENDERING |  |
+| loop-20261203-046 | Rings 3000 / toxique | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RENDERING |  |
+| loop-20261203-045 | Rings 1000 / glace | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RENDERING |  |
+| loop-20261203-044 | Thread Clash (Nigeria, UK, England, Portugal) / cosmos | Prom Queen - Beach Bunny | RENDERING |  |
+| loop-20261203-043 | Elimination (Thailand, Hungary, Greece, Algeria, Romania…) / arctique | Prom Queen - Beach Bunny | RENDERING |  |
+| loop-20261203-042 | Rings 3000 / candy | Prom Queen - Beach Bunny | RENDERING |  |
+| loop-20261203-041 | Rings 3000 / holo | Prom Queen - Beach Bunny | RENDERING |  |
+| loop-20261203-040 | Thread Clash (Mexico, Czechia, Armenia, Algeria) / toxique | lyricstiktok_mp3 (4).mp3 | READY |  |
+| loop-20261203-039 | Elimination (Estonia, Romania, Costa Rica, England, Thailand…) / rubis | lyricstiktok_mp3 (4).mp3 | READY |  |
+| loop-20261203-038 | Rings 3000 / glace | lyricstiktok_mp3 (4).mp3 | READY |  |
+| loop-20261203-037 | Rings 3000 / rosegold | lyricstiktok_mp3 (4).mp3 | READY |  |
+| loop-20261203-036 | Thread Clash (Belgium, Romania, Peru, Morocco) / cosmos | lyricstiktok_mp3 (17).mp3 | READY |  |
+| loop-20261203-035 | Elimination (USA, Turkey, India, Belgium, Congo…) / pastel | lyricstiktok_mp3 (17).mp3 | READY |  |
+| loop-20261203-034 | Rings 3000 / toxique | lyricstiktok_mp3 (17).mp3 | READY |  |
+| loop-20261203-033 | Rings 3000 / synthwave | lyricstiktok_mp3 (17).mp3 | READY |  |
+| loop-20261203-032 | Thread Clash (Congo, DR Congo, Senegal, Colombia) / cosmos | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | READY |  |
+| loop-20261203-031 | Elimination (Romania, Philippines, Lithuania, Mali, Benin…) / cyber | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | READY |  |
 | loop-20261203-030 | Rings 3000 / sunset | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | READY |  |
 | loop-20261203-029 | Rings 3000 / glace | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | READY |  |
 | loop-20261203-028 | Thread Clash (Ireland, Bulgaria, Indonesia, Bangladesh) / arctique | lyricstiktok_mp3 (2).mp3 | READY |  |

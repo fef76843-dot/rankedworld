@@ -39,9 +39,22 @@
   "mx",
   "cz",
   "am",
-  "dz"
+  "dz",
+  "ng",
+  "gb",
+  "eng",
+  "pt",
+  "ar",
+  "nl",
+  "se",
+  "tn"
  ],
  "sounds": {
+  "Lirik_Soul_mp3.mp3": {
+   "duration": 60.03,
+   "song": "Just Give Me a Reason (feat. Nate Ruess) - P!nk",
+   "upload_id": "88b381c9c0d34972b7164f8c974e92dd"
+  },
   "Song_Lyrics_mp3.mp3": {
    "duration": 59.38,
    "shazam_retried": true,
@@ -57,6 +70,11 @@
    "duration": 33.52,
    "song": null,
    "upload_id": "4828610a022a4e8395ffb0e5a36e1d77"
+  },
+  "lyricstiktok_mp3 (11).mp3": {
+   "duration": 60.55,
+   "song": "Firstsight - RAWINTHEVOID",
+   "upload_id": "f3ac48d04d5a4b17ab7dccf4da8671f0"
   },
   "lyricstiktok_mp3 (15).mp3": {
    "duration": 60.55,
@@ -929,7 +947,7 @@
    "slug": "loop-20261203-031",
    "song": "Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory",
    "sound": "lyricstiktok_mp3 (18).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "cyber"
   },
@@ -977,7 +995,7 @@
    "slug": "loop-20261203-032",
    "song": "Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory",
    "sound": "lyricstiktok_mp3 (18).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "cosmos"
   },
@@ -993,7 +1011,7 @@
    "slug": "loop-20261203-033",
    "song": null,
    "sound": "lyricstiktok_mp3 (17).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "synthwave"
   },
@@ -1009,7 +1027,7 @@
    "slug": "loop-20261203-034",
    "song": null,
    "sound": "lyricstiktok_mp3 (17).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "toxique"
   },
@@ -1038,7 +1056,7 @@
    "slug": "loop-20261203-035",
    "song": null,
    "sound": "lyricstiktok_mp3 (17).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "pastel"
   },
@@ -1086,7 +1104,7 @@
    "slug": "loop-20261203-036",
    "song": null,
    "sound": "lyricstiktok_mp3 (17).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "cosmos"
   },
@@ -1102,7 +1120,7 @@
    "slug": "loop-20261203-037",
    "song": null,
    "sound": "lyricstiktok_mp3 (4).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "rosegold"
   },
@@ -1118,7 +1136,7 @@
    "slug": "loop-20261203-038",
    "song": null,
    "sound": "lyricstiktok_mp3 (4).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "glace"
   },
@@ -1147,7 +1165,7 @@
    "slug": "loop-20261203-039",
    "song": null,
    "sound": "lyricstiktok_mp3 (4).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "rubis"
   },
@@ -1195,9 +1213,259 @@
    "slug": "loop-20261203-040",
    "song": null,
    "sound": "lyricstiktok_mp3 (4).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "toxique"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-03 10:10",
+   "duration": 42,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "ade5dadc6eae405eb61e3b54083804bc",
+   "rings": 3000,
+   "slug": "loop-20261203-041",
+   "song": "Prom Queen - Beach Bunny",
+   "sound": "tiktok_mp3 (1).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "holo"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-03 10:10",
+   "duration": 42,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "f3dc7b28f5024b4a99367572b8e1a872",
+   "rings": 3000,
+   "slug": "loop-20261203-042",
+   "song": "Prom Queen - Beach Bunny",
+   "sound": "tiktok_mp3 (1).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "candy"
+  },
+  {
+   "countries": [
+    "Thailand",
+    "Hungary",
+    "Greece",
+    "Algeria",
+    "Romania",
+    "Senegal",
+    "UK",
+    "DR Congo",
+    "Italy",
+    "Indonesia",
+    "Colombia",
+    "Jamaica"
+   ],
+   "created": "2026-12-03 10:10",
+   "duration": 42,
+   "extra": {
+    "names": "Thailand, Hungary, Greece, Algeria, Romania, Senegal, UK, DR Congo, Italy, Indonesia, Colombia, Jamaica"
+   },
+   "render_id": "c46030e2d50e4a0ebf8f3a2006c8264b",
+   "rings": null,
+   "slug": "loop-20261203-043",
+   "song": "Prom Queen - Beach Bunny",
+   "sound": "tiktok_mp3 (1).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "arctique"
+  },
+  {
+   "countries": [
+    "Nigeria",
+    "UK",
+    "England",
+    "Portugal"
+   ],
+   "created": "2026-12-03 10:10",
+   "duration": 42,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ng"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "gb"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "eng"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "pt"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "2550d1c8f6124bf3bfb870f56cc1ecf8",
+   "rings": null,
+   "slug": "loop-20261203-044",
+   "song": "Prom Queen - Beach Bunny",
+   "sound": "tiktok_mp3 (1).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "cosmos"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-03 10:10",
+   "duration": 60,
+   "extra": {
+    "rings": 1000
+   },
+   "render_id": "190702b9f2ea46d69cd5815578237f5e",
+   "rings": 1000,
+   "slug": "loop-20261203-045",
+   "song": "Just Give Me a Reason (feat. Nate Ruess) - P!nk",
+   "sound": "Lirik_Soul_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "glace"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-03 10:10",
+   "duration": 60,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "09289b207e4c4829b0cac87b60ed8daf",
+   "rings": 3000,
+   "slug": "loop-20261203-046",
+   "song": "Just Give Me a Reason (feat. Nate Ruess) - P!nk",
+   "sound": "Lirik_Soul_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "toxique"
+  },
+  {
+   "countries": [
+    "Germany",
+    "South Korea",
+    "India",
+    "Iceland",
+    "Brazil",
+    "France",
+    "Peru",
+    "Estonia",
+    "Algeria",
+    "Portugal",
+    "Madagascar",
+    "Mexico"
+   ],
+   "created": "2026-12-03 10:10",
+   "duration": 60,
+   "extra": {
+    "names": "Germany, South Korea, India, Iceland, Brazil, France, Peru, Estonia, Algeria, Portugal, Madagascar, Mexico"
+   },
+   "render_id": "837aca48ab3f4688b10da171fe3338b2",
+   "rings": null,
+   "slug": "loop-20261203-047",
+   "song": "Just Give Me a Reason (feat. Nate Ruess) - P!nk",
+   "sound": "Lirik_Soul_mp3.mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "neon"
+  },
+  {
+   "countries": [
+    "Argentina",
+    "Netherlands",
+    "Sweden",
+    "Tunisia"
+   ],
+   "created": "2026-12-03 10:10",
+   "duration": 60,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ar"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "nl"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "se"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "tn"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "9a46caccf7e741688ffcd0f191aedf03",
+   "rings": null,
+   "slug": "loop-20261203-048",
+   "song": "Just Give Me a Reason (feat. Nate Ruess) - P!nk",
+   "sound": "Lirik_Soul_mp3.mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "aurore"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-03 10:10",
+   "duration": 60,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "245d4c50e1ba4e4e8cae96167444d5e7",
+   "rings": 3000,
+   "slug": "loop-20261203-049",
+   "song": "Firstsight - RAWINTHEVOID",
+   "sound": "lyricstiktok_mp3 (11).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "synthwave"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-03 10:10",
+   "duration": 60,
+   "extra": {
+    "rings": 1000
+   },
+   "render_id": "553489cf53b4491992db49c7b4f2bbae",
+   "rings": 1000,
+   "slug": "loop-20261203-050",
+   "song": "Firstsight - RAWINTHEVOID",
+   "sound": "lyricstiktok_mp3 (11).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "aurore"
   }
  ]
 }

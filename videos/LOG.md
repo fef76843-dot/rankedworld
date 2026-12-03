@@ -12,3 +12,4 @@
 | 2026-12-03 01:15 | - | - | - | SKIPPED_POST (recent draft); harvested 4; submitted 10 |
 | 04:11 | - | fill | - | submitted 2; harvested 10; stopped_by 429 (10 in progress); notes: login ok |
 | 07:16 UTC | - | fill | - | submitted ≥10 (first pregen call); harvested 12; stopped_by 429 10 in progress; 28 sounds left |
+| 10:15 UTC | - | fill | - | submitted ~10 (429 cap); harvested 10; stopped_by in-progress cap; notes |
