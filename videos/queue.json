@@ -27,7 +27,19 @@
   "ie",
   "bg",
   "id",
-  "bd"
+  "bd",
+  "cg",
+  "cd",
+  "sn",
+  "co",
+  "be",
+  "ro",
+  "pe",
+  "ma",
+  "mx",
+  "cz",
+  "am",
+  "dz"
  ],
  "sounds": {
   "Song_Lyrics_mp3.mp3": {
@@ -52,6 +64,12 @@
    "song": null,
    "upload_id": "8e03f79b5fae4e37ac5137a48bd7e5a6"
   },
+  "lyricstiktok_mp3 (17).mp3": {
+   "duration": 60.55,
+   "shazam_retried": true,
+   "song": null,
+   "upload_id": "fe5095969bc84dff9adbbcce7db67fcb"
+  },
   "lyricstiktok_mp3 (18).mp3": {
    "duration": 60.55,
    "song": "Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory",
@@ -62,6 +80,12 @@
    "shazam_retried": true,
    "song": null,
    "upload_id": "db536cb9bf5140538e9769a956cc0327"
+  },
+  "lyricstiktok_mp3 (4).mp3": {
+   "duration": 60.55,
+   "shazam_retried": true,
+   "song": null,
+   "upload_id": "b689fa870f854bdeb852771ced83cf7f"
   },
   "lyricstiktok_mp3 (7).mp3": {
    "duration": 60.53,
@@ -74,6 +98,11 @@
    "shazam_retried": true,
    "song": "DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO",
    "upload_id": "900537fa8c7441fc9211ad04bb496364"
+  },
+  "tiktok_mp3 (1).mp3": {
+   "duration": 42.93,
+   "song": "Prom Queen - Beach Bunny",
+   "upload_id": "8c9c5ad4a3824ab3b6446a9cf07a29de"
   }
  },
  "videos": [
@@ -573,7 +602,7 @@
    "slug": "loop-20261203-019",
    "song": "DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO",
    "sound": "lyricstiktok_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "synthwave"
   },
@@ -621,7 +650,7 @@
    "slug": "loop-20261203-020",
    "song": "DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO",
    "sound": "lyricstiktok_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "sunset"
   },
@@ -637,7 +666,7 @@
    "slug": "loop-20261203-021",
    "song": null,
    "sound": "lyricstiktok_mp3 (7).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "rubis"
   },
@@ -653,7 +682,7 @@
    "slug": "loop-20261203-022",
    "song": null,
    "sound": "lyricstiktok_mp3 (7).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "toxique"
   },
@@ -682,7 +711,7 @@
    "slug": "loop-20261203-023",
    "song": null,
    "sound": "lyricstiktok_mp3 (7).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "pastel"
   },
@@ -730,7 +759,7 @@
    "slug": "loop-20261203-024",
    "song": null,
    "sound": "lyricstiktok_mp3 (7).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "glace"
   },
@@ -746,7 +775,7 @@
    "slug": "loop-20261203-025",
    "song": null,
    "sound": "lyricstiktok_mp3 (2).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "aurore"
   },
@@ -762,7 +791,7 @@
    "slug": "loop-20261203-026",
    "song": null,
    "sound": "lyricstiktok_mp3 (2).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "amethyste"
   },
@@ -791,7 +820,7 @@
    "slug": "loop-20261203-027",
    "song": null,
    "sound": "lyricstiktok_mp3 (2).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "glace"
   },
@@ -839,7 +868,7 @@
    "slug": "loop-20261203-028",
    "song": null,
    "sound": "lyricstiktok_mp3 (2).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "arctique"
   },
@@ -855,7 +884,7 @@
    "slug": "loop-20261203-029",
    "song": "Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory",
    "sound": "lyricstiktok_mp3 (18).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "glace"
   },
@@ -871,9 +900,304 @@
    "slug": "loop-20261203-030",
    "song": "Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory",
    "sound": "lyricstiktok_mp3 (18).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "sunset"
+  },
+  {
+   "countries": [
+    "Romania",
+    "Philippines",
+    "Lithuania",
+    "Mali",
+    "Benin",
+    "Finland",
+    "Colombia",
+    "Senegal",
+    "Morocco",
+    "Ghana",
+    "Estonia",
+    "Sweden"
+   ],
+   "created": "2026-12-03 07:10",
+   "duration": 60,
+   "extra": {
+    "names": "Romania, Philippines, Lithuania, Mali, Benin, Finland, Colombia, Senegal, Morocco, Ghana, Estonia, Sweden"
+   },
+   "render_id": "718b37bdd1b8488c87ce7534c5c0ad4c",
+   "rings": null,
+   "slug": "loop-20261203-031",
+   "song": "Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory",
+   "sound": "lyricstiktok_mp3 (18).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "cyber"
+  },
+  {
+   "countries": [
+    "Congo",
+    "DR Congo",
+    "Senegal",
+    "Colombia"
+   ],
+   "created": "2026-12-03 07:10",
+   "duration": 60,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cg"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cd"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "sn"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "co"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "00a0696571944dd7a76899992dd772f2",
+   "rings": null,
+   "slug": "loop-20261203-032",
+   "song": "Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory",
+   "sound": "lyricstiktok_mp3 (18).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "cosmos"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-03 07:10",
+   "duration": 60,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "bb39a59074ae4ba9a1fafe1d1d709a4a",
+   "rings": 3000,
+   "slug": "loop-20261203-033",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (17).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "synthwave"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-03 07:10",
+   "duration": 60,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "02734d5387e54336a5ba01bc3a85238e",
+   "rings": 3000,
+   "slug": "loop-20261203-034",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (17).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "toxique"
+  },
+  {
+   "countries": [
+    "USA",
+    "Turkey",
+    "India",
+    "Belgium",
+    "Congo",
+    "Denmark",
+    "Tunisia",
+    "Peru",
+    "Chile",
+    "Mexico",
+    "Guinea",
+    "Switzerland"
+   ],
+   "created": "2026-12-03 07:10",
+   "duration": 60,
+   "extra": {
+    "names": "USA, Turkey, India, Belgium, Congo, Denmark, Tunisia, Peru, Chile, Mexico, Guinea, Switzerland"
+   },
+   "render_id": "8b5d044375df44f18ecfc372c52f05ea",
+   "rings": null,
+   "slug": "loop-20261203-035",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (17).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "pastel"
+  },
+  {
+   "countries": [
+    "Belgium",
+    "Romania",
+    "Peru",
+    "Morocco"
+   ],
+   "created": "2026-12-03 07:10",
+   "duration": 60,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "be"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ro"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "pe"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ma"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "7ed40f75ac994ae198e670a34b1b218b",
+   "rings": null,
+   "slug": "loop-20261203-036",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (17).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "cosmos"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-03 07:10",
+   "duration": 60,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "14b270d0d93a45fda5daf79cd6864630",
+   "rings": 3000,
+   "slug": "loop-20261203-037",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (4).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "rosegold"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-03 07:11",
+   "duration": 60,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "f102aa944f0b440e89072a590f5a7987",
+   "rings": 3000,
+   "slug": "loop-20261203-038",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (4).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "glace"
+  },
+  {
+   "countries": [
+    "Estonia",
+    "Romania",
+    "Costa Rica",
+    "England",
+    "Thailand",
+    "Senegal",
+    "Sweden",
+    "Germany",
+    "Tunisia",
+    "Ivory Coast",
+    "Armenia",
+    "Hungary"
+   ],
+   "created": "2026-12-03 07:11",
+   "duration": 60,
+   "extra": {
+    "names": "Estonia, Romania, Costa Rica, England, Thailand, Senegal, Sweden, Germany, Tunisia, Ivory Coast, Armenia, Hungary"
+   },
+   "render_id": "ade7e755c0ec4378b672d854f8808f3b",
+   "rings": null,
+   "slug": "loop-20261203-039",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (4).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "rubis"
+  },
+  {
+   "countries": [
+    "Mexico",
+    "Czechia",
+    "Armenia",
+    "Algeria"
+   ],
+   "created": "2026-12-03 07:11",
+   "duration": 60,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "mx"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cz"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "am"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "dz"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "5f827c7df1a7441fb2ca104080d6b5a2",
+   "rings": null,
+   "slug": "loop-20261203-040",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (4).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "toxique"
   }
  ]
 }

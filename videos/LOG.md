@@ -11,3 +11,4 @@
 | 2026-12-03 00:55 | loop-20261203-001 | Rings/sunset/♪ - | v_inbox_file~v2.7714874667785406495 | draft posted; harvested 3 | 
 | 2026-12-03 01:15 | - | - | - | SKIPPED_POST (recent draft); harvested 4; submitted 10 |
 | 04:11 | - | fill | - | submitted 2; harvested 10; stopped_by 429 (10 in progress); notes: login ok |
+| 07:16 UTC | - | fill | - | submitted ≥10 (first pregen call); harvested 12; stopped_by 429 10 in progress; 28 sounds left |

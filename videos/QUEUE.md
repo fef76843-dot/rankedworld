@@ -4,18 +4,28 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261203-030 | Rings 3000 / sunset | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | RENDERING |  |
-| loop-20261203-029 | Rings 3000 / glace | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | RENDERING |  |
-| loop-20261203-028 | Thread Clash (Ireland, Bulgaria, Indonesia, Bangladesh) / arctique | lyricstiktok_mp3 (2).mp3 | RENDERING |  |
-| loop-20261203-027 | Elimination (Bangladesh, Costa Rica, Italy, Denmark, Spain…) / glace | lyricstiktok_mp3 (2).mp3 | RENDERING |  |
-| loop-20261203-026 | Rings 5000 / amethyste | lyricstiktok_mp3 (2).mp3 | RENDERING |  |
-| loop-20261203-025 | Rings 1000 / aurore | lyricstiktok_mp3 (2).mp3 | RENDERING |  |
-| loop-20261203-024 | Thread Clash (South Korea, Pakistan, Turkey, Denmark) / glace | lyricstiktok_mp3 (7).mp3 | RENDERING |  |
-| loop-20261203-023 | Elimination (Costa Rica, Hungary, Bulgaria, Nigeria, Italy…) / pastel | lyricstiktok_mp3 (7).mp3 | RENDERING |  |
-| loop-20261203-022 | Rings 3000 / toxique | lyricstiktok_mp3 (7).mp3 | RENDERING |  |
-| loop-20261203-021 | Rings 1000 / rubis | lyricstiktok_mp3 (7).mp3 | RENDERING |  |
-| loop-20261203-020 | Thread Clash (Benin, China, Greece, Japan) / sunset | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | RENDERING |  |
-| loop-20261203-019 | Elimination (Netherlands, Peru, Japan, South Korea, China…) / synthwave | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | RENDERING |  |
+| loop-20261203-040 | Thread Clash (Mexico, Czechia, Armenia, Algeria) / toxique | lyricstiktok_mp3 (4).mp3 | RENDERING |  |
+| loop-20261203-039 | Elimination (Estonia, Romania, Costa Rica, England, Thailand…) / rubis | lyricstiktok_mp3 (4).mp3 | RENDERING |  |
+| loop-20261203-038 | Rings 3000 / glace | lyricstiktok_mp3 (4).mp3 | RENDERING |  |
+| loop-20261203-037 | Rings 3000 / rosegold | lyricstiktok_mp3 (4).mp3 | RENDERING |  |
+| loop-20261203-036 | Thread Clash (Belgium, Romania, Peru, Morocco) / cosmos | lyricstiktok_mp3 (17).mp3 | RENDERING |  |
+| loop-20261203-035 | Elimination (USA, Turkey, India, Belgium, Congo…) / pastel | lyricstiktok_mp3 (17).mp3 | RENDERING |  |
+| loop-20261203-034 | Rings 3000 / toxique | lyricstiktok_mp3 (17).mp3 | RENDERING |  |
+| loop-20261203-033 | Rings 3000 / synthwave | lyricstiktok_mp3 (17).mp3 | RENDERING |  |
+| loop-20261203-032 | Thread Clash (Congo, DR Congo, Senegal, Colombia) / cosmos | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | RENDERING |  |
+| loop-20261203-031 | Elimination (Romania, Philippines, Lithuania, Mali, Benin…) / cyber | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | RENDERING |  |
+| loop-20261203-030 | Rings 3000 / sunset | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | READY |  |
+| loop-20261203-029 | Rings 3000 / glace | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | READY |  |
+| loop-20261203-028 | Thread Clash (Ireland, Bulgaria, Indonesia, Bangladesh) / arctique | lyricstiktok_mp3 (2).mp3 | READY |  |
+| loop-20261203-027 | Elimination (Bangladesh, Costa Rica, Italy, Denmark, Spain…) / glace | lyricstiktok_mp3 (2).mp3 | READY |  |
+| loop-20261203-026 | Rings 5000 / amethyste | lyricstiktok_mp3 (2).mp3 | READY |  |
+| loop-20261203-025 | Rings 1000 / aurore | lyricstiktok_mp3 (2).mp3 | READY |  |
+| loop-20261203-024 | Thread Clash (South Korea, Pakistan, Turkey, Denmark) / glace | lyricstiktok_mp3 (7).mp3 | READY |  |
+| loop-20261203-023 | Elimination (Costa Rica, Hungary, Bulgaria, Nigeria, Italy…) / pastel | lyricstiktok_mp3 (7).mp3 | READY |  |
+| loop-20261203-022 | Rings 3000 / toxique | lyricstiktok_mp3 (7).mp3 | READY |  |
+| loop-20261203-021 | Rings 1000 / rubis | lyricstiktok_mp3 (7).mp3 | READY |  |
+| loop-20261203-020 | Thread Clash (Benin, China, Greece, Japan) / sunset | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | READY |  |
+| loop-20261203-019 | Elimination (Netherlands, Peru, Japan, South Korea, China…) / synthwave | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | READY |  |
 | loop-20261203-018 | Rings 3000 / toxique | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | READY |  |
 | loop-20261203-017 | Rings 3000 / pastel | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | READY |  |
 | loop-20261203-016 | Thread Clash (France, Ghana, Mali, Vietnam) / aurore | The One That Got Away - Katy Perry | READY |  |
