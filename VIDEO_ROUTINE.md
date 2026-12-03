@@ -55,6 +55,12 @@ Final reply: 3 short lines.
      If a single push is refused for size, push in smaller commits.
    - loopify-sounds (only if sounds were removed): `git add -A sounds && git commit -qm "Remove rendered sounds" && git push`.
 
+## Fill-only runs (prompt says "FILL-ONLY")
+Do steps 1, 2 (`pregen` only), 6 and 7 — nothing else. **Never** post to TikTok, never send email, never
+run `next`/`done`, don't touch CAPTIONS.md. If login fails twice → log `LOGIN_FAILED (fill)` and stop.
+LOG line: `| <UTC time> | - | fill | - | submitted N; harvested N; stopped_by; notes |`.
+Commit message: `Fill: N submitted, N stored`. Final reply: 2 short lines.
+
 ## Rules
 Never buy/upgrade anything or change TikTok/HypnoClip settings. Never commit cookies, emails, links from
 emails, or audio to a public repo. Don't edit scripts/config unless clearly broken (explain in the commit).
