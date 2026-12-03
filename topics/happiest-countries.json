@@ -1,0 +1,204 @@
+{
+  "title_card": {
+    "text": "😊 TOP 30 HAPPIEST COUNTRIES IN THE WORLD — 2026 🌈",
+    "mascot": "😄"
+  },
+  "chart": {
+    "headline": "Top 30 [happiest countries] in the world",
+    "subtitle": "Life evaluation score (0–10), World Happiness Report 2026",
+    "intro": "",
+    "note": "**Did you know?** Finland has now been ranked the happiest country in the world nine years in a row."
+  },
+  "badge": "flag",
+  "source": "World Happiness Report 2026 (Gallup / Oxford Wellbeing Research Centre / UN SDSN) via Wikipedia",
+  "caption": "Finland is #1 again! 😄 Is your country in the top 30? 👇",
+  "extra_hashtags": [
+    "#happiness",
+    "#happiestcountries",
+    "#worldhappinessreport",
+    "#finland",
+    "#countries"
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "name": "Finland",
+      "code": "FI",
+      "value": "7.764"
+    },
+    {
+      "rank": 2,
+      "name": "Iceland",
+      "code": "IS",
+      "value": "7.540"
+    },
+    {
+      "rank": 3,
+      "name": "Denmark",
+      "code": "DK",
+      "value": "7.539"
+    },
+    {
+      "rank": 4,
+      "name": "Costa Rica",
+      "code": "CR",
+      "value": "7.439"
+    },
+    {
+      "rank": 5,
+      "name": "Sweden",
+      "code": "SE",
+      "value": "7.255"
+    },
+    {
+      "rank": 6,
+      "name": "Norway",
+      "code": "NO",
+      "value": "7.242"
+    },
+    {
+      "rank": 7,
+      "name": "Netherlands",
+      "code": "NL",
+      "value": "7.223"
+    },
+    {
+      "rank": 8,
+      "name": "Israel",
+      "code": "IL",
+      "value": "7.187"
+    },
+    {
+      "rank": 9,
+      "name": "Luxembourg",
+      "code": "LU",
+      "value": "7.063"
+    },
+    {
+      "rank": 10,
+      "name": "Switzerland",
+      "code": "CH",
+      "value": "7.018"
+    },
+    {
+      "rank": 11,
+      "name": "New Zealand",
+      "code": "NZ",
+      "value": "6.995"
+    },
+    {
+      "rank": 12,
+      "name": "Mexico",
+      "code": "MX",
+      "value": "6.972"
+    },
+    {
+      "rank": 13,
+      "name": "Ireland",
+      "code": "IE",
+      "value": "6.928"
+    },
+    {
+      "rank": 14,
+      "name": "Belgium",
+      "code": "BE",
+      "value": "6.926"
+    },
+    {
+      "rank": 15,
+      "name": "Australia",
+      "code": "AU",
+      "value": "6.916"
+    },
+    {
+      "rank": 16,
+      "name": "Kosovo",
+      "code": "XK",
+      "value": "6.910"
+    },
+    {
+      "rank": 17,
+      "name": "Germany",
+      "code": "DE",
+      "value": "6.882"
+    },
+    {
+      "rank": 18,
+      "name": "Slovenia",
+      "code": "SI",
+      "value": "6.868"
+    },
+    {
+      "rank": 19,
+      "name": "Austria",
+      "code": "AT",
+      "value": "6.845"
+    },
+    {
+      "rank": 20,
+      "name": "Czechia",
+      "code": "CZ",
+      "value": "6.821"
+    },
+    {
+      "rank": 21,
+      "name": "UAE",
+      "code": "AE",
+      "value": "6.821"
+    },
+    {
+      "rank": 22,
+      "name": "Saudi Arabia",
+      "code": "SA",
+      "value": "6.817"
+    },
+    {
+      "rank": 23,
+      "name": "United States",
+      "code": "US",
+      "value": "6.816"
+    },
+    {
+      "rank": 24,
+      "name": "Poland",
+      "code": "PL",
+      "value": "6.768"
+    },
+    {
+      "rank": 25,
+      "name": "Canada",
+      "code": "CA",
+      "value": "6.741"
+    },
+    {
+      "rank": 26,
+      "name": "Taiwan",
+      "code": "TW",
+      "value": "6.714"
+    },
+    {
+      "rank": 27,
+      "name": "Belize",
+      "code": "BZ",
+      "value": "6.711"
+    },
+    {
+      "rank": 28,
+      "name": "Lithuania",
+      "code": "LT",
+      "value": "6.704"
+    },
+    {
+      "rank": 29,
+      "name": "United Kingdom",
+      "code": "GB",
+      "value": "6.694"
+    },
+    {
+      "rank": 30,
+      "name": "Serbia",
+      "code": "RS",
+      "value": "6.691"
+    }
+  ]
+}
