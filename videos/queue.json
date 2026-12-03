@@ -1,0 +1,247 @@
+{
+ "flags_used": [
+  "it",
+  "ga",
+  "ph",
+  "cl",
+  "is",
+  "ee",
+  "de",
+  "cr"
+ ],
+ "sounds": {
+  "axhvsx_mp3.mp3": {
+   "duration": 21.6,
+   "song": null,
+   "upload_id": "7a2ec5a7978648d4b5105cac8c73cb29"
+  },
+  "lyrics_4_u_mp3.mp3": {
+   "duration": 33.52,
+   "song": null,
+   "upload_id": "4828610a022a4e8395ffb0e5a36e1d77"
+  }
+ },
+ "videos": [
+  {
+   "countries": null,
+   "created": "2026-12-03 00:48",
+   "duration": 21,
+   "extra": {
+    "rings": 5000
+   },
+   "posted_at": "2026-12-03 00:54",
+   "posted_day": "2026-12-02",
+   "publish_id": "v_inbox_file~v2.7714874667785406495",
+   "render_id": "33735a83372e44d08056f23ca1096ec5",
+   "rings": 5000,
+   "slug": "loop-20261203-001",
+   "song": null,
+   "sound": "axhvsx_mp3.mp3",
+   "status": "uploaded",
+   "template": "anneaux3000",
+   "theme": "sunset"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-03 00:48",
+   "duration": 21,
+   "extra": {
+    "rings": 1000
+   },
+   "render_id": "125f251cd5d945d6b63580fea1cc14ec",
+   "rings": 1000,
+   "slug": "loop-20261203-002",
+   "song": null,
+   "sound": "axhvsx_mp3.mp3",
+   "status": "ready",
+   "template": "anneaux3000",
+   "theme": "lava"
+  },
+  {
+   "countries": [
+    "Czechia",
+    "Algeria",
+    "DR Congo",
+    "Denmark",
+    "Colombia",
+    "Canada",
+    "Ivory Coast",
+    "Sweden",
+    "Mexico",
+    "Turkey",
+    "Austria",
+    "Vietnam"
+   ],
+   "created": "2026-12-03 00:48",
+   "duration": 21,
+   "extra": {
+    "names": "Czechia, Algeria, DR Congo, Denmark, Colombia, Canada, Ivory Coast, Sweden, Mexico, Turkey, Austria, Vietnam"
+   },
+   "render_id": "860ea95f226c47f3bf7fb252480396cc",
+   "rings": null,
+   "slug": "loop-20261203-003",
+   "song": null,
+   "sound": "axhvsx_mp3.mp3",
+   "status": "ready",
+   "template": "elimination",
+   "theme": "rubis"
+  },
+  {
+   "countries": [
+    "Italy",
+    "Gabon",
+    "Philippines",
+    "Chile"
+   ],
+   "created": "2026-12-03 00:48",
+   "duration": 21,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "it"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ga"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ph"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cl"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "f06fe596f9154ba1b0ebc93c36220eb2",
+   "rings": null,
+   "slug": "loop-20261203-004",
+   "song": null,
+   "sound": "axhvsx_mp3.mp3",
+   "status": "ready",
+   "template": "threadclash",
+   "theme": "glace"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-03 00:48",
+   "duration": 33,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "ded7ae74603d4cf49639dae0a3cf606d",
+   "rings": 3000,
+   "slug": "loop-20261203-005",
+   "song": null,
+   "sound": "lyrics_4_u_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "sunset"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-03 00:48",
+   "duration": 33,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "21c56a511c474e76bf6712c8ce10b782",
+   "rings": 3000,
+   "slug": "loop-20261203-006",
+   "song": null,
+   "sound": "lyrics_4_u_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "lava"
+  },
+  {
+   "countries": [
+    "Bulgaria",
+    "Hungary",
+    "Mali",
+    "Philippines",
+    "Costa Rica",
+    "Argentina",
+    "Congo",
+    "Switzerland",
+    "China",
+    "Algeria",
+    "Armenia",
+    "France"
+   ],
+   "created": "2026-12-03 00:48",
+   "duration": 33,
+   "extra": {
+    "names": "Bulgaria, Hungary, Mali, Philippines, Costa Rica, Argentina, Congo, Switzerland, China, Algeria, Armenia, France"
+   },
+   "render_id": "f9b51f69eea54b0eb2986d2fd0779c66",
+   "rings": null,
+   "slug": "loop-20261203-007",
+   "song": null,
+   "sound": "lyrics_4_u_mp3.mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "rosegold"
+  },
+  {
+   "countries": [
+    "Iceland",
+    "Estonia",
+    "Germany",
+    "Costa Rica"
+   ],
+   "created": "2026-12-03 00:48",
+   "duration": 33,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "is"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ee"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "de"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cr"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "9fdba5fa8d154150a5822e712c1193d8",
+   "rings": null,
+   "slug": "loop-20261203-008",
+   "song": null,
+   "sound": "lyrics_4_u_mp3.mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "rubis"
+  }
+ ]
+}
