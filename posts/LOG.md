@@ -8,3 +8,4 @@
 | 2026-12-03 01:42 | safest-countries | Global Peace Index (2026) via Wikipedia | p_inbox_url~v2.7714887185379411982 | SEND_TO_USER_INBOX |
 | 2026-12-03 19:43 | happiest-countries | World Happiness Report 2026 via Wikipedia | p_inbox_url~v2.7715165472072960014 | SEND_TO_USER_INBOX |
 | 2026-12-04 01:42 | highest-life-expectancy | UN DESA World Population Prospects (2023) via Wikipedia | p_inbox_url~v2.7715258160659679246 | SEND_TO_USER_INBOX |
+| 2026-12-04 15:33 | lowest-crime-rates | UNODC homicide data via Wikipedia | p_inbox_url~v2.7715472296308115470 | SEND_TO_USER_INBOX |
