@@ -117,11 +117,41 @@ def ffmpeg():
     return imageio_ffmpeg.get_ffmpeg_exe()
 
 
-def compress(src, dst):
+def compress(src, dst, max_len=None):
     # Same resolution/fps; TikTok re-encodes to about this bitrate anyway, so no visible loss after posting.
-    subprocess.run([ffmpeg(), "-y", "-loglevel", "error", "-i", src, "-c:v", "libx264", "-preset", "veryfast",
+    # max_len: cut the video where the song ends, so the song never loops.
+    cut = ["-t", f"{max_len:.2f}"] if max_len else []
+    subprocess.run([ffmpeg(), "-y", "-loglevel", "error", "-i", src, *cut, "-c:v", "libx264", "-preset", "veryfast",
                     "-crf", "26", "-maxrate", "3M", "-bufsize", "6M", "-pix_fmt", "yuv420p",
                     "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", dst], check=True)
+
+
+def video_len(path):
+    """Length of a video in seconds (from ffmpeg's header read), or None."""
+    p = subprocess.run([ffmpeg(), "-hide_banner", "-i", path], capture_output=True, text=True)
+    import re
+    m = re.search(r"Duration: (\d+):(\d+):([\d.]+)", p.stderr)
+    return int(m[1]) * 3600 + int(m[2]) * 60 + float(m[3]) if m else None
+
+
+def rings_extra_s(q):
+    """HypnoClip makes Rings videos a few seconds longer than asked (hook intro). Measured from past renders."""
+    d = sorted(v["raw_len"] - v["duration"] for v in q["videos"]
+               if v["template"] == RINGS and v.get("raw_len") and v.get("duration"))
+    return max(0.0, d[len(d) // 2]) if d else 4.0            # first render measured: 60 s asked -> 63.8 s
+
+
+def fit_to_song(q, v, path):
+    """Trims a stored Rings video in place to its song's length (stream copy, no quality loss)."""
+    song_len = (q["sounds"].get(v["sound"]) or {}).get("duration")
+    have = video_len(path)
+    if v["template"] != RINGS or not song_len or not have or have <= song_len + 0.3:
+        return
+    tmp = path + ".tmp.mp4"
+    subprocess.run([ffmpeg(), "-y", "-loglevel", "error", "-i", path, "-t", f"{song_len:.2f}", "-c", "copy",
+                    "-movflags", "+faststart", tmp], check=True)
+    os.replace(tmp, path)
+    v["trimmed_to_song"] = True
 
 
 # ---------------------------------------------------------------- pregen
@@ -156,6 +186,7 @@ def cmd_pregen(_):
     themes = hypno.config()["themes"]["all"]
     fl = flags() if todo else []
     added, notes, stopped = [], [], None
+    extra_s = rings_extra_s(q)
     for key, path, missing in todo:
         if budget < len(missing) or stopped:
             break
@@ -188,8 +219,11 @@ def cmd_pregen(_):
                 countries = [b["label"] for b in balls]
                 extra.update(balls=[{"kind": "flag", "value": b["key"], "label": "", "color": ""} for b in balls],
                              slow_motion="strong", image_rights=False)
+            dur = s0["duration"]
+            if tpl == RINGS and dur:                       # whole video (hook included) = song length
+                dur = max(5, int(float(dur) - extra_s))
             try:
-                s = hypno.submit(tpl, theme, s0["duration"], s0["upload_id"], 0, extra=extra)
+                s = hypno.submit(tpl, theme, dur, s0["upload_id"], 0, extra=extra)
             except SystemExit as e:               # HypnoClip refused (e.g. its queue is full): stop, try next run
                 stopped = str(e)[:200]
                 break
@@ -223,7 +257,9 @@ def harvest_one(q, v, repo, js, wait_s=0):
     if st == "done":
         raw = hypno.download(v["render_id"], v["slug"])
         os.makedirs(os.path.join(repo, "ready"), exist_ok=True)
-        compress(raw, os.path.join(repo, "ready", f"{v['slug']}.mp4"))
+        v["raw_len"] = video_len(raw)
+        song_len = (q["sounds"].get(v["sound"]) or {}).get("duration") if v["template"] == RINGS else None
+        compress(raw, os.path.join(repo, "ready", f"{v['slug']}.mp4"), song_len)
         os.remove(raw)
         v["status"] = "ready"
         return True
@@ -310,6 +346,9 @@ def cmd_next(args):
         count[v["template"]] = count.get(v["template"], 0) + 1
     tpl = max(count, key=lambda t: (count[t], t == RINGS))      # keeps the posted mix = the vault mix
     v = min((v for v in ready if v["template"] == tpl), key=lambda v: v["created"])
+    if tpl == RINGS and not v.get("trimmed_to_song"):     # videos stored before the fix loop the song at the end
+        fit_to_song(q, v, os.path.join(repo, "ready", f"{v['slug']}.mp4"))
+        qsave(q)
     song = v.get("song")
     title = None
     if tpl == RINGS:
