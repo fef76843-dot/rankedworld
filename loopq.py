@@ -160,7 +160,11 @@ def cmd_pregen(_):
         if budget < len(missing) or stopped:
             break
         if path:
-            up = hypno.upload(path)
+            try:
+                up = hypno.upload(path)
+            except SystemExit as e:               # HypnoClip keeps max 20 sounds (each deleted after 24 h)
+                stopped = str(e)[:200]
+                break
             song, err = shazam(path)
             if err:
                 notes.append(f"shazam {os.path.splitext(key)[0]}: {err}")
@@ -227,9 +231,14 @@ def harvest_one(q, v, repo, js, wait_s=0):
     if st in ("error", "failed", "expired") or lost:
         s = q["sounds"].get(v["sound"], {})
         if v.get("retries", 0) < 1 and s.get("upload_id"):
-            v["render_id"] = hypno.submit(v["template"], v["theme"], s["duration"], s["upload_id"], 0,
-                                          extra=v.get("extra") or {})["render_id"]
-            v["retries"] = v.get("retries", 0) + 1
+            try:
+                v["render_id"] = hypno.submit(v["template"], v["theme"], s["duration"], s["upload_id"], 0,
+                                              extra=v.get("extra") or {})["render_id"]
+                v["retries"] = v.get("retries", 0) + 1
+            except SystemExit as e:               # queue full -> try again next run; sound gone -> give up
+                v["last_error"] = str(e)[:160]
+                if "upload" in str(e).lower():
+                    v["status"] = "failed"
         else:
             v["status"] = "failed"
     return False
@@ -239,7 +248,17 @@ def drop_finished_sounds(q):
     removed, vdir = [], vault()
     for key in q["sounds"]:
         vs = [v for v in q["videos"] if v["sound"] == key]
-        if vdir and vs and all(v["status"] in ("ready", "uploaded", "failed") for v in vs):
+        if vs and all(v["status"] in ("ready", "uploaded", "failed") for v in vs):
+            s = q["sounds"][key]
+            if s.get("upload_id") and not s.get("hc_deleted"):
+                # free its slot on HypnoClip (max 20 stored sounds); HypnoClip also deletes it after 24 h
+                try:
+                    st, _ = hypno.call("DELETE", f"/api/uploads/{s['upload_id']}", raw=True)
+                except Exception as e:
+                    st = type(e).__name__
+                s["hc_deleted"] = st             # 200/204 = freed; 404/405 = HypnoClip has no delete
+            if not vdir:
+                continue
             p = os.path.join(vdir, key)
             if os.path.exists(p):
                 os.remove(p)                     # all its videos are in the vault: the sound leaves
@@ -265,7 +284,9 @@ def cmd_harvest(args):
     finished_waiting = sum(1 for v in q["videos"] if v["status"] == "rendering"
                            and (js.get(v["render_id"]) or {}).get("status") == "done")
     print(json.dumps({"harvested": done, "finished_renders_still_waiting": finished_waiting, "counts": c,
-                      "removed_from_sound_vault": len(removed)}))
+                      "removed_from_sound_vault": len(removed),
+                      "hypnoclip_sound_delete": sorted({str(s.get("hc_deleted")) for s in q["sounds"].values()
+                                                        if s.get("hc_deleted")})}))
 
 
 # ---------------------------------------------------------------- next / done
