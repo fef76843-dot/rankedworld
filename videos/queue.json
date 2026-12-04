@@ -7,7 +7,15 @@
   "jp",
   "ie",
   "cl",
-  "ro"
+  "ro",
+  "es",
+  "dz",
+  "ua",
+  "ph",
+  "mx",
+  "kr",
+  "dk",
+  "pt"
  ],
  "sounds": {
   "D_mp3.mp3": {
@@ -49,6 +57,7 @@
   },
   "lyricstiktok_mp3 (1).mp3": {
    "duration": 60.55,
+   "hc_deleted": 200,
    "song": "Royalty (Slowed) - slowed songs & Lethargic Sounds",
    "upload_id": "e08cdbd61d174df795ecc0f41d63acc1"
   },
@@ -123,6 +132,11 @@
    "song": null,
    "upload_id": "db536cb9bf5140538e9769a956cc0327"
   },
+  "lyricstiktok_mp3 (20).mp3": {
+   "duration": 60.55,
+   "song": "Sarqso for the Diamond - Wizard of Loneliness",
+   "upload_id": "e0f9208986324a23bf0237a088b27cef"
+  },
   "lyricstiktok_mp3 (22).mp3": {
    "duration": 60.84,
    "hc_deleted": 200,
@@ -194,6 +208,11 @@
    "song": "Prom Queen - Beach Bunny",
    "upload_id": "8c9c5ad4a3824ab3b6446a9cf07a29de"
   },
+  "tiktok_mp3 (2).mp3": {
+   "duration": 26.23,
+   "song": "Happier (Slowed + Reverb) - Marshmello & Bastille",
+   "upload_id": "756ecb9a46f84301acff53921aa51e10"
+  },
   "tiktok_mp3.mp3": {
    "duration": 45.09,
    "hc_deleted": 200,
@@ -213,6 +232,7 @@
   },
   "your_personal_music_mp3 (3).mp3": {
    "duration": 21.19,
+   "hc_deleted": 200,
    "song": "Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr.",
    "upload_id": "a25ac3473d714ba7b7646de705c0b9cc"
   },
@@ -224,6 +244,7 @@
   },
   "your_personal_music_mp3.mp3": {
    "duration": 42.5,
+   "hc_deleted": 200,
    "song": "All I Want for Christmas Is You - Mariah Carey",
    "upload_id": "87dd8a1302394905b51d1188f005d7db"
   }
@@ -3726,12 +3747,13 @@
    "extra": {
     "names": "UK, Lithuania, Tunisia, Argentina, Gabon, Netherlands, China, USA, Madagascar, Morocco, Indonesia, Mexico"
    },
+   "raw_len": 27.9,
    "render_id": "832c67783e484b1cbebfbc651bd95b50",
    "rings": null,
    "slug": "loop-20261204-127",
    "song": "Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr.",
    "sound": "your_personal_music_mp3 (3).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "holo"
   },
@@ -3774,12 +3796,13 @@
     "image_rights": false,
     "slow_motion": "strong"
    },
+   "raw_len": 29.85,
    "render_id": "a195ec6330a14e64a01488b0de8d5ec8",
    "rings": null,
    "slug": "loop-20261204-128",
    "song": "Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr.",
    "sound": "your_personal_music_mp3 (3).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "aurore"
   },
@@ -3790,12 +3813,13 @@
    "extra": {
     "rings": 3000
    },
+   "raw_len": 54.68,
    "render_id": "1f520591da3b4a70bc643606578c4f80",
    "rings": 3000,
    "slug": "loop-20261204-129",
    "song": "All I Want for Christmas Is You - Mariah Carey",
    "sound": "your_personal_music_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "rosegold"
   },
@@ -3806,12 +3830,13 @@
    "extra": {
     "rings": 3000
    },
+   "raw_len": 49.12,
    "render_id": "d8ebfd9fadf240c0a767955e5903fa9e",
    "rings": 3000,
    "slug": "loop-20261204-130",
    "song": "All I Want for Christmas Is You - Mariah Carey",
    "sound": "your_personal_music_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "ocean"
   },
@@ -3835,12 +3860,13 @@
    "extra": {
     "names": "Ireland, Indonesia, Austria, Germany, Italy, Peru, Spain, Turkey, Jamaica, Argentina, Brazil, Romania"
    },
+   "raw_len": 55.62,
    "render_id": "1b1b02d75a4a4fde88169a012fd877d5",
    "rings": null,
    "slug": "loop-20261204-131",
    "song": "All I Want for Christmas Is You - Mariah Carey",
    "sound": "your_personal_music_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "glace"
   },
@@ -3883,12 +3909,13 @@
     "image_rights": false,
     "slow_motion": "strong"
    },
+   "raw_len": 48.07,
    "render_id": "abbbee49847c4b54ad2f9c2896ea59e5",
    "rings": null,
    "slug": "loop-20261204-132",
    "song": "All I Want for Christmas Is You - Mariah Carey",
    "sound": "your_personal_music_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "aurore"
   },
@@ -3899,12 +3926,13 @@
    "extra": {
     "rings": 3000
    },
+   "raw_len": 65.0,
    "render_id": "091aa7db11ba439ca45b00da9b727794",
    "rings": 3000,
    "slug": "loop-20261204-133",
    "song": "Royalty (Slowed) - slowed songs & Lethargic Sounds",
    "sound": "lyricstiktok_mp3 (1).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "holo"
   },
@@ -3915,12 +3943,13 @@
    "extra": {
     "rings": 3000
    },
+   "raw_len": 68.92,
    "render_id": "b07754c154a84940b638a62d43d9b9aa",
    "rings": 3000,
    "slug": "loop-20261204-134",
    "song": "Royalty (Slowed) - slowed songs & Lethargic Sounds",
    "sound": "lyricstiktok_mp3 (1).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "cyber"
   },
@@ -3944,12 +3973,13 @@
    "extra": {
     "names": "Bulgaria, China, Pakistan, France, Hungary, Estonia, Norway, Poland, Colombia, UK, Guinea, Senegal"
    },
+   "raw_len": 43.22,
    "render_id": "7d9f0f2cceb34b039381dd7087d18351",
    "rings": null,
    "slug": "loop-20261204-135",
    "song": "Royalty (Slowed) - slowed songs & Lethargic Sounds",
    "sound": "lyricstiktok_mp3 (1).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "candy"
   },
@@ -3992,14 +4022,265 @@
     "image_rights": false,
     "slow_motion": "strong"
    },
+   "raw_len": 64.07,
    "render_id": "5ab8a7089474454a8e600b9d070fa5ff",
    "rings": null,
    "slug": "loop-20261204-136",
    "song": "Royalty (Slowed) - slowed songs & Lethargic Sounds",
    "sound": "lyricstiktok_mp3 (1).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "neon"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-04 17:11",
+   "duration": 29,
+   "extra": {
+    "rings": 1000
+   },
+   "render_id": "3de9266ee7e440258f86c5c25ef771ce",
+   "rings": 1000,
+   "slug": "loop-20261204-137",
+   "song": "Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara",
+   "sound": "your_personal_music_mp3 (1).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "glace"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-04 17:11",
+   "duration": 29,
+   "extra": {
+    "rings": 1000
+   },
+   "render_id": "847e9fdff65d4da9b82a488ea606cb0f",
+   "rings": 1000,
+   "slug": "loop-20261204-138",
+   "song": "Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara",
+   "sound": "your_personal_music_mp3 (1).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "cyber"
+  },
+  {
+   "countries": [
+    "Gabon",
+    "Portugal",
+    "Ireland",
+    "South Korea",
+    "Turkey",
+    "Madagascar",
+    "Cameroon",
+    "Benin",
+    "Belgium",
+    "DR Congo",
+    "South Africa",
+    "Estonia"
+   ],
+   "created": "2026-12-04 17:11",
+   "duration": 36,
+   "extra": {
+    "names": "Gabon, Portugal, Ireland, South Korea, Turkey, Madagascar, Cameroon, Benin, Belgium, DR Congo, South Africa, Estonia"
+   },
+   "render_id": "b6fbf59831dc4ef7a934b0d0eac82cfe",
+   "rings": null,
+   "slug": "loop-20261204-139",
+   "song": "Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara",
+   "sound": "your_personal_music_mp3 (1).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "arctique"
+  },
+  {
+   "countries": [
+    "Spain",
+    "Algeria",
+    "Ukraine",
+    "Philippines"
+   ],
+   "created": "2026-12-04 17:11",
+   "duration": 36,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "es"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "dz"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ua"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ph"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "60c3e6cfd39e4713b8eb3369cda2f574",
+   "rings": null,
+   "slug": "loop-20261204-140",
+   "song": "Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara",
+   "sound": "your_personal_music_mp3 (1).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "toxique"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-04 17:11",
+   "duration": 53,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "553349fbb33548bb86666ef6987e98e4",
+   "rings": 3000,
+   "slug": "loop-20261204-141",
+   "song": "Sarqso for the Diamond - Wizard of Loneliness",
+   "sound": "lyricstiktok_mp3 (20).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "pastel"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-04 17:11",
+   "duration": 53,
+   "extra": {
+    "rings": 1000
+   },
+   "render_id": "581f72c1fba84e16990993eca509fe59",
+   "rings": 1000,
+   "slug": "loop-20261204-142",
+   "song": "Sarqso for the Diamond - Wizard of Loneliness",
+   "sound": "lyricstiktok_mp3 (20).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "lava"
+  },
+  {
+   "countries": [
+    "Bulgaria",
+    "Canada",
+    "Cameroon",
+    "Congo",
+    "Ivory Coast",
+    "Portugal",
+    "Sweden",
+    "Mexico",
+    "Senegal",
+    "Madagascar",
+    "Gabon",
+    "Jamaica"
+   ],
+   "created": "2026-12-04 17:11",
+   "duration": 60,
+   "extra": {
+    "names": "Bulgaria, Canada, Cameroon, Congo, Ivory Coast, Portugal, Sweden, Mexico, Senegal, Madagascar, Gabon, Jamaica"
+   },
+   "render_id": "a6237122765c4cf881f99e3a3fae6dd4",
+   "rings": null,
+   "slug": "loop-20261204-143",
+   "song": "Sarqso for the Diamond - Wizard of Loneliness",
+   "sound": "lyricstiktok_mp3 (20).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "amethyste"
+  },
+  {
+   "countries": [
+    "Mexico",
+    "South Korea",
+    "Denmark",
+    "Portugal"
+   ],
+   "created": "2026-12-04 17:11",
+   "duration": 60,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "mx"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "kr"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "dk"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "pt"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "7a30854cfa5b4513854bf67b0b7a3c35",
+   "rings": null,
+   "slug": "loop-20261204-144",
+   "song": "Sarqso for the Diamond - Wizard of Loneliness",
+   "sound": "lyricstiktok_mp3 (20).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "aurore"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-04 17:11",
+   "duration": 18,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "975ab146a0514ea58a28f7e53f4132e5",
+   "rings": 3000,
+   "slug": "loop-20261204-145",
+   "song": "Happier (Slowed + Reverb) - Marshmello & Bastille",
+   "sound": "tiktok_mp3 (2).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "pastel"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-04 17:11",
+   "duration": 18,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "270c1776ebdc41ac8a8f7e4670561f6e",
+   "rings": 3000,
+   "slug": "loop-20261204-146",
+   "song": "Happier (Slowed + Reverb) - Marshmello & Bastille",
+   "sound": "tiktok_mp3 (2).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "rubis"
   }
  ]
 }

@@ -4,16 +4,26 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261204-136 | Thread Clash (Japan, Ireland, Chile, Romania) / neon | Royalty (Slowed) - slowed songs & Lethargic Sounds | RENDERING |  |
-| loop-20261204-135 | Elimination (Bulgaria, China, Pakistan, France, Hungary…) / candy | Royalty (Slowed) - slowed songs & Lethargic Sounds | RENDERING |  |
-| loop-20261204-134 | Rings 3000 / cyber | Royalty (Slowed) - slowed songs & Lethargic Sounds | RENDERING |  |
-| loop-20261204-133 | Rings 3000 / holo | Royalty (Slowed) - slowed songs & Lethargic Sounds | RENDERING |  |
-| loop-20261204-132 | Thread Clash (Congo, Ghana, Belgium, Estonia) / aurore | All I Want for Christmas Is You - Mariah Carey | RENDERING |  |
-| loop-20261204-131 | Elimination (Ireland, Indonesia, Austria, Germany, Italy…) / glace | All I Want for Christmas Is You - Mariah Carey | RENDERING |  |
-| loop-20261204-130 | Rings 3000 / ocean | All I Want for Christmas Is You - Mariah Carey | RENDERING |  |
-| loop-20261204-129 | Rings 3000 / rosegold | All I Want for Christmas Is You - Mariah Carey | RENDERING |  |
-| loop-20261204-128 | Thread Clash (Philippines, Congo, Italy, Mali) / aurore | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RENDERING |  |
-| loop-20261204-127 | Elimination (UK, Lithuania, Tunisia, Argentina, Gabon…) / holo | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RENDERING |  |
+| loop-20261204-146 | Rings 3000 / rubis | Happier (Slowed + Reverb) - Marshmello & Bastille | RENDERING |  |
+| loop-20261204-145 | Rings 3000 / pastel | Happier (Slowed + Reverb) - Marshmello & Bastille | RENDERING |  |
+| loop-20261204-144 | Thread Clash (Mexico, South Korea, Denmark, Portugal) / aurore | Sarqso for the Diamond - Wizard of Loneliness | RENDERING |  |
+| loop-20261204-143 | Elimination (Bulgaria, Canada, Cameroon, Congo, Ivory Coast…) / amethyste | Sarqso for the Diamond - Wizard of Loneliness | RENDERING |  |
+| loop-20261204-142 | Rings 1000 / lava | Sarqso for the Diamond - Wizard of Loneliness | RENDERING |  |
+| loop-20261204-141 | Rings 3000 / pastel | Sarqso for the Diamond - Wizard of Loneliness | RENDERING |  |
+| loop-20261204-140 | Thread Clash (Spain, Algeria, Ukraine, Philippines) / toxique | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RENDERING |  |
+| loop-20261204-139 | Elimination (Gabon, Portugal, Ireland, South Korea, Turkey…) / arctique | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RENDERING |  |
+| loop-20261204-138 | Rings 1000 / cyber | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RENDERING |  |
+| loop-20261204-137 | Rings 1000 / glace | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RENDERING |  |
+| loop-20261204-136 | Thread Clash (Japan, Ireland, Chile, Romania) / neon | Royalty (Slowed) - slowed songs & Lethargic Sounds | READY |  |
+| loop-20261204-135 | Elimination (Bulgaria, China, Pakistan, France, Hungary…) / candy | Royalty (Slowed) - slowed songs & Lethargic Sounds | READY |  |
+| loop-20261204-134 | Rings 3000 / cyber | Royalty (Slowed) - slowed songs & Lethargic Sounds | READY |  |
+| loop-20261204-133 | Rings 3000 / holo | Royalty (Slowed) - slowed songs & Lethargic Sounds | READY |  |
+| loop-20261204-132 | Thread Clash (Congo, Ghana, Belgium, Estonia) / aurore | All I Want for Christmas Is You - Mariah Carey | READY |  |
+| loop-20261204-131 | Elimination (Ireland, Indonesia, Austria, Germany, Italy…) / glace | All I Want for Christmas Is You - Mariah Carey | READY |  |
+| loop-20261204-130 | Rings 3000 / ocean | All I Want for Christmas Is You - Mariah Carey | READY |  |
+| loop-20261204-129 | Rings 3000 / rosegold | All I Want for Christmas Is You - Mariah Carey | READY |  |
+| loop-20261204-128 | Thread Clash (Philippines, Congo, Italy, Mali) / aurore | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | READY |  |
+| loop-20261204-127 | Elimination (UK, Lithuania, Tunisia, Argentina, Gabon…) / holo | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | READY |  |
 | loop-20261204-126 | Rings 3000 / neon | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | READY |  |
 | loop-20261204-125 | Rings 3000 / arctique | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | READY |  |
 | loop-20261204-124 | Thread Clash (Austria, Belgium, Ukraine, Indonesia) / aurore | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | READY |  |
