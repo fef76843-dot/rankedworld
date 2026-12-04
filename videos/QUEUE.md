@@ -4,6 +4,16 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
+| loop-20261204-086 | Rings 3000 / glace | Right Round - Flo Rida Feat. Ke$ha | RENDERING |  |
+| loop-20261204-085 | Rings 3000 / cyber | Right Round - Flo Rida Feat. Ke$ha | RENDERING |  |
+| loop-20261204-084 | Thread Clash (Pakistan, Argentina, Peru, DR Congo) / cosmos | 平日の喧騒 - Anna marie izquierdo | RENDERING |  |
+| loop-20261204-083 | Elimination (Netherlands, Guinea, Canada, Brazil, Costa Rica…) / rosegold | 平日の喧騒 - Anna marie izquierdo | RENDERING |  |
+| loop-20261204-082 | Rings 1000 / glace | 平日の喧騒 - Anna marie izquierdo | RENDERING |  |
+| loop-20261204-081 | Rings 3000 / rubis | 平日の喧騒 - Anna marie izquierdo | RENDERING |  |
+| loop-20261204-080 | Thread Clash (Tunisia, South Korea, Netherlands, South Africa) / ocean | lyricstiktok_mp3 (10).mp3 | RENDERING |  |
+| loop-20261204-079 | Elimination (Brazil, Thailand, Belgium, Mexico, Turkey…) / pastel | lyricstiktok_mp3 (10).mp3 | RENDERING |  |
+| loop-20261204-078 | Rings 1000 / amethyste | lyricstiktok_mp3 (10).mp3 | RENDERING |  |
+| loop-20261204-077 | Rings 3000 / rubis | lyricstiktok_mp3 (10).mp3 | RENDERING |  |
 | loop-20261203-076 | Thread Clash (Nigeria, Guinea, Iceland, France) / sunset | Headlock - Imogen Heap | READY |  |
 | loop-20261203-075 | Elimination (England, DR Congo, Congo, Guinea, Morocco…) / pastel | Headlock - Imogen Heap | READY |  |
 | loop-20261203-074 | Rings 1000 / cyber | Headlock - Imogen Heap | READY |  |
@@ -71,7 +81,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-012 | Thread Clash (Norway, Guinea, Ukraine, India) / candy | lyricstiktok_mp3 (15).mp3 | READY |  |
 | loop-20261203-011 | Elimination (Brazil, Czechia, Pakistan, Armenia, France…) / sunset | lyricstiktok_mp3 (15).mp3 | READY |  |
 | loop-20261203-010 | Rings 3000 / rubis | lyricstiktok_mp3 (15).mp3 | READY |  |
-| loop-20261203-009 | Rings 5000 / cosmos | lyricstiktok_mp3 (15).mp3 | READY |  |
+| loop-20261203-009 | Rings 5000 / cosmos | lyricstiktok_mp3 (15).mp3 | UPLOADED | 2026-12-04 01:15 |
 | loop-20261203-008 | Thread Clash (Iceland, Estonia, Germany, Costa Rica) / rubis | lyrics_4_u_mp3.mp3 | READY |  |
 | loop-20261203-007 | Elimination (Bulgaria, Hungary, Mali, Philippines, Costa Rica…) / rosegold | lyrics_4_u_mp3.mp3 | READY |  |
 | loop-20261203-006 | Rings 3000 / lava | lyrics_4_u_mp3.mp3 | READY |  |
