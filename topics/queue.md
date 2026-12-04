@@ -10,7 +10,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [~] Most expensive countries (skipped: no clean ranked table on allowed sources)
 - [~] Cheapest countries to live in (skipped: no clean ranked table on allowed sources)
 - [x] Countries with the highest life expectancy (highest-life-expectancy)
-- [ ] Countries with the lowest crime rates
+- [x] Countries with the lowest crime rates (lowest-crime-rates; ranked by homicide rate)
 - [ ] Most visited countries
 - [ ] Countries with the best public transport
 - [ ] Countries with the fastest internet

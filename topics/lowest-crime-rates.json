@@ -1,0 +1,192 @@
+{
+ "title_card": {
+  "text": "🛡️ TOP 28 LOWEST MURDER RATES IN THE WORLD — 2024 🕊️",
+  "mascot": "🕊️"
+ },
+ "chart": {
+  "headline": "Top 28 [lowest murder rates] in the world",
+  "subtitle": "Homicides per 100,000 people, latest year (mostly 2024)",
+  "intro": "",
+  "note": "**Did you know?** Some entries use older data (e.g. Monaco 2008, San Marino 2011); ties keep the source's order."
+ },
+ "badge": "flag",
+ "source": "UNODC intentional homicide data via Wikipedia (latest available year)",
+ "caption": "Where is it safest from violent crime? 🛡️ Is your country on the list? 👇",
+ "extra_hashtags": [
+  "#crime",
+  "#safety",
+  "#safestcountries",
+  "#countries",
+  "#travel"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Monaco",
+   "code": "MC",
+   "value": "0"
+  },
+  {
+   "rank": 2,
+   "name": "San Marino",
+   "code": "SM",
+   "value": "0"
+  },
+  {
+   "rank": 3,
+   "name": "Tuvalu",
+   "code": "TV",
+   "value": "0"
+  },
+  {
+   "rank": 4,
+   "name": "Qatar",
+   "code": "QA",
+   "value": "0.069"
+  },
+  {
+   "rank": 5,
+   "name": "Oman",
+   "code": "OM",
+   "value": "0.139"
+  },
+  {
+   "rank": 6,
+   "name": "Singapore",
+   "code": "SG",
+   "value": "0.171"
+  },
+  {
+   "rank": 7,
+   "name": "Bahrain",
+   "code": "BH",
+   "value": "0.196"
+  },
+  {
+   "rank": 8,
+   "name": "Japan",
+   "code": "JP",
+   "value": "0.229"
+  },
+  {
+   "rank": 9,
+   "name": "Vanuatu",
+   "code": "VU",
+   "value": "0.335"
+  },
+  {
+   "rank": 10,
+   "name": "Indonesia",
+   "code": "ID",
+   "value": "0.415"
+  },
+  {
+   "rank": 11,
+   "name": "Brunei",
+   "code": "BN",
+   "value": "0.486"
+  },
+  {
+   "rank": 12,
+   "name": "South Korea",
+   "code": "KR",
+   "value": "0.489"
+  },
+  {
+   "rank": 13,
+   "name": "China",
+   "code": "CN",
+   "value": "0.502"
+  },
+  {
+   "rank": 14,
+   "name": "Switzerland",
+   "code": "CH",
+   "value": "0.504"
+  },
+  {
+   "rank": 15,
+   "name": "United Arab Emirates",
+   "code": "AE",
+   "value": "0.517"
+  },
+  {
+   "rank": 16,
+   "name": "Italy",
+   "code": "IT",
+   "value": "0.566"
+  },
+  {
+   "rank": 17,
+   "name": "Maldives",
+   "code": "MV",
+   "value": "0.615"
+  },
+  {
+   "rank": 18,
+   "name": "Czech Republic",
+   "code": "CZ",
+   "value": "0.615"
+  },
+  {
+   "rank": 19,
+   "name": "Netherlands",
+   "code": "NL",
+   "value": "0.658"
+  },
+  {
+   "rank": 20,
+   "name": "Poland",
+   "code": "PL",
+   "value": "0.677"
+  },
+  {
+   "rank": 21,
+   "name": "Malaysia",
+   "code": "MY",
+   "value": "0.686"
+  },
+  {
+   "rank": 22,
+   "name": "Norway",
+   "code": "NO",
+   "value": "0.699"
+  },
+  {
+   "rank": 23,
+   "name": "Hungary",
+   "code": "HU",
+   "value": "0.703"
+  },
+  {
+   "rank": 24,
+   "name": "Ireland",
+   "code": "IE",
+   "value": "0.704"
+  },
+  {
+   "rank": 25,
+   "name": "Slovenia",
+   "code": "SI",
+   "value": "0.708"
+  },
+  {
+   "rank": 26,
+   "name": "Portugal",
+   "code": "PT",
+   "value": "0.709"
+  },
+  {
+   "rank": 27,
+   "name": "Spain",
+   "code": "ES",
+   "value": "0.728"
+  },
+  {
+   "rank": 28,
+   "name": "Kuwait",
+   "code": "KW",
+   "value": "0.784"
+  }
+ ]
+}
