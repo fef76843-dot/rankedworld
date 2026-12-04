@@ -1,0 +1,25 @@
+{
+  "title_card": {"text": "✈️ TOP 10 MOST VISITED COUNTRIES IN THE WORLD — 2024 🌍", "mascot": "🧳"},
+  "chart": {
+    "headline": "Top 10 [most visited countries] in the world",
+    "subtitle": "International tourist arrivals (millions), 2024",
+    "intro": "",
+    "note": "**Did you know?** France welcomed about 102 million international visitors in 2024, the most of any country in the world."
+  },
+  "badge": "flag",
+  "source": "UN Tourism, International Tourism Highlights 2025 Edition via Wikipedia",
+  "caption": "The 10 most visited countries on Earth ✈️ Have you been to any of them? 👇",
+  "extra_hashtags": ["#travel", "#tourism", "#countries", "#bucketlist", "#vacation"],
+  "items": [
+    {"rank":1,"name":"France","code":"fr","value":"102.0M"},
+    {"rank":2,"name":"Spain","code":"es","value":"93.8M"},
+    {"rank":3,"name":"United States","code":"us","value":"72.4M"},
+    {"rank":4,"name":"Turkey","code":"tr","value":"60.6M"},
+    {"rank":5,"name":"Italy","code":"it","value":"57.7M"},
+    {"rank":6,"name":"Mexico","code":"mx","value":"45.0M"},
+    {"rank":7,"name":"United Kingdom","code":"gb","value":"41.8M"},
+    {"rank":8,"name":"Germany","code":"de","value":"37.5M"},
+    {"rank":9,"name":"Japan","code":"jp","value":"36.9M"},
+    {"rank":10,"name":"Greece","code":"gr","value":"36.0M"}
+  ]
+}
