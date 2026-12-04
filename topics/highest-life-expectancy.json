@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🧓 TOP 30 HIGHEST LIFE EXPECTANCY IN THE WORLD — 2023 ❤️",
+  "mascot": "👵"
+ },
+ "chart": {
+  "headline": "Top 30 [highest life expectancy] in the world",
+  "subtitle": "Life expectancy at birth in years, 2023",
+  "intro": "",
+  "note": "**Did you know?** Only countries and territories with populations over 50,000 are included in this ranking."
+ },
+ "badge": "flag",
+ "source": "UN DESA World Population Prospects (2023 estimates) via Wikipedia",
+ "caption": "Where do people live the longest? 🧓 Is your country in the top 30? 👇",
+ "extra_hashtags": [
+  "#lifeexpectancy",
+  "#health",
+  "#longevity",
+  "#countries",
+  "#livelonger"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Hong Kong",
+   "code": "HK",
+   "value": "85.51"
+  },
+  {
+   "rank": 2,
+   "name": "Japan",
+   "code": "JP",
+   "value": "84.71"
+  },
+  {
+   "rank": 3,
+   "name": "South Korea",
+   "code": "KR",
+   "value": "84.33"
+  },
+  {
+   "rank": 4,
+   "name": "French Polynesia",
+   "code": "PF",
+   "value": "84.07"
+  },
+  {
+   "rank": 5,
+   "name": "Andorra",
+   "code": "AD",
+   "value": "84.04"
+  },
+  {
+   "rank": 6,
+   "name": "Switzerland",
+   "code": "CH",
+   "value": "83.95"
+  },
+  {
+   "rank": 7,
+   "name": "Australia",
+   "code": "AU",
+   "value": "83.92"
+  },
+  {
+   "rank": 8,
+   "name": "Singapore",
+   "code": "SG",
+   "value": "83.74"
+  },
+  {
+   "rank": 9,
+   "name": "Italy",
+   "code": "IT",
+   "value": "83.72"
+  },
+  {
+   "rank": 10,
+   "name": "Spain",
+   "code": "ES",
+   "value": "83.67"
+  },
+  {
+   "rank": 11,
+   "name": "Réunion",
+   "code": "RE",
+   "value": "83.55"
+  },
+  {
+   "rank": 12,
+   "name": "France",
+   "code": "FR",
+   "value": "83.33"
+  },
+  {
+   "rank": 13,
+   "name": "Norway",
+   "code": "NO",
+   "value": "83.31"
+  },
+  {
+   "rank": 14,
+   "name": "Malta",
+   "code": "MT",
+   "value": "83.30"
+  },
+  {
+   "rank": 15,
+   "name": "Guernsey",
+   "code": "GG",
+   "value": "83.27"
+  },
+  {
+   "rank": 16,
+   "name": "Sweden",
+   "code": "SE",
+   "value": "83.26"
+  },
+  {
+   "rank": 17,
+   "name": "Macau",
+   "code": "MO",
+   "value": "83.08"
+  },
+  {
+   "rank": 18,
+   "name": "UAE",
+   "code": "AE",
+   "value": "82.91"
+  },
+  {
+   "rank": 19,
+   "name": "Iceland",
+   "code": "IS",
+   "value": "82.69"
+  },
+  {
+   "rank": 20,
+   "name": "Canada",
+   "code": "CA",
+   "value": "82.63"
+  },
+  {
+   "rank": 21,
+   "name": "Martinique",
+   "code": "MQ",
+   "value": "82.56"
+  },
+  {
+   "rank": 22,
+   "name": "Israel",
+   "code": "IL",
+   "value": "82.41"
+  },
+  {
+   "rank": 23,
+   "name": "Ireland",
+   "code": "IE",
+   "value": "82.41"
+  },
+  {
+   "rank": 24,
+   "name": "Qatar",
+   "code": "QA",
+   "value": "82.37"
+  },
+  {
+   "rank": 25,
+   "name": "Portugal",
+   "code": "PT",
+   "value": "82.36"
+  },
+  {
+   "rank": 26,
+   "name": "Bermuda",
+   "code": "BM",
+   "value": "82.31"
+  },
+  {
+   "rank": 27,
+   "name": "Luxembourg",
+   "code": "LU",
+   "value": "82.23"
+  },
+  {
+   "rank": 28,
+   "name": "Netherlands",
+   "code": "NL",
+   "value": "82.16"
+  },
+  {
+   "rank": 29,
+   "name": "Belgium",
+   "code": "BE",
+   "value": "82.11"
+  },
+  {
+   "rank": 30,
+   "name": "New Zealand",
+   "code": "NZ",
+   "value": "82.09"
+  }
+ ]
+}

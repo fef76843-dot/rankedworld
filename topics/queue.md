@@ -7,9 +7,9 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Countries with the strongest passports (strongest-passports)
 - [x] Safest countries to visit (safest-countries)
 - [x] Happiest countries (happiest-countries)
-- [ ] Most expensive countries
-- [ ] Cheapest countries to live in
-- [ ] Countries with the highest life expectancy
+- [~] Most expensive countries (skipped: no clean ranked table on allowed sources)
+- [~] Cheapest countries to live in (skipped: no clean ranked table on allowed sources)
+- [x] Countries with the highest life expectancy (highest-life-expectancy)
 - [ ] Countries with the lowest crime rates
 - [ ] Most visited countries
 - [ ] Countries with the best public transport
