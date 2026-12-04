@@ -4,16 +4,16 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261204-156 | Thread Clash (Germany, Italy, Greece, South Africa) / toxique | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RENDERING |  |
-| loop-20261204-155 | Elimination (Philippines, DR Congo, Norway, India, Vietnam…) / forest | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RENDERING |  |
-| loop-20261204-154 | Rings 1000 / holo | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RENDERING |  |
-| loop-20261204-153 | Rings 3000 / cyber | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RENDERING |  |
-| loop-20261204-152 | Thread Clash (France, Austria, Tunisia, Lithuania) / ocean | DJ HOTEL ROOM - DJ Monte Gustavo | RENDERING |  |
-| loop-20261204-151 | Elimination (Denmark, Romania, Ireland, Jamaica, Peru…) / holo | DJ HOTEL ROOM - DJ Monte Gustavo | RENDERING |  |
-| loop-20261204-150 | Rings 3000 / neon | DJ HOTEL ROOM - DJ Monte Gustavo | RENDERING |  |
-| loop-20261204-149 | Rings 3000 / rosegold | DJ HOTEL ROOM - DJ Monte Gustavo | RENDERING |  |
-| loop-20261204-148 | Thread Clash (UK, Bulgaria, Poland, Nigeria) / aurore | Happier (Slowed + Reverb) - Marshmello & Bastille | RENDERING |  |
-| loop-20261204-147 | Elimination (Peru, Morocco, Ghana, Vietnam, UK…) / cyber | Happier (Slowed + Reverb) - Marshmello & Bastille | RENDERING |  |
+| loop-20261204-156 | Thread Clash (Germany, Italy, Greece, South Africa) / toxique | without me (slowed + reverb) - Tidiet & slowed + reverb songs | READY |  |
+| loop-20261204-155 | Elimination (Philippines, DR Congo, Norway, India, Vietnam…) / forest | without me (slowed + reverb) - Tidiet & slowed + reverb songs | READY |  |
+| loop-20261204-154 | Rings 1000 / holo | without me (slowed + reverb) - Tidiet & slowed + reverb songs | READY |  |
+| loop-20261204-153 | Rings 3000 / cyber | without me (slowed + reverb) - Tidiet & slowed + reverb songs | READY |  |
+| loop-20261204-152 | Thread Clash (France, Austria, Tunisia, Lithuania) / ocean | DJ HOTEL ROOM - DJ Monte Gustavo | READY |  |
+| loop-20261204-151 | Elimination (Denmark, Romania, Ireland, Jamaica, Peru…) / holo | DJ HOTEL ROOM - DJ Monte Gustavo | READY |  |
+| loop-20261204-150 | Rings 3000 / neon | DJ HOTEL ROOM - DJ Monte Gustavo | READY |  |
+| loop-20261204-149 | Rings 3000 / rosegold | DJ HOTEL ROOM - DJ Monte Gustavo | READY |  |
+| loop-20261204-148 | Thread Clash (UK, Bulgaria, Poland, Nigeria) / aurore | Happier (Slowed + Reverb) - Marshmello & Bastille | READY |  |
+| loop-20261204-147 | Elimination (Peru, Morocco, Ghana, Vietnam, UK…) / cyber | Happier (Slowed + Reverb) - Marshmello & Bastille | READY |  |
 | loop-20261204-146 | Rings 3000 / rubis | Happier (Slowed + Reverb) - Marshmello & Bastille | READY |  |
 | loop-20261204-145 | Rings 3000 / pastel | Happier (Slowed + Reverb) - Marshmello & Bastille | READY |  |
 | loop-20261204-144 | Thread Clash (Mexico, South Korea, Denmark, Portugal) / aurore | Sarqso for the Diamond - Wizard of Loneliness | READY |  |

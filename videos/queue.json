@@ -152,6 +152,7 @@
   },
   "lyricstiktok_mp3 (21).mp3": {
    "duration": 60.58,
+   "hc_deleted": 200,
    "song": "DJ HOTEL ROOM - DJ Monte Gustavo",
    "upload_id": "8b6808bc34e240498befe23309233928"
   },
@@ -170,6 +171,7 @@
   },
   "lyricstiktok_mp3 (3).mp3": {
    "duration": 60.53,
+   "hc_deleted": 200,
    "song": "without me (slowed + reverb) - Tidiet & slowed + reverb songs",
    "upload_id": "607a7ee4149f404d808dd2caeefcc77a"
   },
@@ -233,6 +235,7 @@
   },
   "tiktok_mp3 (2).mp3": {
    "duration": 26.23,
+   "hc_deleted": 200,
    "song": "Happier (Slowed + Reverb) - Marshmello & Bastille",
    "upload_id": "756ecb9a46f84301acff53921aa51e10"
   },
@@ -4340,12 +4343,13 @@
    "extra": {
     "names": "Peru, Morocco, Ghana, Vietnam, UK, Lithuania, Senegal, Turkey, Costa Rica, Japan, England, Pakistan"
    },
+   "raw_len": 37.8,
    "render_id": "844770534a1c4c06b6884c355670003d",
    "rings": null,
    "slug": "loop-20261204-147",
    "song": "Happier (Slowed + Reverb) - Marshmello & Bastille",
    "sound": "tiktok_mp3 (2).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "cyber"
   },
@@ -4388,12 +4392,13 @@
     "image_rights": false,
     "slow_motion": "strong"
    },
+   "raw_len": 38.38,
    "render_id": "3b38b0fe3b5e4313ae683578c0397e64",
    "rings": null,
    "slug": "loop-20261204-148",
    "song": "Happier (Slowed + Reverb) - Marshmello & Bastille",
    "sound": "tiktok_mp3 (2).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "aurore"
   },
@@ -4404,12 +4409,13 @@
    "extra": {
     "rings": 3000
    },
+   "raw_len": 66.87,
    "render_id": "b9e079b3c7e3494e9cd489c3e9075ed3",
    "rings": 3000,
    "slug": "loop-20261204-149",
    "song": "DJ HOTEL ROOM - DJ Monte Gustavo",
    "sound": "lyricstiktok_mp3 (21).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "rosegold"
   },
@@ -4420,12 +4426,13 @@
    "extra": {
     "rings": 3000
    },
+   "raw_len": 55.52,
    "render_id": "3b26edf8fd2f4ccd9761696d8f4ccd55",
    "rings": 3000,
    "slug": "loop-20261204-150",
    "song": "DJ HOTEL ROOM - DJ Monte Gustavo",
    "sound": "lyricstiktok_mp3 (21).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "neon"
   },
@@ -4449,12 +4456,13 @@
    "extra": {
     "names": "Denmark, Romania, Ireland, Jamaica, Peru, Hungary, Indonesia, Austria, Costa Rica, Argentina, South Korea, India"
    },
+   "raw_len": 64.73,
    "render_id": "c1dd69db97494215bf610d779c39dce8",
    "rings": null,
    "slug": "loop-20261204-151",
    "song": "DJ HOTEL ROOM - DJ Monte Gustavo",
    "sound": "lyricstiktok_mp3 (21).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "holo"
   },
@@ -4497,12 +4505,13 @@
     "image_rights": false,
     "slow_motion": "strong"
    },
+   "raw_len": 65.3,
    "render_id": "5e9c3ee13505410aa45772f939458991",
    "rings": null,
    "slug": "loop-20261204-152",
    "song": "DJ HOTEL ROOM - DJ Monte Gustavo",
    "sound": "lyricstiktok_mp3 (21).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "ocean"
   },
@@ -4513,12 +4522,13 @@
    "extra": {
     "rings": 3000
    },
+   "raw_len": 57.8,
    "render_id": "1f6054ee900c4389abcabf2fe89f096a",
    "rings": 3000,
    "slug": "loop-20261204-153",
    "song": "without me (slowed + reverb) - Tidiet & slowed + reverb songs",
    "sound": "lyricstiktok_mp3 (3).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "cyber"
   },
@@ -4529,12 +4539,13 @@
    "extra": {
     "rings": 1000
    },
+   "raw_len": 60.15,
    "render_id": "1d93d5c84a4649eb87dc97083e3db02b",
    "rings": 1000,
    "slug": "loop-20261204-154",
    "song": "without me (slowed + reverb) - Tidiet & slowed + reverb songs",
    "sound": "lyricstiktok_mp3 (3).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "holo"
   },
@@ -4558,12 +4569,13 @@
    "extra": {
     "names": "Philippines, DR Congo, Norway, India, Vietnam, Pakistan, Nigeria, Ghana, Brazil, Lithuania, Ivory Coast, Mali"
    },
+   "raw_len": 42.6,
    "render_id": "80dcc1213e2743dda5f864da3e59e94f",
    "rings": null,
    "slug": "loop-20261204-155",
    "song": "without me (slowed + reverb) - Tidiet & slowed + reverb songs",
    "sound": "lyricstiktok_mp3 (3).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "forest"
   },
@@ -4606,12 +4618,13 @@
     "image_rights": false,
     "slow_motion": "strong"
    },
+   "raw_len": 66.67,
    "render_id": "95abf3fffc7a4c70be666b8772f4ab23",
    "rings": null,
    "slug": "loop-20261204-156",
    "song": "without me (slowed + reverb) - Tidiet & slowed + reverb songs",
    "sound": "lyricstiktok_mp3 (3).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "toxique"
   }
