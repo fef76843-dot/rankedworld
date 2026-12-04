@@ -4,16 +4,26 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261204-096 | Thread Clash (Vietnam, India, Morocco, Finland) / pastel | lyricstiktok_mp3 (16).mp3 | RENDERING |  |
-| loop-20261204-095 | Elimination (Gabon, Bulgaria, Thailand, Tunisia, Nigeria…) / cosmos | lyricstiktok_mp3 (16).mp3 | RENDERING |  |
-| loop-20261204-094 | Rings 3000 / neon | lyricstiktok_mp3 (16).mp3 | RENDERING |  |
-| loop-20261204-093 | Rings 3000 / cyber | lyricstiktok_mp3 (16).mp3 | RENDERING |  |
-| loop-20261204-092 | Thread Clash (Spain, Denmark, Greece, Armenia) / holo | Love Yourself (Slowed) [Remix] - Music Factory | RENDERING |  |
-| loop-20261204-091 | Elimination (Ghana, Japan, Lithuania, Philippines, Norway…) / cyber | Love Yourself (Slowed) [Remix] - Music Factory | RENDERING |  |
-| loop-20261204-090 | Rings 3000 / toxique | Love Yourself (Slowed) [Remix] - Music Factory | RENDERING |  |
-| loop-20261204-089 | Rings 1000 / forest | Love Yourself (Slowed) [Remix] - Music Factory | RENDERING |  |
-| loop-20261204-088 | Thread Clash (Ivory Coast, Turkey, Algeria, Ireland) / pastel | Right Round - Flo Rida Feat. Ke$ha | RENDERING |  |
-| loop-20261204-087 | Elimination (Belgium, Estonia, India, Italy, Switzerland…) / rosegold | Right Round - Flo Rida Feat. Ke$ha | RENDERING |  |
+| loop-20261204-106 | Rings 1000 / neon | Boom Clap - Charli xcx | RENDERING |  |
+| loop-20261204-105 | Rings 3000 / toxique | Boom Clap - Charli xcx | RENDERING |  |
+| loop-20261204-104 | Thread Clash (Ghana, Czechia, Sweden, Lithuania) / rubis | Unstoppable (Slowed & Reverb) - Sia & Slater | RENDERING |  |
+| loop-20261204-103 | Elimination (Italy, Jamaica, Portugal, Philippines, Bangladesh…) / cyber | Unstoppable (Slowed & Reverb) - Sia & Slater | RENDERING |  |
+| loop-20261204-102 | Rings 1000 / neon | Unstoppable (Slowed & Reverb) - Sia & Slater | RENDERING |  |
+| loop-20261204-101 | Rings 3000 / holo | Unstoppable (Slowed & Reverb) - Sia & Slater | RENDERING |  |
+| loop-20261204-100 | Thread Clash (Senegal, Germany, Romania, Benin) / pastel | lyricstiktok_mp3 (23).mp3 | RENDERING |  |
+| loop-20261204-099 | Elimination (Ghana, Senegal, Congo, Switzerland, Indonesia…) / ocean | lyricstiktok_mp3 (23).mp3 | RENDERING |  |
+| loop-20261204-098 | Rings 3000 / cosmos | lyricstiktok_mp3 (23).mp3 | RENDERING |  |
+| loop-20261204-097 | Rings 3000 / cyber | lyricstiktok_mp3 (23).mp3 | RENDERING |  |
+| loop-20261204-096 | Thread Clash (Vietnam, India, Morocco, Finland) / pastel | lyricstiktok_mp3 (16).mp3 | READY |  |
+| loop-20261204-095 | Elimination (Gabon, Bulgaria, Thailand, Tunisia, Nigeria…) / cosmos | lyricstiktok_mp3 (16).mp3 | READY |  |
+| loop-20261204-094 | Rings 3000 / neon | lyricstiktok_mp3 (16).mp3 | READY |  |
+| loop-20261204-093 | Rings 3000 / cyber | lyricstiktok_mp3 (16).mp3 | READY |  |
+| loop-20261204-092 | Thread Clash (Spain, Denmark, Greece, Armenia) / holo | Love Yourself (Slowed) [Remix] - Music Factory | READY |  |
+| loop-20261204-091 | Elimination (Ghana, Japan, Lithuania, Philippines, Norway…) / cyber | Love Yourself (Slowed) [Remix] - Music Factory | READY |  |
+| loop-20261204-090 | Rings 3000 / toxique | Love Yourself (Slowed) [Remix] - Music Factory | READY |  |
+| loop-20261204-089 | Rings 1000 / forest | Love Yourself (Slowed) [Remix] - Music Factory | READY |  |
+| loop-20261204-088 | Thread Clash (Ivory Coast, Turkey, Algeria, Ireland) / pastel | Right Round - Flo Rida Feat. Ke$ha | READY |  |
+| loop-20261204-087 | Elimination (Belgium, Estonia, India, Italy, Switzerland…) / rosegold | Right Round - Flo Rida Feat. Ke$ha | READY |  |
 | loop-20261204-086 | Rings 3000 / glace | Right Round - Flo Rida Feat. Ke$ha | READY |  |
 | loop-20261204-085 | Rings 3000 / cyber | Right Round - Flo Rida Feat. Ke$ha | READY |  |
 | loop-20261204-084 | Thread Clash (Pakistan, Argentina, Peru, DR Congo) / cosmos | 平日の喧騒 - Anna marie izquierdo | READY |  |

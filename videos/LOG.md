@@ -20,3 +20,4 @@
 | 22:12 UTC | - | fill | - | submitted 0 (upload cap 20 files); harvested 4; stopped_by harvest done; ok |
 | 2026-12-04 01:15 | loop-20261203-009 | Rings/cosmos/♪ - | v_inbox_file~v2.7715251212375050254 | draft uploaded; harvested 0; 10 rendering |
 | 04:14 | - | fill | - | submitted 10 (est); harvested 10; stopped_by 429 in-progress cap; notes |
+| 07:14 | - | fill | - | submitted 10; harvested 10; stopped_by 429 in-progress limit; sounds removed 3 |

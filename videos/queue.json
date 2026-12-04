@@ -31,7 +31,15 @@
   "vn",
   "in",
   "ma",
-  "fi"
+  "fi",
+  "sn",
+  "de",
+  "ro",
+  "bj",
+  "gh",
+  "cz",
+  "se",
+  "lt"
  ],
  "sounds": {
   "D_mp3.mp3": {
@@ -92,8 +100,14 @@
   },
   "lyricstiktok_mp3 (13).mp3": {
    "duration": 60.53,
+   "hc_deleted": 200,
    "song": "Right Round - Flo Rida Feat. Ke$ha",
    "upload_id": "d93c79b1cb61481f8d6824a573a5d6e2"
+  },
+  "lyricstiktok_mp3 (14).mp3": {
+   "duration": 60.55,
+   "song": "Unstoppable (Slowed & Reverb) - Sia & Slater",
+   "upload_id": "c42fa1b5feeb42d48457ff8d3b20634c"
   },
   "lyricstiktok_mp3 (15).mp3": {
    "duration": 60.55,
@@ -104,6 +118,7 @@
   },
   "lyricstiktok_mp3 (16).mp3": {
    "duration": 60.55,
+   "hc_deleted": 200,
    "shazam_retried": true,
    "song": null,
    "upload_id": "8a8102e16e424749b9f5f0fb6fc8ffbc"
@@ -149,6 +164,7 @@
   },
   "lyricstiktok_mp3 (5).mp3": {
    "duration": 60.55,
+   "hc_deleted": 200,
    "song": "Love Yourself (Slowed) [Remix] - Music Factory",
    "upload_id": "a87e328e34a94e6f8c9731f28f60273f"
   },
@@ -171,6 +187,11 @@
    "shazam_retried": true,
    "song": "DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO",
    "upload_id": "900537fa8c7441fc9211ad04bb496364"
+  },
+  "shotpill_mp3.mp3": {
+   "duration": 24.63,
+   "song": "Boom Clap - Charli xcx",
+   "upload_id": "bad6f24d428543e8aea163c711b907c0"
   },
   "tiktok_mp3 (1).mp3": {
    "duration": 42.93,
@@ -2555,12 +2576,13 @@
    "extra": {
     "names": "Belgium, Estonia, India, Italy, Switzerland, Greece, Cameroon, Chile, China, Poland, Morocco, Finland"
    },
+   "raw_len": 35.7,
    "render_id": "9a6f6f055b9242bb83ec24ae45796299",
    "rings": null,
    "slug": "loop-20261204-087",
    "song": "Right Round - Flo Rida Feat. Ke$ha",
    "sound": "lyricstiktok_mp3 (13).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "rosegold"
   },
@@ -2603,12 +2625,13 @@
     "image_rights": false,
     "slow_motion": "strong"
    },
+   "raw_len": 63.77,
    "render_id": "f8dc1b1ba3e641e4b2db10becf47748a",
    "rings": null,
    "slug": "loop-20261204-088",
    "song": "Right Round - Flo Rida Feat. Ke$ha",
    "sound": "lyricstiktok_mp3 (13).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "pastel"
   },
@@ -2619,12 +2642,13 @@
    "extra": {
     "rings": 1000
    },
+   "raw_len": 62.17,
    "render_id": "2fc1ed3168534f7c986174a7661ab71d",
    "rings": 1000,
    "slug": "loop-20261204-089",
    "song": "Love Yourself (Slowed) [Remix] - Music Factory",
    "sound": "lyricstiktok_mp3 (5).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "forest"
   },
@@ -2635,12 +2659,13 @@
    "extra": {
     "rings": 3000
    },
+   "raw_len": 70.08,
    "render_id": "2b1acc344dd24ffc91925c32facc0ffd",
    "rings": 3000,
    "slug": "loop-20261204-090",
    "song": "Love Yourself (Slowed) [Remix] - Music Factory",
    "sound": "lyricstiktok_mp3 (5).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "toxique"
   },
@@ -2664,12 +2689,13 @@
    "extra": {
     "names": "Ghana, Japan, Lithuania, Philippines, Norway, Tunisia, Sweden, Pakistan, USA, South Africa, Netherlands, Ivory Coast"
    },
+   "raw_len": 47.17,
    "render_id": "4f2665e257de4f259a6933bfabe96ba8",
    "rings": null,
    "slug": "loop-20261204-091",
    "song": "Love Yourself (Slowed) [Remix] - Music Factory",
    "sound": "lyricstiktok_mp3 (5).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "cyber"
   },
@@ -2712,12 +2738,13 @@
     "image_rights": false,
     "slow_motion": "strong"
    },
+   "raw_len": 63.27,
    "render_id": "3b41fc8b5100490fa954ffa56b69d222",
    "rings": null,
    "slug": "loop-20261204-092",
    "song": "Love Yourself (Slowed) [Remix] - Music Factory",
    "sound": "lyricstiktok_mp3 (5).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "holo"
   },
@@ -2728,12 +2755,13 @@
    "extra": {
     "rings": 3000
    },
+   "raw_len": 69.4,
    "render_id": "57678478e0814b6ebc27f95455523eef",
    "rings": 3000,
    "slug": "loop-20261204-093",
    "song": null,
    "sound": "lyricstiktok_mp3 (16).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "cyber"
   },
@@ -2744,12 +2772,13 @@
    "extra": {
     "rings": 3000
    },
+   "raw_len": 63.0,
    "render_id": "cfc029643e5f49d3aa903593de98246e",
    "rings": 3000,
    "slug": "loop-20261204-094",
    "song": null,
    "sound": "lyricstiktok_mp3 (16).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "neon"
   },
@@ -2773,12 +2802,13 @@
    "extra": {
     "names": "Gabon, Bulgaria, Thailand, Tunisia, Nigeria, Armenia, Norway, Argentina, Poland, Belgium, Indonesia, Ghana"
    },
+   "raw_len": 61.95,
    "render_id": "9e3c326274a74b95b78d3635e68533a5",
    "rings": null,
    "slug": "loop-20261204-095",
    "song": null,
    "sound": "lyricstiktok_mp3 (16).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "cosmos"
   },
@@ -2821,14 +2851,265 @@
     "image_rights": false,
     "slow_motion": "strong"
    },
+   "raw_len": 63.72,
    "render_id": "459a4f984b1743198af8ccccd6ce5dbb",
    "rings": null,
    "slug": "loop-20261204-096",
    "song": null,
    "sound": "lyricstiktok_mp3 (16).mp3",
+   "status": "ready",
+   "template": "threadclash",
+   "theme": "pastel"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-04 07:09",
+   "duration": 52,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "e9cc785f02e84491b0acdbf5c00d0271",
+   "rings": 3000,
+   "slug": "loop-20261204-097",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (23).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "cyber"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-04 07:09",
+   "duration": 52,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "cd5e8d3b30d545ef8ea52e3027d76707",
+   "rings": 3000,
+   "slug": "loop-20261204-098",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (23).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "cosmos"
+  },
+  {
+   "countries": [
+    "Ghana",
+    "Senegal",
+    "Congo",
+    "Switzerland",
+    "Indonesia",
+    "South Korea",
+    "Estonia",
+    "Thailand",
+    "Chile",
+    "Brazil",
+    "Turkey",
+    "USA"
+   ],
+   "created": "2026-12-04 07:09",
+   "duration": 60,
+   "extra": {
+    "names": "Ghana, Senegal, Congo, Switzerland, Indonesia, South Korea, Estonia, Thailand, Chile, Brazil, Turkey, USA"
+   },
+   "render_id": "130e4d025ec44580a13a433e043beaaf",
+   "rings": null,
+   "slug": "loop-20261204-099",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (23).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "ocean"
+  },
+  {
+   "countries": [
+    "Senegal",
+    "Germany",
+    "Romania",
+    "Benin"
+   ],
+   "created": "2026-12-04 07:09",
+   "duration": 60,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "sn"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "de"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ro"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "bj"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "52fae64dd5b642b5ba1155b14d37a635",
+   "rings": null,
+   "slug": "loop-20261204-100",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (23).mp3",
    "status": "rendering",
    "template": "threadclash",
    "theme": "pastel"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-04 07:09",
+   "duration": 52,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "8df0f7581b1b4119b872c59f5fdcf64a",
+   "rings": 3000,
+   "slug": "loop-20261204-101",
+   "song": "Unstoppable (Slowed & Reverb) - Sia & Slater",
+   "sound": "lyricstiktok_mp3 (14).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "holo"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-04 07:09",
+   "duration": 52,
+   "extra": {
+    "rings": 1000
+   },
+   "render_id": "5146d5b5a7544feabdf33cd5464f87c3",
+   "rings": 1000,
+   "slug": "loop-20261204-102",
+   "song": "Unstoppable (Slowed & Reverb) - Sia & Slater",
+   "sound": "lyricstiktok_mp3 (14).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "neon"
+  },
+  {
+   "countries": [
+    "Italy",
+    "Jamaica",
+    "Portugal",
+    "Philippines",
+    "Bangladesh",
+    "Norway",
+    "Canada",
+    "Germany",
+    "Austria",
+    "Lithuania",
+    "Algeria",
+    "Guinea"
+   ],
+   "created": "2026-12-04 07:09",
+   "duration": 60,
+   "extra": {
+    "names": "Italy, Jamaica, Portugal, Philippines, Bangladesh, Norway, Canada, Germany, Austria, Lithuania, Algeria, Guinea"
+   },
+   "render_id": "74953a05178f4a0a9231ff2caf085509",
+   "rings": null,
+   "slug": "loop-20261204-103",
+   "song": "Unstoppable (Slowed & Reverb) - Sia & Slater",
+   "sound": "lyricstiktok_mp3 (14).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "cyber"
+  },
+  {
+   "countries": [
+    "Ghana",
+    "Czechia",
+    "Sweden",
+    "Lithuania"
+   ],
+   "created": "2026-12-04 07:09",
+   "duration": 60,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "gh"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cz"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "se"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "lt"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "369fa31f47794ee8a08ed867b8fbd09b",
+   "rings": null,
+   "slug": "loop-20261204-104",
+   "song": "Unstoppable (Slowed & Reverb) - Sia & Slater",
+   "sound": "lyricstiktok_mp3 (14).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "rubis"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-04 07:09",
+   "duration": 16,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "36bc9a58e0ae4e8087ea1601a582c0f6",
+   "rings": 3000,
+   "slug": "loop-20261204-105",
+   "song": "Boom Clap - Charli xcx",
+   "sound": "shotpill_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "toxique"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-04 07:09",
+   "duration": 16,
+   "extra": {
+    "rings": 1000
+   },
+   "render_id": "9c4487b8601242d488b24d5552e0c04f",
+   "rings": 1000,
+   "slug": "loop-20261204-106",
+   "song": "Boom Clap - Charli xcx",
+   "sound": "shotpill_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "neon"
   }
  ]
 }
