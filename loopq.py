@@ -134,24 +134,26 @@ def video_len(path):
     return int(m[1]) * 3600 + int(m[2]) * 60 + float(m[3]) if m else None
 
 
-def rings_extra_s(q):
-    """HypnoClip makes Rings videos a few seconds longer than asked (hook intro). Measured from past renders."""
-    d = sorted(v["raw_len"] - v["duration"] for v in q["videos"]
-               if v["template"] == RINGS and v.get("raw_len") and v.get("duration"))
-    return max(0.0, d[len(d) // 2]) if d else 4.0            # first render measured: 60 s asked -> 63.8 s
-
-
-def fit_to_song(q, v, path):
-    """Trims a stored Rings video in place to its song's length (stream copy, no quality loss)."""
-    song_len = (q["sounds"].get(v["sound"]) or {}).get("duration")
-    have = video_len(path)
-    if v["template"] != RINGS or not song_len or not have or have <= song_len + 0.3:
-        return
-    tmp = path + ".tmp.mp4"
-    subprocess.run([ffmpeg(), "-y", "-loglevel", "error", "-i", path, "-t", f"{song_len:.2f}", "-c", "copy",
-                    "-movflags", "+faststart", tmp], check=True)
-    os.replace(tmp, path)
-    v["trimmed_to_song"] = True
+def restore_cut(q, repo, js, stop):
+    """Rings videos stored 2026-12-03/04 were cut at the song's end (bad ending). While HypnoClip still keeps
+    the render, download it again and store the full video. Returns how many were restored."""
+    n = 0
+    for v in q["videos"]:
+        if time.time() > stop:
+            break
+        song_len = (q["sounds"].get(v["sound"]) or {}).get("duration")
+        if (v["template"] != RINGS or v["status"] != "ready" or v.get("full_len") or not v.get("raw_len")
+                or not song_len or v["raw_len"] <= song_len + 0.3):
+            continue
+        if (js.get(v["render_id"]) or {}).get("status") != "done":
+            v["full_len"] = "gone"                     # HypnoClip no longer has it: keep the cut one
+            continue
+        raw = hypno.download(v["render_id"], v["slug"])
+        compress(raw, os.path.join(repo, "ready", f"{v['slug']}.mp4"))
+        os.remove(raw)
+        v["full_len"] = True
+        n += 1
+    return n
 
 
 # ---------------------------------------------------------------- pregen
@@ -186,7 +188,6 @@ def cmd_pregen(_):
     themes = hypno.config()["themes"]["all"]
     fl = flags() if todo else []
     added, notes, stopped = [], [], None
-    extra_s = rings_extra_s(q)
     for key, path, missing in todo:
         if budget < len(missing) or stopped:
             break
@@ -219,9 +220,7 @@ def cmd_pregen(_):
                 countries = [b["label"] for b in balls]
                 extra.update(balls=[{"kind": "flag", "value": b["key"], "label": "", "color": ""} for b in balls],
                              slow_motion="strong", image_rights=False)
-            dur = s0["duration"]
-            if tpl == RINGS and dur:                       # whole video (hook included) = song length
-                dur = max(5, int(float(dur) - extra_s))
+            dur = s0["duration"]          # = song length; HypnoClip adds ~3-4 s of ending (owner wants it kept)
             try:
                 s = hypno.submit(tpl, theme, dur, s0["upload_id"], 0, extra=extra)
             except SystemExit as e:               # HypnoClip refused (e.g. its queue is full): stop, try next run
@@ -258,8 +257,8 @@ def harvest_one(q, v, repo, js, wait_s=0):
         raw = hypno.download(v["render_id"], v["slug"])
         os.makedirs(os.path.join(repo, "ready"), exist_ok=True)
         v["raw_len"] = video_len(raw)
-        song_len = (q["sounds"].get(v["sound"]) or {}).get("duration") if v["template"] == RINGS else None
-        compress(raw, os.path.join(repo, "ready", f"{v['slug']}.mp4"), song_len)
+        compress(raw, os.path.join(repo, "ready", f"{v['slug']}.mp4"))   # full video, ending kept
+        v["full_len"] = True
         os.remove(raw)
         v["status"] = "ready"
         return True
@@ -312,6 +311,7 @@ def cmd_harvest(args):
         if harvest_one(q, v, repo, js):
             done += 1
             qsave(q)
+    restored = restore_cut(q, repo, js, stop)
     removed = drop_finished_sounds(q)
     qsave(q)
     c = {}
@@ -320,7 +320,7 @@ def cmd_harvest(args):
     finished_waiting = sum(1 for v in q["videos"] if v["status"] == "rendering"
                            and (js.get(v["render_id"]) or {}).get("status") == "done")
     print(json.dumps({"harvested": done, "finished_renders_still_waiting": finished_waiting, "counts": c,
-                      "removed_from_sound_vault": len(removed),
+                      "removed_from_sound_vault": len(removed), "restored_full_endings": restored,
                       "hypnoclip_sound_delete": sorted({str(s.get("hc_deleted")) for s in q["sounds"].values()
                                                         if s.get("hc_deleted")})}))
 
@@ -346,9 +346,6 @@ def cmd_next(args):
         count[v["template"]] = count.get(v["template"], 0) + 1
     tpl = max(count, key=lambda t: (count[t], t == RINGS))      # keeps the posted mix = the vault mix
     v = min((v for v in ready if v["template"] == tpl), key=lambda v: v["created"])
-    if tpl == RINGS and not v.get("trimmed_to_song"):     # videos stored before the fix loop the song at the end
-        fit_to_song(q, v, os.path.join(repo, "ready", f"{v['slug']}.mp4"))
-        qsave(q)
     song = v.get("song")
     title = None
     if tpl == RINGS:
