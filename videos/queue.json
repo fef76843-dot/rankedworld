@@ -15,7 +15,19 @@
   "mx",
   "kr",
   "dk",
-  "pt"
+  "pt",
+  "gb",
+  "bg",
+  "pl",
+  "ng",
+  "fr",
+  "at",
+  "tn",
+  "lt",
+  "de",
+  "it",
+  "gr",
+  "za"
  ],
  "sounds": {
   "D_mp3.mp3": {
@@ -134,8 +146,14 @@
   },
   "lyricstiktok_mp3 (20).mp3": {
    "duration": 60.55,
+   "hc_deleted": 200,
    "song": "Sarqso for the Diamond - Wizard of Loneliness",
    "upload_id": "e0f9208986324a23bf0237a088b27cef"
+  },
+  "lyricstiktok_mp3 (21).mp3": {
+   "duration": 60.58,
+   "song": "DJ HOTEL ROOM - DJ Monte Gustavo",
+   "upload_id": "8b6808bc34e240498befe23309233928"
   },
   "lyricstiktok_mp3 (22).mp3": {
    "duration": 60.84,
@@ -149,6 +167,11 @@
    "shazam_retried": true,
    "song": null,
    "upload_id": "cc3ab293996643ee8f2feea391105b3e"
+  },
+  "lyricstiktok_mp3 (3).mp3": {
+   "duration": 60.53,
+   "song": "without me (slowed + reverb) - Tidiet & slowed + reverb songs",
+   "upload_id": "607a7ee4149f404d808dd2caeefcc77a"
   },
   "lyricstiktok_mp3 (4).mp3": {
    "duration": 60.55,
@@ -221,6 +244,7 @@
   },
   "your_personal_music_mp3 (1).mp3": {
    "duration": 36.55,
+   "hc_deleted": 200,
    "song": "Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara",
    "upload_id": "e5681f1105d04e96bcdba4ced4cbaba7"
   },
@@ -507,14 +531,18 @@
    "extra": {
     "rings": 3000
    },
+   "posted_at": "2026-12-04 19:15",
+   "posted_day": "2026-12-04",
+   "publish_id": "v_inbox_file~v2.7715529577627535390",
    "render_id": "e67952532a164f3eb5015d45b362fa89",
    "rings": 3000,
    "slug": "loop-20261203-010",
    "song": null,
    "sound": "lyricstiktok_mp3 (15).mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
-   "theme": "rubis"
+   "theme": "rubis",
+   "trimmed_to_song": true
   },
   {
    "countries": [
@@ -4039,12 +4067,13 @@
    "extra": {
     "rings": 1000
    },
+   "raw_len": 33.85,
    "render_id": "3de9266ee7e440258f86c5c25ef771ce",
    "rings": 1000,
    "slug": "loop-20261204-137",
    "song": "Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara",
    "sound": "your_personal_music_mp3 (1).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "glace"
   },
@@ -4055,12 +4084,13 @@
    "extra": {
     "rings": 1000
    },
+   "raw_len": 33.07,
    "render_id": "847e9fdff65d4da9b82a488ea606cb0f",
    "rings": 1000,
    "slug": "loop-20261204-138",
    "song": "Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara",
    "sound": "your_personal_music_mp3 (1).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "cyber"
   },
@@ -4084,12 +4114,13 @@
    "extra": {
     "names": "Gabon, Portugal, Ireland, South Korea, Turkey, Madagascar, Cameroon, Benin, Belgium, DR Congo, South Africa, Estonia"
    },
+   "raw_len": 42.88,
    "render_id": "b6fbf59831dc4ef7a934b0d0eac82cfe",
    "rings": null,
    "slug": "loop-20261204-139",
    "song": "Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara",
    "sound": "your_personal_music_mp3 (1).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "arctique"
   },
@@ -4132,12 +4163,13 @@
     "image_rights": false,
     "slow_motion": "strong"
    },
+   "raw_len": 46.02,
    "render_id": "60c3e6cfd39e4713b8eb3369cda2f574",
    "rings": null,
    "slug": "loop-20261204-140",
    "song": "Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara",
    "sound": "your_personal_music_mp3 (1).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "toxique"
   },
@@ -4148,12 +4180,13 @@
    "extra": {
     "rings": 3000
    },
+   "raw_len": 68.2,
    "render_id": "553349fbb33548bb86666ef6987e98e4",
    "rings": 3000,
    "slug": "loop-20261204-141",
    "song": "Sarqso for the Diamond - Wizard of Loneliness",
    "sound": "lyricstiktok_mp3 (20).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "pastel"
   },
@@ -4164,12 +4197,13 @@
    "extra": {
     "rings": 1000
    },
+   "raw_len": 68.77,
    "render_id": "581f72c1fba84e16990993eca509fe59",
    "rings": 1000,
    "slug": "loop-20261204-142",
    "song": "Sarqso for the Diamond - Wizard of Loneliness",
    "sound": "lyricstiktok_mp3 (20).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "lava"
   },
@@ -4193,12 +4227,13 @@
    "extra": {
     "names": "Bulgaria, Canada, Cameroon, Congo, Ivory Coast, Portugal, Sweden, Mexico, Senegal, Madagascar, Gabon, Jamaica"
    },
+   "raw_len": 49.92,
    "render_id": "a6237122765c4cf881f99e3a3fae6dd4",
    "rings": null,
    "slug": "loop-20261204-143",
    "song": "Sarqso for the Diamond - Wizard of Loneliness",
    "sound": "lyricstiktok_mp3 (20).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "amethyste"
   },
@@ -4241,12 +4276,13 @@
     "image_rights": false,
     "slow_motion": "strong"
    },
+   "raw_len": 64.8,
    "render_id": "7a30854cfa5b4513854bf67b0b7a3c35",
    "rings": null,
    "slug": "loop-20261204-144",
    "song": "Sarqso for the Diamond - Wizard of Loneliness",
    "sound": "lyricstiktok_mp3 (20).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "aurore"
   },
@@ -4257,12 +4293,13 @@
    "extra": {
     "rings": 3000
    },
+   "raw_len": 23.45,
    "render_id": "975ab146a0514ea58a28f7e53f4132e5",
    "rings": 3000,
    "slug": "loop-20261204-145",
    "song": "Happier (Slowed + Reverb) - Marshmello & Bastille",
    "sound": "tiktok_mp3 (2).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "pastel"
   },
@@ -4273,14 +4310,310 @@
    "extra": {
     "rings": 3000
    },
+   "raw_len": 24.17,
    "render_id": "270c1776ebdc41ac8a8f7e4670561f6e",
    "rings": 3000,
    "slug": "loop-20261204-146",
    "song": "Happier (Slowed + Reverb) - Marshmello & Bastille",
    "sound": "tiktok_mp3 (2).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "rubis"
+  },
+  {
+   "countries": [
+    "Peru",
+    "Morocco",
+    "Ghana",
+    "Vietnam",
+    "UK",
+    "Lithuania",
+    "Senegal",
+    "Turkey",
+    "Costa Rica",
+    "Japan",
+    "England",
+    "Pakistan"
+   ],
+   "created": "2026-12-04 19:15",
+   "duration": 26,
+   "extra": {
+    "names": "Peru, Morocco, Ghana, Vietnam, UK, Lithuania, Senegal, Turkey, Costa Rica, Japan, England, Pakistan"
+   },
+   "render_id": "844770534a1c4c06b6884c355670003d",
+   "rings": null,
+   "slug": "loop-20261204-147",
+   "song": "Happier (Slowed + Reverb) - Marshmello & Bastille",
+   "sound": "tiktok_mp3 (2).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "cyber"
+  },
+  {
+   "countries": [
+    "UK",
+    "Bulgaria",
+    "Poland",
+    "Nigeria"
+   ],
+   "created": "2026-12-04 19:15",
+   "duration": 26,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "gb"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "bg"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "pl"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ng"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "3b38b0fe3b5e4313ae683578c0397e64",
+   "rings": null,
+   "slug": "loop-20261204-148",
+   "song": "Happier (Slowed + Reverb) - Marshmello & Bastille",
+   "sound": "tiktok_mp3 (2).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "aurore"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-04 19:15",
+   "duration": 52,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "b9e079b3c7e3494e9cd489c3e9075ed3",
+   "rings": 3000,
+   "slug": "loop-20261204-149",
+   "song": "DJ HOTEL ROOM - DJ Monte Gustavo",
+   "sound": "lyricstiktok_mp3 (21).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "rosegold"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-04 19:15",
+   "duration": 52,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "3b26edf8fd2f4ccd9761696d8f4ccd55",
+   "rings": 3000,
+   "slug": "loop-20261204-150",
+   "song": "DJ HOTEL ROOM - DJ Monte Gustavo",
+   "sound": "lyricstiktok_mp3 (21).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "neon"
+  },
+  {
+   "countries": [
+    "Denmark",
+    "Romania",
+    "Ireland",
+    "Jamaica",
+    "Peru",
+    "Hungary",
+    "Indonesia",
+    "Austria",
+    "Costa Rica",
+    "Argentina",
+    "South Korea",
+    "India"
+   ],
+   "created": "2026-12-04 19:15",
+   "duration": 60,
+   "extra": {
+    "names": "Denmark, Romania, Ireland, Jamaica, Peru, Hungary, Indonesia, Austria, Costa Rica, Argentina, South Korea, India"
+   },
+   "render_id": "c1dd69db97494215bf610d779c39dce8",
+   "rings": null,
+   "slug": "loop-20261204-151",
+   "song": "DJ HOTEL ROOM - DJ Monte Gustavo",
+   "sound": "lyricstiktok_mp3 (21).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "holo"
+  },
+  {
+   "countries": [
+    "France",
+    "Austria",
+    "Tunisia",
+    "Lithuania"
+   ],
+   "created": "2026-12-04 19:15",
+   "duration": 60,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "fr"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "at"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "tn"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "lt"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "5e9c3ee13505410aa45772f939458991",
+   "rings": null,
+   "slug": "loop-20261204-152",
+   "song": "DJ HOTEL ROOM - DJ Monte Gustavo",
+   "sound": "lyricstiktok_mp3 (21).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "ocean"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-04 19:15",
+   "duration": 52,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "1f6054ee900c4389abcabf2fe89f096a",
+   "rings": 3000,
+   "slug": "loop-20261204-153",
+   "song": "without me (slowed + reverb) - Tidiet & slowed + reverb songs",
+   "sound": "lyricstiktok_mp3 (3).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "cyber"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-04 19:15",
+   "duration": 52,
+   "extra": {
+    "rings": 1000
+   },
+   "render_id": "1d93d5c84a4649eb87dc97083e3db02b",
+   "rings": 1000,
+   "slug": "loop-20261204-154",
+   "song": "without me (slowed + reverb) - Tidiet & slowed + reverb songs",
+   "sound": "lyricstiktok_mp3 (3).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "holo"
+  },
+  {
+   "countries": [
+    "Philippines",
+    "DR Congo",
+    "Norway",
+    "India",
+    "Vietnam",
+    "Pakistan",
+    "Nigeria",
+    "Ghana",
+    "Brazil",
+    "Lithuania",
+    "Ivory Coast",
+    "Mali"
+   ],
+   "created": "2026-12-04 19:15",
+   "duration": 60,
+   "extra": {
+    "names": "Philippines, DR Congo, Norway, India, Vietnam, Pakistan, Nigeria, Ghana, Brazil, Lithuania, Ivory Coast, Mali"
+   },
+   "render_id": "80dcc1213e2743dda5f864da3e59e94f",
+   "rings": null,
+   "slug": "loop-20261204-155",
+   "song": "without me (slowed + reverb) - Tidiet & slowed + reverb songs",
+   "sound": "lyricstiktok_mp3 (3).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "forest"
+  },
+  {
+   "countries": [
+    "Germany",
+    "Italy",
+    "Greece",
+    "South Africa"
+   ],
+   "created": "2026-12-04 19:15",
+   "duration": 60,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "de"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "it"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "gr"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "za"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "95abf3fffc7a4c70be666b8772f4ab23",
+   "rings": null,
+   "slug": "loop-20261204-156",
+   "song": "without me (slowed + reverb) - Tidiet & slowed + reverb songs",
+   "sound": "lyricstiktok_mp3 (3).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "toxique"
   }
  ]
 }

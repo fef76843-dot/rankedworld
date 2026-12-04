@@ -4,16 +4,26 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261204-146 | Rings 3000 / rubis | Happier (Slowed + Reverb) - Marshmello & Bastille | RENDERING |  |
-| loop-20261204-145 | Rings 3000 / pastel | Happier (Slowed + Reverb) - Marshmello & Bastille | RENDERING |  |
-| loop-20261204-144 | Thread Clash (Mexico, South Korea, Denmark, Portugal) / aurore | Sarqso for the Diamond - Wizard of Loneliness | RENDERING |  |
-| loop-20261204-143 | Elimination (Bulgaria, Canada, Cameroon, Congo, Ivory Coast…) / amethyste | Sarqso for the Diamond - Wizard of Loneliness | RENDERING |  |
-| loop-20261204-142 | Rings 1000 / lava | Sarqso for the Diamond - Wizard of Loneliness | RENDERING |  |
-| loop-20261204-141 | Rings 3000 / pastel | Sarqso for the Diamond - Wizard of Loneliness | RENDERING |  |
-| loop-20261204-140 | Thread Clash (Spain, Algeria, Ukraine, Philippines) / toxique | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RENDERING |  |
-| loop-20261204-139 | Elimination (Gabon, Portugal, Ireland, South Korea, Turkey…) / arctique | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RENDERING |  |
-| loop-20261204-138 | Rings 1000 / cyber | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RENDERING |  |
-| loop-20261204-137 | Rings 1000 / glace | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RENDERING |  |
+| loop-20261204-156 | Thread Clash (Germany, Italy, Greece, South Africa) / toxique | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RENDERING |  |
+| loop-20261204-155 | Elimination (Philippines, DR Congo, Norway, India, Vietnam…) / forest | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RENDERING |  |
+| loop-20261204-154 | Rings 1000 / holo | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RENDERING |  |
+| loop-20261204-153 | Rings 3000 / cyber | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RENDERING |  |
+| loop-20261204-152 | Thread Clash (France, Austria, Tunisia, Lithuania) / ocean | DJ HOTEL ROOM - DJ Monte Gustavo | RENDERING |  |
+| loop-20261204-151 | Elimination (Denmark, Romania, Ireland, Jamaica, Peru…) / holo | DJ HOTEL ROOM - DJ Monte Gustavo | RENDERING |  |
+| loop-20261204-150 | Rings 3000 / neon | DJ HOTEL ROOM - DJ Monte Gustavo | RENDERING |  |
+| loop-20261204-149 | Rings 3000 / rosegold | DJ HOTEL ROOM - DJ Monte Gustavo | RENDERING |  |
+| loop-20261204-148 | Thread Clash (UK, Bulgaria, Poland, Nigeria) / aurore | Happier (Slowed + Reverb) - Marshmello & Bastille | RENDERING |  |
+| loop-20261204-147 | Elimination (Peru, Morocco, Ghana, Vietnam, UK…) / cyber | Happier (Slowed + Reverb) - Marshmello & Bastille | RENDERING |  |
+| loop-20261204-146 | Rings 3000 / rubis | Happier (Slowed + Reverb) - Marshmello & Bastille | READY |  |
+| loop-20261204-145 | Rings 3000 / pastel | Happier (Slowed + Reverb) - Marshmello & Bastille | READY |  |
+| loop-20261204-144 | Thread Clash (Mexico, South Korea, Denmark, Portugal) / aurore | Sarqso for the Diamond - Wizard of Loneliness | READY |  |
+| loop-20261204-143 | Elimination (Bulgaria, Canada, Cameroon, Congo, Ivory Coast…) / amethyste | Sarqso for the Diamond - Wizard of Loneliness | READY |  |
+| loop-20261204-142 | Rings 1000 / lava | Sarqso for the Diamond - Wizard of Loneliness | READY |  |
+| loop-20261204-141 | Rings 3000 / pastel | Sarqso for the Diamond - Wizard of Loneliness | READY |  |
+| loop-20261204-140 | Thread Clash (Spain, Algeria, Ukraine, Philippines) / toxique | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | READY |  |
+| loop-20261204-139 | Elimination (Gabon, Portugal, Ireland, South Korea, Turkey…) / arctique | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | READY |  |
+| loop-20261204-138 | Rings 1000 / cyber | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | READY |  |
+| loop-20261204-137 | Rings 1000 / glace | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | READY |  |
 | loop-20261204-136 | Thread Clash (Japan, Ireland, Chile, Romania) / neon | Royalty (Slowed) - slowed songs & Lethargic Sounds | READY |  |
 | loop-20261204-135 | Elimination (Bulgaria, China, Pakistan, France, Hungary…) / candy | Royalty (Slowed) - slowed songs & Lethargic Sounds | READY |  |
 | loop-20261204-134 | Rings 3000 / cyber | Royalty (Slowed) - slowed songs & Lethargic Sounds | READY |  |
@@ -140,7 +150,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-013 | Rings 1000 / rosegold | The One That Got Away - Katy Perry | READY |  |
 | loop-20261203-012 | Thread Clash (Norway, Guinea, Ukraine, India) / candy | lyricstiktok_mp3 (15).mp3 | READY |  |
 | loop-20261203-011 | Elimination (Brazil, Czechia, Pakistan, Armenia, France…) / sunset | lyricstiktok_mp3 (15).mp3 | READY |  |
-| loop-20261203-010 | Rings 3000 / rubis | lyricstiktok_mp3 (15).mp3 | READY |  |
+| loop-20261203-010 | Rings 3000 / rubis | lyricstiktok_mp3 (15).mp3 | UPLOADED | 2026-12-04 19:15 |
 | loop-20261203-009 | Rings 5000 / cosmos | lyricstiktok_mp3 (15).mp3 | UPLOADED | 2026-12-04 01:15 |
 | loop-20261203-008 | Thread Clash (Iceland, Estonia, Germany, Costa Rica) / rubis | lyrics_4_u_mp3.mp3 | READY |  |
 | loop-20261203-007 | Elimination (Bulgaria, Hungary, Mali, Philippines, Costa Rica…) / rosegold | lyrics_4_u_mp3.mp3 | READY |  |
