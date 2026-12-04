@@ -4,16 +4,26 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261204-086 | Rings 3000 / glace | Right Round - Flo Rida Feat. Ke$ha | RENDERING |  |
-| loop-20261204-085 | Rings 3000 / cyber | Right Round - Flo Rida Feat. Ke$ha | RENDERING |  |
-| loop-20261204-084 | Thread Clash (Pakistan, Argentina, Peru, DR Congo) / cosmos | 平日の喧騒 - Anna marie izquierdo | RENDERING |  |
-| loop-20261204-083 | Elimination (Netherlands, Guinea, Canada, Brazil, Costa Rica…) / rosegold | 平日の喧騒 - Anna marie izquierdo | RENDERING |  |
-| loop-20261204-082 | Rings 1000 / glace | 平日の喧騒 - Anna marie izquierdo | RENDERING |  |
-| loop-20261204-081 | Rings 3000 / rubis | 平日の喧騒 - Anna marie izquierdo | RENDERING |  |
-| loop-20261204-080 | Thread Clash (Tunisia, South Korea, Netherlands, South Africa) / ocean | lyricstiktok_mp3 (10).mp3 | RENDERING |  |
-| loop-20261204-079 | Elimination (Brazil, Thailand, Belgium, Mexico, Turkey…) / pastel | lyricstiktok_mp3 (10).mp3 | RENDERING |  |
-| loop-20261204-078 | Rings 1000 / amethyste | lyricstiktok_mp3 (10).mp3 | RENDERING |  |
-| loop-20261204-077 | Rings 3000 / rubis | lyricstiktok_mp3 (10).mp3 | RENDERING |  |
+| loop-20261204-096 | Thread Clash (Vietnam, India, Morocco, Finland) / pastel | lyricstiktok_mp3 (16).mp3 | RENDERING |  |
+| loop-20261204-095 | Elimination (Gabon, Bulgaria, Thailand, Tunisia, Nigeria…) / cosmos | lyricstiktok_mp3 (16).mp3 | RENDERING |  |
+| loop-20261204-094 | Rings 3000 / neon | lyricstiktok_mp3 (16).mp3 | RENDERING |  |
+| loop-20261204-093 | Rings 3000 / cyber | lyricstiktok_mp3 (16).mp3 | RENDERING |  |
+| loop-20261204-092 | Thread Clash (Spain, Denmark, Greece, Armenia) / holo | Love Yourself (Slowed) [Remix] - Music Factory | RENDERING |  |
+| loop-20261204-091 | Elimination (Ghana, Japan, Lithuania, Philippines, Norway…) / cyber | Love Yourself (Slowed) [Remix] - Music Factory | RENDERING |  |
+| loop-20261204-090 | Rings 3000 / toxique | Love Yourself (Slowed) [Remix] - Music Factory | RENDERING |  |
+| loop-20261204-089 | Rings 1000 / forest | Love Yourself (Slowed) [Remix] - Music Factory | RENDERING |  |
+| loop-20261204-088 | Thread Clash (Ivory Coast, Turkey, Algeria, Ireland) / pastel | Right Round - Flo Rida Feat. Ke$ha | RENDERING |  |
+| loop-20261204-087 | Elimination (Belgium, Estonia, India, Italy, Switzerland…) / rosegold | Right Round - Flo Rida Feat. Ke$ha | RENDERING |  |
+| loop-20261204-086 | Rings 3000 / glace | Right Round - Flo Rida Feat. Ke$ha | READY |  |
+| loop-20261204-085 | Rings 3000 / cyber | Right Round - Flo Rida Feat. Ke$ha | READY |  |
+| loop-20261204-084 | Thread Clash (Pakistan, Argentina, Peru, DR Congo) / cosmos | 平日の喧騒 - Anna marie izquierdo | READY |  |
+| loop-20261204-083 | Elimination (Netherlands, Guinea, Canada, Brazil, Costa Rica…) / rosegold | 平日の喧騒 - Anna marie izquierdo | READY |  |
+| loop-20261204-082 | Rings 1000 / glace | 平日の喧騒 - Anna marie izquierdo | READY |  |
+| loop-20261204-081 | Rings 3000 / rubis | 平日の喧騒 - Anna marie izquierdo | READY |  |
+| loop-20261204-080 | Thread Clash (Tunisia, South Korea, Netherlands, South Africa) / ocean | lyricstiktok_mp3 (10).mp3 | READY |  |
+| loop-20261204-079 | Elimination (Brazil, Thailand, Belgium, Mexico, Turkey…) / pastel | lyricstiktok_mp3 (10).mp3 | READY |  |
+| loop-20261204-078 | Rings 1000 / amethyste | lyricstiktok_mp3 (10).mp3 | READY |  |
+| loop-20261204-077 | Rings 3000 / rubis | lyricstiktok_mp3 (10).mp3 | READY |  |
 | loop-20261203-076 | Thread Clash (Nigeria, Guinea, Iceland, France) / sunset | Headlock - Imogen Heap | READY |  |
 | loop-20261203-075 | Elimination (England, DR Congo, Congo, Guinea, Morocco…) / pastel | Headlock - Imogen Heap | READY |  |
 | loop-20261203-074 | Rings 1000 / cyber | Headlock - Imogen Heap | READY |  |

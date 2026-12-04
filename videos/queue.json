@@ -19,52 +19,74 @@
   "pk",
   "ar",
   "pe",
-  "cd"
+  "cd",
+  "ci",
+  "tr",
+  "dz",
+  "ie",
+  "es",
+  "dk",
+  "gr",
+  "am",
+  "vn",
+  "in",
+  "ma",
+  "fi"
  ],
  "sounds": {
   "D_mp3.mp3": {
    "duration": 60.03,
+   "hc_deleted": 200,
    "song": "平日の喧騒 - Anna marie izquierdo",
    "upload_id": "21921336a7d649da896eccde57b97678"
   },
   "Lirik_Soul_mp3.mp3": {
    "duration": 60.03,
+   "hc_deleted": 200,
    "song": "Just Give Me a Reason (feat. Nate Ruess) - P!nk",
    "upload_id": "88b381c9c0d34972b7164f8c974e92dd"
   },
   "Music_World_mp3.mp3": {
    "duration": 188.89,
+   "hc_deleted": 200,
    "song": "High Hopes - Panic! At the Disco",
    "upload_id": "f3a1c1f1a8894e92ba8cf079db2a9851"
   },
   "Song_Lyrics_mp3.mp3": {
    "duration": 59.38,
+   "hc_deleted": 404,
    "shazam_retried": true,
    "song": "The One That Got Away - Katy Perry",
    "upload_id": "63c3fd1671cc43e9b7e93bc85ec998bd"
   },
   "axhvsx_mp3.mp3": {
    "duration": 21.6,
+   "hc_deleted": 404,
    "song": null,
    "upload_id": "7a2ec5a7978648d4b5105cac8c73cb29"
   },
   "lyrics_4_u_mp3.mp3": {
    "duration": 33.52,
+   "hc_deleted": 404,
    "song": null,
    "upload_id": "4828610a022a4e8395ffb0e5a36e1d77"
   },
   "lyricstiktok_mp3 (10).mp3": {
    "duration": 60.55,
+   "hc_deleted": 200,
+   "shazam_retried": true,
    "song": null,
    "upload_id": "eb9c9a16050549d0a4419208d9f52f94"
   },
   "lyricstiktok_mp3 (11).mp3": {
    "duration": 60.55,
+   "hc_deleted": 200,
    "song": "Firstsight - RAWINTHEVOID",
    "upload_id": "f3ac48d04d5a4b17ab7dccf4da8671f0"
   },
   "lyricstiktok_mp3 (12).mp3": {
    "duration": 60.53,
+   "hc_deleted": 200,
    "song": "Another Love (slowed down) - Tom Odell",
    "upload_id": "c345beab1613462491ef46a29045eb93"
   },
@@ -75,67 +97,96 @@
   },
   "lyricstiktok_mp3 (15).mp3": {
    "duration": 60.55,
+   "hc_deleted": 404,
    "shazam_retried": true,
    "song": null,
    "upload_id": "8e03f79b5fae4e37ac5137a48bd7e5a6"
   },
+  "lyricstiktok_mp3 (16).mp3": {
+   "duration": 60.55,
+   "shazam_retried": true,
+   "song": null,
+   "upload_id": "8a8102e16e424749b9f5f0fb6fc8ffbc"
+  },
   "lyricstiktok_mp3 (17).mp3": {
    "duration": 60.55,
+   "hc_deleted": 200,
    "shazam_retried": true,
    "song": null,
    "upload_id": "fe5095969bc84dff9adbbcce7db67fcb"
   },
   "lyricstiktok_mp3 (18).mp3": {
    "duration": 60.55,
+   "hc_deleted": 404,
    "song": "Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory",
    "upload_id": "6cb28343e4c04f47a73546627e3c8812"
   },
   "lyricstiktok_mp3 (2).mp3": {
    "duration": 60.53,
+   "hc_deleted": 404,
    "shazam_retried": true,
    "song": null,
    "upload_id": "db536cb9bf5140538e9769a956cc0327"
   },
   "lyricstiktok_mp3 (22).mp3": {
    "duration": 60.84,
+   "hc_deleted": 200,
    "song": "Demons (Slow + Reverb) - Ashton Wolf",
    "upload_id": "31b0bb7f5d6344dcb22eb34fbe46c597"
   },
+  "lyricstiktok_mp3 (23).mp3": {
+   "duration": 60.55,
+   "shazam_retried": true,
+   "song": null,
+   "upload_id": "cc3ab293996643ee8f2feea391105b3e"
+  },
   "lyricstiktok_mp3 (4).mp3": {
    "duration": 60.55,
+   "hc_deleted": 200,
    "shazam_retried": true,
    "song": null,
    "upload_id": "b689fa870f854bdeb852771ced83cf7f"
   },
+  "lyricstiktok_mp3 (5).mp3": {
+   "duration": 60.55,
+   "song": "Love Yourself (Slowed) [Remix] - Music Factory",
+   "upload_id": "a87e328e34a94e6f8c9731f28f60273f"
+  },
   "lyricstiktok_mp3 (7).mp3": {
    "duration": 60.53,
+   "hc_deleted": 404,
    "shazam_retried": true,
    "song": null,
    "upload_id": "34560077134f4eab9c0e252fd3f57c8e"
   },
   "lyricstiktok_mp3 (9).mp3": {
    "duration": 60.55,
+   "hc_deleted": 200,
    "song": "Umbrella - Rihanna Feat. Jay-Z",
    "upload_id": "47c3f15a29af4d418908983b900d2264"
   },
   "lyricstiktok_mp3.mp3": {
    "duration": 61.13,
+   "hc_deleted": 404,
    "shazam_retried": true,
    "song": "DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO",
    "upload_id": "900537fa8c7441fc9211ad04bb496364"
   },
   "tiktok_mp3 (1).mp3": {
    "duration": 42.93,
+   "hc_deleted": 200,
    "song": "Prom Queen - Beach Bunny",
    "upload_id": "8c9c5ad4a3824ab3b6446a9cf07a29de"
   },
   "your_personal_music_mp3 (2).mp3": {
    "duration": 32.86,
+   "hc_deleted": 200,
    "song": "Dancin (feat. Luvli) [Krono Remix] - Aaron Smith",
    "upload_id": "41c9491c4e4548ac913e8ce79784ce4f"
   },
   "your_personal_music_mp3 (4).mp3": {
    "duration": 20.3,
+   "hc_deleted": 200,
    "song": "Headlock - Imogen Heap",
    "upload_id": "65c35607b8944f8ca4959f60477dfe8a"
   }
@@ -2231,12 +2282,13 @@
    "extra": {
     "rings": 3000
    },
+   "raw_len": 65.25,
    "render_id": "b4fae4fbae664deb849520c59a68579d",
    "rings": 3000,
    "slug": "loop-20261204-077",
    "song": null,
    "sound": "lyricstiktok_mp3 (10).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "rubis"
   },
@@ -2247,12 +2299,13 @@
    "extra": {
     "rings": 1000
    },
+   "raw_len": 68.27,
    "render_id": "a5161c7c09d449c6b0dd0ae44ef96c6c",
    "rings": 1000,
    "slug": "loop-20261204-078",
    "song": null,
    "sound": "lyricstiktok_mp3 (10).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "amethyste"
   },
@@ -2276,12 +2329,13 @@
    "extra": {
     "names": "Brazil, Thailand, Belgium, Mexico, Turkey, Ghana, South Africa, Italy, Switzerland, Philippines, Pakistan, Hungary"
    },
+   "raw_len": 57.38,
    "render_id": "6f21a45342af4a69a3b1df641593dd1c",
    "rings": null,
    "slug": "loop-20261204-079",
    "song": null,
    "sound": "lyricstiktok_mp3 (10).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "pastel"
   },
@@ -2324,12 +2378,13 @@
     "image_rights": false,
     "slow_motion": "strong"
    },
+   "raw_len": 63.58,
    "render_id": "d6d6e41eee32402ba250bb05674cdf14",
    "rings": null,
    "slug": "loop-20261204-080",
    "song": null,
    "sound": "lyricstiktok_mp3 (10).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "ocean"
   },
@@ -2340,12 +2395,13 @@
    "extra": {
     "rings": 3000
    },
+   "raw_len": 71.85,
    "render_id": "90286c786ead41df9a4a0d15af45c0b8",
    "rings": 3000,
    "slug": "loop-20261204-081",
    "song": "平日の喧騒 - Anna marie izquierdo",
    "sound": "D_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "rubis"
   },
@@ -2356,12 +2412,13 @@
    "extra": {
     "rings": 1000
    },
+   "raw_len": 76.43,
    "render_id": "1850414ce54a4404b794d65b77e14899",
    "rings": 1000,
    "slug": "loop-20261204-082",
    "song": "平日の喧騒 - Anna marie izquierdo",
    "sound": "D_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "glace"
   },
@@ -2385,12 +2442,13 @@
    "extra": {
     "names": "Netherlands, Guinea, Canada, Brazil, Costa Rica, Tunisia, Norway, Argentina, England, Pakistan, Nigeria, Mexico"
    },
+   "raw_len": 43.88,
    "render_id": "e278b9fbf20844ea9037e5efc1ca7c8f",
    "rings": null,
    "slug": "loop-20261204-083",
    "song": "平日の喧騒 - Anna marie izquierdo",
    "sound": "D_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "rosegold"
   },
@@ -2433,12 +2491,13 @@
     "image_rights": false,
     "slow_motion": "strong"
    },
+   "raw_len": 63.3,
    "render_id": "5817086909fa4b18a516ca37ecbdf9a4",
    "rings": null,
    "slug": "loop-20261204-084",
    "song": "平日の喧騒 - Anna marie izquierdo",
    "sound": "D_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "cosmos"
   },
@@ -2449,12 +2508,13 @@
    "extra": {
     "rings": 3000
    },
+   "raw_len": 66.12,
    "render_id": "abfde7dc71bc481fb2f94096b8cb0ed7",
    "rings": 3000,
    "slug": "loop-20261204-085",
    "song": "Right Round - Flo Rida Feat. Ke$ha",
    "sound": "lyricstiktok_mp3 (13).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "cyber"
   },
@@ -2465,14 +2525,310 @@
    "extra": {
     "rings": 3000
    },
+   "raw_len": 65.38,
    "render_id": "fad8aed748094e31afd3d7f5da8afd0b",
    "rings": 3000,
    "slug": "loop-20261204-086",
    "song": "Right Round - Flo Rida Feat. Ke$ha",
    "sound": "lyricstiktok_mp3 (13).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "glace"
+  },
+  {
+   "countries": [
+    "Belgium",
+    "Estonia",
+    "India",
+    "Italy",
+    "Switzerland",
+    "Greece",
+    "Cameroon",
+    "Chile",
+    "China",
+    "Poland",
+    "Morocco",
+    "Finland"
+   ],
+   "created": "2026-12-04 04:09",
+   "duration": 60,
+   "extra": {
+    "names": "Belgium, Estonia, India, Italy, Switzerland, Greece, Cameroon, Chile, China, Poland, Morocco, Finland"
+   },
+   "render_id": "9a6f6f055b9242bb83ec24ae45796299",
+   "rings": null,
+   "slug": "loop-20261204-087",
+   "song": "Right Round - Flo Rida Feat. Ke$ha",
+   "sound": "lyricstiktok_mp3 (13).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "rosegold"
+  },
+  {
+   "countries": [
+    "Ivory Coast",
+    "Turkey",
+    "Algeria",
+    "Ireland"
+   ],
+   "created": "2026-12-04 04:09",
+   "duration": 60,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ci"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "tr"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "dz"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ie"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "f8dc1b1ba3e641e4b2db10becf47748a",
+   "rings": null,
+   "slug": "loop-20261204-088",
+   "song": "Right Round - Flo Rida Feat. Ke$ha",
+   "sound": "lyricstiktok_mp3 (13).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "pastel"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-04 04:09",
+   "duration": 56,
+   "extra": {
+    "rings": 1000
+   },
+   "render_id": "2fc1ed3168534f7c986174a7661ab71d",
+   "rings": 1000,
+   "slug": "loop-20261204-089",
+   "song": "Love Yourself (Slowed) [Remix] - Music Factory",
+   "sound": "lyricstiktok_mp3 (5).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "forest"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-04 04:09",
+   "duration": 56,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "2b1acc344dd24ffc91925c32facc0ffd",
+   "rings": 3000,
+   "slug": "loop-20261204-090",
+   "song": "Love Yourself (Slowed) [Remix] - Music Factory",
+   "sound": "lyricstiktok_mp3 (5).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "toxique"
+  },
+  {
+   "countries": [
+    "Ghana",
+    "Japan",
+    "Lithuania",
+    "Philippines",
+    "Norway",
+    "Tunisia",
+    "Sweden",
+    "Pakistan",
+    "USA",
+    "South Africa",
+    "Netherlands",
+    "Ivory Coast"
+   ],
+   "created": "2026-12-04 04:09",
+   "duration": 60,
+   "extra": {
+    "names": "Ghana, Japan, Lithuania, Philippines, Norway, Tunisia, Sweden, Pakistan, USA, South Africa, Netherlands, Ivory Coast"
+   },
+   "render_id": "4f2665e257de4f259a6933bfabe96ba8",
+   "rings": null,
+   "slug": "loop-20261204-091",
+   "song": "Love Yourself (Slowed) [Remix] - Music Factory",
+   "sound": "lyricstiktok_mp3 (5).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "cyber"
+  },
+  {
+   "countries": [
+    "Spain",
+    "Denmark",
+    "Greece",
+    "Armenia"
+   ],
+   "created": "2026-12-04 04:09",
+   "duration": 60,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "es"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "dk"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "gr"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "am"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "3b41fc8b5100490fa954ffa56b69d222",
+   "rings": null,
+   "slug": "loop-20261204-092",
+   "song": "Love Yourself (Slowed) [Remix] - Music Factory",
+   "sound": "lyricstiktok_mp3 (5).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "holo"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-04 04:09",
+   "duration": 56,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "57678478e0814b6ebc27f95455523eef",
+   "rings": 3000,
+   "slug": "loop-20261204-093",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (16).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "cyber"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-04 04:09",
+   "duration": 56,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "cfc029643e5f49d3aa903593de98246e",
+   "rings": 3000,
+   "slug": "loop-20261204-094",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (16).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "neon"
+  },
+  {
+   "countries": [
+    "Gabon",
+    "Bulgaria",
+    "Thailand",
+    "Tunisia",
+    "Nigeria",
+    "Armenia",
+    "Norway",
+    "Argentina",
+    "Poland",
+    "Belgium",
+    "Indonesia",
+    "Ghana"
+   ],
+   "created": "2026-12-04 04:09",
+   "duration": 60,
+   "extra": {
+    "names": "Gabon, Bulgaria, Thailand, Tunisia, Nigeria, Armenia, Norway, Argentina, Poland, Belgium, Indonesia, Ghana"
+   },
+   "render_id": "9e3c326274a74b95b78d3635e68533a5",
+   "rings": null,
+   "slug": "loop-20261204-095",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (16).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "cosmos"
+  },
+  {
+   "countries": [
+    "Vietnam",
+    "India",
+    "Morocco",
+    "Finland"
+   ],
+   "created": "2026-12-04 04:09",
+   "duration": 60,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "vn"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "in"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ma"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "fi"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "459a4f984b1743198af8ccccd6ce5dbb",
+   "rings": null,
+   "slug": "loop-20261204-096",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (16).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "pastel"
   }
  ]
 }

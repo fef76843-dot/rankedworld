@@ -19,3 +19,4 @@
 | 2026-12-03 19:16 | loop-20261203-005 | Rings/sunset/♪ - | v_inbox_file~v2.7715158340422191134 | draft uploaded; pregen upload cap (20 files); harvested 2 |
 | 22:12 UTC | - | fill | - | submitted 0 (upload cap 20 files); harvested 4; stopped_by harvest done; ok |
 | 2026-12-04 01:15 | loop-20261203-009 | Rings/cosmos/♪ - | v_inbox_file~v2.7715251212375050254 | draft uploaded; harvested 0; 10 rendering |
+| 04:14 | - | fill | - | submitted 10 (est); harvested 10; stopped_by 429 in-progress cap; notes |
