@@ -23,3 +23,4 @@
 | 07:14 | - | fill | - | submitted 10; harvested 10; stopped_by 429 in-progress limit; sounds removed 3 |
 | 10:14 UTC | - | fill | - | submitted ?; harvested 10; stopped_by 429 (10 in progress); sounds removed 2 |
 | 2026-12-04 13:14 | - | fill | - | submitted 10; harvested 10; stopped_by 429 (10 in progress); 3 sounds removed |
+| 2026-12-04 15:20 | loop-20261203-006 | Rings/lava/♪ - | v_inbox_file~v2.7715467472778004493 | draft uploaded; harvested 10; caption emailed |

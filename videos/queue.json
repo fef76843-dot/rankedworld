@@ -1,65 +1,13 @@
 {
  "flags_used": [
-  "th",
-  "us",
-  "cr",
-  "cm",
-  "ch",
-  "gb",
-  "cl",
-  "bg",
-  "ng",
-  "gn",
-  "is",
-  "fr",
-  "tn",
-  "kr",
-  "nl",
-  "za",
-  "pk",
-  "ar",
-  "pe",
-  "cd",
-  "ci",
-  "tr",
-  "dz",
-  "ie",
-  "es",
-  "dk",
-  "gr",
-  "am",
-  "vn",
-  "in",
-  "ma",
-  "fi",
-  "sn",
-  "de",
-  "ro",
-  "bj",
+  "cg",
   "gh",
-  "cz",
-  "se",
-  "lt",
-  "eng",
-  "jp",
-  "mx",
-  "pt",
-  "ga",
-  "br",
-  "jm",
-  "pl",
-  "cn",
-  "hu",
-  "ca",
-  "no",
-  "co",
-  "mg",
-  "bd",
-  "ee",
-  "at",
   "be",
-  "ua",
-  "id"
+  "ee",
+  "jp",
+  "ie",
+  "cl",
+  "ro"
  ],
  "sounds": {
   "D_mp3.mp3": {
@@ -98,6 +46,11 @@
    "hc_deleted": 404,
    "song": null,
    "upload_id": "4828610a022a4e8395ffb0e5a36e1d77"
+  },
+  "lyricstiktok_mp3 (1).mp3": {
+   "duration": 60.55,
+   "song": "Royalty (Slowed) - slowed songs & Lethargic Sounds",
+   "upload_id": "e08cdbd61d174df795ecc0f41d63acc1"
   },
   "lyricstiktok_mp3 (10).mp3": {
    "duration": 60.55,
@@ -198,6 +151,7 @@
   },
   "lyricstiktok_mp3 (6).mp3": {
    "duration": 60.58,
+   "hc_deleted": 200,
    "shazam_retried": true,
    "song": null,
    "upload_id": "da55188d7c904c749cd4303598a0ce40"
@@ -242,8 +196,14 @@
   },
   "tiktok_mp3.mp3": {
    "duration": 45.09,
+   "hc_deleted": 200,
    "song": "All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey",
    "upload_id": "f9bfefa001f34e5da4bd3c11f62d2ba7"
+  },
+  "your_personal_music_mp3 (1).mp3": {
+   "duration": 36.55,
+   "song": "Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara",
+   "upload_id": "e5681f1105d04e96bcdba4ced4cbaba7"
   },
   "your_personal_music_mp3 (2).mp3": {
    "duration": 32.86,
@@ -261,6 +221,11 @@
    "hc_deleted": 200,
    "song": "Headlock - Imogen Heap",
    "upload_id": "65c35607b8944f8ca4959f60477dfe8a"
+  },
+  "your_personal_music_mp3.mp3": {
+   "duration": 42.5,
+   "song": "All I Want for Christmas Is You - Mariah Carey",
+   "upload_id": "87dd8a1302394905b51d1188f005d7db"
   }
  },
  "videos": [
@@ -405,14 +370,18 @@
    "extra": {
     "rings": 3000
    },
+   "posted_at": "2026-12-04 15:15",
+   "posted_day": "2026-12-04",
+   "publish_id": "v_inbox_file~v2.7715467472778004493",
    "render_id": "21c56a511c474e76bf6712c8ce10b782",
    "rings": 3000,
    "slug": "loop-20261203-006",
    "song": null,
    "sound": "lyrics_4_u_mp3.mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
-   "theme": "lava"
+   "theme": "lava",
+   "trimmed_to_song": true
   },
   {
    "countries": [
@@ -3484,12 +3453,13 @@
    "extra": {
     "rings": 3000
    },
+   "raw_len": 58.37,
    "render_id": "e877a4cdfb0a44d8b3238b965b19e07a",
    "rings": 3000,
    "slug": "loop-20261204-117",
    "song": null,
    "sound": "lyricstiktok_mp3 (6).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "amethyste"
   },
@@ -3500,12 +3470,13 @@
    "extra": {
     "rings": 3000
    },
+   "raw_len": 56.78,
    "render_id": "df400099c0d44c71b68e098e08164bed",
    "rings": 3000,
    "slug": "loop-20261204-118",
    "song": null,
    "sound": "lyricstiktok_mp3 (6).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "glace"
   },
@@ -3529,12 +3500,13 @@
    "extra": {
     "names": "Armenia, Switzerland, Morocco, South Korea, Ghana, Benin, France, China, Hungary, Austria, Estonia, Romania"
    },
+   "raw_len": 45.1,
    "render_id": "fa3fa71c0a6b43f1a30129c311f4da99",
    "rings": null,
    "slug": "loop-20261204-119",
    "song": null,
    "sound": "lyricstiktok_mp3 (6).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "arctique"
   },
@@ -3577,12 +3549,13 @@
     "image_rights": false,
     "slow_motion": "strong"
    },
+   "raw_len": 70.3,
    "render_id": "639a76f635f44b7697eca3dbee02daeb",
    "rings": null,
    "slug": "loop-20261204-120",
    "song": null,
    "sound": "lyricstiktok_mp3 (6).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "sunset"
   },
@@ -3593,12 +3566,13 @@
    "extra": {
     "rings": 3000
    },
+   "raw_len": 43.52,
    "render_id": "89f2a5faeba2432ea437f07b4540bde5",
    "rings": 3000,
    "slug": "loop-20261204-121",
    "song": "All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey",
    "sound": "tiktok_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "holo"
   },
@@ -3609,12 +3583,13 @@
    "extra": {
     "rings": 3000
    },
+   "raw_len": 57.62,
    "render_id": "002bd7183872478693660ab5d2897ee0",
    "rings": 3000,
    "slug": "loop-20261204-122",
    "song": "All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey",
    "sound": "tiktok_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "amethyste"
   },
@@ -3638,12 +3613,13 @@
    "extra": {
     "names": "DR Congo, Senegal, Spain, Canada, Thailand, Iceland, Jamaica, Romania, Germany, Lithuania, UK, Japan"
    },
+   "raw_len": 50.73,
    "render_id": "b4515ab90b4c4d22b88138cf1e1a5710",
    "rings": null,
    "slug": "loop-20261204-123",
    "song": "All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey",
    "sound": "tiktok_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "glace"
   },
@@ -3686,12 +3662,13 @@
     "image_rights": false,
     "slow_motion": "strong"
    },
+   "raw_len": 49.25,
    "render_id": "b2d71fe8bb954afb841405e812ea8bb9",
    "rings": null,
    "slug": "loop-20261204-124",
    "song": "All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey",
    "sound": "tiktok_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "aurore"
   },
@@ -3702,12 +3679,13 @@
    "extra": {
     "rings": 3000
    },
+   "raw_len": 33.38,
    "render_id": "81ba0ea02c5b4f778e54faecd87dc347",
    "rings": 3000,
    "slug": "loop-20261204-125",
    "song": "Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr.",
    "sound": "your_personal_music_mp3 (3).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "arctique"
   },
@@ -3718,13 +3696,309 @@
    "extra": {
     "rings": 3000
    },
+   "raw_len": 13.42,
    "render_id": "eaa42b0d2ba4434cac84874496cad741",
    "rings": 3000,
    "slug": "loop-20261204-126",
    "song": "Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr.",
    "sound": "your_personal_music_mp3 (3).mp3",
+   "status": "ready",
+   "template": "anneaux3000",
+   "theme": "neon"
+  },
+  {
+   "countries": [
+    "UK",
+    "Lithuania",
+    "Tunisia",
+    "Argentina",
+    "Gabon",
+    "Netherlands",
+    "China",
+    "USA",
+    "Madagascar",
+    "Morocco",
+    "Indonesia",
+    "Mexico"
+   ],
+   "created": "2026-12-04 15:14",
+   "duration": 21,
+   "extra": {
+    "names": "UK, Lithuania, Tunisia, Argentina, Gabon, Netherlands, China, USA, Madagascar, Morocco, Indonesia, Mexico"
+   },
+   "render_id": "832c67783e484b1cbebfbc651bd95b50",
+   "rings": null,
+   "slug": "loop-20261204-127",
+   "song": "Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr.",
+   "sound": "your_personal_music_mp3 (3).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "holo"
+  },
+  {
+   "countries": [
+    "Philippines",
+    "Congo",
+    "Italy",
+    "Mali"
+   ],
+   "created": "2026-12-04 15:14",
+   "duration": 21,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ph"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cg"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "it"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ml"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "a195ec6330a14e64a01488b0de8d5ec8",
+   "rings": null,
+   "slug": "loop-20261204-128",
+   "song": "Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr.",
+   "sound": "your_personal_music_mp3 (3).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "aurore"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-04 15:14",
+   "duration": 35,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "1f520591da3b4a70bc643606578c4f80",
+   "rings": 3000,
+   "slug": "loop-20261204-129",
+   "song": "All I Want for Christmas Is You - Mariah Carey",
+   "sound": "your_personal_music_mp3.mp3",
    "status": "rendering",
    "template": "anneaux3000",
+   "theme": "rosegold"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-04 15:14",
+   "duration": 35,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "d8ebfd9fadf240c0a767955e5903fa9e",
+   "rings": 3000,
+   "slug": "loop-20261204-130",
+   "song": "All I Want for Christmas Is You - Mariah Carey",
+   "sound": "your_personal_music_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "ocean"
+  },
+  {
+   "countries": [
+    "Ireland",
+    "Indonesia",
+    "Austria",
+    "Germany",
+    "Italy",
+    "Peru",
+    "Spain",
+    "Turkey",
+    "Jamaica",
+    "Argentina",
+    "Brazil",
+    "Romania"
+   ],
+   "created": "2026-12-04 15:14",
+   "duration": 42,
+   "extra": {
+    "names": "Ireland, Indonesia, Austria, Germany, Italy, Peru, Spain, Turkey, Jamaica, Argentina, Brazil, Romania"
+   },
+   "render_id": "1b1b02d75a4a4fde88169a012fd877d5",
+   "rings": null,
+   "slug": "loop-20261204-131",
+   "song": "All I Want for Christmas Is You - Mariah Carey",
+   "sound": "your_personal_music_mp3.mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "glace"
+  },
+  {
+   "countries": [
+    "Congo",
+    "Ghana",
+    "Belgium",
+    "Estonia"
+   ],
+   "created": "2026-12-04 15:14",
+   "duration": 42,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cg"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "gh"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "be"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ee"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "abbbee49847c4b54ad2f9c2896ea59e5",
+   "rings": null,
+   "slug": "loop-20261204-132",
+   "song": "All I Want for Christmas Is You - Mariah Carey",
+   "sound": "your_personal_music_mp3.mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "aurore"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-04 15:14",
+   "duration": 53,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "091aa7db11ba439ca45b00da9b727794",
+   "rings": 3000,
+   "slug": "loop-20261204-133",
+   "song": "Royalty (Slowed) - slowed songs & Lethargic Sounds",
+   "sound": "lyricstiktok_mp3 (1).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "holo"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-04 15:14",
+   "duration": 53,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "b07754c154a84940b638a62d43d9b9aa",
+   "rings": 3000,
+   "slug": "loop-20261204-134",
+   "song": "Royalty (Slowed) - slowed songs & Lethargic Sounds",
+   "sound": "lyricstiktok_mp3 (1).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "cyber"
+  },
+  {
+   "countries": [
+    "Bulgaria",
+    "China",
+    "Pakistan",
+    "France",
+    "Hungary",
+    "Estonia",
+    "Norway",
+    "Poland",
+    "Colombia",
+    "UK",
+    "Guinea",
+    "Senegal"
+   ],
+   "created": "2026-12-04 15:14",
+   "duration": 60,
+   "extra": {
+    "names": "Bulgaria, China, Pakistan, France, Hungary, Estonia, Norway, Poland, Colombia, UK, Guinea, Senegal"
+   },
+   "render_id": "7d9f0f2cceb34b039381dd7087d18351",
+   "rings": null,
+   "slug": "loop-20261204-135",
+   "song": "Royalty (Slowed) - slowed songs & Lethargic Sounds",
+   "sound": "lyricstiktok_mp3 (1).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "candy"
+  },
+  {
+   "countries": [
+    "Japan",
+    "Ireland",
+    "Chile",
+    "Romania"
+   ],
+   "created": "2026-12-04 15:14",
+   "duration": 60,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "jp"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ie"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cl"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ro"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "5ab8a7089474454a8e600b9d070fa5ff",
+   "rings": null,
+   "slug": "loop-20261204-136",
+   "song": "Royalty (Slowed) - slowed songs & Lethargic Sounds",
+   "sound": "lyricstiktok_mp3 (1).mp3",
+   "status": "rendering",
+   "template": "threadclash",
    "theme": "neon"
   }
  ]
