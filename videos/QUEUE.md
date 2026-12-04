@@ -4,16 +4,26 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261204-116 | Thread Clash (China, Hungary, Canada, Norway) / cosmos | Way down We Go (Slowed Down Version) - KALEO | RENDERING |  |
-| loop-20261204-115 | Elimination (Mali, Thailand, Benin, Gabon, Spain…) / ocean | Way down We Go (Slowed Down Version) - KALEO | RENDERING |  |
-| loop-20261204-114 | Rings 1000 / forest | Way down We Go (Slowed Down Version) - KALEO | RENDERING |  |
-| loop-20261204-113 | Rings 3000 / lava | Way down We Go (Slowed Down Version) - KALEO | RENDERING |  |
-| loop-20261204-112 | Thread Clash (Gabon, Brazil, Jamaica, Poland) / synthwave | Don't Go Away - Gorbunoff | RENDERING |  |
-| loop-20261204-111 | Elimination (Bangladesh, Congo, Greece, Colombia, Gabon…) / neon | Don't Go Away - Gorbunoff | RENDERING |  |
-| loop-20261204-110 | Rings 3000 / forest | Don't Go Away - Gorbunoff | RENDERING |  |
-| loop-20261204-109 | Rings 3000 / holo | Don't Go Away - Gorbunoff | RENDERING |  |
-| loop-20261204-108 | Thread Clash (England, Japan, Mexico, Portugal) / amethyste | Boom Clap - Charli xcx | RENDERING |  |
-| loop-20261204-107 | Elimination (Germany, Bangladesh, China, Ireland, Madagascar…) / glace | Boom Clap - Charli xcx | RENDERING |  |
+| loop-20261204-126 | Rings 3000 / neon | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RENDERING |  |
+| loop-20261204-125 | Rings 3000 / arctique | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RENDERING |  |
+| loop-20261204-124 | Thread Clash (Austria, Belgium, Ukraine, Indonesia) / aurore | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RENDERING |  |
+| loop-20261204-123 | Elimination (DR Congo, Senegal, Spain, Canada, Thailand…) / glace | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RENDERING |  |
+| loop-20261204-122 | Rings 3000 / amethyste | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RENDERING |  |
+| loop-20261204-121 | Rings 3000 / holo | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RENDERING |  |
+| loop-20261204-120 | Thread Clash (Colombia, Madagascar, Bangladesh, Estonia) / sunset | lyricstiktok_mp3 (6).mp3 | RENDERING |  |
+| loop-20261204-119 | Elimination (Armenia, Switzerland, Morocco, South Korea, Ghana…) / arctique | lyricstiktok_mp3 (6).mp3 | RENDERING |  |
+| loop-20261204-118 | Rings 3000 / glace | lyricstiktok_mp3 (6).mp3 | RENDERING |  |
+| loop-20261204-117 | Rings 3000 / amethyste | lyricstiktok_mp3 (6).mp3 | RENDERING |  |
+| loop-20261204-116 | Thread Clash (China, Hungary, Canada, Norway) / cosmos | Way down We Go (Slowed Down Version) - KALEO | READY |  |
+| loop-20261204-115 | Elimination (Mali, Thailand, Benin, Gabon, Spain…) / ocean | Way down We Go (Slowed Down Version) - KALEO | READY |  |
+| loop-20261204-114 | Rings 1000 / forest | Way down We Go (Slowed Down Version) - KALEO | READY |  |
+| loop-20261204-113 | Rings 3000 / lava | Way down We Go (Slowed Down Version) - KALEO | READY |  |
+| loop-20261204-112 | Thread Clash (Gabon, Brazil, Jamaica, Poland) / synthwave | Don't Go Away - Gorbunoff | READY |  |
+| loop-20261204-111 | Elimination (Bangladesh, Congo, Greece, Colombia, Gabon…) / neon | Don't Go Away - Gorbunoff | READY |  |
+| loop-20261204-110 | Rings 3000 / forest | Don't Go Away - Gorbunoff | READY |  |
+| loop-20261204-109 | Rings 3000 / holo | Don't Go Away - Gorbunoff | READY |  |
+| loop-20261204-108 | Thread Clash (England, Japan, Mexico, Portugal) / amethyste | Boom Clap - Charli xcx | READY |  |
+| loop-20261204-107 | Elimination (Germany, Bangladesh, China, Ireland, Madagascar…) / glace | Boom Clap - Charli xcx | READY |  |
 | loop-20261204-106 | Rings 1000 / neon | Boom Clap - Charli xcx | READY |  |
 | loop-20261204-105 | Rings 3000 / toxique | Boom Clap - Charli xcx | READY |  |
 | loop-20261204-104 | Thread Clash (Ghana, Czechia, Sweden, Lithuania) / rubis | Unstoppable (Slowed & Reverb) - Sia & Slater | READY |  |
