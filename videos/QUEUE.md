@@ -4,16 +4,26 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261204-106 | Rings 1000 / neon | Boom Clap - Charli xcx | RENDERING |  |
-| loop-20261204-105 | Rings 3000 / toxique | Boom Clap - Charli xcx | RENDERING |  |
-| loop-20261204-104 | Thread Clash (Ghana, Czechia, Sweden, Lithuania) / rubis | Unstoppable (Slowed & Reverb) - Sia & Slater | RENDERING |  |
-| loop-20261204-103 | Elimination (Italy, Jamaica, Portugal, Philippines, Bangladesh…) / cyber | Unstoppable (Slowed & Reverb) - Sia & Slater | RENDERING |  |
-| loop-20261204-102 | Rings 1000 / neon | Unstoppable (Slowed & Reverb) - Sia & Slater | RENDERING |  |
-| loop-20261204-101 | Rings 3000 / holo | Unstoppable (Slowed & Reverb) - Sia & Slater | RENDERING |  |
-| loop-20261204-100 | Thread Clash (Senegal, Germany, Romania, Benin) / pastel | lyricstiktok_mp3 (23).mp3 | RENDERING |  |
-| loop-20261204-099 | Elimination (Ghana, Senegal, Congo, Switzerland, Indonesia…) / ocean | lyricstiktok_mp3 (23).mp3 | RENDERING |  |
-| loop-20261204-098 | Rings 3000 / cosmos | lyricstiktok_mp3 (23).mp3 | RENDERING |  |
-| loop-20261204-097 | Rings 3000 / cyber | lyricstiktok_mp3 (23).mp3 | RENDERING |  |
+| loop-20261204-116 | Thread Clash (China, Hungary, Canada, Norway) / cosmos | Way down We Go (Slowed Down Version) - KALEO | RENDERING |  |
+| loop-20261204-115 | Elimination (Mali, Thailand, Benin, Gabon, Spain…) / ocean | Way down We Go (Slowed Down Version) - KALEO | RENDERING |  |
+| loop-20261204-114 | Rings 1000 / forest | Way down We Go (Slowed Down Version) - KALEO | RENDERING |  |
+| loop-20261204-113 | Rings 3000 / lava | Way down We Go (Slowed Down Version) - KALEO | RENDERING |  |
+| loop-20261204-112 | Thread Clash (Gabon, Brazil, Jamaica, Poland) / synthwave | Don't Go Away - Gorbunoff | RENDERING |  |
+| loop-20261204-111 | Elimination (Bangladesh, Congo, Greece, Colombia, Gabon…) / neon | Don't Go Away - Gorbunoff | RENDERING |  |
+| loop-20261204-110 | Rings 3000 / forest | Don't Go Away - Gorbunoff | RENDERING |  |
+| loop-20261204-109 | Rings 3000 / holo | Don't Go Away - Gorbunoff | RENDERING |  |
+| loop-20261204-108 | Thread Clash (England, Japan, Mexico, Portugal) / amethyste | Boom Clap - Charli xcx | RENDERING |  |
+| loop-20261204-107 | Elimination (Germany, Bangladesh, China, Ireland, Madagascar…) / glace | Boom Clap - Charli xcx | RENDERING |  |
+| loop-20261204-106 | Rings 1000 / neon | Boom Clap - Charli xcx | READY |  |
+| loop-20261204-105 | Rings 3000 / toxique | Boom Clap - Charli xcx | READY |  |
+| loop-20261204-104 | Thread Clash (Ghana, Czechia, Sweden, Lithuania) / rubis | Unstoppable (Slowed & Reverb) - Sia & Slater | READY |  |
+| loop-20261204-103 | Elimination (Italy, Jamaica, Portugal, Philippines, Bangladesh…) / cyber | Unstoppable (Slowed & Reverb) - Sia & Slater | READY |  |
+| loop-20261204-102 | Rings 1000 / neon | Unstoppable (Slowed & Reverb) - Sia & Slater | READY |  |
+| loop-20261204-101 | Rings 3000 / holo | Unstoppable (Slowed & Reverb) - Sia & Slater | READY |  |
+| loop-20261204-100 | Thread Clash (Senegal, Germany, Romania, Benin) / pastel | lyricstiktok_mp3 (23).mp3 | READY |  |
+| loop-20261204-099 | Elimination (Ghana, Senegal, Congo, Switzerland, Indonesia…) / ocean | lyricstiktok_mp3 (23).mp3 | READY |  |
+| loop-20261204-098 | Rings 3000 / cosmos | lyricstiktok_mp3 (23).mp3 | READY |  |
+| loop-20261204-097 | Rings 3000 / cyber | lyricstiktok_mp3 (23).mp3 | READY |  |
 | loop-20261204-096 | Thread Clash (Vietnam, India, Morocco, Finland) / pastel | lyricstiktok_mp3 (16).mp3 | READY |  |
 | loop-20261204-095 | Elimination (Gabon, Bulgaria, Thailand, Tunisia, Nigeria…) / cosmos | lyricstiktok_mp3 (16).mp3 | READY |  |
 | loop-20261204-094 | Rings 3000 / neon | lyricstiktok_mp3 (16).mp3 | READY |  |

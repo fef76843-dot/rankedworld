@@ -39,7 +39,19 @@
   "gh",
   "cz",
   "se",
-  "lt"
+  "lt",
+  "eng",
+  "jp",
+  "mx",
+  "pt",
+  "ga",
+  "br",
+  "jm",
+  "pl",
+  "cn",
+  "hu",
+  "ca",
+  "no"
  ],
  "sounds": {
   "D_mp3.mp3": {
@@ -106,6 +118,7 @@
   },
   "lyricstiktok_mp3 (14).mp3": {
    "duration": 60.55,
+   "hc_deleted": 200,
    "song": "Unstoppable (Slowed & Reverb) - Sia & Slater",
    "upload_id": "c42fa1b5feeb42d48457ff8d3b20634c"
   },
@@ -136,6 +149,11 @@
    "song": "Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory",
    "upload_id": "6cb28343e4c04f47a73546627e3c8812"
   },
+  "lyricstiktok_mp3 (19).mp3": {
+   "duration": 60.55,
+   "song": "Way down We Go (Slowed Down Version) - KALEO",
+   "upload_id": "351d6dd68b85480094bf65839a076206"
+  },
   "lyricstiktok_mp3 (2).mp3": {
    "duration": 60.53,
    "hc_deleted": 404,
@@ -151,6 +169,7 @@
   },
   "lyricstiktok_mp3 (23).mp3": {
    "duration": 60.55,
+   "hc_deleted": 200,
    "shazam_retried": true,
    "song": null,
    "upload_id": "cc3ab293996643ee8f2feea391105b3e"
@@ -168,12 +187,23 @@
    "song": "Love Yourself (Slowed) [Remix] - Music Factory",
    "upload_id": "a87e328e34a94e6f8c9731f28f60273f"
   },
+  "lyricstiktok_mp3 (6).mp3": {
+   "duration": 60.58,
+   "shazam_retried": true,
+   "song": null,
+   "upload_id": "da55188d7c904c749cd4303598a0ce40"
+  },
   "lyricstiktok_mp3 (7).mp3": {
    "duration": 60.53,
    "hc_deleted": 404,
    "shazam_retried": true,
    "song": null,
    "upload_id": "34560077134f4eab9c0e252fd3f57c8e"
+  },
+  "lyricstiktok_mp3 (8).mp3": {
+   "duration": 60.55,
+   "song": "Don't Go Away - Gorbunoff",
+   "upload_id": "0c9099a52beb4b3fa5ba1baf11314636"
   },
   "lyricstiktok_mp3 (9).mp3": {
    "duration": 60.55,
@@ -2868,12 +2898,13 @@
    "extra": {
     "rings": 3000
    },
+   "raw_len": 59.03,
    "render_id": "e9cc785f02e84491b0acdbf5c00d0271",
    "rings": 3000,
    "slug": "loop-20261204-097",
    "song": null,
    "sound": "lyricstiktok_mp3 (23).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "cyber"
   },
@@ -2884,12 +2915,13 @@
    "extra": {
     "rings": 3000
    },
+   "raw_len": 62.92,
    "render_id": "cd5e8d3b30d545ef8ea52e3027d76707",
    "rings": 3000,
    "slug": "loop-20261204-098",
    "song": null,
    "sound": "lyricstiktok_mp3 (23).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "cosmos"
   },
@@ -2913,12 +2945,13 @@
    "extra": {
     "names": "Ghana, Senegal, Congo, Switzerland, Indonesia, South Korea, Estonia, Thailand, Chile, Brazil, Turkey, USA"
    },
+   "raw_len": 50.28,
    "render_id": "130e4d025ec44580a13a433e043beaaf",
    "rings": null,
    "slug": "loop-20261204-099",
    "song": null,
    "sound": "lyricstiktok_mp3 (23).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "ocean"
   },
@@ -2961,12 +2994,13 @@
     "image_rights": false,
     "slow_motion": "strong"
    },
+   "raw_len": 63.98,
    "render_id": "52fae64dd5b642b5ba1155b14d37a635",
    "rings": null,
    "slug": "loop-20261204-100",
    "song": null,
    "sound": "lyricstiktok_mp3 (23).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "pastel"
   },
@@ -2977,12 +3011,13 @@
    "extra": {
     "rings": 3000
    },
+   "raw_len": 62.85,
    "render_id": "8df0f7581b1b4119b872c59f5fdcf64a",
    "rings": 3000,
    "slug": "loop-20261204-101",
    "song": "Unstoppable (Slowed & Reverb) - Sia & Slater",
    "sound": "lyricstiktok_mp3 (14).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "holo"
   },
@@ -2993,12 +3028,13 @@
    "extra": {
     "rings": 1000
    },
+   "raw_len": 59.4,
    "render_id": "5146d5b5a7544feabdf33cd5464f87c3",
    "rings": 1000,
    "slug": "loop-20261204-102",
    "song": "Unstoppable (Slowed & Reverb) - Sia & Slater",
    "sound": "lyricstiktok_mp3 (14).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "neon"
   },
@@ -3022,12 +3058,13 @@
    "extra": {
     "names": "Italy, Jamaica, Portugal, Philippines, Bangladesh, Norway, Canada, Germany, Austria, Lithuania, Algeria, Guinea"
    },
+   "raw_len": 62.1,
    "render_id": "74953a05178f4a0a9231ff2caf085509",
    "rings": null,
    "slug": "loop-20261204-103",
    "song": "Unstoppable (Slowed & Reverb) - Sia & Slater",
    "sound": "lyricstiktok_mp3 (14).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "cyber"
   },
@@ -3070,12 +3107,13 @@
     "image_rights": false,
     "slow_motion": "strong"
    },
+   "raw_len": 64.33,
    "render_id": "369fa31f47794ee8a08ed867b8fbd09b",
    "rings": null,
    "slug": "loop-20261204-104",
    "song": "Unstoppable (Slowed & Reverb) - Sia & Slater",
    "sound": "lyricstiktok_mp3 (14).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "rubis"
   },
@@ -3086,12 +3124,13 @@
    "extra": {
     "rings": 3000
    },
+   "raw_len": 26.33,
    "render_id": "36bc9a58e0ae4e8087ea1601a582c0f6",
    "rings": 3000,
    "slug": "loop-20261204-105",
    "song": "Boom Clap - Charli xcx",
    "sound": "shotpill_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "toxique"
   },
@@ -3102,14 +3141,310 @@
    "extra": {
     "rings": 1000
    },
+   "raw_len": 19.88,
    "render_id": "9c4487b8601242d488b24d5552e0c04f",
    "rings": 1000,
    "slug": "loop-20261204-106",
    "song": "Boom Clap - Charli xcx",
    "sound": "shotpill_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "neon"
+  },
+  {
+   "countries": [
+    "Germany",
+    "Bangladesh",
+    "China",
+    "Ireland",
+    "Madagascar",
+    "South Korea",
+    "Estonia",
+    "Cameroon",
+    "Chile",
+    "Morocco",
+    "Netherlands",
+    "UK"
+   ],
+   "created": "2026-12-04 10:09",
+   "duration": 24,
+   "extra": {
+    "names": "Germany, Bangladesh, China, Ireland, Madagascar, South Korea, Estonia, Cameroon, Chile, Morocco, Netherlands, UK"
+   },
+   "render_id": "61efe401bdb74307a2e3ec278d523943",
+   "rings": null,
+   "slug": "loop-20261204-107",
+   "song": "Boom Clap - Charli xcx",
+   "sound": "shotpill_mp3.mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "glace"
+  },
+  {
+   "countries": [
+    "England",
+    "Japan",
+    "Mexico",
+    "Portugal"
+   ],
+   "created": "2026-12-04 10:09",
+   "duration": 24,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "eng"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "jp"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "mx"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "pt"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "1fb0e1c82b7c494285b53dd2f8547b6d",
+   "rings": null,
+   "slug": "loop-20261204-108",
+   "song": "Boom Clap - Charli xcx",
+   "sound": "shotpill_mp3.mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "amethyste"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-04 10:09",
+   "duration": 52,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "351edb6ae59e4c92b9ec2283c3943c5b",
+   "rings": 3000,
+   "slug": "loop-20261204-109",
+   "song": "Don't Go Away - Gorbunoff",
+   "sound": "lyricstiktok_mp3 (8).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "holo"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-04 10:09",
+   "duration": 52,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "1a29cfa39cdf46b8b66132dd725f6edb",
+   "rings": 3000,
+   "slug": "loop-20261204-110",
+   "song": "Don't Go Away - Gorbunoff",
+   "sound": "lyricstiktok_mp3 (8).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "forest"
+  },
+  {
+   "countries": [
+    "Bangladesh",
+    "Congo",
+    "Greece",
+    "Colombia",
+    "Gabon",
+    "Germany",
+    "Guinea",
+    "Nigeria",
+    "Norway",
+    "Vietnam",
+    "Netherlands",
+    "Austria"
+   ],
+   "created": "2026-12-04 10:09",
+   "duration": 60,
+   "extra": {
+    "names": "Bangladesh, Congo, Greece, Colombia, Gabon, Germany, Guinea, Nigeria, Norway, Vietnam, Netherlands, Austria"
+   },
+   "render_id": "8c4ef30fd4e44cbeaedc52fcaef02240",
+   "rings": null,
+   "slug": "loop-20261204-111",
+   "song": "Don't Go Away - Gorbunoff",
+   "sound": "lyricstiktok_mp3 (8).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "neon"
+  },
+  {
+   "countries": [
+    "Gabon",
+    "Brazil",
+    "Jamaica",
+    "Poland"
+   ],
+   "created": "2026-12-04 10:09",
+   "duration": 60,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ga"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "br"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "jm"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "pl"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "ced9bece8eeb4dbbb08d00cb3df2a2fc",
+   "rings": null,
+   "slug": "loop-20261204-112",
+   "song": "Don't Go Away - Gorbunoff",
+   "sound": "lyricstiktok_mp3 (8).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "synthwave"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-04 10:09",
+   "duration": 52,
+   "extra": {
+    "rings": 3000
+   },
+   "render_id": "28f2f8e26f694acb8552d725424e3d65",
+   "rings": 3000,
+   "slug": "loop-20261204-113",
+   "song": "Way down We Go (Slowed Down Version) - KALEO",
+   "sound": "lyricstiktok_mp3 (19).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "lava"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-04 10:09",
+   "duration": 52,
+   "extra": {
+    "rings": 1000
+   },
+   "render_id": "4aa268eb19c042f882ce90cb7ca9e762",
+   "rings": 1000,
+   "slug": "loop-20261204-114",
+   "song": "Way down We Go (Slowed Down Version) - KALEO",
+   "sound": "lyricstiktok_mp3 (19).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "forest"
+  },
+  {
+   "countries": [
+    "Mali",
+    "Thailand",
+    "Benin",
+    "Gabon",
+    "Spain",
+    "USA",
+    "Ukraine",
+    "Turkey",
+    "England",
+    "China",
+    "Madagascar",
+    "Japan"
+   ],
+   "created": "2026-12-04 10:09",
+   "duration": 60,
+   "extra": {
+    "names": "Mali, Thailand, Benin, Gabon, Spain, USA, Ukraine, Turkey, England, China, Madagascar, Japan"
+   },
+   "render_id": "1e4a41aacd2c424aad06f517864d9cfc",
+   "rings": null,
+   "slug": "loop-20261204-115",
+   "song": "Way down We Go (Slowed Down Version) - KALEO",
+   "sound": "lyricstiktok_mp3 (19).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "ocean"
+  },
+  {
+   "countries": [
+    "China",
+    "Hungary",
+    "Canada",
+    "Norway"
+   ],
+   "created": "2026-12-04 10:09",
+   "duration": 60,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cn"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "hu"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ca"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "no"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "render_id": "f20ca95d178b4d9b81339753c28098c3",
+   "rings": null,
+   "slug": "loop-20261204-116",
+   "song": "Way down We Go (Slowed Down Version) - KALEO",
+   "sound": "lyricstiktok_mp3 (19).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "cosmos"
   }
  ]
 }
