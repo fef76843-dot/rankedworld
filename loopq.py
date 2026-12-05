@@ -133,6 +133,7 @@ def compress(src, dst):
 
 DROP_WINDOW = (2.0, 30.0)                    # HypnoClip: the drop must land 2-30 s into the video
 DROP_LAND = 28.0                             # late drop: start the song so the drop lands here (owner 2026-12-05)
+FLOW_UNDER_S = 35.0                          # songs shorter than this get "once the drop hits, the ball never stops"
 
 
 def drops():
@@ -222,6 +223,8 @@ def cmd_pregen(_):
                     if d > DROP_WINDOW[1]:                    # too late: skip the song's start instead
                         start = round(d - DROP_LAND, 1)
                     extra["drop_at"] = d                      # song time; it lands (d - start) s into the video
+                    if (s0.get("duration") or 99) < FLOW_UNDER_S:   # short songs: ball never stops after the drop
+                        extra["flow_after_drop"] = True
             elif tpl == "elimination":
                 countries = [f["label"] for f in random.sample(fl, 12)]
                 extra["names"] = ", ".join(countries)
