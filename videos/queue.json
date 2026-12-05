@@ -36,9 +36,29 @@
   "th",
   "eng",
   "jm",
-  "cr"
+  "cr",
+  "br",
+  "ga",
+  "sn",
+  "ci",
+  "ma",
+  "cn",
+  "tr",
+  "bd"
  ],
  "sounds": {
+  "Lirik_Soul_mp3.mp3": {
+   "drop": 2.9,
+   "duration": 60.03,
+   "song": "Just Give Me a Reason (feat. Nate Ruess) - P!nk",
+   "upload_id": "51a05e3670fb4b68abc51fa64ede1392"
+  },
+  "Music_World_mp3.mp3": {
+   "drop": 69.7,
+   "duration": 188.89,
+   "song": "High Hopes - Panic! At the Disco",
+   "upload_id": "44105d922fd6494d91533d98b2d3e293"
+  },
   "Song_Lyrics_mp3.mp3": {
    "drop": 28.9,
    "duration": 59.38,
@@ -50,6 +70,12 @@
    "duration": 21.6,
    "song": "Stolen From Each Other - Nova Charisma",
    "upload_id": "4413060bd40d48dfa910499f4c29ad82"
+  },
+  "lyricstiktok_mp3 (11).mp3": {
+   "drop": 16.8,
+   "duration": 60.55,
+   "song": "Firstsight - RAWINTHEVOID",
+   "upload_id": "aa13347d60644edba500a8fa6bc59591"
   },
   "lyricstiktok_mp3 (12).mp3": {
    "drop": 36.3,
@@ -63,6 +89,12 @@
    "shazam_retried": true,
    "song": null,
    "upload_id": "f293579a6c264cfca36b37d988a0c881"
+  },
+  "lyricstiktok_mp3 (8).mp3": {
+   "drop": 16.7,
+   "duration": 60.55,
+   "song": "Don't Go Away - Gorbunoff",
+   "upload_id": "9383ccc9232c4361b6c8bbe3f8c64df3"
   }
  },
  "sounds_v1": {
@@ -4707,12 +4739,16 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "posted_at": "2026-12-05 19:14",
+   "posted_day": "2026-12-05",
+   "publish_id": "v_inbox_file~v2.7715900326821431326",
+   "raw_len": 26.85,
    "render_id": "3ab36feb48a941b38ded2e5e641a060b",
    "rings": 3000,
    "slug": "loop-20261205-157",
    "song": "Stolen From Each Other - Nova Charisma",
    "sound": "axhvsx_mp3.mp3",
-   "status": "rendering",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "synthwave"
   },
@@ -4725,12 +4761,13 @@
     "rings": 1000
    },
    "music_start": 0.0,
+   "raw_len": 30.47,
    "render_id": "b84953db61a045009b84d1f312fee4e7",
    "rings": 1000,
    "slug": "loop-20261205-158",
    "song": "Stolen From Each Other - Nova Charisma",
    "sound": "axhvsx_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "arctique"
   },
@@ -4755,12 +4792,13 @@
     "names": "Romania, Brazil, Hungary, England, Italy, Gabon, Sweden, Mexico, Colombia, South Africa, Indonesia, Peru"
    },
    "music_start": 0.0,
+   "raw_len": 26.4,
    "render_id": "6e9dac37345745bdb4176fe650d0c948",
    "rings": null,
    "slug": "loop-20261205-159",
    "song": "Stolen From Each Other - Nova Charisma",
    "sound": "axhvsx_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "candy"
   },
@@ -4804,12 +4842,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 32.2,
    "render_id": "10bc449edb2b4276b54eec5f70163873",
    "rings": null,
    "slug": "loop-20261205-160",
    "song": "Stolen From Each Other - Nova Charisma",
    "sound": "axhvsx_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "ocean"
   },
@@ -4822,12 +4861,13 @@
     "rings": 3000
    },
    "music_start": 16.5,
+   "raw_len": 36.13,
    "render_id": "abdf3d82c0b7409b8a39b07c7dab122f",
    "rings": 3000,
    "slug": "loop-20261205-161",
    "song": null,
    "sound": "lyricstiktok_mp3 (2).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "rubis"
   },
@@ -4840,12 +4880,13 @@
     "rings": 1000
    },
    "music_start": 16.5,
+   "raw_len": 71.07,
    "render_id": "83a81398039342b780f9248a51682030",
    "rings": 1000,
    "slug": "loop-20261205-162",
    "song": null,
    "sound": "lyricstiktok_mp3 (2).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "synthwave"
   },
@@ -4870,12 +4911,13 @@
     "names": "England, Colombia, USA, Nigeria, Philippines, Morocco, Italy, Benin, France, South Korea, Ghana, Spain"
    },
    "music_start": 0.0,
+   "raw_len": 52.97,
    "render_id": "821f0f78fb5144e5b269b5888b58d83a",
    "rings": null,
    "slug": "loop-20261205-163",
    "song": null,
    "sound": "lyricstiktok_mp3 (2).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "cyber"
   },
@@ -4919,12 +4961,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 66.0,
    "render_id": "35bd10dbc8cd44d0acf0234156f2e106",
    "rings": null,
    "slug": "loop-20261205-164",
    "song": null,
    "sound": "lyricstiktok_mp3 (2).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "sunset"
   },
@@ -4937,12 +4980,13 @@
     "rings": 3000
    },
    "music_start": 8.3,
+   "raw_len": 57.65,
    "render_id": "22f7d2db997c4bff84cfc7e4dd839c5e",
    "rings": 3000,
    "slug": "loop-20261205-165",
    "song": "Another Love (slowed down) - Tom Odell",
    "sound": "lyricstiktok_mp3 (12).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "candy"
   },
@@ -4955,14 +4999,284 @@
     "rings": 3000
    },
    "music_start": 8.3,
+   "raw_len": 94.78,
    "render_id": "7fc6e3c2aa70443a8918e4319da71075",
    "rings": 3000,
    "slug": "loop-20261205-166",
    "song": "Another Love (slowed down) - Tom Odell",
    "sound": "lyricstiktok_mp3 (12).mp3",
+   "status": "ready",
+   "template": "anneaux3000",
+   "theme": "holo"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-05 19:13",
+   "duration": 61,
+   "extra": {
+    "drop_at": 16.8,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "0db9336f16464300b17705a2e9d7e5ed",
+   "rings": 3000,
+   "slug": "loop-20261205-167",
+   "song": "Firstsight - RAWINTHEVOID",
+   "sound": "lyricstiktok_mp3 (11).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "cosmos"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-05 19:13",
+   "duration": 61,
+   "extra": {
+    "drop_at": 16.8,
+    "rings": 1000
+   },
+   "music_start": 0.0,
+   "render_id": "ae3305f9710e4a1e94754b3c75eb0cce",
+   "rings": 1000,
+   "slug": "loop-20261205-168",
+   "song": "Firstsight - RAWINTHEVOID",
+   "sound": "lyricstiktok_mp3 (11).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "ocean"
+  },
+  {
+   "countries": [
+    "Cameroon",
+    "Sweden",
+    "Morocco",
+    "Belgium",
+    "Chile",
+    "Argentina",
+    "India",
+    "Peru",
+    "Switzerland",
+    "Netherlands",
+    "Canada",
+    "Benin"
+   ],
+   "created": "2026-12-05 19:13",
+   "duration": 61,
+   "extra": {
+    "names": "Cameroon, Sweden, Morocco, Belgium, Chile, Argentina, India, Peru, Switzerland, Netherlands, Canada, Benin"
+   },
+   "music_start": 0.0,
+   "render_id": "353ac8d980524b2bb1fb938dd40b2ea5",
+   "rings": null,
+   "slug": "loop-20261205-169",
+   "song": "Firstsight - RAWINTHEVOID",
+   "sound": "lyricstiktok_mp3 (11).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "sunset"
+  },
+  {
+   "countries": [
+    "Brazil",
+    "Gabon",
+    "Senegal",
+    "Ivory Coast"
+   ],
+   "created": "2026-12-05 19:13",
+   "duration": 61,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "br"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ga"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "sn"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ci"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "998a7d5f8ab2467282d4eb36706a703a",
+   "rings": null,
+   "slug": "loop-20261205-170",
+   "song": "Firstsight - RAWINTHEVOID",
+   "sound": "lyricstiktok_mp3 (11).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "lava"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-05 19:13",
+   "duration": 120,
+   "extra": {
+    "drop_at": 69.7,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 41.7,
+   "render_id": "b24409348b034e3da269433811d98388",
+   "rings": 3000,
+   "slug": "loop-20261205-171",
+   "song": "High Hopes - Panic! At the Disco",
+   "sound": "Music_World_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "synthwave"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-05 19:13",
+   "duration": 120,
+   "extra": {
+    "drop_at": 69.7,
+    "rings": 1000
+   },
+   "music_start": 41.7,
+   "render_id": "4254e0fd8bcb48d59e90d32efc552e60",
+   "rings": 1000,
+   "slug": "loop-20261205-172",
+   "song": "High Hopes - Panic! At the Disco",
+   "sound": "Music_World_mp3.mp3",
    "status": "rendering",
    "template": "anneaux3000",
    "theme": "holo"
+  },
+  {
+   "countries": [
+    "Guinea",
+    "Peru",
+    "Turkey",
+    "Argentina",
+    "Italy",
+    "Jamaica",
+    "Congo",
+    "UK",
+    "Mexico",
+    "Costa Rica",
+    "Ivory Coast",
+    "Belgium"
+   ],
+   "created": "2026-12-05 19:13",
+   "duration": 120,
+   "extra": {
+    "names": "Guinea, Peru, Turkey, Argentina, Italy, Jamaica, Congo, UK, Mexico, Costa Rica, Ivory Coast, Belgium"
+   },
+   "music_start": 0.0,
+   "render_id": "193fbd1c2ae9499394b07a232443d65f",
+   "rings": null,
+   "slug": "loop-20261205-173",
+   "song": "High Hopes - Panic! At the Disco",
+   "sound": "Music_World_mp3.mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "forest"
+  },
+  {
+   "countries": [
+    "Morocco",
+    "China",
+    "Turkey",
+    "Bangladesh"
+   ],
+   "created": "2026-12-05 19:13",
+   "duration": 120,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ma"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cn"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "tr"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "bd"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "ba7a20d508914091a6e035545b60bb22",
+   "rings": null,
+   "slug": "loop-20261205-174",
+   "song": "High Hopes - Panic! At the Disco",
+   "sound": "Music_World_mp3.mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "aurore"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-05 19:13",
+   "duration": 61,
+   "extra": {
+    "drop_at": 16.7,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "9c606cf8c776487c8a1422e9c0a82976",
+   "rings": 3000,
+   "slug": "loop-20261205-175",
+   "song": "Don't Go Away - Gorbunoff",
+   "sound": "lyricstiktok_mp3 (8).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "toxique"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-05 19:13",
+   "duration": 61,
+   "extra": {
+    "drop_at": 16.7,
+    "rings": 1000
+   },
+   "music_start": 0.0,
+   "render_id": "c715f0a2bd294952a899fc1b5b4e7aac",
+   "rings": 1000,
+   "slug": "loop-20261205-176",
+   "song": "Don't Go Away - Gorbunoff",
+   "sound": "lyricstiktok_mp3 (8).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "sunset"
   }
  ]
 }

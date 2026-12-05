@@ -4,16 +4,26 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261205-166 | Rings 3000 / holo | Another Love (slowed down) - Tom Odell | RENDERING |  |
-| loop-20261205-165 | Rings 3000 / candy | Another Love (slowed down) - Tom Odell | RENDERING |  |
-| loop-20261205-164 | Thread Clash (Thailand, England, Jamaica, Costa Rica) / sunset | lyricstiktok_mp3 (2).mp3 | RENDERING |  |
-| loop-20261205-163 | Elimination (England, Colombia, USA, Nigeria, Philippines…) / cyber | lyricstiktok_mp3 (2).mp3 | RENDERING |  |
-| loop-20261205-162 | Rings 1000 / synthwave | lyricstiktok_mp3 (2).mp3 | RENDERING |  |
-| loop-20261205-161 | Rings 3000 / rubis | lyricstiktok_mp3 (2).mp3 | RENDERING |  |
-| loop-20261205-160 | Thread Clash (USA, Mali, Colombia, Iceland) / ocean | Stolen From Each Other - Nova Charisma | RENDERING |  |
-| loop-20261205-159 | Elimination (Romania, Brazil, Hungary, England, Italy…) / candy | Stolen From Each Other - Nova Charisma | RENDERING |  |
-| loop-20261205-158 | Rings 1000 / arctique | Stolen From Each Other - Nova Charisma | RENDERING |  |
-| loop-20261205-157 | Rings 3000 / synthwave | Stolen From Each Other - Nova Charisma | RENDERING |  |
+| loop-20261205-176 | Rings 1000 / sunset | Don't Go Away - Gorbunoff | RENDERING |  |
+| loop-20261205-175 | Rings 3000 / toxique | Don't Go Away - Gorbunoff | RENDERING |  |
+| loop-20261205-174 | Thread Clash (Morocco, China, Turkey, Bangladesh) / aurore | High Hopes - Panic! At the Disco | RENDERING |  |
+| loop-20261205-173 | Elimination (Guinea, Peru, Turkey, Argentina, Italy…) / forest | High Hopes - Panic! At the Disco | RENDERING |  |
+| loop-20261205-172 | Rings 1000 / holo | High Hopes - Panic! At the Disco | RENDERING |  |
+| loop-20261205-171 | Rings 3000 / synthwave | High Hopes - Panic! At the Disco | RENDERING |  |
+| loop-20261205-170 | Thread Clash (Brazil, Gabon, Senegal, Ivory Coast) / lava | Firstsight - RAWINTHEVOID | RENDERING |  |
+| loop-20261205-169 | Elimination (Cameroon, Sweden, Morocco, Belgium, Chile…) / sunset | Firstsight - RAWINTHEVOID | RENDERING |  |
+| loop-20261205-168 | Rings 1000 / ocean | Firstsight - RAWINTHEVOID | RENDERING |  |
+| loop-20261205-167 | Rings 3000 / cosmos | Firstsight - RAWINTHEVOID | RENDERING |  |
+| loop-20261205-166 | Rings 3000 / holo | Another Love (slowed down) - Tom Odell | READY |  |
+| loop-20261205-165 | Rings 3000 / candy | Another Love (slowed down) - Tom Odell | READY |  |
+| loop-20261205-164 | Thread Clash (Thailand, England, Jamaica, Costa Rica) / sunset | lyricstiktok_mp3 (2).mp3 | READY |  |
+| loop-20261205-163 | Elimination (England, Colombia, USA, Nigeria, Philippines…) / cyber | lyricstiktok_mp3 (2).mp3 | READY |  |
+| loop-20261205-162 | Rings 1000 / synthwave | lyricstiktok_mp3 (2).mp3 | READY |  |
+| loop-20261205-161 | Rings 3000 / rubis | lyricstiktok_mp3 (2).mp3 | READY |  |
+| loop-20261205-160 | Thread Clash (USA, Mali, Colombia, Iceland) / ocean | Stolen From Each Other - Nova Charisma | READY |  |
+| loop-20261205-159 | Elimination (Romania, Brazil, Hungary, England, Italy…) / candy | Stolen From Each Other - Nova Charisma | READY |  |
+| loop-20261205-158 | Rings 1000 / arctique | Stolen From Each Other - Nova Charisma | READY |  |
+| loop-20261205-157 | Rings 3000 / synthwave | Stolen From Each Other - Nova Charisma | UPLOADED | 2026-12-05 19:14 |
 | loop-20261204-156 | Thread Clash (Germany, Italy, Greece, South Africa) / toxique | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RETIRED |  |
 | loop-20261204-155 | Elimination (Philippines, DR Congo, Norway, India, Vietnam…) / forest | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RETIRED |  |
 | loop-20261204-154 | Rings 1000 / holo | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RETIRED |  |
