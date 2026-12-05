@@ -10,3 +10,4 @@
 | 2026-12-04 01:42 | highest-life-expectancy | UN DESA World Population Prospects (2023) via Wikipedia | p_inbox_url~v2.7715258160659679246 | SEND_TO_USER_INBOX |
 | 2026-12-04 15:33 | lowest-crime-rates | UNODC homicide data via Wikipedia | p_inbox_url~v2.7715472296308115470 | SEND_TO_USER_INBOX |
 | 2026-12-04 19:42 | most-visited-countries | UN Tourism Highlights 2025 via Wikipedia | p_inbox_url~v2.7715536444399290382 | SEND_TO_USER_INBOX |
+| 2026-12-05 01:42 | fastest-internet | Ookla Speedtest Global Index (Mar 2026) via Wikipedia | p_inbox_url~v2.7715629180678998029 | SEND_TO_USER_INBOX |
