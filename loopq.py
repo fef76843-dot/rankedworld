@@ -228,7 +228,7 @@ def cmd_pregen(_):
                 countries = [b["label"] for b in balls]
                 extra.update(balls=[{"kind": "flag", "value": b["key"], "label": "", "color": ""} for b in balls],
                              slow_motion="strong", image_rights=False)
-            dur = s0["duration"]          # = song length; HypnoClip adds ~3-4 s of ending (owner wants it kept)
+            dur = s0["duration"]          # MUST = the song file length (owner rule); longer runs fade out in compress()
             try:
                 s = hypno.submit(tpl, theme, dur, s0["upload_id"], 0, extra=extra)
             except SystemExit as e:               # HypnoClip refused (e.g. its queue is full): stop, try next run

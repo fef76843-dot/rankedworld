@@ -152,7 +152,7 @@ def submit(template=None, theme=None, duration=None, music="generated", music_st
     template = template or random.choice(cfg["templates"]["free" if plan == "free" else "all"])
     theme = theme or random.choice(cfg["themes"]["free" if plan == "free" else "all"])
     max_d = cfg["duration"].get(plan, cfg["duration"]["free"])
-    duration = min(max_d, max(5, int(float(duration or max_d))))
+    duration = min(max_d, max(5, round(float(duration or max_d))))   # = song length, nearest whole second
     body = dict(cfg["defaults"])
     body.update({"template": template, "theme": theme, "duration": duration, "variants": 1})
     body.update(extra or {})
