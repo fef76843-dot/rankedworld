@@ -2,6 +2,14 @@
 
 Copy the caption for each draft and paste it when posting.
 
+## 2026-12-05 07:15 PT — Rings
+
+```text
+Comment your song requests! | Song name: The One That Got Away - Katy Perry
+
+#rings #ballescape #satisfying #oddlysatisfying #asmr #satisfyingvideo #loop #relaxing #fyp #viral #foryou #foryoupage #xyzbca
+```
+
 ## Dec 4 21:30 PT — Rings
 ```text
 Comment your song requests! | Song name: DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO

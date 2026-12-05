@@ -644,18 +644,22 @@
    "theme": "rosegold"
   },
   {
+   "clean_end": true,
    "countries": null,
    "created": "2026-12-03 01:13",
    "duration": 59,
    "extra": {
     "rings": 3000
    },
+   "posted_at": "2026-12-05 15:14",
+   "posted_day": "2026-12-05",
+   "publish_id": "v_inbox_file~v2.7715838325072087054",
    "render_id": "9119654a4ca443e3847616fc668d9e0b",
    "rings": 3000,
    "slug": "loop-20261203-014",
    "song": "The One That Got Away - Katy Perry",
    "sound": "Song_Lyrics_mp3.mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "rubis"
   },
