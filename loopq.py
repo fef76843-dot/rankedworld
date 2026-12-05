@@ -223,7 +223,9 @@ def cmd_pregen(_):
                     if d > DROP_WINDOW[1]:                    # too late: skip the song's start instead
                         start = round(d - DROP_LAND, 1)
                     extra["drop_at"] = d                      # song time; it lands (d - start) s into the video
-                    if (s0.get("duration") or 99) < FLOW_UNDER_S:   # short songs: ball never stops after the drop
+                    n_rings = sum(v["sound"] == key and v["template"] == RINGS for v in q["videos"])
+                    if (s0.get("duration") or 99) < FLOW_UNDER_S or n_rings % 2 == 0:   # short songs: always;
+                        # longer (~1 min) songs: 1 of their 2 Rings videos (50%), so both looks get posted
                         extra["flow_after_drop"] = True
             elif tpl == "elimination":
                 countries = [f["label"] for f in random.sample(fl, 12)]
