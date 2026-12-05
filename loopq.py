@@ -117,13 +117,43 @@ def ffmpeg():
     return imageio_ffmpeg.get_ffmpeg_exe()
 
 
-def compress(src, dst, max_len=None):
-    # Same resolution/fps; TikTok re-encodes to about this bitrate anyway, so no visible loss after posting.
-    # max_len: cut the video where the song ends, so the song never loops.
-    cut = ["-t", f"{max_len:.2f}"] if max_len else []
-    subprocess.run([ffmpeg(), "-y", "-loglevel", "error", "-i", src, *cut, "-c:v", "libx264", "-preset", "veryfast",
+FADE_AUDIO_S, AFTER_SONG_S, FADE_VIDEO_S = 2.0, 1.0, 1.0
+
+
+def compress(src, dst, song_len=None):
+    """Same resolution/fps; TikTok re-encodes to about this bitrate anyway, so no visible loss after posting.
+    song_len: HypnoClip keeps the video running after the song ends (2-16 s) and the song restarts, off-beat.
+    If the video is longer than the song, the music fades out over the song's last 2 s, the picture fades to
+    black and the video ends 1 s after the song (owner's choice 2026-12-05: fade, not a hard cut, no loop)."""
+    extra = []
+    total = video_len(src) if song_len else None
+    if total and song_len and total > song_len + 0.3:
+        end = min(total, song_len + AFTER_SONG_S)
+        extra = ["-t", f"{end:.2f}",
+                 "-af", f"afade=t=out:st={max(0, song_len - FADE_AUDIO_S):.2f}:d={FADE_AUDIO_S}",
+                 "-vf", f"fade=t=out:st={max(0, end - FADE_VIDEO_S):.2f}:d={FADE_VIDEO_S}"]
+    subprocess.run([ffmpeg(), "-y", "-loglevel", "error", "-i", src, *extra, "-c:v", "libx264", "-preset", "veryfast",
                     "-crf", "26", "-maxrate", "3M", "-bufsize", "6M", "-pix_fmt", "yuv420p",
                     "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", dst], check=True)
+    return bool(extra)
+
+
+def song_len_of(q, v):
+    return (q["sounds"].get(v["sound"]) or {}).get("duration")
+
+
+def clean_end(q, v, path):
+    """Videos stored before the fade fix: add the fade-out ending once (re-encodes the stored file)."""
+    if v.get("clean_end"):
+        return False
+    tmp = path + ".fade.mp4"
+    faded = compress(path, tmp, song_len_of(q, v))
+    if faded:
+        os.replace(tmp, path)
+    elif os.path.exists(tmp):
+        os.remove(tmp)
+    v["clean_end"] = True
+    return faded
 
 
 def video_len(path):
@@ -132,28 +162,6 @@ def video_len(path):
     import re
     m = re.search(r"Duration: (\d+):(\d+):([\d.]+)", p.stderr)
     return int(m[1]) * 3600 + int(m[2]) * 60 + float(m[3]) if m else None
-
-
-def restore_cut(q, repo, js, stop):
-    """Rings videos stored 2026-12-03/04 were cut at the song's end (bad ending). While HypnoClip still keeps
-    the render, download it again and store the full video. Returns how many were restored."""
-    n = 0
-    for v in q["videos"]:
-        if time.time() > stop:
-            break
-        song_len = (q["sounds"].get(v["sound"]) or {}).get("duration")
-        if (v["template"] != RINGS or v["status"] != "ready" or v.get("full_len") or not v.get("raw_len")
-                or not song_len or v["raw_len"] <= song_len + 0.3):
-            continue
-        if (js.get(v["render_id"]) or {}).get("status") != "done":
-            v["full_len"] = "gone"                     # HypnoClip no longer has it: keep the cut one
-            continue
-        raw = hypno.download(v["render_id"], v["slug"])
-        compress(raw, os.path.join(repo, "ready", f"{v['slug']}.mp4"))
-        os.remove(raw)
-        v["full_len"] = True
-        n += 1
-    return n
 
 
 # ---------------------------------------------------------------- pregen
@@ -257,8 +265,8 @@ def harvest_one(q, v, repo, js, wait_s=0):
         raw = hypno.download(v["render_id"], v["slug"])
         os.makedirs(os.path.join(repo, "ready"), exist_ok=True)
         v["raw_len"] = video_len(raw)
-        compress(raw, os.path.join(repo, "ready", f"{v['slug']}.mp4"))   # full video, ending kept
-        v["full_len"] = True
+        compress(raw, os.path.join(repo, "ready", f"{v['slug']}.mp4"), song_len_of(q, v))  # fade-out ending
+        v["clean_end"] = True
         os.remove(raw)
         v["status"] = "ready"
         return True
@@ -311,7 +319,6 @@ def cmd_harvest(args):
         if harvest_one(q, v, repo, js):
             done += 1
             qsave(q)
-    restored = restore_cut(q, repo, js, stop)
     removed = drop_finished_sounds(q)
     qsave(q)
     c = {}
@@ -320,7 +327,7 @@ def cmd_harvest(args):
     finished_waiting = sum(1 for v in q["videos"] if v["status"] == "rendering"
                            and (js.get(v["render_id"]) or {}).get("status") == "done")
     print(json.dumps({"harvested": done, "finished_renders_still_waiting": finished_waiting, "counts": c,
-                      "removed_from_sound_vault": len(removed), "restored_full_endings": restored,
+                      "removed_from_sound_vault": len(removed),
                       "hypnoclip_sound_delete": sorted({str(s.get("hc_deleted")) for s in q["sounds"].values()
                                                         if s.get("hc_deleted")})}))
 
@@ -341,16 +348,30 @@ def cmd_next(args):
     if not ready:
         print(json.dumps({"file": None, "reason": "nothing ready in the vault (or all sounds posted today)"}))
         return
+    # Minimum length (owner 2026-12-05: post videos of 1 min or longer). Finished length = song + 1 s,
+    # or the raw render if it ends before the song. Falls back to all ready videos if none is long enough.
+    min_len = float(args[args.index("--min-len") + 1]) if "--min-len" in args else float(
+        load(os.path.join(ROOT, "videos", "config.json")).get("min_len", 0))
+    if min_len:
+        def final_len(v):
+            s, r = song_len_of(q, v), v.get("raw_len")
+            return min(r or 9e9, (s or 0) + AFTER_SONG_S) if s else (r or 0)
+        long_ = [v for v in ready if final_len(v) >= min_len]
+        ready = long_ or ready
     count = {}
     for v in ready:
         count[v["template"]] = count.get(v["template"], 0) + 1
     tpl = max(count, key=lambda t: (count[t], t == RINGS))      # keeps the posted mix = the vault mix
     v = min((v for v in ready if v["template"] == tpl), key=lambda v: v["created"])
+    path = os.path.join(repo, "ready", f"{v['slug']}.mp4")
+    faded = clean_end(q, v, path)                # older videos: add the fade-out ending before posting
+    qsave(q)
     song = v.get("song")
     title = None
     if tpl == RINGS:
         title = f"Comment your song requests! | Song name: {song}" if song else "Comment your song requests! 🎵"
-    print(json.dumps({"file": os.path.join(repo, "ready", f"{v['slug']}.mp4"), "slug": v["slug"],
+    print(json.dumps({"file": path, "slug": v["slug"], "length_s": round(video_len(path) or 0, 1),
+                      "faded_now": faded, "min_len": min_len,
                       "template": tpl, "label": LABEL[tpl], "theme": v["theme"], "song": song,
                       "countries": v.get("countries"), "title": title}, ensure_ascii=False))
 
