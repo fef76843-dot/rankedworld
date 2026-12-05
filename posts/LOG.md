@@ -12,3 +12,4 @@
 | 2026-12-04 19:42 | most-visited-countries | UN Tourism Highlights 2025 via Wikipedia | p_inbox_url~v2.7715536444399290382 | SEND_TO_USER_INBOX |
 | 2026-12-05 01:42 | fastest-internet | Ookla Speedtest Global Index (Mar 2026) via Wikipedia | p_inbox_url~v2.7715629180678998029 | SEND_TO_USER_INBOX |
 | 2026-12-05 15:42 | highest-salaries | OECD.Stat Average annual wages (2025) via Wikipedia | p_inbox_url~v2.7715845503610619918 | SEND_TO_USER_INBOX |
+| 2026-12-05 19:42 | longest-working-hours | Our World in Data Working Hours (2023) via Wikipedia | p_inbox_url~v2.7715907361277446157 | SEND_TO_USER_INBOX |
