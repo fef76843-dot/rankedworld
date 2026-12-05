@@ -1,0 +1,186 @@
+{
+ "title_card": {
+  "text": "💰 TOP 27 HIGHEST AVERAGE SALARIES IN THE WORLD — 2025 💵",
+  "mascot": "💰"
+ },
+ "chart": {
+  "headline": "Top 27 [highest salaries] in the world",
+  "subtitle": "Avg annual wage, USD PPP, 2025 (OECD countries)",
+  "intro": "",
+  "note": "**Did you know?** Luxembourg's average wage is more than double Portugal's. Iceland, Turkey and Costa Rica left out (no 2025 data)."
+ },
+ "badge": "flag",
+ "source": "OECD.Stat, Average annual wages (2025) via Wikipedia",
+ "caption": "Where do workers earn the most? 💰 Does your country make the list? 👇",
+ "extra_hashtags": [
+  "#salary",
+  "#money",
+  "#wages",
+  "#countries",
+  "#income"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Luxembourg",
+   "code": "LU",
+   "value": "98.5K"
+  },
+  {
+   "rank": 2,
+   "name": "Switzerland",
+   "code": "CH",
+   "value": "92.3K"
+  },
+  {
+   "rank": 3,
+   "name": "United States",
+   "code": "US",
+   "value": "87.0K"
+  },
+  {
+   "rank": 4,
+   "name": "Netherlands",
+   "code": "NL",
+   "value": "80.1K"
+  },
+  {
+   "rank": 5,
+   "name": "Belgium",
+   "code": "BE",
+   "value": "80.0K"
+  },
+  {
+   "rank": 6,
+   "name": "Austria",
+   "code": "AT",
+   "value": "78.3K"
+  },
+  {
+   "rank": 7,
+   "name": "Denmark",
+   "code": "DK",
+   "value": "78.1K"
+  },
+  {
+   "rank": 8,
+   "name": "Germany",
+   "code": "DE",
+   "value": "76.3K"
+  },
+  {
+   "rank": 9,
+   "name": "Norway",
+   "code": "NO",
+   "value": "73.5K"
+  },
+  {
+   "rank": 10,
+   "name": "Australia",
+   "code": "AU",
+   "value": "72.0K"
+  },
+  {
+   "rank": 11,
+   "name": "Ireland",
+   "code": "IE",
+   "value": "70.1K"
+  },
+  {
+   "rank": 12,
+   "name": "Canada",
+   "code": "CA",
+   "value": "67.9K"
+  },
+  {
+   "rank": 13,
+   "name": "United Kingdom",
+   "code": "GB",
+   "value": "66.3K"
+  },
+  {
+   "rank": 14,
+   "name": "Slovenia",
+   "code": "SI",
+   "value": "63.4K"
+  },
+  {
+   "rank": 15,
+   "name": "Finland",
+   "code": "FI",
+   "value": "63.1K"
+  },
+  {
+   "rank": 16,
+   "name": "Sweden",
+   "code": "SE",
+   "value": "61.4K"
+  },
+  {
+   "rank": 17,
+   "name": "South Korea",
+   "code": "KR",
+   "value": "61.3K"
+  },
+  {
+   "rank": 18,
+   "name": "New Zealand",
+   "code": "NZ",
+   "value": "60.9K"
+  },
+  {
+   "rank": 19,
+   "name": "France",
+   "code": "FR",
+   "value": "60.5K"
+  },
+  {
+   "rank": 20,
+   "name": "Lithuania",
+   "code": "LT",
+   "value": "58.1K"
+  },
+  {
+   "rank": 21,
+   "name": "Spain",
+   "code": "ES",
+   "value": "57.8K"
+  },
+  {
+   "rank": 22,
+   "name": "Israel",
+   "code": "IL",
+   "value": "57.4K"
+  },
+  {
+   "rank": 23,
+   "name": "Italy",
+   "code": "IT",
+   "value": "53.9K"
+  },
+  {
+   "rank": 24,
+   "name": "Japan",
+   "code": "JP",
+   "value": "50.2K"
+  },
+  {
+   "rank": 25,
+   "name": "Poland",
+   "code": "PL",
+   "value": "49.1K"
+  },
+  {
+   "rank": 26,
+   "name": "Portugal",
+   "code": "PT",
+   "value": "44.9K"
+  },
+  {
+   "rank": 27,
+   "name": "Latvia",
+   "code": "LV",
+   "value": "44.7K"
+  }
+ ]
+}

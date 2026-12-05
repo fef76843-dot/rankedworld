@@ -14,7 +14,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Most visited countries (most-visited-countries)
 - [~] Countries with the best public transport (skipped: no clean ranked table on allowed sources)
 - [x] Countries with the fastest internet (fastest-internet)
-- [ ] Countries with the highest salaries
+- [x] Countries with the highest salaries (highest-salaries)
 - [ ] Countries with the longest working hours
 - [ ] Countries with the best healthcare
 - [ ] Countries with the best education systems
