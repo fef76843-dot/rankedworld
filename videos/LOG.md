@@ -30,3 +30,4 @@
 | 2026-12-05 01:22 | loop-20261203-013 | Rings/rosegold/♪ The One That Got Away - Katy Perry | v_inbox_file~v2.7715621932300814350 | draft uploaded, caption emailed; harvested 0; vault sounds empty |
 | 04:13 | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty (0 sounds), 149 ready |
 | 2026-12-05 05:29 | loop-20261203-017 | Rings/pastel/♪ DJ ROCKABYE | v_inbox_file~v2.7715687464178681886 | draft uploaded; harvested 0; length 62.1s; email sent |
+| 07:10 | - | fill | - | submitted 0; harvested 0; sounds_left 0; no sounds in vault |
