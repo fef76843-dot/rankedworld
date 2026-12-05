@@ -27,7 +27,7 @@ Final reply: 3 short lines.
 2. **Prepare.** `python3 -m pip install -q shazamio audioop-lts imageio-ffmpeg` (ignore failure). `python3 loopq.py pregen`.
    **Max 3 drafts a day:** if `videos/queue.json` has a video with `posted_at` within the last 3 hours
    (UTC), this run only fills the vault: skip steps 3–5 and log `SKIPPED_POST (recent draft)`.
-3. **Pick.** `python3 loopq.py next --wait 900` → `{file, slug, length_s, label, song, countries, title}`. If the video runs past the song, `next` re-encodes it once with a fade-out ending (no looping song). It skips videos whose theme is in `light_themes` (videos/config.json; owner wants black backgrounds). Put `length_s` in the LOG notes.
+3. **Pick.** `python3 loopq.py next --wait 900` → `{file, slug, length_s, label, song, countries, title}`. Videos are posted in full, no fades or trimming (renders are asked for the song's exact length). It skips videos whose theme is in `light_themes` (videos/config.json; owner wants black backgrounds). Put `length_s` in the LOG notes.
    If `file` is null → log `NO_VIDEO (<reason>)` and go to step 6.
 4. **Host** (TikTok pulls from a public URL; never commit videos to rankedworld). In the `loopify-media` checkout:
    `git checkout -q --orphan tmp && git rm -rqf . ; cp <file> <slug>.mp4 && git add <slug>.mp4 && git commit -qm <slug> && git push -qf origin tmp:main`.
