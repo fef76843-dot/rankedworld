@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "⏰ TOP 30 LONGEST WORKING HOURS IN THE WORLD — 2023 😩",
+  "mascot": "⏰"
+ },
+ "chart": {
+  "headline": "Top 30 [longest working hours] in the world",
+  "subtitle": "Avg annual hours worked per worker, 2023",
+  "intro": "",
+  "note": "**Did you know?** Sudan's 2,658 hours a year works out to about 51 hours every single week, all year round."
+ },
+ "badge": "flag",
+ "source": "Our World in Data, Working Hours (2023 data) via Wikipedia",
+ "caption": "Who works the longest hours? ⏰ How many hours do YOU work? 👇",
+ "extra_hashtags": [
+  "#work",
+  "#workinghours",
+  "#worklife",
+  "#countries",
+  "#jobs"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Sudan",
+   "code": "SD",
+   "value": "2,658"
+  },
+  {
+   "rank": 2,
+   "name": "United Arab Emirates",
+   "code": "AE",
+   "value": "2,514"
+  },
+  {
+   "rank": 3,
+   "name": "Jordan",
+   "code": "JO",
+   "value": "2,483"
+  },
+  {
+   "rank": 4,
+   "name": "Pakistan",
+   "code": "PK",
+   "value": "2,471"
+  },
+  {
+   "rank": 5,
+   "name": "Colombia",
+   "code": "CO",
+   "value": "2,471"
+  },
+  {
+   "rank": 6,
+   "name": "Qatar",
+   "code": "QA",
+   "value": "2,435"
+  },
+  {
+   "rank": 7,
+   "name": "Lebanon",
+   "code": "LB",
+   "value": "2,412"
+  },
+  {
+   "rank": 8,
+   "name": "Cambodia",
+   "code": "KH",
+   "value": "2,389"
+  },
+  {
+   "rank": 9,
+   "name": "Bangladesh",
+   "code": "BD",
+   "value": "2,383"
+  },
+  {
+   "rank": 10,
+   "name": "India",
+   "code": "IN",
+   "value": "2,383"
+  },
+  {
+   "rank": 11,
+   "name": "Egypt",
+   "code": "EG",
+   "value": "2,369"
+  },
+  {
+   "rank": 12,
+   "name": "Burkina Faso",
+   "code": "BF",
+   "value": "2,356"
+  },
+  {
+   "rank": 13,
+   "name": "Senegal",
+   "code": "SN",
+   "value": "2,335"
+  },
+  {
+   "rank": 14,
+   "name": "China",
+   "code": "CN",
+   "value": "2,328"
+  },
+  {
+   "rank": 15,
+   "name": "Kuwait",
+   "code": "KW",
+   "value": "2,318"
+  },
+  {
+   "rank": 16,
+   "name": "Zimbabwe",
+   "code": "ZW",
+   "value": "2,311"
+  },
+  {
+   "rank": 17,
+   "name": "Malaysia",
+   "code": "MY",
+   "value": "2,308"
+  },
+  {
+   "rank": 18,
+   "name": "Tunisia",
+   "code": "TN",
+   "value": "2,288"
+  },
+  {
+   "rank": 19,
+   "name": "Singapore",
+   "code": "SG",
+   "value": "2,283"
+  },
+  {
+   "rank": 20,
+   "name": "Oman",
+   "code": "OM",
+   "value": "2,266"
+  },
+  {
+   "rank": 21,
+   "name": "Iran",
+   "code": "IR",
+   "value": "2,246"
+  },
+  {
+   "rank": 22,
+   "name": "Mali",
+   "code": "ML",
+   "value": "2,243"
+  },
+  {
+   "rank": 23,
+   "name": "Hong Kong",
+   "code": "HK",
+   "value": "2,240"
+  },
+  {
+   "rank": 24,
+   "name": "Algeria",
+   "code": "DZ",
+   "value": "2,232"
+  },
+  {
+   "rank": 25,
+   "name": "Zambia",
+   "code": "ZM",
+   "value": "2,200"
+  },
+  {
+   "rank": 26,
+   "name": "Myanmar",
+   "code": "MM",
+   "value": "2,197"
+  },
+  {
+   "rank": 27,
+   "name": "Cameroon",
+   "code": "CM",
+   "value": "2,181"
+  },
+  {
+   "rank": 28,
+   "name": "South Africa",
+   "code": "ZA",
+   "value": "2,181"
+  },
+  {
+   "rank": 29,
+   "name": "Thailand",
+   "code": "TH",
+   "value": "2,177"
+  },
+  {
+   "rank": 30,
+   "name": "Costa Rica",
+   "code": "CR",
+   "value": "2,177"
+  }
+ ]
+}
