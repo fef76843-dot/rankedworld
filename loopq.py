@@ -388,7 +388,8 @@ def cmd_next(args):
         elif v.get("bright") is None:
             is_light(v, os.path.join(repo, "ready", f"{v['slug']}.mp4"))
             known[v["theme"]] = v.get("bright")
-    dark = [v for v in ready if not is_light(v)]
+    light = light_themes(q)
+    dark = [v for v in ready if not is_light(v) and v["theme"] not in light]
     qsave(q)
     ready = dark or ready
     # Optional minimum length: videos/config.json "min_len" or --min-len (default 0 = any length). Finished length = song + 1 s,
