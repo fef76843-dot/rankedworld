@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Loopify drop tagger</title>
+<style>
+  :root { --bg:#07070b; --card:#12121a; --line:#262633; --text:#ececf3; --dim:#9a9ab0; --accent:#ff3d8b; --ok:#3ddc97; --warn:#ffb020; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px/1.45 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 20px 16px 60px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  .sub { color: var(--dim); margin: 0 0 18px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin-bottom: 14px; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  button, .btn { background:#1e1e2a; color:var(--text); border:1px solid var(--line); border-radius:10px; padding:9px 14px; font:inherit; cursor:pointer; }
+  button:hover { border-color:#44445a; }
+  button.primary { background: var(--accent); border-color: var(--accent); color:#fff; font-weight:600; }
+  button.ghost { background: transparent; }
+  button:disabled { opacity:.45; cursor:default; }
+  input[type=password], input[type=text] { background:#0c0c12; color:var(--text); border:1px solid var(--line); border-radius:10px; padding:9px 12px; font:inherit; flex:1; min-width:220px; }
+  .stats { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:14px; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:10px 14px; min-width:120px; }
+  .stat b { display:block; font-size:22px; }
+  .stat span { color:var(--dim); font-size:13px; }
+  .song { font-size:18px; font-weight:600; word-break:break-word; }
+  canvas { width:100%; height:140px; display:block; background:#0b0b11; border-radius:10px; cursor:pointer; margin:12px 0 8px; touch-action:manipulation; }
+  .times { display:flex; justify-content:space-between; color:var(--dim); font-variant-numeric:tabular-nums; font-size:13px; }
+  .drop { font-size:28px; font-weight:700; font-variant-numeric:tabular-nums; color:var(--accent); }
+  .hint { color:var(--dim); font-size:13px; }
+  .warn { color:var(--warn); font-size:14px; }
+  .msg { min-height:20px; font-size:14px; margin-top:8px; }
+  .msg.err { color:#ff6b6b; } .msg.ok { color:var(--ok); }
+  ul.list { list-style:none; margin:0; padding:0; max-height:360px; overflow:auto; }
+  ul.list li { display:flex; justify-content:space-between; gap:10px; padding:8px 4px; border-bottom:1px solid var(--line); cursor:pointer; }
+  ul.list li:hover { background:#181822; }
+  .tag { font-size:12px; padding:2px 8px; border-radius:20px; white-space:nowrap; align-self:center; }
+  .tag.wait { background:#3a2a10; color:var(--warn); } .tag.done { background:#10301f; color:var(--ok); } .tag.none { background:#22222e; color:var(--dim); }
+  kbd { background:#22222e; border:1px solid var(--line); border-radius:5px; padding:0 5px; font-size:12px; }
+  details summary { cursor:pointer; color:var(--dim); }
+  a { color:#7fb2ff; }
+  [hidden] { display:none !important; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Loopify drop tagger</h1>
+  <p class="sub">Add songs, mark each beat drop, click <b>Save &amp; next</b>. Songs wait here until you tag them; only tagged songs become videos.</p>
+
+  <section class="card" id="setup">
+    <b>Connect to your sound vault</b>
+    <p class="hint">This page talks to your private <code>loopify-sounds</code> repo with a GitHub key that stays in this browser only.
+      Make one at <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → Fine-grained token</a>:
+      Repository access → <i>Only select repositories</i> → <b>loopify-sounds</b>; Permissions → <b>Contents: Read and write</b>. Paste it below.</p>
+    <div class="row">
+      <input type="password" id="token" placeholder="github_pat_…" autocomplete="off">
+      <button class="primary" id="saveToken">Connect</button>
+      <button class="ghost" id="forget" hidden>Disconnect</button>
+    </div>
+    <div class="msg" id="setupMsg"></div>
+  </section>
+
+  <div id="app" hidden>
+    <div class="stats">
+      <div class="stat"><b id="nWait">0</b><span>waiting for a drop</span></div>
+      <div class="stat"><b id="nDone">0</b><span>tagged</span></div>
+      <div class="stat"><b id="nAll">0</b><span>songs in vault</span></div>
+    </div>
+
+    <section class="card" id="tagger">
+      <div id="empty" class="hint" hidden>Nothing waiting. Add songs below, or pick any song in the list to change its drop.</div>
+      <div id="work" hidden>
+        <div class="row" style="justify-content:space-between">
+          <div class="song" id="songName"></div>
+          <span class="tag" id="songTag"></span>
+        </div>
+        <canvas id="wave" width="1600" height="280"></canvas>
+        <div class="times"><span id="tNow">0:00.0</span><span id="tLen">0:00.0</span></div>
+        <div class="row" style="margin-top:10px">
+          <button id="play">▶ Play</button>
+          <button id="setDrop" class="primary">Drop is here</button>
+          <button id="minus">−0.1 s</button>
+          <button id="plus">+0.1 s</button>
+          <button id="hear">Hear the drop</button>
+        </div>
+        <div class="row" style="margin-top:12px; justify-content:space-between">
+          <div><span class="hint">Drop at</span> <span class="drop" id="dropVal">–</span> <span class="hint" id="guessNote"></span></div>
+          <div class="row">
+            <button id="noDrop">No drop</button>
+            <button id="skip" class="ghost">Skip for now</button>
+            <button id="save" class="primary">Save &amp; next ⏎</button>
+          </div>
+        </div>
+        <div class="warn" id="lateWarn" hidden>Heads up: HypnoClip only does drops between 0:02 and 0:30 of a video. This song renders without the drop moment.</div>
+        <div class="msg" id="tagMsg"></div>
+        <details style="margin-top:8px"><summary>Shortcuts</summary>
+          <p class="hint"><kbd>Space</kbd> play/pause · <kbd>D</kbd> drop is here · <kbd>←</kbd>/<kbd>→</kbd> move drop 0.1 s (<kbd>Shift</kbd> 0.5 s) · <kbd>H</kbd> hear the drop · <kbd>N</kbd> no drop · <kbd>Enter</kbd> save &amp; next. Click the waveform to jump. The pink line is a guess; fix it if it's wrong.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="card">
+      <b>Add songs</b>
+      <p class="hint">MP3, M4A, WAV, OGG or AAC, max 15 MB each. They go into the vault and wait here for a drop.</p>
+      <div class="row">
+        <input type="file" id="files" accept=".mp3,.m4a,.wav,.ogg,.aac,audio/*" multiple>
+        <button id="upload">Upload</button>
+      </div>
+      <div class="msg" id="upMsg"></div>
+    </section>
+
+    <section class="card">
+      <div class="row" style="justify-content:space-between"><b>All songs</b><button class="ghost" id="reload">Refresh</button></div>
+      <ul class="list" id="list"></ul>
+    </section>
+  </div>
+</main>
+
+<script>
+const OWNER = "fef76843-dot", REPO = "loopify-sounds", DIR = "sounds", DROPS = "drops.json";
+const EXTS = [".mp3", ".m4a", ".wav", ".ogg", ".aac"];
+const API = `https://api.github.com/repos/${OWNER}/${REPO}/contents/`;
+const MAX_DROP = 30;
+const $ = id => document.getElementById(id);
+let token = localStorage.getItem("loopify_gh_token") || "";
+let songs = [], drops = {}, cur = null, drop = null, audio = new Audio(), env = null, dur = 0, guess = null, skipped = new Set();
+
+const enc = p => p.split("/").map(encodeURIComponent).join("/");
+const fmt = t => t == null ? "–" : `${Math.floor(t / 60)}:${(t % 60).toFixed(1).padStart(4, "0")}`;
+function msg(id, text, cls = "") { const m = $(id); m.textContent = text; m.className = "msg " + cls; }
+
+async function gh(path, opts = {}) {
+  const r = await fetch(API + enc(path), { ...opts, headers: { Authorization: `Bearer ${token}`,
+    "X-GitHub-Api-Version": "2022-11-28", Accept: "application/vnd.github+json", ...(opts.headers || {}) } });
+  if (r.status === 401) throw new Error("GitHub says the key is wrong or expired. Disconnect and paste a new one.");
+  if (r.status === 403) throw new Error("This key can't access loopify-sounds. Check it has Contents: Read and write on that repo.");
+  return r;
+}
+function utf8b64(str) { const bytes = new TextEncoder().encode(str); let bin = ""; for (const b of bytes) bin += String.fromCharCode(b); return btoa(bin); }
+function b64utf8(b) { const bin = atob(b.replace(/\n/g, "")); return new TextDecoder().decode(Uint8Array.from(bin, c => c.charCodeAt(0))); }
+
+async function loadDrops() {
+  const r = await gh(DROPS);
+  if (r.status === 404) return { data: {}, sha: null };
+  if (!r.ok) throw new Error(`Couldn't read drops.json (${r.status})`);
+  const j = await r.json();
+  return { data: JSON.parse(b64utf8(j.content) || "{}"), sha: j.sha };
+}
+
+async function loadAll() {
+  const r = await gh(DIR);
+  if (r.status === 404) songs = [];
+  else if (!r.ok) throw new Error(`Couldn't list the vault (${r.status})`);
+  else songs = (await r.json()).filter(f => f.type === "file" && EXTS.some(e => f.name.toLowerCase().endsWith(e)))
+                                 .map(f => ({ name: f.name, path: f.path, size: f.size }));
+  drops = (await loadDrops()).data;
+  render();
+}
+
+function waiting() { return songs.filter(s => !(s.name in drops)); }
+
+function render() {
+  const w = waiting();
+  $("nWait").textContent = w.length; $("nDone").textContent = songs.length - w.length; $("nAll").textContent = songs.length;
+  const ul = $("list"); ul.innerHTML = "";
+  const order = [...w, ...songs.filter(s => s.name in drops)];
+  for (const s of order) {
+    const li = document.createElement("li");
+    const d = drops[s.name];
+    const name = document.createElement("span"); name.textContent = s.name;
+    const tag = document.createElement("span");
+    if (!d) { tag.className = "tag wait"; tag.textContent = "needs drop"; }
+    else if (d.drop == null) { tag.className = "tag none"; tag.textContent = "no drop"; }
+    else { tag.className = "tag done"; tag.textContent = "drop " + fmt(d.drop); }
+    li.append(name, tag); li.onclick = () => open(s);
+    ul.append(li);
+  }
+  if (!cur) nextSong();
+}
+
+function nextSong() {
+  const w = waiting().filter(s => !skipped.has(s.name) && (!cur || s.name !== cur.name));
+  if (w.length) open(w[0]);
+  else { cur = null; audio.pause(); $("work").hidden = true; $("empty").hidden = false; }
+}
+
+async function open(s) {
+  cur = s; audio.pause(); env = null; guess = null; drop = null; dur = 0;
+  $("empty").hidden = true; $("work").hidden = false;
+  $("songName").textContent = s.name;
+  const d = drops[s.name];
+  $("songTag").className = "tag " + (!d ? "wait" : d.drop == null ? "none" : "done");
+  $("songTag").textContent = !d ? "needs drop" : d.drop == null ? "no drop" : "tagged";
+  msg("tagMsg", "Loading song…"); $("guessNote").textContent = ""; updateDrop(); draw();
+  try {
+    const r = await gh(s.path, { headers: { Accept: "application/vnd.github.raw" } });
+    if (!r.ok) throw new Error(`Couldn't download the song (${r.status})`);
+    const buf = await r.arrayBuffer();
+    if (cur !== s) return;
+    audio.src = URL.createObjectURL(new Blob([buf]));
+    const ctx = new (window.AudioContext || window.webkitAudioContext)();
+    const ab = await ctx.decodeAudioData(buf.slice(0));
+    ctx.close();
+    if (cur !== s) return;
+    dur = ab.duration; env = envelope(ab); guess = findDrop(env, dur);
+    if (d) { drop = d.drop; $("guessNote").textContent = d.drop == null ? "(saved: no drop)" : "(saved)"; }
+    else if (guess != null) { drop = guess; $("guessNote").textContent = "(guess, check it)"; }
+    $("tLen").textContent = fmt(dur); msg("tagMsg", ""); updateDrop(); draw();
+  } catch (e) { msg("tagMsg", e.message, "err"); }
+}
+
+// loudness per 50 ms, bass-weighted (same idea as the pipeline's old auto-detector)
+function envelope(ab) {
+  const sr = ab.sampleRate, ch = ab.getChannelData(0), ch2 = ab.numberOfChannels > 1 ? ab.getChannelData(1) : null;
+  const hop = Math.floor(sr * 0.05), a = 1 - Math.exp(-2 * Math.PI * 150 / sr);
+  const out = []; let lp = 0, fb = 0, ff = 0;
+  for (let i = 0; i < ch.length; i++) {
+    const x = ch2 ? (ch[i] + ch2[i]) / 2 : ch[i];
+    lp += a * (x - lp); fb += lp * lp; ff += x * x;
+    if ((i + 1) % hop === 0) { out.push(0.7 * Math.sqrt(fb / hop) + 0.3 * Math.sqrt(ff / hop)); fb = ff = 0; }
+  }
+  return out;
+}
+function findDrop(fr, d) {
+  const fps = 20, n = fr.length, pre = 80, post = 60;
+  if (n < 120) return null;
+  const pref = [0]; for (const f of fr) pref.push(pref[pref.length - 1] + f);
+  const mean = (i, j) => (pref[j] - pref[i]) / Math.max(1, j - i);
+  let loud = 0; for (let t = 0; t + post <= n; t++) loud = Math.max(loud, mean(t, t + post));
+  let best = 0, bt = null;
+  for (let t = 2 * fps; t <= Math.min(Math.floor((d - 2) * fps), n - post); t++) {
+    const after = mean(t, t + post), score = after / (mean(Math.max(0, t - pre), t) + loud * 0.02);
+    if (after >= 0.6 * loud && score > best) { best = score; bt = t; }
+  }
+  if (bt == null || best < 1.5) return null;
+  let bi = bt, bj = -Infinity;
+  for (let i = Math.max(1, bt - 10); i <= Math.min(n - 1, bt + 6); i++) if (fr[i] - fr[i - 1] > bj) { bj = fr[i] - fr[i - 1]; bi = i; }
+  return Math.round(bi / fps * 10) / 10;
+}
+
+function draw() {
+  const c = $("wave"), g = c.getContext("2d"), W = c.width, H = c.height;
+  g.clearRect(0, 0, W, H);
+  if (!env || !dur) { g.fillStyle = "#555"; g.font = "28px system-ui"; g.fillText(cur ? "loading…" : "", 20, H / 2); return; }
+  const x = t => t / dur * W;
+  if (dur > MAX_DROP) { g.fillStyle = "rgba(255,176,32,0.07)"; g.fillRect(x(MAX_DROP), 0, W - x(MAX_DROP), H); }
+  const mx = Math.max(...env) || 1, bw = W / env.length;
+  g.fillStyle = "#5b5b7a";
+  env.forEach((v, i) => { const h = v / mx * (H - 20); g.fillRect(i * bw, (H - h) / 2, Math.max(1, bw - 0.5), h); });
+  if (guess != null && guess !== drop) { g.strokeStyle = "rgba(255,61,139,0.35)"; g.setLineDash([8, 8]); g.lineWidth = 3; g.beginPath(); g.moveTo(x(guess), 0); g.lineTo(x(guess), H); g.stroke(); g.setLineDash([]); }
+  if (drop != null) { g.strokeStyle = "#ff3d8b"; g.lineWidth = 5; g.beginPath(); g.moveTo(x(drop), 0); g.lineTo(x(drop), H); g.stroke(); }
+  g.strokeStyle = "#fff"; g.lineWidth = 2; g.beginPath(); g.moveTo(x(audio.currentTime), 0); g.lineTo(x(audio.currentTime), H); g.stroke();
+}
+function tick() { $("tNow").textContent = fmt(audio.currentTime); draw(); if (!audio.paused) requestAnimationFrame(tick); }
+audio.onplay = () => { $("play").textContent = "⏸ Pause"; tick(); };
+audio.onpause = () => { $("play").textContent = "▶ Play"; tick(); };
+
+function updateDrop() {
+  $("dropVal").textContent = drop == null ? "–" : fmt(drop);
+  $("lateWarn").hidden = !(drop != null && (drop > MAX_DROP || drop < 2));
+  draw();
+}
+function setDrop(t) { if (!dur) return; drop = Math.max(0, Math.min(dur, Math.round(t * 10) / 10)); $("guessNote").textContent = ""; updateDrop(); }
+
+async function save(value) {
+  if (!cur) return;
+  const s = cur; msg("tagMsg", "Saving…");
+  for (let attempt = 0; attempt < 3; attempt++) {
+    const { data, sha } = await loadDrops();
+    data[s.name] = { drop: value, tagged: new Date().toISOString().slice(0, 10) };
+    const body = { message: `Drop for ${s.name}: ${value == null ? "none" : value + " s"}`,
+                   content: utf8b64(JSON.stringify(data, null, 1) + "\n"), ...(sha ? { sha } : {}) };
+    const r = await gh(DROPS, { method: "PUT", body: JSON.stringify(body) });
+    if (r.ok) { drops = data; msg("tagMsg", `Saved ${s.name}`, "ok"); skipped.delete(s.name); render(); nextSong(); return; }
+    if (r.status !== 409 && r.status !== 422) { msg("tagMsg", `Save failed (${r.status})`, "err"); return; }
+  }
+  msg("tagMsg", "Save failed: drops.json kept changing. Try again.", "err");
+}
+
+async function uploadFiles() {
+  const fs = [...$("files").files];
+  if (!fs.length) return msg("upMsg", "Pick songs first.", "err");
+  let ok = 0;
+  for (const f of fs) {
+    const name = f.name.replace(/[\\/]/g, "_");
+    if (!EXTS.some(e => name.toLowerCase().endsWith(e))) { msg("upMsg", `${name}: not an audio file`, "err"); continue; }
+    if (f.size > 15 * 1024 * 1024) { msg("upMsg", `${name}: over 15 MB`, "err"); continue; }
+    if (songs.some(s => s.name === name)) { msg("upMsg", `${name}: already in the vault`, "err"); continue; }
+    msg("upMsg", `Uploading ${name}…`);
+    const bytes = new Uint8Array(await f.arrayBuffer());
+    let bin = ""; for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+    const r = await gh(`${DIR}/${name}`, { method: "PUT", body: JSON.stringify({ message: `Add ${name}`, content: btoa(bin) }) });
+    if (r.ok) ok++; else msg("upMsg", `${name}: upload failed (${r.status})`, "err");
+  }
+  $("files").value = "";
+  if (ok) msg("upMsg", `Added ${ok} song${ok > 1 ? "s" : ""}. They're waiting for a drop.`, "ok");
+  await loadAll();
+}
+
+async function connect() {
+  if (!token) { $("app").hidden = true; $("forget").hidden = true; return; }
+  msg("setupMsg", "Connecting…");
+  try {
+    await loadAll();
+    $("app").hidden = false; $("forget").hidden = false; $("token").value = "";
+    $("token").placeholder = "connected"; msg("setupMsg", "Connected to loopify-sounds.", "ok");
+  } catch (e) { $("app").hidden = true; msg("setupMsg", e.message, "err"); }
+}
+
+$("saveToken").onclick = () => { const t = $("token").value.trim(); if (t) { token = t; localStorage.setItem("loopify_gh_token", t); connect(); } };
+$("forget").onclick = () => { localStorage.removeItem("loopify_gh_token"); token = ""; cur = null; audio.pause(); $("token").placeholder = "github_pat_…"; msg("setupMsg", "Disconnected."); connect(); };
+$("play").onclick = () => audio.paused ? audio.play() : audio.pause();
+$("setDrop").onclick = () => setDrop(audio.currentTime);
+$("minus").onclick = () => drop != null && setDrop(drop - 0.1);
+$("plus").onclick = () => drop != null && setDrop(drop + 0.1);
+$("hear").onclick = () => { if (drop == null) return; audio.currentTime = Math.max(0, drop - 3); audio.play(); };
+$("noDrop").onclick = () => save(null);
+$("save").onclick = () => drop == null ? msg("tagMsg", "Set the drop first (or click No drop).", "err") : save(drop);
+$("skip").onclick = () => { if (cur) skipped.add(cur.name); nextSong(); };
+$("upload").onclick = uploadFiles;
+$("reload").onclick = () => loadAll().catch(e => msg("tagMsg", e.message, "err"));
+$("wave").onclick = e => { if (!dur) return; const r = e.target.getBoundingClientRect(); audio.currentTime = (e.clientX - r.left) / r.width * dur; tick(); };
+document.addEventListener("keydown", e => {
+  if (e.target.tagName === "INPUT" || !cur || $("work").hidden) return;
+  const k = e.key.toLowerCase();
+  if (k === " ") { e.preventDefault(); $("play").click(); }
+  else if (k === "d") setDrop(audio.currentTime);
+  else if (k === "arrowleft" && drop != null) { e.preventDefault(); setDrop(drop - (e.shiftKey ? 0.5 : 0.1)); }
+  else if (k === "arrowright" && drop != null) { e.preventDefault(); setDrop(drop + (e.shiftKey ? 0.5 : 0.1)); }
+  else if (k === "h") $("hear").click();
+  else if (k === "n") $("noDrop").click();
+  else if (k === "enter") { e.preventDefault(); $("save").click(); }
+});
+connect();
+</script>
+</body>
+</html>

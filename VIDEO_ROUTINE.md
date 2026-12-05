@@ -24,10 +24,10 @@ Final reply: 3 short lines.
    never read other emails or modify the mailbox. Login fails twice → log `LOGIN_FAILED`, skip `pregen`
    and step 6, but **still post** from the vault (`next` without `--wait`) — the vault must keep working
    even after the HypnoClip subscription ends.
-2. **Prepare.** `python3 -m pip install -q shazamio audioop-lts imageio-ffmpeg` (ignore failure). `python3 loopq.py pregen`.
+2. **Prepare.** `python3 -m pip install -q shazamio audioop-lts imageio-ffmpeg` (ignore failure). `python3 loopq.py pregen`. Only songs the owner tagged on the drop tagger page (loopify-sounds/drops.json) are rendered; untagged songs wait (`waiting_for_drop`, put it in the LOG notes). Rings get `drop_at` from that list. Songs now stay in the sound vault after rendering.
    **Max 3 drafts a day:** if `videos/queue.json` has a video with `posted_at` within the last 3 hours
    (UTC), this run only fills the vault: skip steps 3–5 and log `SKIPPED_POST (recent draft)`.
-3. **Pick.** `python3 loopq.py next --wait 900` → `{file, slug, length_s, label, song, countries, title}`. Videos are posted in full, no fades or trimming (renders are asked for the song's exact length). Rings videos rendered after 2026-12-05 have the ball escape on the beat drop (`drop_at`, found by loopq from the song file; none if the song has no clear drop in its first 30 s). It mixes 2 Rings : 1 Elimination : 1 Thread clash and never reuses a song from the last 6 posts; don't override its choice. It skips videos whose theme is in `light_themes` (videos/config.json; owner wants black backgrounds). Put `length_s` in the LOG notes.
+3. **Pick.** `python3 loopq.py next --wait 900` → `{file, slug, length_s, label, song, countries, title}`. Videos are posted in full, no fades or trimming (renders are asked for the song's exact length). Old videos (status `retired`, 2026-12-05) are kept for a separate TikTok and are never posted here; until new tagged renders are ready, `next` may return null — log `NO_VIDEO`. It mixes 2 Rings : 1 Elimination : 1 Thread clash and never reuses a song from the last 6 posts; don't override its choice. It skips videos whose theme is in `light_themes` (videos/config.json; owner wants black backgrounds). Put `length_s` in the LOG notes.
    If `file` is null → log `NO_VIDEO (<reason>)` and go to step 6.
 4. **Host** (TikTok pulls from a public URL; never commit videos to rankedworld). In the `loopify-media` checkout:
    `git checkout -q --orphan tmp && git rm -rqf . ; cp <file> <slug>.mp4 && git add <slug>.mp4 && git commit -qm <slug> && git push -qf origin tmp:main`.
@@ -53,7 +53,7 @@ Final reply: 3 short lines.
      `videos/LOG.md`: `| <UTC time> | <slug> | <label>/<theme>/♪ <song> | <publish_id or -> | <status; harvested N; notes> |`).
    - loopify-videos: `git add -A ready uploaded && git commit -qm "<slug> posted, N stored" && git push`.
      If a single push is refused for size, push in smaller commits.
-   - loopify-sounds (only if sounds were removed): `git add -A sounds && git commit -qm "Remove rendered sounds" && git push`.
+   - loopify-sounds: never delete or commit changes to songs or drops.json (the owner manages them on the drop tagger page).
 
 ## Fill-only runs (prompt says "FILL-ONLY")
 Do steps 1, 2 (`pregen` only), 6 and 7 — nothing else. **Never** post to TikTok, never send email, never

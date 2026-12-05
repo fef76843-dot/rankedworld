@@ -56,6 +56,11 @@ def qload():
     q = load(QUEUE)
     for k, d in (("videos", []), ("sounds", {}), ("flags_used", [])):
         q.setdefault(k, d)
+    if not q.get("drops_v2"):                    # owner 2026-12-05: the old videos go to a separate TikTok;
+        for v in q["videos"]:                    # .loopz gets a new vault rendered with hand-set drops
+            if v["status"] in ("ready", "rendering"):
+                v["status"] = "retired"          # files stay in loopify-videos/ready/ for the other account
+        q["sounds_v1"], q["sounds"], q["drops_v2"] = q["sounds"], {}, now()
     return q
 
 
@@ -129,56 +134,11 @@ def compress(src, dst):
 DROP_WINDOW = (2.0, 30.0)                    # HypnoClip: the drop must land 2-30 s into the video
 
 
-def drop_from_pcm(pcm, sr, dur=None):
-    """Beat drop = the moment the music (bass-weighted) gets much louder and stays loud.
-    pcm: mono samples (ints). Returns seconds (1 decimal) inside DROP_WINDOW, or None if no clear drop."""
-    import math
-    hop = int(sr * 0.05)
-    a = 1 - math.exp(-2 * math.pi * 150 / sr)    # one-pole low-pass at ~150 Hz for the bass
-    lp, frames, fb, ff = 0.0, [], 0.0, 0.0
-    for i, x in enumerate(pcm):
-        lp += a * (x - lp)
-        fb += lp * lp
-        ff += x * x
-        if (i + 1) % hop == 0:
-            frames.append(0.7 * math.sqrt(fb / hop) + 0.3 * math.sqrt(ff / hop))
-            fb = ff = 0.0
-    n, fps = len(frames), 20
-    if n < fps * 6:
-        return None
-    pre, post = 4 * fps, 3 * fps
-    pref = [0.0]
-    for f in frames:
-        pref.append(pref[-1] + f)
-    mean = lambda i, j: (pref[j] - pref[i]) / max(1, j - i)
-    end = min(DROP_WINDOW[1], (dur or n / fps) - 2)
-    loud = max(mean(t, t + post) for t in range(0, n - post + 1)) or 1   # loudest 3 s of the song
-    best, bt = 0, None
-    for t in range(int(DROP_WINDOW[0] * fps), min(int(end * fps), n - post) + 1):
-        after = mean(t, t + post)
-        score = after / (mean(max(0, t - pre), t) + loud * 0.02)
-        if after >= 0.6 * loud and score > best:
-            best, bt = score, t
-    if bt is None or best < 1.5:
-        return None
-    # snap to the sharpest jump close to it (the actual hit)
-    lo, hi = max(1, bt - 10), min(n - 1, bt + 6)
-    bt = max(range(lo, hi + 1), key=lambda i: frames[i] - frames[i - 1])
-    t = round(bt / fps, 1)
-    return t if DROP_WINDOW[0] <= t <= end else None
-
-
-def find_drop(path, dur=None):
-    """Beat drop of a song file in seconds, or None. Only the first 40 s are read (the drop must be <= 30 s)."""
-    import array
-    try:
-        p = subprocess.run([ffmpeg(), "-loglevel", "error", "-t", "40", "-i", path, "-ac", "1", "-ar", "11025",
-                            "-f", "s16le", "-"], capture_output=True, check=True)
-        pcm = array.array("h")
-        pcm.frombytes(p.stdout[: len(p.stdout) // 2 * 2])
-        return drop_from_pcm(pcm, 11025, dur)
-    except Exception:
-        return None
+def drops():
+    """Owner's beat drops from the drop tagger page (loopify-sounds/drops.json): {file: {"drop": s or None}}.
+    A sound becomes videos only once it is in here (None = tagged "no drop")."""
+    v = vault()
+    return load(os.path.join(os.path.dirname(v), "drops.json")) if v else {}
 
 
 def light_themes(q=None):
@@ -206,7 +166,10 @@ def cmd_pregen(_):
     budget = min(DAILY_CAP - used, MAX_PENDING - sum(v["status"] == "rendering" for v in q["videos"]))
     vdir = vault()
     files = sorted(p for p in glob.glob(os.path.join(vdir, "*")) if p.lower().endswith(EXTS)) if vdir else []
+    tags = drops()
     fresh = [p for p in files if os.path.basename(p) not in q["sounds"]]
+    waiting = [os.path.basename(p) for p in fresh if os.path.basename(p) not in tags]
+    fresh = [p for p in fresh if os.path.basename(p) in tags]    # untagged songs wait for the owner's drop
     random.shuffle(fresh)
     # sounds stored before Shazam worked: look the song up again while the file is still in the vault
     for p in files:
@@ -244,7 +207,7 @@ def cmd_pregen(_):
             if err:
                 notes.append(f"shazam {os.path.splitext(key)[0]}: {err}")
             q["sounds"][key] = {"upload_id": up["id"], "duration": up["duration"], "song": song,
-                                "drop": find_drop(path, up["duration"])}
+                                "drop": (tags.get(key) or {}).get("drop")}
         s0 = q["sounds"][key]
         picked = [v["theme"] for v in q["videos"] if v["sound"] == key]
         for tpl in missing:
@@ -253,8 +216,9 @@ def cmd_pregen(_):
             extra, countries = {}, None
             if tpl == RINGS:
                 extra["rings"] = random.choices([3000, 5000, 1000], weights=[70, 10, 20])[0]
-                if s0.get("drop"):                  # ball escapes exactly on the beat drop (owner 2026-12-05)
-                    extra["drop_at"] = s0["drop"]
+                d = s0.get("drop")                  # ball escapes exactly on the owner's beat drop (2026-12-05)
+                if d is not None and DROP_WINDOW[0] <= d <= DROP_WINDOW[1]:
+                    extra["drop_at"] = d
             elif tpl == "elimination":
                 countries = [f["label"] for f in random.sample(fl, 12)]
                 extra["names"] = ", ".join(countries)
@@ -285,7 +249,7 @@ def cmd_pregen(_):
         qsave(q)
     qsave(q)
     print(json.dumps({"submitted": len(added), "hypnoclip_used_today": used + len(added),
-                      "stopped_by": stopped, "sounds_left_in_vault": len(fresh), "notes": notes},
+                      "stopped_by": stopped, "sounds_left_in_vault": len(fresh), "waiting_for_drop": len(waiting), "notes": notes},
                      ensure_ascii=False))
 
 
@@ -337,12 +301,7 @@ def drop_finished_sounds(q):
                 except Exception as e:
                     st = type(e).__name__
                 s["hc_deleted"] = st             # 200/204 = freed; 404/405 = HypnoClip has no delete
-            if not vdir:
-                continue
-            p = os.path.join(vdir, key)
-            if os.path.exists(p):
-                os.remove(p)                     # all its videos are in the vault: the sound leaves
-                removed.append(key)
+            # songs stay in the vault now (owner 2026-12-05: keep them for re-renders)
     return removed
 
 
