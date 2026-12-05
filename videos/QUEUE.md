@@ -4,159 +4,169 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261204-156 | Thread Clash (Germany, Italy, Greece, South Africa) / toxique | without me (slowed + reverb) - Tidiet & slowed + reverb songs | READY |  |
-| loop-20261204-155 | Elimination (Philippines, DR Congo, Norway, India, Vietnam…) / forest | without me (slowed + reverb) - Tidiet & slowed + reverb songs | READY |  |
-| loop-20261204-154 | Rings 1000 / holo | without me (slowed + reverb) - Tidiet & slowed + reverb songs | READY |  |
-| loop-20261204-153 | Rings 3000 / cyber | without me (slowed + reverb) - Tidiet & slowed + reverb songs | READY |  |
-| loop-20261204-152 | Thread Clash (France, Austria, Tunisia, Lithuania) / ocean | DJ HOTEL ROOM - DJ Monte Gustavo | READY |  |
-| loop-20261204-151 | Elimination (Denmark, Romania, Ireland, Jamaica, Peru…) / holo | DJ HOTEL ROOM - DJ Monte Gustavo | READY |  |
-| loop-20261204-150 | Rings 3000 / neon | DJ HOTEL ROOM - DJ Monte Gustavo | READY |  |
-| loop-20261204-149 | Rings 3000 / rosegold | DJ HOTEL ROOM - DJ Monte Gustavo | READY |  |
-| loop-20261204-148 | Thread Clash (UK, Bulgaria, Poland, Nigeria) / aurore | Happier (Slowed + Reverb) - Marshmello & Bastille | READY |  |
-| loop-20261204-147 | Elimination (Peru, Morocco, Ghana, Vietnam, UK…) / cyber | Happier (Slowed + Reverb) - Marshmello & Bastille | READY |  |
-| loop-20261204-146 | Rings 3000 / rubis | Happier (Slowed + Reverb) - Marshmello & Bastille | READY |  |
-| loop-20261204-145 | Rings 3000 / pastel | Happier (Slowed + Reverb) - Marshmello & Bastille | READY |  |
-| loop-20261204-144 | Thread Clash (Mexico, South Korea, Denmark, Portugal) / aurore | Sarqso for the Diamond - Wizard of Loneliness | READY |  |
-| loop-20261204-143 | Elimination (Bulgaria, Canada, Cameroon, Congo, Ivory Coast…) / amethyste | Sarqso for the Diamond - Wizard of Loneliness | READY |  |
-| loop-20261204-142 | Rings 1000 / lava | Sarqso for the Diamond - Wizard of Loneliness | READY |  |
-| loop-20261204-141 | Rings 3000 / pastel | Sarqso for the Diamond - Wizard of Loneliness | READY |  |
-| loop-20261204-140 | Thread Clash (Spain, Algeria, Ukraine, Philippines) / toxique | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | READY |  |
-| loop-20261204-139 | Elimination (Gabon, Portugal, Ireland, South Korea, Turkey…) / arctique | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | READY |  |
-| loop-20261204-138 | Rings 1000 / cyber | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | READY |  |
-| loop-20261204-137 | Rings 1000 / glace | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | READY |  |
-| loop-20261204-136 | Thread Clash (Japan, Ireland, Chile, Romania) / neon | Royalty (Slowed) - slowed songs & Lethargic Sounds | READY |  |
-| loop-20261204-135 | Elimination (Bulgaria, China, Pakistan, France, Hungary…) / candy | Royalty (Slowed) - slowed songs & Lethargic Sounds | READY |  |
-| loop-20261204-134 | Rings 3000 / cyber | Royalty (Slowed) - slowed songs & Lethargic Sounds | READY |  |
-| loop-20261204-133 | Rings 3000 / holo | Royalty (Slowed) - slowed songs & Lethargic Sounds | READY |  |
-| loop-20261204-132 | Thread Clash (Congo, Ghana, Belgium, Estonia) / aurore | All I Want for Christmas Is You - Mariah Carey | READY |  |
-| loop-20261204-131 | Elimination (Ireland, Indonesia, Austria, Germany, Italy…) / glace | All I Want for Christmas Is You - Mariah Carey | READY |  |
-| loop-20261204-130 | Rings 3000 / ocean | All I Want for Christmas Is You - Mariah Carey | READY |  |
-| loop-20261204-129 | Rings 3000 / rosegold | All I Want for Christmas Is You - Mariah Carey | READY |  |
-| loop-20261204-128 | Thread Clash (Philippines, Congo, Italy, Mali) / aurore | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | READY |  |
-| loop-20261204-127 | Elimination (UK, Lithuania, Tunisia, Argentina, Gabon…) / holo | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | READY |  |
-| loop-20261204-126 | Rings 3000 / neon | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | READY |  |
-| loop-20261204-125 | Rings 3000 / arctique | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | READY |  |
-| loop-20261204-124 | Thread Clash (Austria, Belgium, Ukraine, Indonesia) / aurore | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | READY |  |
-| loop-20261204-123 | Elimination (DR Congo, Senegal, Spain, Canada, Thailand…) / glace | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | READY |  |
-| loop-20261204-122 | Rings 3000 / amethyste | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | READY |  |
-| loop-20261204-121 | Rings 3000 / holo | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | READY |  |
-| loop-20261204-120 | Thread Clash (Colombia, Madagascar, Bangladesh, Estonia) / sunset | lyricstiktok_mp3 (6).mp3 | READY |  |
-| loop-20261204-119 | Elimination (Armenia, Switzerland, Morocco, South Korea, Ghana…) / arctique | lyricstiktok_mp3 (6).mp3 | READY |  |
-| loop-20261204-118 | Rings 3000 / glace | lyricstiktok_mp3 (6).mp3 | READY |  |
-| loop-20261204-117 | Rings 3000 / amethyste | lyricstiktok_mp3 (6).mp3 | READY |  |
-| loop-20261204-116 | Thread Clash (China, Hungary, Canada, Norway) / cosmos | Way down We Go (Slowed Down Version) - KALEO | READY |  |
-| loop-20261204-115 | Elimination (Mali, Thailand, Benin, Gabon, Spain…) / ocean | Way down We Go (Slowed Down Version) - KALEO | READY |  |
-| loop-20261204-114 | Rings 1000 / forest | Way down We Go (Slowed Down Version) - KALEO | READY |  |
-| loop-20261204-113 | Rings 3000 / lava | Way down We Go (Slowed Down Version) - KALEO | READY |  |
-| loop-20261204-112 | Thread Clash (Gabon, Brazil, Jamaica, Poland) / synthwave | Don't Go Away - Gorbunoff | READY |  |
-| loop-20261204-111 | Elimination (Bangladesh, Congo, Greece, Colombia, Gabon…) / neon | Don't Go Away - Gorbunoff | READY |  |
-| loop-20261204-110 | Rings 3000 / forest | Don't Go Away - Gorbunoff | READY |  |
-| loop-20261204-109 | Rings 3000 / holo | Don't Go Away - Gorbunoff | READY |  |
-| loop-20261204-108 | Thread Clash (England, Japan, Mexico, Portugal) / amethyste | Boom Clap - Charli xcx | READY |  |
-| loop-20261204-107 | Elimination (Germany, Bangladesh, China, Ireland, Madagascar…) / glace | Boom Clap - Charli xcx | READY |  |
-| loop-20261204-106 | Rings 1000 / neon | Boom Clap - Charli xcx | READY |  |
-| loop-20261204-105 | Rings 3000 / toxique | Boom Clap - Charli xcx | READY |  |
-| loop-20261204-104 | Thread Clash (Ghana, Czechia, Sweden, Lithuania) / rubis | Unstoppable (Slowed & Reverb) - Sia & Slater | READY |  |
-| loop-20261204-103 | Elimination (Italy, Jamaica, Portugal, Philippines, Bangladesh…) / cyber | Unstoppable (Slowed & Reverb) - Sia & Slater | READY |  |
-| loop-20261204-102 | Rings 1000 / neon | Unstoppable (Slowed & Reverb) - Sia & Slater | READY |  |
-| loop-20261204-101 | Rings 3000 / holo | Unstoppable (Slowed & Reverb) - Sia & Slater | READY |  |
-| loop-20261204-100 | Thread Clash (Senegal, Germany, Romania, Benin) / pastel | lyricstiktok_mp3 (23).mp3 | READY |  |
-| loop-20261204-099 | Elimination (Ghana, Senegal, Congo, Switzerland, Indonesia…) / ocean | lyricstiktok_mp3 (23).mp3 | READY |  |
-| loop-20261204-098 | Rings 3000 / cosmos | lyricstiktok_mp3 (23).mp3 | READY |  |
-| loop-20261204-097 | Rings 3000 / cyber | lyricstiktok_mp3 (23).mp3 | READY |  |
-| loop-20261204-096 | Thread Clash (Vietnam, India, Morocco, Finland) / pastel | lyricstiktok_mp3 (16).mp3 | READY |  |
-| loop-20261204-095 | Elimination (Gabon, Bulgaria, Thailand, Tunisia, Nigeria…) / cosmos | lyricstiktok_mp3 (16).mp3 | READY |  |
-| loop-20261204-094 | Rings 3000 / neon | lyricstiktok_mp3 (16).mp3 | READY |  |
-| loop-20261204-093 | Rings 3000 / cyber | lyricstiktok_mp3 (16).mp3 | READY |  |
-| loop-20261204-092 | Thread Clash (Spain, Denmark, Greece, Armenia) / holo | Love Yourself (Slowed) [Remix] - Music Factory | READY |  |
-| loop-20261204-091 | Elimination (Ghana, Japan, Lithuania, Philippines, Norway…) / cyber | Love Yourself (Slowed) [Remix] - Music Factory | READY |  |
-| loop-20261204-090 | Rings 3000 / toxique | Love Yourself (Slowed) [Remix] - Music Factory | READY |  |
-| loop-20261204-089 | Rings 1000 / forest | Love Yourself (Slowed) [Remix] - Music Factory | READY |  |
-| loop-20261204-088 | Thread Clash (Ivory Coast, Turkey, Algeria, Ireland) / pastel | Right Round - Flo Rida Feat. Ke$ha | READY |  |
-| loop-20261204-087 | Elimination (Belgium, Estonia, India, Italy, Switzerland…) / rosegold | Right Round - Flo Rida Feat. Ke$ha | READY |  |
-| loop-20261204-086 | Rings 3000 / glace | Right Round - Flo Rida Feat. Ke$ha | READY |  |
-| loop-20261204-085 | Rings 3000 / cyber | Right Round - Flo Rida Feat. Ke$ha | READY |  |
-| loop-20261204-084 | Thread Clash (Pakistan, Argentina, Peru, DR Congo) / cosmos | 平日の喧騒 - Anna marie izquierdo | READY |  |
-| loop-20261204-083 | Elimination (Netherlands, Guinea, Canada, Brazil, Costa Rica…) / rosegold | 平日の喧騒 - Anna marie izquierdo | READY |  |
-| loop-20261204-082 | Rings 1000 / glace | 平日の喧騒 - Anna marie izquierdo | READY |  |
-| loop-20261204-081 | Rings 3000 / rubis | 平日の喧騒 - Anna marie izquierdo | READY |  |
-| loop-20261204-080 | Thread Clash (Tunisia, South Korea, Netherlands, South Africa) / ocean | lyricstiktok_mp3 (10).mp3 | READY |  |
-| loop-20261204-079 | Elimination (Brazil, Thailand, Belgium, Mexico, Turkey…) / pastel | lyricstiktok_mp3 (10).mp3 | READY |  |
-| loop-20261204-078 | Rings 1000 / amethyste | lyricstiktok_mp3 (10).mp3 | READY |  |
-| loop-20261204-077 | Rings 3000 / rubis | lyricstiktok_mp3 (10).mp3 | READY |  |
-| loop-20261203-076 | Thread Clash (Nigeria, Guinea, Iceland, France) / sunset | Headlock - Imogen Heap | READY |  |
-| loop-20261203-075 | Elimination (England, DR Congo, Congo, Guinea, Morocco…) / pastel | Headlock - Imogen Heap | READY |  |
-| loop-20261203-074 | Rings 1000 / cyber | Headlock - Imogen Heap | READY |  |
-| loop-20261203-073 | Rings 3000 / forest | Headlock - Imogen Heap | READY |  |
-| loop-20261203-072 | Thread Clash (Switzerland, UK, Chile, Bulgaria) / rubis | Demons (Slow + Reverb) - Ashton Wolf | READY |  |
-| loop-20261203-071 | Elimination (Bulgaria, Pakistan, Estonia, Japan, Peru…) / pastel | Demons (Slow + Reverb) - Ashton Wolf | READY |  |
-| loop-20261203-070 | Rings 1000 / glace | Demons (Slow + Reverb) - Ashton Wolf | READY |  |
-| loop-20261203-069 | Rings 3000 / rosegold | Demons (Slow + Reverb) - Ashton Wolf | READY |  |
-| loop-20261203-068 | Thread Clash (Thailand, USA, Costa Rica, Cameroon) / candy | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | READY |  |
-| loop-20261203-067 | Elimination (Mexico, Iceland, Netherlands, Costa Rica, Thailand…) / amethyste | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | READY |  |
-| loop-20261203-066 | Rings 3000 / pastel | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | READY |  |
-| loop-20261203-065 | Rings 3000 / sunset | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | READY |  |
-| loop-20261203-064 | Thread Clash (Jamaica, Madagascar, Spain, Lithuania) / toxique | High Hopes - Panic! At the Disco | READY |  |
-| loop-20261203-063 | Elimination (Madagascar, Ghana, Netherlands, Mali, Germany…) / pastel | High Hopes - Panic! At the Disco | READY |  |
-| loop-20261203-062 | Rings 3000 / rubis | High Hopes - Panic! At the Disco | READY |  |
-| loop-20261203-061 | Rings 3000 / candy | High Hopes - Panic! At the Disco | READY |  |
-| loop-20261203-060 | Thread Clash (Cameroon, Switzerland, Austria, Brazil) / forest | Another Love (slowed down) - Tom Odell | READY |  |
-| loop-20261203-059 | Elimination (Nigeria, England, Vietnam, Argentina, Philippines…) / toxique | Another Love (slowed down) - Tom Odell | READY |  |
-| loop-20261203-058 | Rings 3000 / lava | Another Love (slowed down) - Tom Odell | READY |  |
-| loop-20261203-057 | Rings 3000 / glace | Another Love (slowed down) - Tom Odell | READY |  |
-| loop-20261203-056 | Thread Clash (Finland, Ivory Coast, Hungary, Canada) / aurore | Umbrella - Rihanna Feat. Jay-Z | READY |  |
-| loop-20261203-055 | Elimination (Switzerland, Costa Rica, Colombia, Argentina, Hungary…) / lava | Umbrella - Rihanna Feat. Jay-Z | READY |  |
-| loop-20261203-054 | Rings 3000 / rubis | Umbrella - Rihanna Feat. Jay-Z | READY |  |
-| loop-20261203-053 | Rings 1000 / pastel | Umbrella - Rihanna Feat. Jay-Z | READY |  |
-| loop-20261203-052 | Thread Clash (USA, Poland, Thailand, South Africa) / cyber | Firstsight - RAWINTHEVOID | READY |  |
-| loop-20261203-051 | Elimination (Greece, Ukraine, Costa Rica, Portugal, Pakistan…) / arctique | Firstsight - RAWINTHEVOID | READY |  |
-| loop-20261203-050 | Rings 1000 / aurore | Firstsight - RAWINTHEVOID | READY |  |
-| loop-20261203-049 | Rings 3000 / synthwave | Firstsight - RAWINTHEVOID | READY |  |
-| loop-20261203-048 | Thread Clash (Argentina, Netherlands, Sweden, Tunisia) / aurore | Just Give Me a Reason (feat. Nate Ruess) - P!nk | READY |  |
-| loop-20261203-047 | Elimination (Germany, South Korea, India, Iceland, Brazil…) / neon | Just Give Me a Reason (feat. Nate Ruess) - P!nk | READY |  |
-| loop-20261203-046 | Rings 3000 / toxique | Just Give Me a Reason (feat. Nate Ruess) - P!nk | READY |  |
-| loop-20261203-045 | Rings 1000 / glace | Just Give Me a Reason (feat. Nate Ruess) - P!nk | READY |  |
-| loop-20261203-044 | Thread Clash (Nigeria, UK, England, Portugal) / cosmos | Prom Queen - Beach Bunny | READY |  |
-| loop-20261203-043 | Elimination (Thailand, Hungary, Greece, Algeria, Romania…) / arctique | Prom Queen - Beach Bunny | READY |  |
-| loop-20261203-042 | Rings 3000 / candy | Prom Queen - Beach Bunny | READY |  |
-| loop-20261203-041 | Rings 3000 / holo | Prom Queen - Beach Bunny | READY |  |
-| loop-20261203-040 | Thread Clash (Mexico, Czechia, Armenia, Algeria) / toxique | lyricstiktok_mp3 (4).mp3 | READY |  |
-| loop-20261203-039 | Elimination (Estonia, Romania, Costa Rica, England, Thailand…) / rubis | lyricstiktok_mp3 (4).mp3 | READY |  |
-| loop-20261203-038 | Rings 3000 / glace | lyricstiktok_mp3 (4).mp3 | READY |  |
-| loop-20261203-037 | Rings 3000 / rosegold | lyricstiktok_mp3 (4).mp3 | READY |  |
-| loop-20261203-036 | Thread Clash (Belgium, Romania, Peru, Morocco) / cosmos | lyricstiktok_mp3 (17).mp3 | READY |  |
-| loop-20261203-035 | Elimination (USA, Turkey, India, Belgium, Congo…) / pastel | lyricstiktok_mp3 (17).mp3 | READY |  |
-| loop-20261203-034 | Rings 3000 / toxique | lyricstiktok_mp3 (17).mp3 | READY |  |
-| loop-20261203-033 | Rings 3000 / synthwave | lyricstiktok_mp3 (17).mp3 | READY |  |
-| loop-20261203-032 | Thread Clash (Congo, DR Congo, Senegal, Colombia) / cosmos | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | READY |  |
-| loop-20261203-031 | Elimination (Romania, Philippines, Lithuania, Mali, Benin…) / cyber | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | READY |  |
-| loop-20261203-030 | Rings 3000 / sunset | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | READY |  |
-| loop-20261203-029 | Rings 3000 / glace | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | READY |  |
-| loop-20261203-028 | Thread Clash (Ireland, Bulgaria, Indonesia, Bangladesh) / arctique | lyricstiktok_mp3 (2).mp3 | READY |  |
-| loop-20261203-027 | Elimination (Bangladesh, Costa Rica, Italy, Denmark, Spain…) / glace | lyricstiktok_mp3 (2).mp3 | READY |  |
-| loop-20261203-026 | Rings 5000 / amethyste | lyricstiktok_mp3 (2).mp3 | READY |  |
-| loop-20261203-025 | Rings 1000 / aurore | lyricstiktok_mp3 (2).mp3 | READY |  |
-| loop-20261203-024 | Thread Clash (South Korea, Pakistan, Turkey, Denmark) / glace | lyricstiktok_mp3 (7).mp3 | READY |  |
-| loop-20261203-023 | Elimination (Costa Rica, Hungary, Bulgaria, Nigeria, Italy…) / pastel | lyricstiktok_mp3 (7).mp3 | READY |  |
-| loop-20261203-022 | Rings 3000 / toxique | lyricstiktok_mp3 (7).mp3 | READY |  |
-| loop-20261203-021 | Rings 1000 / rubis | lyricstiktok_mp3 (7).mp3 | READY |  |
-| loop-20261203-020 | Thread Clash (Benin, China, Greece, Japan) / sunset | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | READY |  |
-| loop-20261203-019 | Elimination (Netherlands, Peru, Japan, South Korea, China…) / synthwave | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | READY |  |
-| loop-20261203-018 | Rings 3000 / toxique | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | READY |  |
+| loop-20261205-166 | Rings 3000 / holo | Another Love (slowed down) - Tom Odell | RENDERING |  |
+| loop-20261205-165 | Rings 3000 / candy | Another Love (slowed down) - Tom Odell | RENDERING |  |
+| loop-20261205-164 | Thread Clash (Thailand, England, Jamaica, Costa Rica) / sunset | lyricstiktok_mp3 (2).mp3 | RENDERING |  |
+| loop-20261205-163 | Elimination (England, Colombia, USA, Nigeria, Philippines…) / cyber | lyricstiktok_mp3 (2).mp3 | RENDERING |  |
+| loop-20261205-162 | Rings 1000 / synthwave | lyricstiktok_mp3 (2).mp3 | RENDERING |  |
+| loop-20261205-161 | Rings 3000 / rubis | lyricstiktok_mp3 (2).mp3 | RENDERING |  |
+| loop-20261205-160 | Thread Clash (USA, Mali, Colombia, Iceland) / ocean | Stolen From Each Other - Nova Charisma | RENDERING |  |
+| loop-20261205-159 | Elimination (Romania, Brazil, Hungary, England, Italy…) / candy | Stolen From Each Other - Nova Charisma | RENDERING |  |
+| loop-20261205-158 | Rings 1000 / arctique | Stolen From Each Other - Nova Charisma | RENDERING |  |
+| loop-20261205-157 | Rings 3000 / synthwave | Stolen From Each Other - Nova Charisma | RENDERING |  |
+| loop-20261204-156 | Thread Clash (Germany, Italy, Greece, South Africa) / toxique | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RETIRED |  |
+| loop-20261204-155 | Elimination (Philippines, DR Congo, Norway, India, Vietnam…) / forest | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RETIRED |  |
+| loop-20261204-154 | Rings 1000 / holo | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RETIRED |  |
+| loop-20261204-153 | Rings 3000 / cyber | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RETIRED |  |
+| loop-20261204-152 | Thread Clash (France, Austria, Tunisia, Lithuania) / ocean | DJ HOTEL ROOM - DJ Monte Gustavo | RETIRED |  |
+| loop-20261204-151 | Elimination (Denmark, Romania, Ireland, Jamaica, Peru…) / holo | DJ HOTEL ROOM - DJ Monte Gustavo | RETIRED |  |
+| loop-20261204-150 | Rings 3000 / neon | DJ HOTEL ROOM - DJ Monte Gustavo | RETIRED |  |
+| loop-20261204-149 | Rings 3000 / rosegold | DJ HOTEL ROOM - DJ Monte Gustavo | RETIRED |  |
+| loop-20261204-148 | Thread Clash (UK, Bulgaria, Poland, Nigeria) / aurore | Happier (Slowed + Reverb) - Marshmello & Bastille | RETIRED |  |
+| loop-20261204-147 | Elimination (Peru, Morocco, Ghana, Vietnam, UK…) / cyber | Happier (Slowed + Reverb) - Marshmello & Bastille | RETIRED |  |
+| loop-20261204-146 | Rings 3000 / rubis | Happier (Slowed + Reverb) - Marshmello & Bastille | RETIRED |  |
+| loop-20261204-145 | Rings 3000 / pastel | Happier (Slowed + Reverb) - Marshmello & Bastille | RETIRED |  |
+| loop-20261204-144 | Thread Clash (Mexico, South Korea, Denmark, Portugal) / aurore | Sarqso for the Diamond - Wizard of Loneliness | RETIRED |  |
+| loop-20261204-143 | Elimination (Bulgaria, Canada, Cameroon, Congo, Ivory Coast…) / amethyste | Sarqso for the Diamond - Wizard of Loneliness | RETIRED |  |
+| loop-20261204-142 | Rings 1000 / lava | Sarqso for the Diamond - Wizard of Loneliness | RETIRED |  |
+| loop-20261204-141 | Rings 3000 / pastel | Sarqso for the Diamond - Wizard of Loneliness | RETIRED |  |
+| loop-20261204-140 | Thread Clash (Spain, Algeria, Ukraine, Philippines) / toxique | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RETIRED |  |
+| loop-20261204-139 | Elimination (Gabon, Portugal, Ireland, South Korea, Turkey…) / arctique | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RETIRED |  |
+| loop-20261204-138 | Rings 1000 / cyber | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RETIRED |  |
+| loop-20261204-137 | Rings 1000 / glace | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RETIRED |  |
+| loop-20261204-136 | Thread Clash (Japan, Ireland, Chile, Romania) / neon | Royalty (Slowed) - slowed songs & Lethargic Sounds | RETIRED |  |
+| loop-20261204-135 | Elimination (Bulgaria, China, Pakistan, France, Hungary…) / candy | Royalty (Slowed) - slowed songs & Lethargic Sounds | RETIRED |  |
+| loop-20261204-134 | Rings 3000 / cyber | Royalty (Slowed) - slowed songs & Lethargic Sounds | RETIRED |  |
+| loop-20261204-133 | Rings 3000 / holo | Royalty (Slowed) - slowed songs & Lethargic Sounds | RETIRED |  |
+| loop-20261204-132 | Thread Clash (Congo, Ghana, Belgium, Estonia) / aurore | All I Want for Christmas Is You - Mariah Carey | RETIRED |  |
+| loop-20261204-131 | Elimination (Ireland, Indonesia, Austria, Germany, Italy…) / glace | All I Want for Christmas Is You - Mariah Carey | RETIRED |  |
+| loop-20261204-130 | Rings 3000 / ocean | All I Want for Christmas Is You - Mariah Carey | RETIRED |  |
+| loop-20261204-129 | Rings 3000 / rosegold | All I Want for Christmas Is You - Mariah Carey | RETIRED |  |
+| loop-20261204-128 | Thread Clash (Philippines, Congo, Italy, Mali) / aurore | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RETIRED |  |
+| loop-20261204-127 | Elimination (UK, Lithuania, Tunisia, Argentina, Gabon…) / holo | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RETIRED |  |
+| loop-20261204-126 | Rings 3000 / neon | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RETIRED |  |
+| loop-20261204-125 | Rings 3000 / arctique | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RETIRED |  |
+| loop-20261204-124 | Thread Clash (Austria, Belgium, Ukraine, Indonesia) / aurore | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RETIRED |  |
+| loop-20261204-123 | Elimination (DR Congo, Senegal, Spain, Canada, Thailand…) / glace | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RETIRED |  |
+| loop-20261204-122 | Rings 3000 / amethyste | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RETIRED |  |
+| loop-20261204-121 | Rings 3000 / holo | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RETIRED |  |
+| loop-20261204-120 | Thread Clash (Colombia, Madagascar, Bangladesh, Estonia) / sunset | lyricstiktok_mp3 (6).mp3 | RETIRED |  |
+| loop-20261204-119 | Elimination (Armenia, Switzerland, Morocco, South Korea, Ghana…) / arctique | lyricstiktok_mp3 (6).mp3 | RETIRED |  |
+| loop-20261204-118 | Rings 3000 / glace | lyricstiktok_mp3 (6).mp3 | RETIRED |  |
+| loop-20261204-117 | Rings 3000 / amethyste | lyricstiktok_mp3 (6).mp3 | RETIRED |  |
+| loop-20261204-116 | Thread Clash (China, Hungary, Canada, Norway) / cosmos | Way down We Go (Slowed Down Version) - KALEO | RETIRED |  |
+| loop-20261204-115 | Elimination (Mali, Thailand, Benin, Gabon, Spain…) / ocean | Way down We Go (Slowed Down Version) - KALEO | RETIRED |  |
+| loop-20261204-114 | Rings 1000 / forest | Way down We Go (Slowed Down Version) - KALEO | RETIRED |  |
+| loop-20261204-113 | Rings 3000 / lava | Way down We Go (Slowed Down Version) - KALEO | RETIRED |  |
+| loop-20261204-112 | Thread Clash (Gabon, Brazil, Jamaica, Poland) / synthwave | Don't Go Away - Gorbunoff | RETIRED |  |
+| loop-20261204-111 | Elimination (Bangladesh, Congo, Greece, Colombia, Gabon…) / neon | Don't Go Away - Gorbunoff | RETIRED |  |
+| loop-20261204-110 | Rings 3000 / forest | Don't Go Away - Gorbunoff | RETIRED |  |
+| loop-20261204-109 | Rings 3000 / holo | Don't Go Away - Gorbunoff | RETIRED |  |
+| loop-20261204-108 | Thread Clash (England, Japan, Mexico, Portugal) / amethyste | Boom Clap - Charli xcx | RETIRED |  |
+| loop-20261204-107 | Elimination (Germany, Bangladesh, China, Ireland, Madagascar…) / glace | Boom Clap - Charli xcx | RETIRED |  |
+| loop-20261204-106 | Rings 1000 / neon | Boom Clap - Charli xcx | RETIRED |  |
+| loop-20261204-105 | Rings 3000 / toxique | Boom Clap - Charli xcx | RETIRED |  |
+| loop-20261204-104 | Thread Clash (Ghana, Czechia, Sweden, Lithuania) / rubis | Unstoppable (Slowed & Reverb) - Sia & Slater | RETIRED |  |
+| loop-20261204-103 | Elimination (Italy, Jamaica, Portugal, Philippines, Bangladesh…) / cyber | Unstoppable (Slowed & Reverb) - Sia & Slater | RETIRED |  |
+| loop-20261204-102 | Rings 1000 / neon | Unstoppable (Slowed & Reverb) - Sia & Slater | RETIRED |  |
+| loop-20261204-101 | Rings 3000 / holo | Unstoppable (Slowed & Reverb) - Sia & Slater | RETIRED |  |
+| loop-20261204-100 | Thread Clash (Senegal, Germany, Romania, Benin) / pastel | lyricstiktok_mp3 (23).mp3 | RETIRED |  |
+| loop-20261204-099 | Elimination (Ghana, Senegal, Congo, Switzerland, Indonesia…) / ocean | lyricstiktok_mp3 (23).mp3 | RETIRED |  |
+| loop-20261204-098 | Rings 3000 / cosmos | lyricstiktok_mp3 (23).mp3 | RETIRED |  |
+| loop-20261204-097 | Rings 3000 / cyber | lyricstiktok_mp3 (23).mp3 | RETIRED |  |
+| loop-20261204-096 | Thread Clash (Vietnam, India, Morocco, Finland) / pastel | lyricstiktok_mp3 (16).mp3 | RETIRED |  |
+| loop-20261204-095 | Elimination (Gabon, Bulgaria, Thailand, Tunisia, Nigeria…) / cosmos | lyricstiktok_mp3 (16).mp3 | RETIRED |  |
+| loop-20261204-094 | Rings 3000 / neon | lyricstiktok_mp3 (16).mp3 | RETIRED |  |
+| loop-20261204-093 | Rings 3000 / cyber | lyricstiktok_mp3 (16).mp3 | RETIRED |  |
+| loop-20261204-092 | Thread Clash (Spain, Denmark, Greece, Armenia) / holo | Love Yourself (Slowed) [Remix] - Music Factory | RETIRED |  |
+| loop-20261204-091 | Elimination (Ghana, Japan, Lithuania, Philippines, Norway…) / cyber | Love Yourself (Slowed) [Remix] - Music Factory | RETIRED |  |
+| loop-20261204-090 | Rings 3000 / toxique | Love Yourself (Slowed) [Remix] - Music Factory | RETIRED |  |
+| loop-20261204-089 | Rings 1000 / forest | Love Yourself (Slowed) [Remix] - Music Factory | RETIRED |  |
+| loop-20261204-088 | Thread Clash (Ivory Coast, Turkey, Algeria, Ireland) / pastel | Right Round - Flo Rida Feat. Ke$ha | RETIRED |  |
+| loop-20261204-087 | Elimination (Belgium, Estonia, India, Italy, Switzerland…) / rosegold | Right Round - Flo Rida Feat. Ke$ha | RETIRED |  |
+| loop-20261204-086 | Rings 3000 / glace | Right Round - Flo Rida Feat. Ke$ha | RETIRED |  |
+| loop-20261204-085 | Rings 3000 / cyber | Right Round - Flo Rida Feat. Ke$ha | RETIRED |  |
+| loop-20261204-084 | Thread Clash (Pakistan, Argentina, Peru, DR Congo) / cosmos | 平日の喧騒 - Anna marie izquierdo | RETIRED |  |
+| loop-20261204-083 | Elimination (Netherlands, Guinea, Canada, Brazil, Costa Rica…) / rosegold | 平日の喧騒 - Anna marie izquierdo | RETIRED |  |
+| loop-20261204-082 | Rings 1000 / glace | 平日の喧騒 - Anna marie izquierdo | RETIRED |  |
+| loop-20261204-081 | Rings 3000 / rubis | 平日の喧騒 - Anna marie izquierdo | RETIRED |  |
+| loop-20261204-080 | Thread Clash (Tunisia, South Korea, Netherlands, South Africa) / ocean | lyricstiktok_mp3 (10).mp3 | RETIRED |  |
+| loop-20261204-079 | Elimination (Brazil, Thailand, Belgium, Mexico, Turkey…) / pastel | lyricstiktok_mp3 (10).mp3 | RETIRED |  |
+| loop-20261204-078 | Rings 1000 / amethyste | lyricstiktok_mp3 (10).mp3 | RETIRED |  |
+| loop-20261204-077 | Rings 3000 / rubis | lyricstiktok_mp3 (10).mp3 | RETIRED |  |
+| loop-20261203-076 | Thread Clash (Nigeria, Guinea, Iceland, France) / sunset | Headlock - Imogen Heap | RETIRED |  |
+| loop-20261203-075 | Elimination (England, DR Congo, Congo, Guinea, Morocco…) / pastel | Headlock - Imogen Heap | RETIRED |  |
+| loop-20261203-074 | Rings 1000 / cyber | Headlock - Imogen Heap | RETIRED |  |
+| loop-20261203-073 | Rings 3000 / forest | Headlock - Imogen Heap | RETIRED |  |
+| loop-20261203-072 | Thread Clash (Switzerland, UK, Chile, Bulgaria) / rubis | Demons (Slow + Reverb) - Ashton Wolf | RETIRED |  |
+| loop-20261203-071 | Elimination (Bulgaria, Pakistan, Estonia, Japan, Peru…) / pastel | Demons (Slow + Reverb) - Ashton Wolf | RETIRED |  |
+| loop-20261203-070 | Rings 1000 / glace | Demons (Slow + Reverb) - Ashton Wolf | RETIRED |  |
+| loop-20261203-069 | Rings 3000 / rosegold | Demons (Slow + Reverb) - Ashton Wolf | RETIRED |  |
+| loop-20261203-068 | Thread Clash (Thailand, USA, Costa Rica, Cameroon) / candy | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RETIRED |  |
+| loop-20261203-067 | Elimination (Mexico, Iceland, Netherlands, Costa Rica, Thailand…) / amethyste | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RETIRED |  |
+| loop-20261203-066 | Rings 3000 / pastel | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RETIRED |  |
+| loop-20261203-065 | Rings 3000 / sunset | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RETIRED |  |
+| loop-20261203-064 | Thread Clash (Jamaica, Madagascar, Spain, Lithuania) / toxique | High Hopes - Panic! At the Disco | RETIRED |  |
+| loop-20261203-063 | Elimination (Madagascar, Ghana, Netherlands, Mali, Germany…) / pastel | High Hopes - Panic! At the Disco | RETIRED |  |
+| loop-20261203-062 | Rings 3000 / rubis | High Hopes - Panic! At the Disco | RETIRED |  |
+| loop-20261203-061 | Rings 3000 / candy | High Hopes - Panic! At the Disco | RETIRED |  |
+| loop-20261203-060 | Thread Clash (Cameroon, Switzerland, Austria, Brazil) / forest | Another Love (slowed down) - Tom Odell | RETIRED |  |
+| loop-20261203-059 | Elimination (Nigeria, England, Vietnam, Argentina, Philippines…) / toxique | Another Love (slowed down) - Tom Odell | RETIRED |  |
+| loop-20261203-058 | Rings 3000 / lava | Another Love (slowed down) - Tom Odell | RETIRED |  |
+| loop-20261203-057 | Rings 3000 / glace | Another Love (slowed down) - Tom Odell | RETIRED |  |
+| loop-20261203-056 | Thread Clash (Finland, Ivory Coast, Hungary, Canada) / aurore | Umbrella - Rihanna Feat. Jay-Z | RETIRED |  |
+| loop-20261203-055 | Elimination (Switzerland, Costa Rica, Colombia, Argentina, Hungary…) / lava | Umbrella - Rihanna Feat. Jay-Z | RETIRED |  |
+| loop-20261203-054 | Rings 3000 / rubis | Umbrella - Rihanna Feat. Jay-Z | RETIRED |  |
+| loop-20261203-053 | Rings 1000 / pastel | Umbrella - Rihanna Feat. Jay-Z | RETIRED |  |
+| loop-20261203-052 | Thread Clash (USA, Poland, Thailand, South Africa) / cyber | Firstsight - RAWINTHEVOID | RETIRED |  |
+| loop-20261203-051 | Elimination (Greece, Ukraine, Costa Rica, Portugal, Pakistan…) / arctique | Firstsight - RAWINTHEVOID | RETIRED |  |
+| loop-20261203-050 | Rings 1000 / aurore | Firstsight - RAWINTHEVOID | RETIRED |  |
+| loop-20261203-049 | Rings 3000 / synthwave | Firstsight - RAWINTHEVOID | RETIRED |  |
+| loop-20261203-048 | Thread Clash (Argentina, Netherlands, Sweden, Tunisia) / aurore | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RETIRED |  |
+| loop-20261203-047 | Elimination (Germany, South Korea, India, Iceland, Brazil…) / neon | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RETIRED |  |
+| loop-20261203-046 | Rings 3000 / toxique | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RETIRED |  |
+| loop-20261203-045 | Rings 1000 / glace | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RETIRED |  |
+| loop-20261203-044 | Thread Clash (Nigeria, UK, England, Portugal) / cosmos | Prom Queen - Beach Bunny | RETIRED |  |
+| loop-20261203-043 | Elimination (Thailand, Hungary, Greece, Algeria, Romania…) / arctique | Prom Queen - Beach Bunny | RETIRED |  |
+| loop-20261203-042 | Rings 3000 / candy | Prom Queen - Beach Bunny | RETIRED |  |
+| loop-20261203-041 | Rings 3000 / holo | Prom Queen - Beach Bunny | RETIRED |  |
+| loop-20261203-040 | Thread Clash (Mexico, Czechia, Armenia, Algeria) / toxique | lyricstiktok_mp3 (4).mp3 | RETIRED |  |
+| loop-20261203-039 | Elimination (Estonia, Romania, Costa Rica, England, Thailand…) / rubis | lyricstiktok_mp3 (4).mp3 | RETIRED |  |
+| loop-20261203-038 | Rings 3000 / glace | lyricstiktok_mp3 (4).mp3 | RETIRED |  |
+| loop-20261203-037 | Rings 3000 / rosegold | lyricstiktok_mp3 (4).mp3 | RETIRED |  |
+| loop-20261203-036 | Thread Clash (Belgium, Romania, Peru, Morocco) / cosmos | lyricstiktok_mp3 (17).mp3 | RETIRED |  |
+| loop-20261203-035 | Elimination (USA, Turkey, India, Belgium, Congo…) / pastel | lyricstiktok_mp3 (17).mp3 | RETIRED |  |
+| loop-20261203-034 | Rings 3000 / toxique | lyricstiktok_mp3 (17).mp3 | RETIRED |  |
+| loop-20261203-033 | Rings 3000 / synthwave | lyricstiktok_mp3 (17).mp3 | RETIRED |  |
+| loop-20261203-032 | Thread Clash (Congo, DR Congo, Senegal, Colombia) / cosmos | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | RETIRED |  |
+| loop-20261203-031 | Elimination (Romania, Philippines, Lithuania, Mali, Benin…) / cyber | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | RETIRED |  |
+| loop-20261203-030 | Rings 3000 / sunset | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | RETIRED |  |
+| loop-20261203-029 | Rings 3000 / glace | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | RETIRED |  |
+| loop-20261203-028 | Thread Clash (Ireland, Bulgaria, Indonesia, Bangladesh) / arctique | lyricstiktok_mp3 (2).mp3 | RETIRED |  |
+| loop-20261203-027 | Elimination (Bangladesh, Costa Rica, Italy, Denmark, Spain…) / glace | lyricstiktok_mp3 (2).mp3 | RETIRED |  |
+| loop-20261203-026 | Rings 5000 / amethyste | lyricstiktok_mp3 (2).mp3 | RETIRED |  |
+| loop-20261203-025 | Rings 1000 / aurore | lyricstiktok_mp3 (2).mp3 | RETIRED |  |
+| loop-20261203-024 | Thread Clash (South Korea, Pakistan, Turkey, Denmark) / glace | lyricstiktok_mp3 (7).mp3 | RETIRED |  |
+| loop-20261203-023 | Elimination (Costa Rica, Hungary, Bulgaria, Nigeria, Italy…) / pastel | lyricstiktok_mp3 (7).mp3 | RETIRED |  |
+| loop-20261203-022 | Rings 3000 / toxique | lyricstiktok_mp3 (7).mp3 | RETIRED |  |
+| loop-20261203-021 | Rings 1000 / rubis | lyricstiktok_mp3 (7).mp3 | RETIRED |  |
+| loop-20261203-020 | Thread Clash (Benin, China, Greece, Japan) / sunset | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | RETIRED |  |
+| loop-20261203-019 | Elimination (Netherlands, Peru, Japan, South Korea, China…) / synthwave | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | RETIRED |  |
+| loop-20261203-018 | Rings 3000 / toxique | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | RETIRED |  |
 | loop-20261203-017 | Rings 3000 / pastel | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | UPLOADED | 2026-12-05 05:29 |
-| loop-20261203-016 | Thread Clash (France, Ghana, Mali, Vietnam) / aurore | The One That Got Away - Katy Perry | READY |  |
-| loop-20261203-015 | Elimination (Iceland, Denmark, England, Senegal, Estonia…) / toxique | The One That Got Away - Katy Perry | READY |  |
+| loop-20261203-016 | Thread Clash (France, Ghana, Mali, Vietnam) / aurore | The One That Got Away - Katy Perry | RETIRED |  |
+| loop-20261203-015 | Elimination (Iceland, Denmark, England, Senegal, Estonia…) / toxique | The One That Got Away - Katy Perry | RETIRED |  |
 | loop-20261203-014 | Rings 3000 / rubis | The One That Got Away - Katy Perry | UPLOADED | 2026-12-05 15:14 |
 | loop-20261203-013 | Rings 1000 / rosegold | The One That Got Away - Katy Perry | UPLOADED | 2026-12-05 01:14 |
-| loop-20261203-012 | Thread Clash (Norway, Guinea, Ukraine, India) / candy | lyricstiktok_mp3 (15).mp3 | READY |  |
-| loop-20261203-011 | Elimination (Brazil, Czechia, Pakistan, Armenia, France…) / sunset | lyricstiktok_mp3 (15).mp3 | READY |  |
+| loop-20261203-012 | Thread Clash (Norway, Guinea, Ukraine, India) / candy | lyricstiktok_mp3 (15).mp3 | RETIRED |  |
+| loop-20261203-011 | Elimination (Brazil, Czechia, Pakistan, Armenia, France…) / sunset | lyricstiktok_mp3 (15).mp3 | RETIRED |  |
 | loop-20261203-010 | Rings 3000 / rubis | lyricstiktok_mp3 (15).mp3 | UPLOADED | 2026-12-04 19:15 |
 | loop-20261203-009 | Rings 5000 / cosmos | lyricstiktok_mp3 (15).mp3 | UPLOADED | 2026-12-04 01:15 |
-| loop-20261203-008 | Thread Clash (Iceland, Estonia, Germany, Costa Rica) / rubis | lyrics_4_u_mp3.mp3 | READY |  |
-| loop-20261203-007 | Elimination (Bulgaria, Hungary, Mali, Philippines, Costa Rica…) / rosegold | lyrics_4_u_mp3.mp3 | READY |  |
+| loop-20261203-008 | Thread Clash (Iceland, Estonia, Germany, Costa Rica) / rubis | lyrics_4_u_mp3.mp3 | RETIRED |  |
+| loop-20261203-007 | Elimination (Bulgaria, Hungary, Mali, Philippines, Costa Rica…) / rosegold | lyrics_4_u_mp3.mp3 | RETIRED |  |
 | loop-20261203-006 | Rings 3000 / lava | lyrics_4_u_mp3.mp3 | UPLOADED | 2026-12-04 15:15 |
 | loop-20261203-005 | Rings 3000 / sunset | lyrics_4_u_mp3.mp3 | UPLOADED | 2026-12-03 19:15 |
-| loop-20261203-004 | Thread Clash (Italy, Gabon, Philippines, Chile) / glace | axhvsx_mp3.mp3 | READY |  |
-| loop-20261203-003 | Elimination (Czechia, Algeria, DR Congo, Denmark, Colombia…) / rubis | axhvsx_mp3.mp3 | READY |  |
+| loop-20261203-004 | Thread Clash (Italy, Gabon, Philippines, Chile) / glace | axhvsx_mp3.mp3 | RETIRED |  |
+| loop-20261203-003 | Elimination (Czechia, Algeria, DR Congo, Denmark, Colombia…) / rubis | axhvsx_mp3.mp3 | RETIRED |  |
 | loop-20261203-002 | Rings 1000 / lava | axhvsx_mp3.mp3 | UPLOADED | 2026-12-03 15:15 |
 | loop-20261203-001 | Rings 5000 / sunset | axhvsx_mp3.mp3 | UPLOADED | 2026-12-03 00:54 |
