@@ -44,7 +44,15 @@
   "ma",
   "cn",
   "tr",
-  "bd"
+  "bd",
+  "no",
+  "bj",
+  "cz",
+  "vn",
+  "pe",
+  "in",
+  "am",
+  "gn"
  ],
  "sounds": {
   "Lirik_Soul_mp3.mp3": {
@@ -71,6 +79,13 @@
    "song": "Stolen From Each Other - Nova Charisma",
    "upload_id": "4413060bd40d48dfa910499f4c29ad82"
   },
+  "lyricstiktok_mp3 (10).mp3": {
+   "drop": 22.9,
+   "duration": 60.55,
+   "shazam_retried": true,
+   "song": null,
+   "upload_id": "ccfd43552d144f1aa22d216834de3b8d"
+  },
   "lyricstiktok_mp3 (11).mp3": {
    "drop": 16.8,
    "duration": 60.55,
@@ -83,12 +98,31 @@
    "song": "Another Love (slowed down) - Tom Odell",
    "upload_id": "bcb5b8dc4cb74f9b9cf59eb3f54da7af"
   },
+  "lyricstiktok_mp3 (13).mp3": {
+   "drop": 17,
+   "duration": 60.53,
+   "song": "Right Round - Flo Rida Feat. Ke$ha",
+   "upload_id": "ac35f10f16d54c1988ad1edda10509d1"
+  },
   "lyricstiktok_mp3 (2).mp3": {
    "drop": 44.5,
    "duration": 60.53,
    "shazam_retried": true,
    "song": null,
    "upload_id": "f293579a6c264cfca36b37d988a0c881"
+  },
+  "lyricstiktok_mp3 (6).mp3": {
+   "drop": 19,
+   "duration": 60.58,
+   "shazam_retried": true,
+   "song": null,
+   "upload_id": "56da2cc6031f4ab5b6de5955b049828c"
+  },
+  "lyricstiktok_mp3 (7).mp3": {
+   "drop": 29.3,
+   "duration": 60.53,
+   "song": null,
+   "upload_id": "574b81dc441846acbdfdd92ae57dbfb0"
   },
   "lyricstiktok_mp3 (8).mp3": {
    "drop": 16.7,
@@ -5019,12 +5053,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 25.0,
    "render_id": "0db9336f16464300b17705a2e9d7e5ed",
    "rings": 3000,
    "slug": "loop-20261205-167",
    "song": "Firstsight - RAWINTHEVOID",
    "sound": "lyricstiktok_mp3 (11).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "cosmos"
   },
@@ -5037,12 +5072,13 @@
     "rings": 1000
    },
    "music_start": 0.0,
+   "raw_len": 74.9,
    "render_id": "ae3305f9710e4a1e94754b3c75eb0cce",
    "rings": 1000,
    "slug": "loop-20261205-168",
    "song": "Firstsight - RAWINTHEVOID",
    "sound": "lyricstiktok_mp3 (11).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "ocean"
   },
@@ -5067,12 +5103,13 @@
     "names": "Cameroon, Sweden, Morocco, Belgium, Chile, Argentina, India, Peru, Switzerland, Netherlands, Canada, Benin"
    },
    "music_start": 0.0,
+   "raw_len": 54.83,
    "render_id": "353ac8d980524b2bb1fb938dd40b2ea5",
    "rings": null,
    "slug": "loop-20261205-169",
    "song": "Firstsight - RAWINTHEVOID",
    "sound": "lyricstiktok_mp3 (11).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "sunset"
   },
@@ -5116,12 +5153,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 67.97,
    "render_id": "998a7d5f8ab2467282d4eb36706a703a",
    "rings": null,
    "slug": "loop-20261205-170",
    "song": "Firstsight - RAWINTHEVOID",
    "sound": "lyricstiktok_mp3 (11).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "lava"
   },
@@ -5135,12 +5173,13 @@
     "rings": 3000
    },
    "music_start": 41.7,
+   "raw_len": 36.1,
    "render_id": "b24409348b034e3da269433811d98388",
    "rings": 3000,
    "slug": "loop-20261205-171",
    "song": "High Hopes - Panic! At the Disco",
    "sound": "Music_World_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "synthwave"
   },
@@ -5153,12 +5192,13 @@
     "rings": 1000
    },
    "music_start": 41.7,
+   "raw_len": 118.97,
    "render_id": "4254e0fd8bcb48d59e90d32efc552e60",
    "rings": 1000,
    "slug": "loop-20261205-172",
    "song": "High Hopes - Panic! At the Disco",
    "sound": "Music_World_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "holo"
   },
@@ -5183,12 +5223,13 @@
     "names": "Guinea, Peru, Turkey, Argentina, Italy, Jamaica, Congo, UK, Mexico, Costa Rica, Ivory Coast, Belgium"
    },
    "music_start": 0.0,
+   "raw_len": 57.33,
    "render_id": "193fbd1c2ae9499394b07a232443d65f",
    "rings": null,
    "slug": "loop-20261205-173",
    "song": "High Hopes - Panic! At the Disco",
    "sound": "Music_World_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "forest"
   },
@@ -5232,12 +5273,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 131.17,
    "render_id": "ba7a20d508914091a6e035545b60bb22",
    "rings": null,
    "slug": "loop-20261205-174",
    "song": "High Hopes - Panic! At the Disco",
    "sound": "Music_World_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "aurore"
   },
@@ -5251,12 +5293,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 24.83,
    "render_id": "9c606cf8c776487c8a1422e9c0a82976",
    "rings": 3000,
    "slug": "loop-20261205-175",
    "song": "Don't Go Away - Gorbunoff",
    "sound": "lyricstiktok_mp3 (8).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "toxique"
   },
@@ -5269,14 +5312,284 @@
     "rings": 1000
    },
    "music_start": 0.0,
+   "raw_len": 75.6,
    "render_id": "c715f0a2bd294952a899fc1b5b4e7aac",
    "rings": 1000,
    "slug": "loop-20261205-176",
    "song": "Don't Go Away - Gorbunoff",
    "sound": "lyricstiktok_mp3 (8).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "sunset"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-05 22:10",
+   "duration": 61,
+   "extra": {
+    "drop_at": 17,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "7e3f9f4c53714477b88136f6dad1ec37",
+   "rings": 3000,
+   "slug": "loop-20261205-177",
+   "song": "Right Round - Flo Rida Feat. Ke$ha",
+   "sound": "lyricstiktok_mp3 (13).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "neon"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-05 22:10",
+   "duration": 61,
+   "extra": {
+    "drop_at": 17,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "8b11eae09d98418b91de39319c8bcdf2",
+   "rings": 3000,
+   "slug": "loop-20261205-178",
+   "song": "Right Round - Flo Rida Feat. Ke$ha",
+   "sound": "lyricstiktok_mp3 (13).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "holo"
+  },
+  {
+   "countries": [
+    "Japan",
+    "Belgium",
+    "Algeria",
+    "Bangladesh",
+    "Portugal",
+    "Greece",
+    "DR Congo",
+    "Madagascar",
+    "South Africa",
+    "Germany",
+    "Ghana",
+    "USA"
+   ],
+   "created": "2026-12-05 22:10",
+   "duration": 61,
+   "extra": {
+    "names": "Japan, Belgium, Algeria, Bangladesh, Portugal, Greece, DR Congo, Madagascar, South Africa, Germany, Ghana, USA"
+   },
+   "music_start": 0.0,
+   "render_id": "d6acb98cccf74d18b23f6842cdfdf083",
+   "rings": null,
+   "slug": "loop-20261205-179",
+   "song": "Right Round - Flo Rida Feat. Ke$ha",
+   "sound": "lyricstiktok_mp3 (13).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "cosmos"
+  },
+  {
+   "countries": [
+    "Norway",
+    "Benin",
+    "Czechia",
+    "Vietnam"
+   ],
+   "created": "2026-12-05 22:10",
+   "duration": 61,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "no"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "bj"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cz"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "vn"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "343973df294a496dadededbe2b7259cf",
+   "rings": null,
+   "slug": "loop-20261205-180",
+   "song": "Right Round - Flo Rida Feat. Ke$ha",
+   "sound": "lyricstiktok_mp3 (13).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "arctique"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-05 22:10",
+   "duration": 61,
+   "extra": {
+    "drop_at": 19,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "c959e8feb60a4f278ba0bdd0b15f9eae",
+   "rings": 3000,
+   "slug": "loop-20261205-181",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (6).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "holo"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-05 22:10",
+   "duration": 61,
+   "extra": {
+    "drop_at": 19,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "301ad505af134cc89be832d39c8df682",
+   "rings": 3000,
+   "slug": "loop-20261205-182",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (6).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "neon"
+  },
+  {
+   "countries": [
+    "Bulgaria",
+    "Ghana",
+    "Japan",
+    "Chile",
+    "South Korea",
+    "England",
+    "Benin",
+    "Turkey",
+    "Ivory Coast",
+    "Portugal",
+    "Jamaica",
+    "Czechia"
+   ],
+   "created": "2026-12-05 22:10",
+   "duration": 61,
+   "extra": {
+    "names": "Bulgaria, Ghana, Japan, Chile, South Korea, England, Benin, Turkey, Ivory Coast, Portugal, Jamaica, Czechia"
+   },
+   "music_start": 0.0,
+   "render_id": "647d69df6e264dd3ae89eeaba04fa4bc",
+   "rings": null,
+   "slug": "loop-20261205-183",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (6).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "toxique"
+  },
+  {
+   "countries": [
+    "Peru",
+    "India",
+    "Armenia",
+    "Guinea"
+   ],
+   "created": "2026-12-05 22:10",
+   "duration": 61,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "pe"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "in"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "am"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "gn"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "c9d08b2d46284db89a73e358ed75bd55",
+   "rings": null,
+   "slug": "loop-20261205-184",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (6).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "rosegold"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-05 22:10",
+   "duration": 61,
+   "extra": {
+    "drop_at": 22.9,
+    "flow_after_drop": true,
+    "rings": 1000
+   },
+   "music_start": 0.0,
+   "render_id": "aea285ff802d4969abbf028816ba065d",
+   "rings": 1000,
+   "slug": "loop-20261205-185",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (10).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "glace"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-05 22:10",
+   "duration": 61,
+   "extra": {
+    "drop_at": 22.9,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "306a7b8af91b4b3f88bfe490c2b10a65",
+   "rings": 3000,
+   "slug": "loop-20261205-186",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (10).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "cosmos"
   }
  ]
 }

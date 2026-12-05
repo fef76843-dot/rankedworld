@@ -37,3 +37,4 @@
 | 17:10 | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty (0 sounds), 147 ready |
 | 18:06 | - | fill | - | submitted 10; harvested 0; stopped_by 429 (10 in progress); notes: login ok |
 | 19:15 | loop-20261205-157 | Rings/synthwave/♪ Stolen From Each Other - Nova Charisma | v_inbox_file~v2.7715900326821431326 | draft; length 26.9s; harvested 9; pregen 429 10 in progress; notes: none |
+| 22:14 | - | fill | - | submitted 10 (first pregen call; 2nd 0, 429 10 in progress); harvested 10; stopped_by 429 in-progress cap; waiting_for_drop 0 |
