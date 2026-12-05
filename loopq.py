@@ -138,6 +138,33 @@ def compress(src, dst, song_len=None):
     return bool(extra)
 
 
+BRIGHT_MAX = 90          # average grey level 0-255; above this the background is light (owner wants black)
+
+
+def brightness(path):
+    """Average brightness of a few frames (0 = black, 255 = white), or None if it can't be read."""
+    vals = []
+    for t in (3, 10, 20):
+        p = subprocess.run([ffmpeg(), "-v", "error", "-ss", str(t), "-i", path, "-frames:v", "1",
+                            "-vf", "scale=32:-1,format=gray", "-f", "rawvideo", "-"], capture_output=True)
+        if p.stdout:
+            vals.append(sum(p.stdout) / len(p.stdout))
+    return round(sum(vals) / len(vals), 1) if vals else None
+
+
+def is_light(v, path=None):
+    """Caches v["bright"]. Light = white/pastel background, which the owner doesn't want posted."""
+    if v.get("bright") is None and path and os.path.exists(path):
+        v["bright"] = brightness(path)
+    return (v.get("bright") or 0) > BRIGHT_MAX
+
+
+def light_themes(q):
+    """Themes never to render again: config's list + any theme that produced a light video."""
+    cfg = load(os.path.join(ROOT, "videos", "config.json"))
+    return set(cfg.get("light_themes", [])) | {v["theme"] for v in q["videos"] if (v.get("bright") or 0) > BRIGHT_MAX}
+
+
 def song_len_of(q, v):
     return (q["sounds"].get(v["sound"]) or {}).get("duration")
 
@@ -193,7 +220,8 @@ def cmd_pregen(_):
         if missing:
             todo.append((key, None, missing))
     todo += [(os.path.basename(p), p, list(PER_SOUND)) for p in fresh]
-    themes = hypno.config()["themes"]["all"]
+    light = light_themes(q)                      # black backgrounds only (owner 2026-12-05)
+    themes = [t for t in hypno.config()["themes"]["all"] if t not in light]
     fl = flags() if todo else []
     added, notes, stopped = [], [], None
     for key, path, missing in todo:
@@ -267,6 +295,7 @@ def harvest_one(q, v, repo, js, wait_s=0):
         v["raw_len"] = video_len(raw)
         compress(raw, os.path.join(repo, "ready", f"{v['slug']}.mp4"), song_len_of(q, v))  # fade-out ending
         v["clean_end"] = True
+        is_light(v, os.path.join(repo, "ready", f"{v['slug']}.mp4"))   # records v["bright"]
         os.remove(raw)
         v["status"] = "ready"
         return True
@@ -348,7 +377,21 @@ def cmd_next(args):
     if not ready:
         print(json.dumps({"file": None, "reason": "nothing ready in the vault (or all sounds posted today)"}))
         return
-    # Minimum length (owner 2026-12-05: post videos of 1 min or longer). Finished length = song + 1 s,
+    # Black backgrounds only (owner 2026-12-05): skip light videos; post one only if nothing else is left.
+    known = {}                                   # same theme = same background: measure one video per theme
+    for v in q["videos"]:
+        if v.get("bright") is not None:
+            known[v["theme"]] = v["bright"]
+    for v in ready:
+        if v.get("bright") is None and v["theme"] in known:
+            v["bright"] = known[v["theme"]]
+        elif v.get("bright") is None:
+            is_light(v, os.path.join(repo, "ready", f"{v['slug']}.mp4"))
+            known[v["theme"]] = v.get("bright")
+    dark = [v for v in ready if not is_light(v)]
+    qsave(q)
+    ready = dark or ready
+    # Optional minimum length: videos/config.json "min_len" or --min-len (default 0 = any length). Finished length = song + 1 s,
     # or the raw render if it ends before the song. Falls back to all ready videos if none is long enough.
     min_len = float(args[args.index("--min-len") + 1]) if "--min-len" in args else float(
         load(os.path.join(ROOT, "videos", "config.json")).get("min_len", 0))
