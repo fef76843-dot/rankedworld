@@ -11,8 +11,8 @@ State: videos/queue.json (+ readable videos/QUEUE.md) in this repo.
     python3 loopq.py harvest [minutes]     -> downloads + compresses finished renders into ready/
                                               (default 8 min of work); removes fully harvested sounds
                                               from the sound vault. Prints how many are still pending.
-    python3 loopq.py next [--wait S]       -> picks the video to post (mix follows the vault: the template
-                                              with the most ready videos; sound not posted today), prints
+    python3 loopq.py next [--wait S]       -> picks the video to post (template mix:
+                                              2 Rings : 1 Elimination : 1 Thread clash; no song from the last 6 posts), prints
                                               JSON {file, slug, label, song, title, countries}
     python3 loopq.py done <slug> <publish_id>  -> moves ready/<slug>.mp4 to uploaded/ and marks it UPLOADED
 """
@@ -36,6 +36,7 @@ RINGS = "anneaux3000"
 PER_SOUND = [RINGS, RINGS, "elimination", "threadclash"]
 LABEL = {RINGS: "Rings", "elimination": "Elimination", "threadclash": "Thread Clash"}
 DAILY_CAP, MAX_PENDING = 90, 40
+RECENT_SONGS = 6                    # a song is not reused within its last 6 posts (2 days)
 
 
 def now():
@@ -339,11 +340,22 @@ def cmd_next(args):
             return r or s or 0                     # full video kept, so length = the raw render
         long_ = [v for v in ready if final_len(v) >= min_len]
         ready = long_ or ready
-    count = {}
-    for v in ready:
-        count[v["template"]] = count.get(v["template"], 0) + 1
-    tpl = max(count, key=lambda t: (count[t], t == RINGS))      # keeps the posted mix = the vault mix
-    v = min((v for v in ready if v["template"] == tpl), key=lambda v: v["created"])
+    # No same song twice in a row (owner 2026-12-05): skip songs used in the last RECENT_SONGS posts,
+    # then prefer the song posted longest ago (never-posted songs first).
+    posted = sorted((p for p in q["videos"] if p["status"] == "uploaded" and p.get("posted_at")),
+                    key=lambda p: p["posted_at"])
+    keys = lambda x: {k.strip().lower() for k in (x.get("song"), x["sound"]) if k}   # same file OR same song name
+    last_at = {k: p["posted_at"] for p in posted for k in keys(p)}
+    recent = {k for p in posted[-RECENT_SONGS:] for k in keys(p)}
+    ready = [v for v in ready if not keys(v) & recent] or ready
+    since = lambda v: max((last_at.get(k, "") for k in keys(v)), default="")
+    # Template mix follows PER_SOUND (2 Rings : 1 Elimination : 1 Thread clash) over the last 8 posts,
+    # so Elimination and Thread clash get their turns instead of Rings every time.
+    last8 = [p["template"] for p in posted[-8:]]
+    avail = {v["template"] for v in ready}
+    tpl = max(avail, key=lambda t: (PER_SOUND.count(t) / len(PER_SOUND) * (len(last8) + 1) - last8.count(t),
+                                    t == RINGS))
+    v = min((v for v in ready if v["template"] == tpl), key=lambda v: (since(v), v["created"]))
     path = os.path.join(repo, "ready", f"{v['slug']}.mp4")
     song = v.get("song")
     title = None
