@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "⚡ TOP 30 COUNTRIES WITH THE FASTEST INTERNET IN THE WORLD — 2026 🌐",
+  "mascot": "🚀"
+ },
+ "chart": {
+  "headline": "Top 30 [fastest internet] countries in the world",
+  "subtitle": "Median fixed broadband download speed (Mbps), Mar 2026",
+  "intro": "",
+  "note": "**Did you know?** Singapore leads with a median fixed broadband download speed of about 425 Mbps."
+ },
+ "badge": "flag",
+ "source": "Ookla, Speedtest Global Index (Mar 2026) via Wikipedia",
+ "caption": "Which country has the fastest internet? ⚡ Is yours in the top 30? 👇",
+ "extra_hashtags": [
+  "#internet",
+  "#wifi",
+  "#technology",
+  "#speedtest",
+  "#countries"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Singapore",
+   "code": "sg",
+   "value": "425"
+  },
+  {
+   "rank": 2,
+   "name": "United Arab Emirates",
+   "code": "ae",
+   "value": "385"
+  },
+  {
+   "rank": 3,
+   "name": "Hong Kong",
+   "code": "hk",
+   "value": "352"
+  },
+  {
+   "rank": 4,
+   "name": "France",
+   "code": "fr",
+   "value": "352"
+  },
+  {
+   "rank": 5,
+   "name": "Iceland",
+   "code": "is",
+   "value": "347"
+  },
+  {
+   "rank": 6,
+   "name": "Chile",
+   "code": "cl",
+   "value": "335"
+  },
+  {
+   "rank": 7,
+   "name": "Macau",
+   "code": "mo",
+   "value": "318"
+  },
+  {
+   "rank": 8,
+   "name": "United States",
+   "code": "us",
+   "value": "310"
+  },
+  {
+   "rank": 9,
+   "name": "Switzerland",
+   "code": "ch",
+   "value": "293"
+  },
+  {
+   "rank": 10,
+   "name": "Denmark",
+   "code": "dk",
+   "value": "292"
+  },
+  {
+   "rank": 11,
+   "name": "Romania",
+   "code": "ro",
+   "value": "283"
+  },
+  {
+   "rank": 12,
+   "name": "Vietnam",
+   "code": "vn",
+   "value": "282"
+  },
+  {
+   "rank": 13,
+   "name": "Israel",
+   "code": "il",
+   "value": "281"
+  },
+  {
+   "rank": 14,
+   "name": "Thailand",
+   "code": "th",
+   "value": "280"
+  },
+  {
+   "rank": 15,
+   "name": "Spain",
+   "code": "es",
+   "value": "278"
+  },
+  {
+   "rank": 16,
+   "name": "Canada",
+   "code": "ca",
+   "value": "278"
+  },
+  {
+   "rank": 17,
+   "name": "Taiwan",
+   "code": "tw",
+   "value": "271"
+  },
+  {
+   "rank": 18,
+   "name": "Peru",
+   "code": "pe",
+   "value": "258"
+  },
+  {
+   "rank": 19,
+   "name": "South Korea",
+   "code": "kr",
+   "value": "258"
+  },
+  {
+   "rank": 20,
+   "name": "Japan",
+   "code": "jp",
+   "value": "255"
+  },
+  {
+   "rank": 21,
+   "name": "Hungary",
+   "code": "hu",
+   "value": "252"
+  },
+  {
+   "rank": 22,
+   "name": "Portugal",
+   "code": "pt",
+   "value": "244"
+  },
+  {
+   "rank": 23,
+   "name": "Netherlands",
+   "code": "nl",
+   "value": "238"
+  },
+  {
+   "rank": 24,
+   "name": "Kuwait",
+   "code": "kw",
+   "value": "230"
+  },
+  {
+   "rank": 25,
+   "name": "Poland",
+   "code": "pl",
+   "value": "223"
+  },
+  {
+   "rank": 26,
+   "name": "Brazil",
+   "code": "br",
+   "value": "222"
+  },
+  {
+   "rank": 27,
+   "name": "Luxembourg",
+   "code": "lu",
+   "value": "221"
+  },
+  {
+   "rank": 28,
+   "name": "Ireland",
+   "code": "ie",
+   "value": "221"
+  },
+  {
+   "rank": 29,
+   "name": "Panama",
+   "code": "pa",
+   "value": "219"
+  },
+  {
+   "rank": 30,
+   "name": "Lithuania",
+   "code": "lt",
+   "value": "219"
+  }
+ ]
+}

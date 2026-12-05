@@ -12,8 +12,8 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Countries with the highest life expectancy (highest-life-expectancy)
 - [x] Countries with the lowest crime rates (lowest-crime-rates; ranked by homicide rate)
 - [x] Most visited countries (most-visited-countries)
-- [ ] Countries with the best public transport
-- [ ] Countries with the fastest internet
+- [~] Countries with the best public transport (skipped: no clean ranked table on allowed sources)
+- [x] Countries with the fastest internet (fastest-internet)
 - [ ] Countries with the highest salaries
 - [ ] Countries with the longest working hours
 - [ ] Countries with the best healthcare
