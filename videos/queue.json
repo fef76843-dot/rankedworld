@@ -3881,6 +3881,7 @@
    "extra": {
     "rings": 3000
    },
+   "full_len": true,
    "raw_len": 49.12,
    "render_id": "d8ebfd9fadf240c0a767955e5903fa9e",
    "rings": 3000,
@@ -3977,6 +3978,7 @@
    "extra": {
     "rings": 3000
    },
+   "full_len": true,
    "raw_len": 65.0,
    "render_id": "091aa7db11ba439ca45b00da9b727794",
    "rings": 3000,
@@ -3994,6 +3996,7 @@
    "extra": {
     "rings": 3000
    },
+   "full_len": true,
    "raw_len": 68.92,
    "render_id": "b07754c154a84940b638a62d43d9b9aa",
    "rings": 3000,
@@ -4203,6 +4206,7 @@
    "extra": {
     "rings": 3000
    },
+   "full_len": true,
    "raw_len": 68.2,
    "render_id": "553349fbb33548bb86666ef6987e98e4",
    "rings": 3000,
@@ -4220,6 +4224,7 @@
    "extra": {
     "rings": 1000
    },
+   "full_len": true,
    "raw_len": 68.77,
    "render_id": "581f72c1fba84e16990993eca509fe59",
    "rings": 1000,
@@ -4429,6 +4434,7 @@
    "extra": {
     "rings": 3000
    },
+   "full_len": true,
    "raw_len": 66.87,
    "render_id": "b9e079b3c7e3494e9cd489c3e9075ed3",
    "rings": 3000,
