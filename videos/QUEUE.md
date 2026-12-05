@@ -147,7 +147,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-016 | Thread Clash (France, Ghana, Mali, Vietnam) / aurore | The One That Got Away - Katy Perry | READY |  |
 | loop-20261203-015 | Elimination (Iceland, Denmark, England, Senegal, Estonia…) / toxique | The One That Got Away - Katy Perry | READY |  |
 | loop-20261203-014 | Rings 3000 / rubis | The One That Got Away - Katy Perry | READY |  |
-| loop-20261203-013 | Rings 1000 / rosegold | The One That Got Away - Katy Perry | READY |  |
+| loop-20261203-013 | Rings 1000 / rosegold | The One That Got Away - Katy Perry | UPLOADED | 2026-12-05 01:14 |
 | loop-20261203-012 | Thread Clash (Norway, Guinea, Ukraine, India) / candy | lyricstiktok_mp3 (15).mp3 | READY |  |
 | loop-20261203-011 | Elimination (Brazil, Czechia, Pakistan, Armenia, France…) / sunset | lyricstiktok_mp3 (15).mp3 | READY |  |
 | loop-20261203-010 | Rings 3000 / rubis | lyricstiktok_mp3 (15).mp3 | UPLOADED | 2026-12-04 19:15 |

@@ -2,6 +2,13 @@
 
 Copy the caption for each draft and paste it when posting.
 
+## 2026-12-04 17:14 PT — Rings
+```text
+Comment your song requests! | Song name: The One That Got Away - Katy Perry
+
+#rings #ballescape #satisfying #oddlysatisfying #asmr #satisfyingvideo #loop #relaxing #fyp #viral #foryou #foryoupage #xyzbca
+```
+
 ## 2026-12-04 11:15 PT — Rings
 ```text
 Comment your song requests! 🎵

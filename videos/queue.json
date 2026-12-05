@@ -631,12 +631,15 @@
    "extra": {
     "rings": 1000
    },
+   "posted_at": "2026-12-05 01:14",
+   "posted_day": "2026-12-04",
+   "publish_id": "v_inbox_file~v2.7715621932300814350",
    "render_id": "fc0c4a35bda24386bc0288a49ff1f88e",
    "rings": 1000,
    "slug": "loop-20261203-013",
    "song": "The One That Got Away - Katy Perry",
    "sound": "Song_Lyrics_mp3.mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "rosegold"
   },
@@ -2375,6 +2378,7 @@
    "extra": {
     "rings": 3000
    },
+   "full_len": true,
    "raw_len": 65.25,
    "render_id": "b4fae4fbae664deb849520c59a68579d",
    "rings": 3000,
@@ -2392,6 +2396,7 @@
    "extra": {
     "rings": 1000
    },
+   "full_len": true,
    "raw_len": 68.27,
    "render_id": "a5161c7c09d449c6b0dd0ae44ef96c6c",
    "rings": 1000,
@@ -2488,6 +2493,7 @@
    "extra": {
     "rings": 3000
    },
+   "full_len": true,
    "raw_len": 71.85,
    "render_id": "90286c786ead41df9a4a0d15af45c0b8",
    "rings": 3000,
@@ -2505,6 +2511,7 @@
    "extra": {
     "rings": 1000
    },
+   "full_len": true,
    "raw_len": 76.43,
    "render_id": "1850414ce54a4404b794d65b77e14899",
    "rings": 1000,
@@ -2601,6 +2608,7 @@
    "extra": {
     "rings": 3000
    },
+   "full_len": true,
    "raw_len": 66.12,
    "render_id": "abfde7dc71bc481fb2f94096b8cb0ed7",
    "rings": 3000,
@@ -2618,6 +2626,7 @@
    "extra": {
     "rings": 3000
    },
+   "full_len": true,
    "raw_len": 65.38,
    "render_id": "fad8aed748094e31afd3d7f5da8afd0b",
    "rings": 3000,
@@ -2714,6 +2723,7 @@
    "extra": {
     "rings": 1000
    },
+   "full_len": true,
    "raw_len": 62.17,
    "render_id": "2fc1ed3168534f7c986174a7661ab71d",
    "rings": 1000,
@@ -2731,6 +2741,7 @@
    "extra": {
     "rings": 3000
    },
+   "full_len": true,
    "raw_len": 70.08,
    "render_id": "2b1acc344dd24ffc91925c32facc0ffd",
    "rings": 3000,
@@ -2827,6 +2838,7 @@
    "extra": {
     "rings": 3000
    },
+   "full_len": true,
    "raw_len": 69.4,
    "render_id": "57678478e0814b6ebc27f95455523eef",
    "rings": 3000,
@@ -2844,6 +2856,7 @@
    "extra": {
     "rings": 3000
    },
+   "full_len": true,
    "raw_len": 63.0,
    "render_id": "cfc029643e5f49d3aa903593de98246e",
    "rings": 3000,
@@ -2957,6 +2970,7 @@
    "extra": {
     "rings": 3000
    },
+   "full_len": true,
    "raw_len": 62.92,
    "render_id": "cd5e8d3b30d545ef8ea52e3027d76707",
    "rings": 3000,
@@ -3053,6 +3067,7 @@
    "extra": {
     "rings": 3000
    },
+   "full_len": true,
    "raw_len": 62.85,
    "render_id": "8df0f7581b1b4119b872c59f5fdcf64a",
    "rings": 3000,
@@ -3166,6 +3181,7 @@
    "extra": {
     "rings": 3000
    },
+   "full_len": true,
    "raw_len": 26.33,
    "render_id": "36bc9a58e0ae4e8087ea1601a582c0f6",
    "rings": 3000,
@@ -3296,6 +3312,7 @@
    "extra": {
     "rings": 3000
    },
+   "full_len": true,
    "raw_len": 61.93,
    "render_id": "1a29cfa39cdf46b8b66132dd725f6edb",
    "rings": 3000,
@@ -3635,6 +3652,7 @@
    "extra": {
     "rings": 3000
    },
+   "full_len": true,
    "raw_len": 57.62,
    "render_id": "002bd7183872478693660ab5d2897ee0",
    "rings": 3000,
@@ -3731,6 +3749,7 @@
    "extra": {
     "rings": 3000
    },
+   "full_len": true,
    "raw_len": 33.38,
    "render_id": "81ba0ea02c5b4f778e54faecd87dc347",
    "rings": 3000,
@@ -3844,6 +3863,7 @@
    "extra": {
     "rings": 3000
    },
+   "full_len": true,
    "raw_len": 54.68,
    "render_id": "1f520591da3b4a70bc643606578c4f80",
    "rings": 3000,
