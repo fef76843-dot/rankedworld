@@ -737,18 +737,22 @@
    "theme": "aurore"
   },
   {
+   "clean_end": true,
    "countries": null,
    "created": "2026-12-03 01:13",
    "duration": 61,
    "extra": {
     "rings": 3000
    },
+   "posted_at": "2026-12-05 05:29",
+   "posted_day": "2026-12-04",
+   "publish_id": "v_inbox_file~v2.7715687464178681886",
    "render_id": "97287e83e5b942e880f91fc85d960229",
    "rings": 3000,
    "slug": "loop-20261203-017",
    "song": "DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO",
    "sound": "lyricstiktok_mp3.mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "pastel"
   },
