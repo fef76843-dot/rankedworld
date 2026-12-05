@@ -126,6 +126,61 @@ def compress(src, dst):
                     "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", dst], check=True)
 
 
+DROP_WINDOW = (2.0, 30.0)                    # HypnoClip: the drop must land 2-30 s into the video
+
+
+def drop_from_pcm(pcm, sr, dur=None):
+    """Beat drop = the moment the music (bass-weighted) gets much louder and stays loud.
+    pcm: mono samples (ints). Returns seconds (1 decimal) inside DROP_WINDOW, or None if no clear drop."""
+    import math
+    hop = int(sr * 0.05)
+    a = 1 - math.exp(-2 * math.pi * 150 / sr)    # one-pole low-pass at ~150 Hz for the bass
+    lp, frames, fb, ff = 0.0, [], 0.0, 0.0
+    for i, x in enumerate(pcm):
+        lp += a * (x - lp)
+        fb += lp * lp
+        ff += x * x
+        if (i + 1) % hop == 0:
+            frames.append(0.7 * math.sqrt(fb / hop) + 0.3 * math.sqrt(ff / hop))
+            fb = ff = 0.0
+    n, fps = len(frames), 20
+    if n < fps * 6:
+        return None
+    pre, post = 4 * fps, 3 * fps
+    pref = [0.0]
+    for f in frames:
+        pref.append(pref[-1] + f)
+    mean = lambda i, j: (pref[j] - pref[i]) / max(1, j - i)
+    end = min(DROP_WINDOW[1], (dur or n / fps) - 2)
+    loud = max(mean(t, t + post) for t in range(0, n - post + 1)) or 1   # loudest 3 s of the song
+    best, bt = 0, None
+    for t in range(int(DROP_WINDOW[0] * fps), min(int(end * fps), n - post) + 1):
+        after = mean(t, t + post)
+        score = after / (mean(max(0, t - pre), t) + loud * 0.02)
+        if after >= 0.6 * loud and score > best:
+            best, bt = score, t
+    if bt is None or best < 1.5:
+        return None
+    # snap to the sharpest jump close to it (the actual hit)
+    lo, hi = max(1, bt - 10), min(n - 1, bt + 6)
+    bt = max(range(lo, hi + 1), key=lambda i: frames[i] - frames[i - 1])
+    t = round(bt / fps, 1)
+    return t if DROP_WINDOW[0] <= t <= end else None
+
+
+def find_drop(path, dur=None):
+    """Beat drop of a song file in seconds, or None. Only the first 40 s are read (the drop must be <= 30 s)."""
+    import array
+    try:
+        p = subprocess.run([ffmpeg(), "-loglevel", "error", "-t", "40", "-i", path, "-ac", "1", "-ar", "11025",
+                            "-f", "s16le", "-"], capture_output=True, check=True)
+        pcm = array.array("h")
+        pcm.frombytes(p.stdout[: len(p.stdout) // 2 * 2])
+        return drop_from_pcm(pcm, 11025, dur)
+    except Exception:
+        return None
+
+
 def light_themes(q=None):
     """Light-background themes (owner wants black): never rendered, never posted. List in videos/config.json."""
     return set(load(os.path.join(ROOT, "videos", "config.json")).get("light_themes", []))
@@ -188,7 +243,8 @@ def cmd_pregen(_):
             song, err = shazam(path)
             if err:
                 notes.append(f"shazam {os.path.splitext(key)[0]}: {err}")
-            q["sounds"][key] = {"upload_id": up["id"], "duration": up["duration"], "song": song}
+            q["sounds"][key] = {"upload_id": up["id"], "duration": up["duration"], "song": song,
+                                "drop": find_drop(path, up["duration"])}
         s0 = q["sounds"][key]
         picked = [v["theme"] for v in q["videos"] if v["sound"] == key]
         for tpl in missing:
@@ -197,6 +253,8 @@ def cmd_pregen(_):
             extra, countries = {}, None
             if tpl == RINGS:
                 extra["rings"] = random.choices([3000, 5000, 1000], weights=[70, 10, 20])[0]
+                if s0.get("drop"):                  # ball escapes exactly on the beat drop (owner 2026-12-05)
+                    extra["drop_at"] = s0["drop"]
             elif tpl == "elimination":
                 countries = [f["label"] for f in random.sample(fl, 12)]
                 extra["names"] = ", ".join(countries)
@@ -362,7 +420,7 @@ def cmd_next(args):
     if tpl == RINGS:
         title = f"Comment your song requests! | Song name: {song}" if song else "Comment your song requests! 🎵"
     print(json.dumps({"file": path, "slug": v["slug"], "length_s": round(video_len(path) or 0, 1),
-                      "min_len": min_len,
+                      "min_len": min_len, "drop_at": (v.get("extra") or {}).get("drop_at"),
                       "template": tpl, "label": LABEL[tpl], "theme": v["theme"], "song": song,
                       "countries": v.get("countries"), "title": title}, ensure_ascii=False))
 
