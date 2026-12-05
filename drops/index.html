@@ -92,7 +92,7 @@
             <button id="save" class="primary">Save &amp; next ⏎</button>
           </div>
         </div>
-        <div class="warn" id="lateWarn" hidden>Heads up: HypnoClip only does drops between 0:02 and 0:30 of a video. This song renders without the drop moment.</div>
+        <div class="warn" id="lateWarn" hidden></div>
         <div class="msg" id="tagMsg"></div>
         <details style="margin-top:8px"><summary>Shortcuts</summary>
           <p class="hint"><kbd>Space</kbd> play/pause · <kbd>D</kbd> drop is here · <kbd>←</kbd>/<kbd>→</kbd> move drop 0.1 s (<kbd>Shift</kbd> 0.5 s) · <kbd>H</kbd> hear the drop · <kbd>N</kbd> no drop · <kbd>Enter</kbd> save &amp; next. Click the waveform to jump. The pink line is a guess; fix it if it's wrong.</p>
@@ -244,7 +244,6 @@ function draw() {
   g.clearRect(0, 0, W, H);
   if (!env || !dur) { g.fillStyle = "#555"; g.font = "28px system-ui"; g.fillText(cur ? "loading…" : "", 20, H / 2); return; }
   const x = t => t / dur * W;
-  if (dur > MAX_DROP) { g.fillStyle = "rgba(255,176,32,0.07)"; g.fillRect(x(MAX_DROP), 0, W - x(MAX_DROP), H); }
   const mx = Math.max(...env) || 1, bw = W / env.length;
   g.fillStyle = "#5b5b7a";
   env.forEach((v, i) => { const h = v / mx * (H - 20); g.fillRect(i * bw, (H - h) / 2, Math.max(1, bw - 0.5), h); });
@@ -258,7 +257,12 @@ audio.onpause = () => { $("play").textContent = "▶ Play"; tick(); };
 
 function updateDrop() {
   $("dropVal").textContent = drop == null ? "–" : fmt(drop);
-  $("lateWarn").hidden = !(drop != null && (drop > MAX_DROP || drop < 2));
+  const lw = $("lateWarn");
+  if (drop != null && drop > MAX_DROP) { lw.hidden = false;
+    lw.textContent = `Late drop: the video will start the song at ${fmt(drop - 28)} so the drop lands at 0:28 (HypnoClip needs it in the first 30 s).`; }
+  else if (drop != null && drop < 2) { lw.hidden = false;
+    lw.textContent = "Drop is in the first 2 s: HypnoClip can't do that, so this song renders without the drop moment."; }
+  else lw.hidden = true;
   draw();
 }
 function setDrop(t) { if (!dur) return; drop = Math.max(0, Math.min(dur, Math.round(t * 10) / 10)); $("guessNote").textContent = ""; updateDrop(); }

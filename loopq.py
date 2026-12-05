@@ -132,6 +132,7 @@ def compress(src, dst):
 
 
 DROP_WINDOW = (2.0, 30.0)                    # HypnoClip: the drop must land 2-30 s into the video
+DROP_LAND = 28.0                             # late drop: start the song so the drop lands here (owner 2026-12-05)
 
 
 def drops():
@@ -213,12 +214,14 @@ def cmd_pregen(_):
         for tpl in missing:
             prev = q["videos"][-1]["theme"] if q["videos"] else None
             theme = random.choice([t for t in themes if t != prev and t not in picked])   # 2 rings: 2 designs
-            extra, countries = {}, None
+            extra, countries, start = {}, None, 0.0
             if tpl == RINGS:
                 extra["rings"] = random.choices([3000, 5000, 1000], weights=[70, 10, 20])[0]
                 d = s0.get("drop")                  # ball escapes exactly on the owner's beat drop (2026-12-05)
-                if d is not None and DROP_WINDOW[0] <= d <= DROP_WINDOW[1]:
-                    extra["drop_at"] = d
+                if d is not None and d >= DROP_WINDOW[0]:     # drop under 2 s: can't be done, render without
+                    if d > DROP_WINDOW[1]:                    # too late: skip the song's start instead
+                        start = round(d - DROP_LAND, 1)
+                    extra["drop_at"] = d                      # song time; it lands (d - start) s into the video
             elif tpl == "elimination":
                 countries = [f["label"] for f in random.sample(fl, 12)]
                 extra["names"] = ", ".join(countries)
@@ -230,9 +233,9 @@ def cmd_pregen(_):
                 countries = [b["label"] for b in balls]
                 extra.update(balls=[{"kind": "flag", "value": b["key"], "label": "", "color": ""} for b in balls],
                              slow_motion="strong", image_rights=False)
-            dur = s0["duration"]          # MUST = the song file length (owner rule); full video kept, no fades
+            dur = s0["duration"] - start  # MUST = the song length (owner rule), minus any skipped start; no fades
             try:
-                s = hypno.submit(tpl, theme, dur, s0["upload_id"], 0, extra=extra)
+                s = hypno.submit(tpl, theme, dur, s0["upload_id"], start, extra=extra)
             except SystemExit as e:               # HypnoClip refused (e.g. its queue is full): stop, try next run
                 stopped = str(e)[:200]
                 break
@@ -242,7 +245,7 @@ def cmd_pregen(_):
             slug = f"loop-{datetime.datetime.utcnow():%Y%m%d}-{len(q['videos']) + 1:03d}"
             q["videos"].append({"slug": slug, "render_id": s["render_id"], "sound": key, "song": s0.get("song"),
                                 "template": tpl, "rings": extra.get("rings"), "countries": countries,
-                                "theme": theme, "duration": s["duration"], "status": "rendering",
+                                "theme": theme, "duration": s["duration"], "music_start": start, "status": "rendering",
                                 "created": now(), "extra": extra})
             added.append(slug)
             budget -= 1
@@ -276,7 +279,8 @@ def harvest_one(q, v, repo, js, wait_s=0):
         s = q["sounds"].get(v["sound"], {})
         if v.get("retries", 0) < 1 and s.get("upload_id"):
             try:
-                v["render_id"] = hypno.submit(v["template"], v["theme"], s["duration"], s["upload_id"], 0,
+                v["render_id"] = hypno.submit(v["template"], v["theme"], s["duration"] - v.get("music_start", 0),
+                                              s["upload_id"], v.get("music_start", 0),
                                               extra=v.get("extra") or {})["render_id"]
                 v["retries"] = v.get("retries", 0) + 1
             except SystemExit as e:               # queue full -> try again next run; sound gone -> give up
