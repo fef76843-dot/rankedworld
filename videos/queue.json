@@ -52,7 +52,15 @@
   "pe",
   "in",
   "am",
-  "gn"
+  "gn",
+  "ca",
+  "fi",
+  "ch",
+  "id",
+  "se",
+  "ar",
+  "pk",
+  "cd"
  ],
  "sounds": {
   "Lirik_Soul_mp3.mp3": {
@@ -78,6 +86,12 @@
    "duration": 21.6,
    "song": "Stolen From Each Other - Nova Charisma",
    "upload_id": "4413060bd40d48dfa910499f4c29ad82"
+  },
+  "lyrics_4_u_mp3.mp3": {
+   "drop": 17.2,
+   "duration": 33.52,
+   "song": "prom dress - mxmtoon",
+   "upload_id": "7eacbe75cf064610bffc1a820aaf2748"
   },
   "lyricstiktok_mp3 (10).mp3": {
    "drop": 22.9,
@@ -121,6 +135,7 @@
   "lyricstiktok_mp3 (7).mp3": {
    "drop": 29.3,
    "duration": 60.53,
+   "shazam_retried": true,
    "song": null,
    "upload_id": "574b81dc441846acbdfdd92ae57dbfb0"
   },
@@ -129,6 +144,18 @@
    "duration": 60.55,
    "song": "Don't Go Away - Gorbunoff",
    "upload_id": "9383ccc9232c4361b6c8bbe3f8c64df3"
+  },
+  "tiktok_mp3 (1).mp3": {
+   "drop": 7.2,
+   "duration": 42.93,
+   "song": "Prom Queen - Beach Bunny",
+   "upload_id": "9148e30db4cb4dafa953796d1a232e5b"
+  },
+  "your_personal_music_mp3.mp3": {
+   "drop": 26.7,
+   "duration": 42.5,
+   "song": "All I Want for Christmas Is You - Mariah Carey",
+   "upload_id": "3c2da3f5bb6f48f9a3bf4dff7d35e335"
   }
  },
  "sounds_v1": {
@@ -4945,13 +4972,16 @@
     "names": "England, Colombia, USA, Nigeria, Philippines, Morocco, Italy, Benin, France, South Korea, Ghana, Spain"
    },
    "music_start": 0.0,
+   "posted_at": "2026-12-06 01:14",
+   "posted_day": "2026-12-05",
+   "publish_id": "v_inbox_file~v2.7715993041710041119",
    "raw_len": 52.97,
    "render_id": "821f0f78fb5144e5b269b5888b58d83a",
    "rings": null,
    "slug": "loop-20261205-163",
    "song": null,
    "sound": "lyricstiktok_mp3 (2).mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "elimination",
    "theme": "cyber"
   },
@@ -5332,12 +5362,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 25.33,
    "render_id": "7e3f9f4c53714477b88136f6dad1ec37",
    "rings": 3000,
    "slug": "loop-20261205-177",
    "song": "Right Round - Flo Rida Feat. Ke$ha",
    "sound": "lyricstiktok_mp3 (13).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "neon"
   },
@@ -5350,12 +5381,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 48.53,
    "render_id": "8b11eae09d98418b91de39319c8bcdf2",
    "rings": 3000,
    "slug": "loop-20261205-178",
    "song": "Right Round - Flo Rida Feat. Ke$ha",
    "sound": "lyricstiktok_mp3 (13).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "holo"
   },
@@ -5380,12 +5412,13 @@
     "names": "Japan, Belgium, Algeria, Bangladesh, Portugal, Greece, DR Congo, Madagascar, South Africa, Germany, Ghana, USA"
    },
    "music_start": 0.0,
+   "raw_len": 64.87,
    "render_id": "d6acb98cccf74d18b23f6842cdfdf083",
    "rings": null,
    "slug": "loop-20261205-179",
    "song": "Right Round - Flo Rida Feat. Ke$ha",
    "sound": "lyricstiktok_mp3 (13).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "cosmos"
   },
@@ -5429,12 +5462,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 66.37,
    "render_id": "343973df294a496dadededbe2b7259cf",
    "rings": null,
    "slug": "loop-20261205-180",
    "song": "Right Round - Flo Rida Feat. Ke$ha",
    "sound": "lyricstiktok_mp3 (13).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "arctique"
   },
@@ -5448,12 +5482,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 27.3,
    "render_id": "c959e8feb60a4f278ba0bdd0b15f9eae",
    "rings": 3000,
    "slug": "loop-20261205-181",
    "song": null,
    "sound": "lyricstiktok_mp3 (6).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "holo"
   },
@@ -5466,12 +5501,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 82.07,
    "render_id": "301ad505af134cc89be832d39c8df682",
    "rings": 3000,
    "slug": "loop-20261205-182",
    "song": null,
    "sound": "lyricstiktok_mp3 (6).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "neon"
   },
@@ -5496,12 +5532,13 @@
     "names": "Bulgaria, Ghana, Japan, Chile, South Korea, England, Benin, Turkey, Ivory Coast, Portugal, Jamaica, Czechia"
    },
    "music_start": 0.0,
+   "raw_len": 70.4,
    "render_id": "647d69df6e264dd3ae89eeaba04fa4bc",
    "rings": null,
    "slug": "loop-20261205-183",
    "song": null,
    "sound": "lyricstiktok_mp3 (6).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "toxique"
   },
@@ -5545,12 +5582,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 72.67,
    "render_id": "c9d08b2d46284db89a73e358ed75bd55",
    "rings": null,
    "slug": "loop-20261205-184",
    "song": null,
    "sound": "lyricstiktok_mp3 (6).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "rosegold"
   },
@@ -5564,12 +5602,13 @@
     "rings": 1000
    },
    "music_start": 0.0,
+   "raw_len": 27.93,
    "render_id": "aea285ff802d4969abbf028816ba065d",
    "rings": 1000,
    "slug": "loop-20261205-185",
    "song": null,
    "sound": "lyricstiktok_mp3 (10).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "glace"
   },
@@ -5582,14 +5621,285 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 100.72999999999999,
    "render_id": "306a7b8af91b4b3f88bfe490c2b10a65",
    "rings": 3000,
    "slug": "loop-20261205-186",
    "song": null,
    "sound": "lyricstiktok_mp3 (10).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "cosmos"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-06 01:13",
+   "duration": 43,
+   "extra": {
+    "drop_at": 7.2,
+    "flow_after_drop": true,
+    "rings": 1000
+   },
+   "music_start": 0.0,
+   "render_id": "cb6aefc0a7b44eb49f39ed636b2fb94c",
+   "rings": 1000,
+   "slug": "loop-20261206-187",
+   "song": "Prom Queen - Beach Bunny",
+   "sound": "tiktok_mp3 (1).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "cyber"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-06 01:13",
+   "duration": 43,
+   "extra": {
+    "drop_at": 7.2,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "b0fb2d879b5846cd81ca2ead82f95f13",
+   "rings": 3000,
+   "slug": "loop-20261206-188",
+   "song": "Prom Queen - Beach Bunny",
+   "sound": "tiktok_mp3 (1).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "toxique"
+  },
+  {
+   "countries": [
+    "Senegal",
+    "Finland",
+    "Costa Rica",
+    "Ivory Coast",
+    "Indonesia",
+    "Sweden",
+    "Estonia",
+    "Bangladesh",
+    "Bulgaria",
+    "Italy",
+    "DR Congo",
+    "Jamaica"
+   ],
+   "created": "2026-12-06 01:13",
+   "duration": 43,
+   "extra": {
+    "names": "Senegal, Finland, Costa Rica, Ivory Coast, Indonesia, Sweden, Estonia, Bangladesh, Bulgaria, Italy, DR Congo, Jamaica"
+   },
+   "music_start": 0.0,
+   "render_id": "f26a0e23653f484399c10d304d08c906",
+   "rings": null,
+   "slug": "loop-20261206-189",
+   "song": "Prom Queen - Beach Bunny",
+   "sound": "tiktok_mp3 (1).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "aurore"
+  },
+  {
+   "countries": [
+    "Canada",
+    "Finland",
+    "Switzerland",
+    "Indonesia"
+   ],
+   "created": "2026-12-06 01:13",
+   "duration": 43,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ca"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "fi"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ch"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "id"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "d1a6a71c3d5544249f335ede8d2e1184",
+   "rings": null,
+   "slug": "loop-20261206-190",
+   "song": "Prom Queen - Beach Bunny",
+   "sound": "tiktok_mp3 (1).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "neon"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-06 01:13",
+   "duration": 42,
+   "extra": {
+    "drop_at": 26.7,
+    "flow_after_drop": true,
+    "rings": 1000
+   },
+   "music_start": 0.0,
+   "render_id": "25ac93a01eb64d35b22ee5e66690dcea",
+   "rings": 1000,
+   "slug": "loop-20261206-191",
+   "song": "All I Want for Christmas Is You - Mariah Carey",
+   "sound": "your_personal_music_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "candy"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-06 01:13",
+   "duration": 42,
+   "extra": {
+    "drop_at": 26.7,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "cdb6b8a8080f42349ed5caba2845051f",
+   "rings": 3000,
+   "slug": "loop-20261206-192",
+   "song": "All I Want for Christmas Is You - Mariah Carey",
+   "sound": "your_personal_music_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "lava"
+  },
+  {
+   "countries": [
+    "Hungary",
+    "Romania",
+    "Sweden",
+    "Thailand",
+    "Greece",
+    "Tunisia",
+    "Chile",
+    "Switzerland",
+    "Armenia",
+    "Bangladesh",
+    "USA",
+    "South Africa"
+   ],
+   "created": "2026-12-06 01:13",
+   "duration": 42,
+   "extra": {
+    "names": "Hungary, Romania, Sweden, Thailand, Greece, Tunisia, Chile, Switzerland, Armenia, Bangladesh, USA, South Africa"
+   },
+   "music_start": 0.0,
+   "render_id": "0b253ee671da41b09c700d311e81f299",
+   "rings": null,
+   "slug": "loop-20261206-193",
+   "song": "All I Want for Christmas Is You - Mariah Carey",
+   "sound": "your_personal_music_mp3.mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "forest"
+  },
+  {
+   "countries": [
+    "Sweden",
+    "Argentina",
+    "Pakistan",
+    "DR Congo"
+   ],
+   "created": "2026-12-06 01:13",
+   "duration": 42,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "se"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ar"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "pk"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cd"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "e6e69404f8d14351bb631cfeabe6d0af",
+   "rings": null,
+   "slug": "loop-20261206-194",
+   "song": "All I Want for Christmas Is You - Mariah Carey",
+   "sound": "your_personal_music_mp3.mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "neon"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-06 01:13",
+   "duration": 34,
+   "extra": {
+    "drop_at": 17.2,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "4c95cbab516a4fd5beab5362405c5072",
+   "rings": 3000,
+   "slug": "loop-20261206-195",
+   "song": "prom dress - mxmtoon",
+   "sound": "lyrics_4_u_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "holo"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-06 01:13",
+   "duration": 34,
+   "extra": {
+    "drop_at": 17.2,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "22fe419609be410e8acd10f6344d97d4",
+   "rings": 3000,
+   "slug": "loop-20261206-196",
+   "song": "prom dress - mxmtoon",
+   "sound": "lyrics_4_u_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "cyber"
   }
  ]
 }
