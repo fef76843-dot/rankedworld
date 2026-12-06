@@ -71,6 +71,7 @@
   "lyricstiktok_mp3 (17).mp3": {
    "drop": 15.2,
    "duration": 60.55,
+   "shazam_retried": true,
    "song": null,
    "upload_id": "5e19d067f08b4a46ad47ab3e366b4c76"
   },
@@ -5888,12 +5889,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 21.62,
    "render_id": "b644f565335c44afb4f16b434509e64f",
    "rings": 3000,
    "slug": "loop-20261206-197",
    "song": "Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr.",
    "sound": "your_personal_music_mp3 (3).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "lava"
   },
@@ -5905,12 +5907,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 26.02,
    "render_id": "e92a49db59a347fb8e401cdc9a62310b",
    "rings": 3000,
    "slug": "loop-20261206-198",
    "song": "Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr.",
    "sound": "your_personal_music_mp3 (3).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "rosegold"
   },
@@ -5935,12 +5938,13 @@
     "names": "Indonesia, France, Cameroon, Tunisia, Canada, Lithuania, Jamaica, Argentina, Sweden, Bangladesh, DR Congo, USA"
    },
    "music_start": 0.0,
+   "raw_len": 26.6,
    "render_id": "beb96e3340524d768109fa052e170852",
    "rings": null,
    "slug": "loop-20261206-199",
    "song": "Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr.",
    "sound": "your_personal_music_mp3 (3).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "rubis"
   },
@@ -5984,12 +5988,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 29.08,
    "render_id": "135280df14f740bcb96fb4d094c71695",
    "rings": null,
    "slug": "loop-20261206-200",
    "song": "Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr.",
    "sound": "your_personal_music_mp3 (3).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "cyber"
   },
@@ -6001,12 +6006,13 @@
     "rings": 1000
    },
    "music_start": 0.0,
+   "raw_len": 66.43,
    "render_id": "2db329e3943e40e48b779b17029133e6",
    "rings": 1000,
    "slug": "loop-20261206-201",
    "song": null,
    "sound": "lyricstiktok_mp3 (23).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "candy"
   },
@@ -6018,12 +6024,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 77.43,
    "render_id": "308bcbb53a1e4facb551fd7e0960e84a",
    "rings": 3000,
    "slug": "loop-20261206-202",
    "song": null,
    "sound": "lyricstiktok_mp3 (23).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "rosegold"
   },
@@ -6048,12 +6055,13 @@
     "names": "Poland, Jamaica, Guinea, Colombia, Norway, Algeria, Nigeria, Turkey, Iceland, Romania, Thailand, Senegal"
    },
    "music_start": 0.0,
+   "raw_len": 42.47,
    "render_id": "3d20d889c84d4f188f974eaf685af256",
    "rings": null,
    "slug": "loop-20261206-203",
    "song": null,
    "sound": "lyricstiktok_mp3 (23).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "sunset"
   },
@@ -6097,12 +6105,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 68.47,
    "render_id": "6a1106c973d74ddc91746e3d0342a503",
    "rings": null,
    "slug": "loop-20261206-204",
    "song": null,
    "sound": "lyricstiktok_mp3 (23).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "holo"
   },
@@ -6116,12 +6125,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 33.8,
    "render_id": "6921c8e95ed14239bb7665054b2ac8a4",
    "rings": 3000,
    "slug": "loop-20261206-205",
    "song": "Royalty (Slowed) - slowed songs & Lethargic Sounds",
    "sound": "lyricstiktok_mp3 (1).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "lava"
   },
@@ -6134,12 +6144,13 @@
     "rings": 5000
    },
    "music_start": 0.0,
+   "raw_len": 101.3,
    "render_id": "63bd90a61ea345e8aae2ed90e429ac84",
    "rings": 5000,
    "slug": "loop-20261206-206",
    "song": "Royalty (Slowed) - slowed songs & Lethargic Sounds",
    "sound": "lyricstiktok_mp3 (1).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "rosegold"
   }

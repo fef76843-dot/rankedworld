@@ -40,3 +40,4 @@
 | 22:14 | - | fill | - | submitted 10 (first pregen call; 2nd 0, 429 10 in progress); harvested 10; stopped_by 429 in-progress cap; waiting_for_drop 0 |
 | 2026-12-06 01:17 | loop-20261205-163 | Elimination/cyber/♪ - (53s) | v_inbox_file~v2.7715993041710041119 | draft uploaded; harvested 10 |
 | 04:15 | - | fill | - | submitted 10; harvested 10; stopped_by 429 10 in progress; notes: shazam 1 no match |
+| 07:14 | - | fill | - | submitted 0; harvested 10; stopped_by HypnoClip 20-file upload limit; notes: none |
