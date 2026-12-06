@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🎓 TOP 30 BEST EDUCATION SYSTEMS IN THE WORLD — 2023 📚",
+  "mascot": "🎓"
+ },
+ "chart": {
+  "headline": "Top 30 [best education] in the world",
+  "subtitle": "UN Education Index score, 2023",
+  "intro": "",
+  "note": "**Did you know?** The Education Index blends average and expected years of schooling, so a score can top 1.00 — Australia's does."
+ },
+ "badge": "flag",
+ "source": "UNDP, Human Development Report Education Index (2023) via Wikipedia",
+ "caption": "Which country has the best education? 🎓 Is yours in the top 30? 👇",
+ "extra_hashtags": [
+  "#education",
+  "#school",
+  "#students",
+  "#countries",
+  "#learning"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Australia",
+   "code": "AU",
+   "value": "1.01"
+  },
+  {
+   "rank": 2,
+   "name": "Iceland",
+   "code": "IS",
+   "value": "0.99"
+  },
+  {
+   "rank": 3,
+   "name": "Finland",
+   "code": "FI",
+   "value": "0.98"
+  },
+  {
+   "rank": 4,
+   "name": "New Zealand",
+   "code": "NZ",
+   "value": "0.97"
+  },
+  {
+   "rank": 5,
+   "name": "Germany",
+   "code": "DE",
+   "value": "0.96"
+  },
+  {
+   "rank": 6,
+   "name": "Greece",
+   "code": "GR",
+   "value": "0.96"
+  },
+  {
+   "rank": 7,
+   "name": "Norway",
+   "code": "NO",
+   "value": "0.96"
+  },
+  {
+   "rank": 8,
+   "name": "Belgium",
+   "code": "BE",
+   "value": "0.95"
+  },
+  {
+   "rank": 9,
+   "name": "Denmark",
+   "code": "DK",
+   "value": "0.95"
+  },
+  {
+   "rank": 10,
+   "name": "Sweden",
+   "code": "SE",
+   "value": "0.95"
+  },
+  {
+   "rank": 11,
+   "name": "Netherlands",
+   "code": "NL",
+   "value": "0.94"
+  },
+  {
+   "rank": 12,
+   "name": "UK",
+   "code": "GB",
+   "value": "0.94"
+  },
+  {
+   "rank": 13,
+   "name": "Switzerland",
+   "code": "CH",
+   "value": "0.93"
+  },
+  {
+   "rank": 14,
+   "name": "Ireland",
+   "code": "IE",
+   "value": "0.92"
+  },
+  {
+   "rank": 15,
+   "name": "Slovenia",
+   "code": "SI",
+   "value": "0.92"
+  },
+  {
+   "rank": 16,
+   "name": "Canada",
+   "code": "CA",
+   "value": "0.91"
+  },
+  {
+   "rank": 17,
+   "name": "Latvia",
+   "code": "LV",
+   "value": "0.91"
+  },
+  {
+   "rank": 18,
+   "name": "Lithuania",
+   "code": "LT",
+   "value": "0.91"
+  },
+  {
+   "rank": 19,
+   "name": "USA",
+   "code": "US",
+   "value": "0.91"
+  },
+  {
+   "rank": 20,
+   "name": "Argentina",
+   "code": "AR",
+   "value": "0.90"
+  },
+  {
+   "rank": 21,
+   "name": "Czechia",
+   "code": "CZ",
+   "value": "0.90"
+  },
+  {
+   "rank": 22,
+   "name": "Estonia",
+   "code": "EE",
+   "value": "0.90"
+  },
+  {
+   "rank": 23,
+   "name": "Poland",
+   "code": "PL",
+   "value": "0.90"
+  },
+  {
+   "rank": 24,
+   "name": "Georgia",
+   "code": "GE",
+   "value": "0.89"
+  },
+  {
+   "rank": 25,
+   "name": "Hong Kong",
+   "code": "HK",
+   "value": "0.88"
+  },
+  {
+   "rank": 26,
+   "name": "South Korea",
+   "code": "KR",
+   "value": "0.88"
+  },
+  {
+   "rank": 27,
+   "name": "Seychelles",
+   "code": "SC",
+   "value": "0.88"
+  },
+  {
+   "rank": 28,
+   "name": "Austria",
+   "code": "AT",
+   "value": "0.87"
+  },
+  {
+   "rank": 29,
+   "name": "Cyprus",
+   "code": "CY",
+   "value": "0.87"
+  },
+  {
+   "rank": 30,
+   "name": "St Kitts & Nevis",
+   "code": "KN",
+   "value": "0.87"
+  }
+ ]
+}
