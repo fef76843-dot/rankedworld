@@ -18,7 +18,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Countries with the longest working hours (longest-working-hours)
 - [~] Countries with the best healthcare (skipped: no current global ranked table on allowed sources)
 - [x] Countries with the best education systems (best-education)
-- [ ] Countries where people speak the most languages
+- [x] Countries where people speak the most languages (most-languages)
 - [ ] Countries with the largest populations
 - [ ] Least-populated countries
 - [ ] Most densely populated countries

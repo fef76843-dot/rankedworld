@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🗣️ TOP 30 COUNTRIES WITH THE MOST LANGUAGES — 2019 🌍",
+  "mascot": "🗣️"
+ },
+ "chart": {
+  "headline": "Top 30 countries with the [most languages]",
+  "subtitle": "Living languages per country, Ethnologue 2019",
+  "intro": "",
+  "note": "**Did you know?** Papua New Guinea has 845 living languages — about 11.8% of all the languages in the world."
+ },
+ "badge": "flag",
+ "source": "Ethnologue, 22nd edition (2019) via Wikipedia",
+ "caption": "Which country speaks the most languages? 🗣️ Did you expect Papua New Guinea at #1? 👇",
+ "extra_hashtags": [
+  "#languages",
+  "#linguistics",
+  "#learnlanguages",
+  "#countries",
+  "#geography"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Papua New Guinea",
+   "code": "PG",
+   "value": "845"
+  },
+  {
+   "rank": 2,
+   "name": "Indonesia",
+   "code": "ID",
+   "value": "719"
+  },
+  {
+   "rank": 3,
+   "name": "Nigeria",
+   "code": "NG",
+   "value": "531"
+  },
+  {
+   "rank": 4,
+   "name": "India",
+   "code": "IN",
+   "value": "453"
+  },
+  {
+   "rank": 5,
+   "name": "China",
+   "code": "CN",
+   "value": "302"
+  },
+  {
+   "rank": 6,
+   "name": "Mexico",
+   "code": "MX",
+   "value": "287"
+  },
+  {
+   "rank": 7,
+   "name": "Cameroon",
+   "code": "CM",
+   "value": "274"
+  },
+  {
+   "rank": 8,
+   "name": "Australia",
+   "code": "AU",
+   "value": "226"
+  },
+  {
+   "rank": 9,
+   "name": "United States",
+   "code": "US",
+   "value": "219"
+  },
+  {
+   "rank": 10,
+   "name": "Brazil",
+   "code": "BR",
+   "value": "217"
+  },
+  {
+   "rank": 11,
+   "name": "DR Congo",
+   "code": "CD",
+   "value": "212"
+  },
+  {
+   "rank": 12,
+   "name": "Philippines",
+   "code": "PH",
+   "value": "183"
+  },
+  {
+   "rank": 13,
+   "name": "Nepal",
+   "code": "NP",
+   "value": "142"
+  },
+  {
+   "rank": 14,
+   "name": "Malaysia",
+   "code": "MY",
+   "value": "133"
+  },
+  {
+   "rank": 15,
+   "name": "Chad",
+   "code": "TD",
+   "value": "130"
+  },
+  {
+   "rank": 16,
+   "name": "Tanzania",
+   "code": "TZ",
+   "value": "125"
+  },
+  {
+   "rank": 17,
+   "name": "Myanmar",
+   "code": "MM",
+   "value": "120"
+  },
+  {
+   "rank": 18,
+   "name": "Russia",
+   "code": "RU",
+   "value": "115"
+  },
+  {
+   "rank": 19,
+   "name": "Vanuatu",
+   "code": "VU",
+   "value": "110"
+  },
+  {
+   "rank": 20,
+   "name": "Vietnam",
+   "code": "VN",
+   "value": "109"
+  },
+  {
+   "rank": 21,
+   "name": "Canada",
+   "code": "CA",
+   "value": "96"
+  },
+  {
+   "rank": 22,
+   "name": "Peru",
+   "code": "PE",
+   "value": "93"
+  },
+  {
+   "rank": 23,
+   "name": "Ethiopia",
+   "code": "ET",
+   "value": "90"
+  },
+  {
+   "rank": 24,
+   "name": "Côte d'Ivoire",
+   "code": "CI",
+   "value": "86"
+  },
+  {
+   "rank": 25,
+   "name": "Colombia",
+   "code": "CO",
+   "value": "85"
+  },
+  {
+   "rank": 26,
+   "name": "Laos",
+   "code": "LA",
+   "value": "85"
+  },
+  {
+   "rank": 27,
+   "name": "Ghana",
+   "code": "GH",
+   "value": "81"
+  },
+  {
+   "rank": 28,
+   "name": "Iran",
+   "code": "IR",
+   "value": "79"
+  },
+  {
+   "rank": 29,
+   "name": "Sudan",
+   "code": "SD",
+   "value": "75"
+  },
+  {
+   "rank": 30,
+   "name": "Pakistan",
+   "code": "PK",
+   "value": "74"
+  }
+ ]
+}
