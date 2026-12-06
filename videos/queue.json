@@ -1,66 +1,10 @@
 {
  "drops_v2": "2026-12-05 18:06",
  "flags_used": [
-  "cg",
-  "gh",
-  "be",
-  "ee",
-  "jp",
-  "ie",
-  "cl",
-  "ro",
-  "es",
-  "dz",
-  "ua",
-  "ph",
-  "mx",
-  "kr",
   "dk",
-  "pt",
-  "gb",
-  "bg",
-  "pl",
-  "ng",
-  "fr",
-  "at",
-  "tn",
-  "lt",
-  "de",
-  "it",
-  "gr",
-  "za",
-  "us",
-  "ml",
-  "co",
   "is",
-  "th",
-  "eng",
   "jm",
-  "cr",
-  "br",
-  "ga",
-  "sn",
-  "ci",
-  "ma",
-  "cn",
-  "tr",
-  "bd",
-  "no",
-  "bj",
-  "cz",
-  "vn",
-  "pe",
-  "in",
-  "am",
-  "gn",
-  "ca",
-  "fi",
-  "ch",
-  "id",
-  "se",
-  "ar",
-  "pk",
-  "cd"
+  "cn"
  ],
  "sounds": {
   "Lirik_Soul_mp3.mp3": {
@@ -93,6 +37,12 @@
    "song": "prom dress - mxmtoon",
    "upload_id": "7eacbe75cf064610bffc1a820aaf2748"
   },
+  "lyricstiktok_mp3 (1).mp3": {
+   "drop": 25.7,
+   "duration": 60.55,
+   "song": "Royalty (Slowed) - slowed songs & Lethargic Sounds",
+   "upload_id": "fb8e3edb50db48b6a636186eb44fdb9e"
+  },
   "lyricstiktok_mp3 (10).mp3": {
    "drop": 22.9,
    "duration": 60.55,
@@ -118,12 +68,25 @@
    "song": "Right Round - Flo Rida Feat. Ke$ha",
    "upload_id": "ac35f10f16d54c1988ad1edda10509d1"
   },
+  "lyricstiktok_mp3 (17).mp3": {
+   "drop": 15.2,
+   "duration": 60.55,
+   "song": null,
+   "upload_id": "5e19d067f08b4a46ad47ab3e366b4c76"
+  },
   "lyricstiktok_mp3 (2).mp3": {
    "drop": 44.5,
    "duration": 60.53,
    "shazam_retried": true,
    "song": null,
    "upload_id": "f293579a6c264cfca36b37d988a0c881"
+  },
+  "lyricstiktok_mp3 (23).mp3": {
+   "drop": 1.6,
+   "duration": 60.55,
+   "shazam_retried": true,
+   "song": null,
+   "upload_id": "8686e466c9c649eb8c41f0b0ceb04f1c"
   },
   "lyricstiktok_mp3 (6).mp3": {
    "drop": 19,
@@ -150,6 +113,12 @@
    "duration": 42.93,
    "song": "Prom Queen - Beach Bunny",
    "upload_id": "9148e30db4cb4dafa953796d1a232e5b"
+  },
+  "your_personal_music_mp3 (3).mp3": {
+   "drop": null,
+   "duration": 21.19,
+   "song": "Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr.",
+   "upload_id": "bcfeeadb0b784959aae1cb9565bf18a5"
   },
   "your_personal_music_mp3.mp3": {
    "drop": 26.7,
@@ -5641,12 +5610,13 @@
     "rings": 1000
    },
    "music_start": 0.0,
+   "raw_len": 12.53,
    "render_id": "cb6aefc0a7b44eb49f39ed636b2fb94c",
    "rings": 1000,
    "slug": "loop-20261206-187",
    "song": "Prom Queen - Beach Bunny",
    "sound": "tiktok_mp3 (1).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "cyber"
   },
@@ -5659,12 +5629,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 63.27,
    "render_id": "b0fb2d879b5846cd81ca2ead82f95f13",
    "rings": 3000,
    "slug": "loop-20261206-188",
    "song": "Prom Queen - Beach Bunny",
    "sound": "tiktok_mp3 (1).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "toxique"
   },
@@ -5689,12 +5660,13 @@
     "names": "Senegal, Finland, Costa Rica, Ivory Coast, Indonesia, Sweden, Estonia, Bangladesh, Bulgaria, Italy, DR Congo, Jamaica"
    },
    "music_start": 0.0,
+   "raw_len": 45.1,
    "render_id": "f26a0e23653f484399c10d304d08c906",
    "rings": null,
    "slug": "loop-20261206-189",
    "song": "Prom Queen - Beach Bunny",
    "sound": "tiktok_mp3 (1).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "aurore"
   },
@@ -5738,12 +5710,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 55.12,
    "render_id": "d1a6a71c3d5544249f335ede8d2e1184",
    "rings": null,
    "slug": "loop-20261206-190",
    "song": "Prom Queen - Beach Bunny",
    "sound": "tiktok_mp3 (1).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "neon"
   },
@@ -5757,12 +5730,13 @@
     "rings": 1000
    },
    "music_start": 0.0,
+   "raw_len": 31.52,
    "render_id": "25ac93a01eb64d35b22ee5e66690dcea",
    "rings": 1000,
    "slug": "loop-20261206-191",
    "song": "All I Want for Christmas Is You - Mariah Carey",
    "sound": "your_personal_music_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "candy"
   },
@@ -5775,12 +5749,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 49.78,
    "render_id": "cdb6b8a8080f42349ed5caba2845051f",
    "rings": 3000,
    "slug": "loop-20261206-192",
    "song": "All I Want for Christmas Is You - Mariah Carey",
    "sound": "your_personal_music_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "lava"
   },
@@ -5805,12 +5780,13 @@
     "names": "Hungary, Romania, Sweden, Thailand, Greece, Tunisia, Chile, Switzerland, Armenia, Bangladesh, USA, South Africa"
    },
    "music_start": 0.0,
+   "raw_len": 60.48,
    "render_id": "0b253ee671da41b09c700d311e81f299",
    "rings": null,
    "slug": "loop-20261206-193",
    "song": "All I Want for Christmas Is You - Mariah Carey",
    "sound": "your_personal_music_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "elimination",
    "theme": "forest"
   },
@@ -5854,12 +5830,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 47.47,
    "render_id": "e6e69404f8d14351bb631cfeabe6d0af",
    "rings": null,
    "slug": "loop-20261206-194",
    "song": "All I Want for Christmas Is You - Mariah Carey",
    "sound": "your_personal_music_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "threadclash",
    "theme": "neon"
   },
@@ -5873,12 +5850,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 25.52,
    "render_id": "4c95cbab516a4fd5beab5362405c5072",
    "rings": 3000,
    "slug": "loop-20261206-195",
    "song": "prom dress - mxmtoon",
    "sound": "lyrics_4_u_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "holo"
   },
@@ -5892,14 +5870,278 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 25.58,
    "render_id": "22fe419609be410e8acd10f6344d97d4",
    "rings": 3000,
    "slug": "loop-20261206-196",
    "song": "prom dress - mxmtoon",
    "sound": "lyrics_4_u_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "cyber"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-06 04:10",
+   "duration": 21,
+   "extra": {
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "b644f565335c44afb4f16b434509e64f",
+   "rings": 3000,
+   "slug": "loop-20261206-197",
+   "song": "Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr.",
+   "sound": "your_personal_music_mp3 (3).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "lava"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-06 04:10",
+   "duration": 21,
+   "extra": {
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "e92a49db59a347fb8e401cdc9a62310b",
+   "rings": 3000,
+   "slug": "loop-20261206-198",
+   "song": "Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr.",
+   "sound": "your_personal_music_mp3 (3).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "rosegold"
+  },
+  {
+   "countries": [
+    "Indonesia",
+    "France",
+    "Cameroon",
+    "Tunisia",
+    "Canada",
+    "Lithuania",
+    "Jamaica",
+    "Argentina",
+    "Sweden",
+    "Bangladesh",
+    "DR Congo",
+    "USA"
+   ],
+   "created": "2026-12-06 04:10",
+   "duration": 21,
+   "extra": {
+    "names": "Indonesia, France, Cameroon, Tunisia, Canada, Lithuania, Jamaica, Argentina, Sweden, Bangladesh, DR Congo, USA"
+   },
+   "music_start": 0.0,
+   "render_id": "beb96e3340524d768109fa052e170852",
+   "rings": null,
+   "slug": "loop-20261206-199",
+   "song": "Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr.",
+   "sound": "your_personal_music_mp3 (3).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "rubis"
+  },
+  {
+   "countries": [
+    "Hungary",
+    "Madagascar",
+    "Netherlands",
+    "Cameroon"
+   ],
+   "created": "2026-12-06 04:10",
+   "duration": 21,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "hu"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "mg"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "nl"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cm"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "135280df14f740bcb96fb4d094c71695",
+   "rings": null,
+   "slug": "loop-20261206-200",
+   "song": "Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr.",
+   "sound": "your_personal_music_mp3 (3).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "cyber"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-06 04:10",
+   "duration": 61,
+   "extra": {
+    "rings": 1000
+   },
+   "music_start": 0.0,
+   "render_id": "2db329e3943e40e48b779b17029133e6",
+   "rings": 1000,
+   "slug": "loop-20261206-201",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (23).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "candy"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-06 04:10",
+   "duration": 61,
+   "extra": {
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "308bcbb53a1e4facb551fd7e0960e84a",
+   "rings": 3000,
+   "slug": "loop-20261206-202",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (23).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "rosegold"
+  },
+  {
+   "countries": [
+    "Poland",
+    "Jamaica",
+    "Guinea",
+    "Colombia",
+    "Norway",
+    "Algeria",
+    "Nigeria",
+    "Turkey",
+    "Iceland",
+    "Romania",
+    "Thailand",
+    "Senegal"
+   ],
+   "created": "2026-12-06 04:10",
+   "duration": 61,
+   "extra": {
+    "names": "Poland, Jamaica, Guinea, Colombia, Norway, Algeria, Nigeria, Turkey, Iceland, Romania, Thailand, Senegal"
+   },
+   "music_start": 0.0,
+   "render_id": "3d20d889c84d4f188f974eaf685af256",
+   "rings": null,
+   "slug": "loop-20261206-203",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (23).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "sunset"
+  },
+  {
+   "countries": [
+    "Denmark",
+    "Iceland",
+    "Jamaica",
+    "China"
+   ],
+   "created": "2026-12-06 04:10",
+   "duration": 61,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "dk"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "is"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "jm"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cn"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "6a1106c973d74ddc91746e3d0342a503",
+   "rings": null,
+   "slug": "loop-20261206-204",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (23).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "holo"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-06 04:10",
+   "duration": 61,
+   "extra": {
+    "drop_at": 25.7,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "6921c8e95ed14239bb7665054b2ac8a4",
+   "rings": 3000,
+   "slug": "loop-20261206-205",
+   "song": "Royalty (Slowed) - slowed songs & Lethargic Sounds",
+   "sound": "lyricstiktok_mp3 (1).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "lava"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-06 04:10",
+   "duration": 61,
+   "extra": {
+    "drop_at": 25.7,
+    "rings": 5000
+   },
+   "music_start": 0.0,
+   "render_id": "63bd90a61ea345e8aae2ed90e429ac84",
+   "rings": 5000,
+   "slug": "loop-20261206-206",
+   "song": "Royalty (Slowed) - slowed songs & Lethargic Sounds",
+   "sound": "lyricstiktok_mp3 (1).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "rosegold"
   }
  ]
 }

@@ -4,16 +4,26 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261206-196 | Rings 3000 / cyber | prom dress - mxmtoon | RENDERING |  |
-| loop-20261206-195 | Rings 3000 / holo | prom dress - mxmtoon | RENDERING |  |
-| loop-20261206-194 | Thread Clash (Sweden, Argentina, Pakistan, DR Congo) / neon | All I Want for Christmas Is You - Mariah Carey | RENDERING |  |
-| loop-20261206-193 | Elimination (Hungary, Romania, Sweden, Thailand, Greece…) / forest | All I Want for Christmas Is You - Mariah Carey | RENDERING |  |
-| loop-20261206-192 | Rings 3000 / lava | All I Want for Christmas Is You - Mariah Carey | RENDERING |  |
-| loop-20261206-191 | Rings 1000 / candy | All I Want for Christmas Is You - Mariah Carey | RENDERING |  |
-| loop-20261206-190 | Thread Clash (Canada, Finland, Switzerland, Indonesia) / neon | Prom Queen - Beach Bunny | RENDERING |  |
-| loop-20261206-189 | Elimination (Senegal, Finland, Costa Rica, Ivory Coast, Indonesia…) / aurore | Prom Queen - Beach Bunny | RENDERING |  |
-| loop-20261206-188 | Rings 3000 / toxique | Prom Queen - Beach Bunny | RENDERING |  |
-| loop-20261206-187 | Rings 1000 / cyber | Prom Queen - Beach Bunny | RENDERING |  |
+| loop-20261206-206 | Rings 5000 / rosegold | Royalty (Slowed) - slowed songs & Lethargic Sounds | RENDERING |  |
+| loop-20261206-205 | Rings 3000 / lava | Royalty (Slowed) - slowed songs & Lethargic Sounds | RENDERING |  |
+| loop-20261206-204 | Thread Clash (Denmark, Iceland, Jamaica, China) / holo | lyricstiktok_mp3 (23).mp3 | RENDERING |  |
+| loop-20261206-203 | Elimination (Poland, Jamaica, Guinea, Colombia, Norway…) / sunset | lyricstiktok_mp3 (23).mp3 | RENDERING |  |
+| loop-20261206-202 | Rings 3000 / rosegold | lyricstiktok_mp3 (23).mp3 | RENDERING |  |
+| loop-20261206-201 | Rings 1000 / candy | lyricstiktok_mp3 (23).mp3 | RENDERING |  |
+| loop-20261206-200 | Thread Clash (Hungary, Madagascar, Netherlands, Cameroon) / cyber | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RENDERING |  |
+| loop-20261206-199 | Elimination (Indonesia, France, Cameroon, Tunisia, Canada…) / rubis | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RENDERING |  |
+| loop-20261206-198 | Rings 3000 / rosegold | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RENDERING |  |
+| loop-20261206-197 | Rings 3000 / lava | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RENDERING |  |
+| loop-20261206-196 | Rings 3000 / cyber | prom dress - mxmtoon | READY |  |
+| loop-20261206-195 | Rings 3000 / holo | prom dress - mxmtoon | READY |  |
+| loop-20261206-194 | Thread Clash (Sweden, Argentina, Pakistan, DR Congo) / neon | All I Want for Christmas Is You - Mariah Carey | READY |  |
+| loop-20261206-193 | Elimination (Hungary, Romania, Sweden, Thailand, Greece…) / forest | All I Want for Christmas Is You - Mariah Carey | READY |  |
+| loop-20261206-192 | Rings 3000 / lava | All I Want for Christmas Is You - Mariah Carey | READY |  |
+| loop-20261206-191 | Rings 1000 / candy | All I Want for Christmas Is You - Mariah Carey | READY |  |
+| loop-20261206-190 | Thread Clash (Canada, Finland, Switzerland, Indonesia) / neon | Prom Queen - Beach Bunny | READY |  |
+| loop-20261206-189 | Elimination (Senegal, Finland, Costa Rica, Ivory Coast, Indonesia…) / aurore | Prom Queen - Beach Bunny | READY |  |
+| loop-20261206-188 | Rings 3000 / toxique | Prom Queen - Beach Bunny | READY |  |
+| loop-20261206-187 | Rings 1000 / cyber | Prom Queen - Beach Bunny | READY |  |
 | loop-20261205-186 | Rings 3000 / cosmos | lyricstiktok_mp3 (10).mp3 | READY |  |
 | loop-20261205-185 | Rings 1000 / glace | lyricstiktok_mp3 (10).mp3 | READY |  |
 | loop-20261205-184 | Thread Clash (Peru, India, Armenia, Guinea) / rosegold | lyricstiktok_mp3 (6).mp3 | READY |  |
