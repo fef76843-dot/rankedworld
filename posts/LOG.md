@@ -14,3 +14,4 @@
 | 2026-12-05 15:42 | highest-salaries | OECD.Stat Average annual wages (2025) via Wikipedia | p_inbox_url~v2.7715845503610619918 | SEND_TO_USER_INBOX |
 | 2026-12-05 19:42 | longest-working-hours | Our World in Data Working Hours (2023) via Wikipedia | p_inbox_url~v2.7715907361277446157 | SEND_TO_USER_INBOX |
 | 2026-12-06 01:43 | best-education | UNDP Education Index (2023) via Wikipedia | p_inbox_url~v2.7716000433252075533 | SEND_TO_USER_INBOX |
+| 2026-12-06 15:42 | most-languages | Ethnologue 22nd ed. (2019) via Wikipedia | p_inbox_url~v2.7716216724659767310 | SEND_TO_USER_INBOX |
