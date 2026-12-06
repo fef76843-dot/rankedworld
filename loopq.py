@@ -12,7 +12,7 @@ State: videos/queue.json (+ readable videos/QUEUE.md) in this repo.
                                               (default 8 min of work); removes fully harvested sounds
                                               from the sound vault. Prints how many are still pending.
     python3 loopq.py next [--wait S]       -> picks the video to post (template mix:
-                                              2 Rings : 1 Elimination : 1 Thread clash; no song from the last 6 posts), prints
+                                              Rings only since 2026-12-06; no song from the last 6 posts), prints
                                               JSON {file, slug, label, song, title, countries}
     python3 loopq.py done <slug> <publish_id>  -> moves ready/<slug>.mp4 to uploaded/ and marks it UPLOADED
 """
@@ -61,6 +61,11 @@ def qload():
             if v["status"] in ("ready", "rendering"):
                 v["status"] = "retired"          # files stay in loopify-videos/ready/ for the other account
         q["sounds_v1"], q["sounds"], q["drops_v2"] = q["sounds"], {}, now()
+    if not q.get("rings_only"):                  # owner 2026-12-06: .loopz = Rings only; Elimination, Thread clash
+        for v in q["videos"]:                    # and others join the retired pool for the next TikTok account
+            if v["status"] == "ready" and v["template"] != RINGS:
+                v["status"] = "retired"
+        q["rings_only"] = now()
     return q
 
 
@@ -277,7 +282,8 @@ def harvest_one(q, v, repo, js, wait_s=0):
         v["raw_len"] = video_len(raw)
         compress(raw, os.path.join(repo, "ready", f"{v['slug']}.mp4"))
         os.remove(raw)
-        v["status"] = "ready"
+        # @satisfy.loopz posts Rings only (owner 2026-12-06); other templates go to the next account's pool
+        v["status"] = "ready" if v["template"] == RINGS else "retired"
         return True
     lost = st is None and v["created"] < (datetime.datetime.utcnow() - datetime.timedelta(days=1)).strftime("%Y-%m-%d %H:%M")
     if st in ("error", "failed", "expired") or lost:
@@ -342,10 +348,10 @@ def cmd_next(args):
     wait = int(args[args.index("--wait") + 1]) if "--wait" in args else 0
     q, repo = qload(), videos_repo()
     busy = {v["sound"] for v in q["videos"] if v.get("posted_day") == today()}
-    ready = [v for v in q["videos"] if v["status"] == "ready" and v["sound"] not in busy
+    ready = [v for v in q["videos"] if v["status"] == "ready" and v["sound"] not in busy and v["template"] == RINGS
              and os.path.exists(os.path.join(repo, "ready", f"{v['slug']}.mp4"))]
     if not ready and wait:                       # empty vault (first run): harvest the oldest render now
-        for v in sorted((v for v in q["videos"] if v["status"] == "rendering" and v["sound"] not in busy),
+        for v in sorted((v for v in q["videos"] if v["status"] == "rendering" and v["sound"] not in busy and v["template"] == RINGS),
                         key=lambda v: v["created"])[:1]:
             if harvest_one(q, v, repo, hypno.jobs(), wait):
                 ready = [v]
