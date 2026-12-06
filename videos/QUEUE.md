@@ -4,16 +4,26 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261206-220 | Rings 3000 / lava | Love Yourself (Slowed) [Remix] - Music Factory | RENDERING |  |
-| loop-20261206-219 | Rings 3000 / rubis | Love Yourself (Slowed) [Remix] - Music Factory | RENDERING |  |
-| loop-20261206-218 | Thread Clash (Norway, Nigeria, DR Congo, Brazil) / synthwave | Headlock - Imogen Heap | RENDERING |  |
-| loop-20261206-217 | Elimination (Morocco, Guinea, Czechia, Estonia, Mali…) / neon | Headlock - Imogen Heap | RENDERING |  |
-| loop-20261206-216 | Rings 3000 / candy | Headlock - Imogen Heap | RENDERING |  |
-| loop-20261206-215 | Rings 3000 / aurore | Headlock - Imogen Heap | RENDERING |  |
-| loop-20261206-214 | Thread Clash (Spain, Belgium, Japan, Pakistan) / arctique | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RENDERING |  |
-| loop-20261206-213 | Elimination (Armenia, Chile, Gabon, Japan, Spain…) / rubis | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RENDERING |  |
-| loop-20261206-212 | Rings 3000 / ocean | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RENDERING |  |
-| loop-20261206-211 | Rings 3000 / toxique | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RENDERING |  |
+| loop-20261206-230 | Rings 3000 / neon | Rockabye - Slowed+Reverb - Kausak | RENDERING |  |
+| loop-20261206-229 | Rings 3000 / candy | Rockabye - Slowed+Reverb - Kausak | RENDERING |  |
+| loop-20261206-228 | Thread Clash (Colombia, Ireland, Madagascar, Finland) / arctique | 平日の喧騒 - Anna marie izquierdo | RENDERING |  |
+| loop-20261206-227 | Elimination (Czechia, Belgium, Ghana, Germany, China…) / toxique | 平日の喧騒 - Anna marie izquierdo | RENDERING |  |
+| loop-20261206-226 | Rings 3000 / neon | 平日の喧騒 - Anna marie izquierdo | RENDERING |  |
+| loop-20261206-225 | Rings 3000 / lava | 平日の喧騒 - Anna marie izquierdo | RENDERING |  |
+| loop-20261206-224 | Thread Clash (Thailand, Hungary, Costa Rica, Estonia) / amethyste | lyricstiktok_mp3 (15).mp3 | RENDERING |  |
+| loop-20261206-223 | Elimination (Colombia, France, Ghana, Congo, Estonia…) / toxique | lyricstiktok_mp3 (15).mp3 | RENDERING |  |
+| loop-20261206-222 | Rings 5000 / holo | lyricstiktok_mp3 (15).mp3 | RENDERING |  |
+| loop-20261206-221 | Rings 3000 / rosegold | lyricstiktok_mp3 (15).mp3 | RENDERING |  |
+| loop-20261206-220 | Rings 3000 / lava | Love Yourself (Slowed) [Remix] - Music Factory | READY |  |
+| loop-20261206-219 | Rings 3000 / rubis | Love Yourself (Slowed) [Remix] - Music Factory | READY |  |
+| loop-20261206-218 | Thread Clash (Norway, Nigeria, DR Congo, Brazil) / synthwave | Headlock - Imogen Heap | RETIRED |  |
+| loop-20261206-217 | Elimination (Morocco, Guinea, Czechia, Estonia, Mali…) / neon | Headlock - Imogen Heap | RETIRED |  |
+| loop-20261206-216 | Rings 3000 / candy | Headlock - Imogen Heap | READY |  |
+| loop-20261206-215 | Rings 3000 / aurore | Headlock - Imogen Heap | READY |  |
+| loop-20261206-214 | Thread Clash (Spain, Belgium, Japan, Pakistan) / arctique | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RETIRED |  |
+| loop-20261206-213 | Elimination (Armenia, Chile, Gabon, Japan, Spain…) / rubis | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RETIRED |  |
+| loop-20261206-212 | Rings 3000 / ocean | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | READY |  |
+| loop-20261206-211 | Rings 3000 / toxique | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | READY |  |
 | loop-20261206-210 | Thread Clash (USA, Benin, Switzerland, Bulgaria) / glace | Way down We Go (Slowed Down Version) - KALEO | RETIRED |  |
 | loop-20261206-209 | Elimination (Switzerland, Argentina, Pakistan, Mexico, Thailand…) / neon | Way down We Go (Slowed Down Version) - KALEO | RETIRED |  |
 | loop-20261206-208 | Rings 3000 / holo | Way down We Go (Slowed Down Version) - KALEO | READY |  |

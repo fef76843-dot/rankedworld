@@ -16,10 +16,24 @@
   "no",
   "ng",
   "cd",
-  "br"
+  "br",
+  "th",
+  "hu",
+  "cr",
+  "ee",
+  "co",
+  "ie",
+  "mg",
+  "fi"
  ],
  "rings_only": "2026-12-06 17:55",
  "sounds": {
+  "D_mp3.mp3": {
+   "drop": 13.9,
+   "duration": 60.03,
+   "song": "平日の喧騒 - Anna marie izquierdo",
+   "upload_id": "a0ffda13d2994363b25214f461f661cf"
+  },
   "Lirik_Soul_mp3.mp3": {
    "drop": 2.9,
    "duration": 60.03,
@@ -87,6 +101,13 @@
    "song": "Unstoppable (Slowed & Reverb) - Sia & Slater",
    "upload_id": "4cdbdfe9eeec4b2aa85d447e776b11d7"
   },
+  "lyricstiktok_mp3 (15).mp3": {
+   "drop": 23.8,
+   "duration": 60.55,
+   "shazam_retried": true,
+   "song": null,
+   "upload_id": "922674678feb4d66bd91f246cdbaecba"
+  },
   "lyricstiktok_mp3 (17).mp3": {
    "drop": 15.2,
    "duration": 60.55,
@@ -106,6 +127,12 @@
    "shazam_retried": true,
    "song": null,
    "upload_id": "f293579a6c264cfca36b37d988a0c881"
+  },
+  "lyricstiktok_mp3 (21).mp3": {
+   "drop": 19.2,
+   "duration": 60.58,
+   "song": "DJ HOTEL ROOM - DJ Monte Gustavo",
+   "upload_id": "0c72ae7c03ef4081a3311ca24db4d1b4"
   },
   "lyricstiktok_mp3 (23).mp3": {
    "drop": 1.6,
@@ -139,6 +166,12 @@
    "duration": 60.55,
    "song": "Don't Go Away - Gorbunoff",
    "upload_id": "9383ccc9232c4361b6c8bbe3f8c64df3"
+  },
+  "lyricstiktok_mp3.mp3": {
+   "drop": 42.3,
+   "duration": 61.13,
+   "song": "Rockabye - Slowed+Reverb - Kausak",
+   "upload_id": "bd0984b2bc2843059fe9df85ba3937b8"
   },
   "tiktok_mp3 (1).mp3": {
    "drop": 7.2,
@@ -6333,12 +6366,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 33.97,
    "render_id": "12b99d6c12604f5ba4edfbf059f5014d",
    "rings": 3000,
    "slug": "loop-20261206-211",
    "song": "All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey",
    "sound": "tiktok_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "toxique"
   },
@@ -6351,12 +6385,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 45.27,
    "render_id": "8b1a4f515e874e0b8a9a507c99126e51",
    "rings": 3000,
    "slug": "loop-20261206-212",
    "song": "All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey",
    "sound": "tiktok_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "ocean"
   },
@@ -6381,12 +6416,13 @@
     "names": "Armenia, Chile, Gabon, Japan, Spain, Denmark, Thailand, Switzerland, Senegal, Hungary, Costa Rica, Algeria"
    },
    "music_start": 0.0,
+   "raw_len": 51.3,
    "render_id": "311551b78d9c4fdfac377cea052b783b",
    "rings": null,
    "slug": "loop-20261206-213",
    "song": "All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey",
    "sound": "tiktok_mp3.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "rubis"
   },
@@ -6430,12 +6466,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 49.87,
    "render_id": "50c3e219e26e4538b86277ef2dfb0cea",
    "rings": null,
    "slug": "loop-20261206-214",
    "song": "All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey",
    "sound": "tiktok_mp3.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "arctique"
   },
@@ -6447,12 +6484,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 33.22,
    "render_id": "e288ca47a0364124a0c95a661b1f48ee",
    "rings": 3000,
    "slug": "loop-20261206-215",
    "song": "Headlock - Imogen Heap",
    "sound": "your_personal_music_mp3 (4).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "aurore"
   },
@@ -6464,12 +6502,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 27.02,
    "render_id": "7eca40a032d2420c981b2b02eed335ae",
    "rings": 3000,
    "slug": "loop-20261206-216",
    "song": "Headlock - Imogen Heap",
    "sound": "your_personal_music_mp3 (4).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "candy"
   },
@@ -6494,12 +6533,13 @@
     "names": "Morocco, Guinea, Czechia, Estonia, Mali, Armenia, France, Indonesia, Ivory Coast, Hungary, Chile, Ghana"
    },
    "music_start": 0.0,
+   "raw_len": 24.7,
    "render_id": "7710d90c4263479caa5f169268f6036d",
    "rings": null,
    "slug": "loop-20261206-217",
    "song": "Headlock - Imogen Heap",
    "sound": "your_personal_music_mp3 (4).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "neon"
   },
@@ -6543,12 +6583,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 28.85,
    "render_id": "5866bf9c5c344b9983340046badd1fd8",
    "rings": null,
    "slug": "loop-20261206-218",
    "song": "Headlock - Imogen Heap",
    "sound": "your_personal_music_mp3 (4).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "synthwave"
   },
@@ -6562,12 +6603,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 30.6,
    "render_id": "7598f64f51764882bc82415d3979a33b",
    "rings": 3000,
    "slug": "loop-20261206-219",
    "song": "Love Yourself (Slowed) [Remix] - Music Factory",
    "sound": "lyricstiktok_mp3 (5).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "rubis"
   },
@@ -6580,14 +6622,284 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 67.67,
    "render_id": "80afc129123646f28e0aa501dcff9713",
    "rings": 3000,
    "slug": "loop-20261206-220",
    "song": "Love Yourself (Slowed) [Remix] - Music Factory",
    "sound": "lyricstiktok_mp3 (5).mp3",
+   "status": "ready",
+   "template": "anneaux3000",
+   "theme": "lava"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-06 22:11",
+   "duration": 61,
+   "extra": {
+    "drop_at": 23.8,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "6326e3a86c004a3798da599f150cbadc",
+   "rings": 3000,
+   "slug": "loop-20261206-221",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (15).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "rosegold"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-06 22:11",
+   "duration": 61,
+   "extra": {
+    "drop_at": 23.8,
+    "rings": 5000
+   },
+   "music_start": 0.0,
+   "render_id": "ef411e9a4599468ea5dcc28d8083c4c9",
+   "rings": 5000,
+   "slug": "loop-20261206-222",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (15).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "holo"
+  },
+  {
+   "countries": [
+    "Colombia",
+    "France",
+    "Ghana",
+    "Congo",
+    "Estonia",
+    "Indonesia",
+    "Hungary",
+    "Argentina",
+    "Belgium",
+    "Switzerland",
+    "Madagascar",
+    "Turkey"
+   ],
+   "created": "2026-12-06 22:11",
+   "duration": 61,
+   "extra": {
+    "names": "Colombia, France, Ghana, Congo, Estonia, Indonesia, Hungary, Argentina, Belgium, Switzerland, Madagascar, Turkey"
+   },
+   "music_start": 0.0,
+   "render_id": "e616c1ae5a8444e186385f3c21eba6a2",
+   "rings": null,
+   "slug": "loop-20261206-223",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (15).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "toxique"
+  },
+  {
+   "countries": [
+    "Thailand",
+    "Hungary",
+    "Costa Rica",
+    "Estonia"
+   ],
+   "created": "2026-12-06 22:11",
+   "duration": 61,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "th"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "hu"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cr"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ee"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "6bfde8fa6b0d4615a2363eaae3eb8cc3",
+   "rings": null,
+   "slug": "loop-20261206-224",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (15).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "amethyste"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-06 22:11",
+   "duration": 60,
+   "extra": {
+    "drop_at": 13.9,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "9e735ef7bc12482e9b098d93d3cc4214",
+   "rings": 3000,
+   "slug": "loop-20261206-225",
+   "song": "平日の喧騒 - Anna marie izquierdo",
+   "sound": "D_mp3.mp3",
    "status": "rendering",
    "template": "anneaux3000",
    "theme": "lava"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-06 22:11",
+   "duration": 60,
+   "extra": {
+    "drop_at": 13.9,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "0474623e5ed446049f11ae38cfb6b9a9",
+   "rings": 3000,
+   "slug": "loop-20261206-226",
+   "song": "平日の喧騒 - Anna marie izquierdo",
+   "sound": "D_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "neon"
+  },
+  {
+   "countries": [
+    "Czechia",
+    "Belgium",
+    "Ghana",
+    "Germany",
+    "China",
+    "Guinea",
+    "Portugal",
+    "Hungary",
+    "Romania",
+    "Canada",
+    "Poland",
+    "Cameroon"
+   ],
+   "created": "2026-12-06 22:11",
+   "duration": 60,
+   "extra": {
+    "names": "Czechia, Belgium, Ghana, Germany, China, Guinea, Portugal, Hungary, Romania, Canada, Poland, Cameroon"
+   },
+   "music_start": 0.0,
+   "render_id": "a9caa8bd5b6b46fda01149928164e466",
+   "rings": null,
+   "slug": "loop-20261206-227",
+   "song": "平日の喧騒 - Anna marie izquierdo",
+   "sound": "D_mp3.mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "toxique"
+  },
+  {
+   "countries": [
+    "Colombia",
+    "Ireland",
+    "Madagascar",
+    "Finland"
+   ],
+   "created": "2026-12-06 22:11",
+   "duration": 60,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "co"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ie"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "mg"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "fi"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "b4ebcef38c034f3b8545079d87439691",
+   "rings": null,
+   "slug": "loop-20261206-228",
+   "song": "平日の喧騒 - Anna marie izquierdo",
+   "sound": "D_mp3.mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "arctique"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-06 22:11",
+   "duration": 47,
+   "extra": {
+    "drop_at": 42.3,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 14.3,
+   "render_id": "4fae089de92d4e71a5f4b4c771b46dad",
+   "rings": 3000,
+   "slug": "loop-20261206-229",
+   "song": "Rockabye - Slowed+Reverb - Kausak",
+   "sound": "lyricstiktok_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "candy"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-06 22:11",
+   "duration": 47,
+   "extra": {
+    "drop_at": 42.3,
+    "rings": 3000
+   },
+   "music_start": 14.3,
+   "render_id": "dd0d1c63fef640ac94835245c77d2946",
+   "rings": 3000,
+   "slug": "loop-20261206-230",
+   "song": "Rockabye - Slowed+Reverb - Kausak",
+   "sound": "lyricstiktok_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "neon"
   }
  ]
 }
