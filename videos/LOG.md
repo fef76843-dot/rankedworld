@@ -47,3 +47,4 @@
 | 17:11 UTC | - | fill | - | submitted 0; harvested 0; stopped_by HypnoClip 20-file upload cap (24h); ready 47 |
 | 2026-12-06 17:55 | - | fill | - | SKIPPED_POST (recent draft); submitted 4; harvested 0; upload limit 20 files hit |
 | 2026-12-06 18:00 | loop-20261205-165 | Rings/candy/♪ Another Love (slowed down) - Tom Odell | v_inbox_file~v2.7716252355200550942 | drafted; harvested 1; FORCED (owner-forced, skipped 3h check); length_s 57.6; pregen stopped: HypnoClip 20 stored files limit |
+| 19:14 | - | fill | - | SKIPPED_POST (recent draft); submitted 0 (429 10 in progress); harvested 3; login via email |

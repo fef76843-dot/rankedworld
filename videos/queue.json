@@ -8,7 +8,15 @@
   "us",
   "bj",
   "ch",
-  "bg"
+  "bg",
+  "es",
+  "be",
+  "jp",
+  "pk",
+  "no",
+  "ng",
+  "cd",
+  "br"
  ],
  "rings_only": "2026-12-06 17:55",
  "sounds": {
@@ -73,6 +81,12 @@
    "song": "Right Round - Flo Rida Feat. Ke$ha",
    "upload_id": "ac35f10f16d54c1988ad1edda10509d1"
   },
+  "lyricstiktok_mp3 (14).mp3": {
+   "drop": 12.4,
+   "duration": 60.55,
+   "song": "Unstoppable (Slowed & Reverb) - Sia & Slater",
+   "upload_id": "4cdbdfe9eeec4b2aa85d447e776b11d7"
+  },
   "lyricstiktok_mp3 (17).mp3": {
    "drop": 15.2,
    "duration": 60.55,
@@ -100,6 +114,12 @@
    "song": null,
    "upload_id": "8686e466c9c649eb8c41f0b0ceb04f1c"
   },
+  "lyricstiktok_mp3 (5).mp3": {
+   "drop": 22.3,
+   "duration": 60.55,
+   "song": "Love Yourself (Slowed) [Remix] - Music Factory",
+   "upload_id": "5fa995302301459293c4fb7ab41ef286"
+  },
   "lyricstiktok_mp3 (6).mp3": {
    "drop": 19,
    "duration": 60.58,
@@ -126,11 +146,23 @@
    "song": "Prom Queen - Beach Bunny",
    "upload_id": "9148e30db4cb4dafa953796d1a232e5b"
   },
+  "tiktok_mp3.mp3": {
+   "drop": 26,
+   "duration": 45.09,
+   "song": "All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey",
+   "upload_id": "1dcbe80a3e1a44a3880c4e93fc6af802"
+  },
   "your_personal_music_mp3 (3).mp3": {
    "drop": null,
    "duration": 21.19,
    "song": "Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr.",
    "upload_id": "bcfeeadb0b784959aae1cb9565bf18a5"
+  },
+  "your_personal_music_mp3 (4).mp3": {
+   "drop": null,
+   "duration": 20.3,
+   "song": "Headlock - Imogen Heap",
+   "upload_id": "ecf1cfc6f8304246873392b4eb0d11a8"
   },
   "your_personal_music_mp3.mp3": {
    "drop": 26.7,
@@ -6200,12 +6232,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 93.03,
    "render_id": "0c86d5855acc4b57b19df01eb4c5ecfa",
    "rings": 3000,
    "slug": "loop-20261206-208",
    "song": "Way down We Go (Slowed Down Version) - KALEO",
    "sound": "lyricstiktok_mp3 (19).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "holo"
   },
@@ -6230,12 +6263,13 @@
     "names": "Switzerland, Argentina, Pakistan, Mexico, Thailand, Colombia, Costa Rica, Jamaica, Spain, Cameroon, Vietnam, Nigeria"
    },
    "music_start": 0.0,
+   "raw_len": 49.73,
    "render_id": "0699966aaf7b43cbab72dd75e899f1d8",
    "rings": null,
    "slug": "loop-20261206-209",
    "song": "Way down We Go (Slowed Down Version) - KALEO",
    "sound": "lyricstiktok_mp3 (19).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "neon"
   },
@@ -6279,14 +6313,281 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 63.9,
    "render_id": "181f3750a2eb45c180c062c740a8c189",
    "rings": null,
    "slug": "loop-20261206-210",
    "song": "Way down We Go (Slowed Down Version) - KALEO",
    "sound": "lyricstiktok_mp3 (19).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "glace"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-06 19:13",
+   "duration": 45,
+   "extra": {
+    "drop_at": 26,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "12b99d6c12604f5ba4edfbf059f5014d",
+   "rings": 3000,
+   "slug": "loop-20261206-211",
+   "song": "All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey",
+   "sound": "tiktok_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "toxique"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-06 19:13",
+   "duration": 45,
+   "extra": {
+    "drop_at": 26,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "8b1a4f515e874e0b8a9a507c99126e51",
+   "rings": 3000,
+   "slug": "loop-20261206-212",
+   "song": "All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey",
+   "sound": "tiktok_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "ocean"
+  },
+  {
+   "countries": [
+    "Armenia",
+    "Chile",
+    "Gabon",
+    "Japan",
+    "Spain",
+    "Denmark",
+    "Thailand",
+    "Switzerland",
+    "Senegal",
+    "Hungary",
+    "Costa Rica",
+    "Algeria"
+   ],
+   "created": "2026-12-06 19:13",
+   "duration": 45,
+   "extra": {
+    "names": "Armenia, Chile, Gabon, Japan, Spain, Denmark, Thailand, Switzerland, Senegal, Hungary, Costa Rica, Algeria"
+   },
+   "music_start": 0.0,
+   "render_id": "311551b78d9c4fdfac377cea052b783b",
+   "rings": null,
+   "slug": "loop-20261206-213",
+   "song": "All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey",
+   "sound": "tiktok_mp3.mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "rubis"
+  },
+  {
+   "countries": [
+    "Spain",
+    "Belgium",
+    "Japan",
+    "Pakistan"
+   ],
+   "created": "2026-12-06 19:13",
+   "duration": 45,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "es"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "be"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "jp"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "pk"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "50c3e219e26e4538b86277ef2dfb0cea",
+   "rings": null,
+   "slug": "loop-20261206-214",
+   "song": "All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey",
+   "sound": "tiktok_mp3.mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "arctique"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-06 19:13",
+   "duration": 20,
+   "extra": {
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "e288ca47a0364124a0c95a661b1f48ee",
+   "rings": 3000,
+   "slug": "loop-20261206-215",
+   "song": "Headlock - Imogen Heap",
+   "sound": "your_personal_music_mp3 (4).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "aurore"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-06 19:13",
+   "duration": 20,
+   "extra": {
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "7eca40a032d2420c981b2b02eed335ae",
+   "rings": 3000,
+   "slug": "loop-20261206-216",
+   "song": "Headlock - Imogen Heap",
+   "sound": "your_personal_music_mp3 (4).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "candy"
+  },
+  {
+   "countries": [
+    "Morocco",
+    "Guinea",
+    "Czechia",
+    "Estonia",
+    "Mali",
+    "Armenia",
+    "France",
+    "Indonesia",
+    "Ivory Coast",
+    "Hungary",
+    "Chile",
+    "Ghana"
+   ],
+   "created": "2026-12-06 19:13",
+   "duration": 20,
+   "extra": {
+    "names": "Morocco, Guinea, Czechia, Estonia, Mali, Armenia, France, Indonesia, Ivory Coast, Hungary, Chile, Ghana"
+   },
+   "music_start": 0.0,
+   "render_id": "7710d90c4263479caa5f169268f6036d",
+   "rings": null,
+   "slug": "loop-20261206-217",
+   "song": "Headlock - Imogen Heap",
+   "sound": "your_personal_music_mp3 (4).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "neon"
+  },
+  {
+   "countries": [
+    "Norway",
+    "Nigeria",
+    "DR Congo",
+    "Brazil"
+   ],
+   "created": "2026-12-06 19:13",
+   "duration": 20,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "no"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ng"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cd"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "br"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "5866bf9c5c344b9983340046badd1fd8",
+   "rings": null,
+   "slug": "loop-20261206-218",
+   "song": "Headlock - Imogen Heap",
+   "sound": "your_personal_music_mp3 (4).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "synthwave"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-06 19:13",
+   "duration": 61,
+   "extra": {
+    "drop_at": 22.3,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "7598f64f51764882bc82415d3979a33b",
+   "rings": 3000,
+   "slug": "loop-20261206-219",
+   "song": "Love Yourself (Slowed) [Remix] - Music Factory",
+   "sound": "lyricstiktok_mp3 (5).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "rubis"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-06 19:13",
+   "duration": 61,
+   "extra": {
+    "drop_at": 22.3,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "80afc129123646f28e0aa501dcff9713",
+   "rings": 3000,
+   "slug": "loop-20261206-220",
+   "song": "Love Yourself (Slowed) [Remix] - Music Factory",
+   "sound": "lyricstiktok_mp3 (5).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "lava"
   }
  ]
 }

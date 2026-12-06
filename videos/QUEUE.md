@@ -4,9 +4,19 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261206-210 | Thread Clash (USA, Benin, Switzerland, Bulgaria) / glace | Way down We Go (Slowed Down Version) - KALEO | RENDERING |  |
-| loop-20261206-209 | Elimination (Switzerland, Argentina, Pakistan, Mexico, Thailand…) / neon | Way down We Go (Slowed Down Version) - KALEO | RENDERING |  |
-| loop-20261206-208 | Rings 3000 / holo | Way down We Go (Slowed Down Version) - KALEO | RENDERING |  |
+| loop-20261206-220 | Rings 3000 / lava | Love Yourself (Slowed) [Remix] - Music Factory | RENDERING |  |
+| loop-20261206-219 | Rings 3000 / rubis | Love Yourself (Slowed) [Remix] - Music Factory | RENDERING |  |
+| loop-20261206-218 | Thread Clash (Norway, Nigeria, DR Congo, Brazil) / synthwave | Headlock - Imogen Heap | RENDERING |  |
+| loop-20261206-217 | Elimination (Morocco, Guinea, Czechia, Estonia, Mali…) / neon | Headlock - Imogen Heap | RENDERING |  |
+| loop-20261206-216 | Rings 3000 / candy | Headlock - Imogen Heap | RENDERING |  |
+| loop-20261206-215 | Rings 3000 / aurore | Headlock - Imogen Heap | RENDERING |  |
+| loop-20261206-214 | Thread Clash (Spain, Belgium, Japan, Pakistan) / arctique | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RENDERING |  |
+| loop-20261206-213 | Elimination (Armenia, Chile, Gabon, Japan, Spain…) / rubis | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RENDERING |  |
+| loop-20261206-212 | Rings 3000 / ocean | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RENDERING |  |
+| loop-20261206-211 | Rings 3000 / toxique | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RENDERING |  |
+| loop-20261206-210 | Thread Clash (USA, Benin, Switzerland, Bulgaria) / glace | Way down We Go (Slowed Down Version) - KALEO | RETIRED |  |
+| loop-20261206-209 | Elimination (Switzerland, Argentina, Pakistan, Mexico, Thailand…) / neon | Way down We Go (Slowed Down Version) - KALEO | RETIRED |  |
+| loop-20261206-208 | Rings 3000 / holo | Way down We Go (Slowed Down Version) - KALEO | READY |  |
 | loop-20261206-207 | Rings 5000 / aurore | Way down We Go (Slowed Down Version) - KALEO | READY |  |
 | loop-20261206-206 | Rings 5000 / rosegold | Royalty (Slowed) - slowed songs & Lethargic Sounds | READY |  |
 | loop-20261206-205 | Rings 3000 / lava | Royalty (Slowed) - slowed songs & Lethargic Sounds | READY |  |
