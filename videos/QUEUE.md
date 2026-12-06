@@ -40,7 +40,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261205-173 | Elimination (Guinea, Peru, Turkey, Argentina, Italy…) / forest | High Hopes - Panic! At the Disco | READY |  |
 | loop-20261205-172 | Rings 1000 / holo | High Hopes - Panic! At the Disco | READY |  |
 | loop-20261205-171 | Rings 3000 / synthwave | High Hopes - Panic! At the Disco | READY |  |
-| loop-20261205-170 | Thread Clash (Brazil, Gabon, Senegal, Ivory Coast) / lava | Firstsight - RAWINTHEVOID | READY |  |
+| loop-20261205-170 | Thread Clash (Brazil, Gabon, Senegal, Ivory Coast) / lava | Firstsight - RAWINTHEVOID | UPLOADED | 2026-12-06 15:14 |
 | loop-20261205-169 | Elimination (Cameroon, Sweden, Morocco, Belgium, Chile…) / sunset | Firstsight - RAWINTHEVOID | READY |  |
 | loop-20261205-168 | Rings 1000 / ocean | Firstsight - RAWINTHEVOID | READY |  |
 | loop-20261205-167 | Rings 3000 / cosmos | Firstsight - RAWINTHEVOID | READY |  |

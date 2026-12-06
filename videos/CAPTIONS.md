@@ -2,6 +2,13 @@
 
 Copy the caption for each draft and paste it when posting.
 
+## 2026-12-06 07:15 PT — Thread Clash
+```text
+Which country wins? 🌍
+
+#threadclash #countries #countryballs #satisfying #oddlysatisfying #asmr #satisfyingvideo #loop #relaxing #fyp #viral #foryou #foryoupage #xyzbca
+```
+
 ## 2026-12-05 17:15 PT — Elimination
 
 ```text

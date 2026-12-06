@@ -5153,13 +5153,16 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "posted_at": "2026-12-06 15:14",
+   "posted_day": "2026-12-06",
+   "publish_id": "v_inbox_file~v2.7716209501577267230",
    "raw_len": 67.97,
    "render_id": "998a7d5f8ab2467282d4eb36706a703a",
    "rings": null,
    "slug": "loop-20261205-170",
    "song": "Firstsight - RAWINTHEVOID",
    "sound": "lyricstiktok_mp3 (11).mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "threadclash",
    "theme": "lava"
   },
