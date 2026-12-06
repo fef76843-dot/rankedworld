@@ -46,3 +46,4 @@
 | 2026-12-06 15:20 | loop-20261205-170 | Thread Clash/lava/♪ Firstsight - RAWINTHEVOID | v_inbox_file~v2.7716209501577267230 | draft; harvested 0; length 68s; pregen submitted 0 (HypnoClip 20 files stored) |
 | 17:11 UTC | - | fill | - | submitted 0; harvested 0; stopped_by HypnoClip 20-file upload cap (24h); ready 47 |
 | 2026-12-06 17:55 | - | fill | - | SKIPPED_POST (recent draft); submitted 4; harvested 0; upload limit 20 files hit |
+| 2026-12-06 18:00 | loop-20261205-165 | Rings/candy/♪ Another Love (slowed down) - Tom Odell | v_inbox_file~v2.7716252355200550942 | drafted; harvested 1; FORCED (owner-forced, skipped 3h check); length_s 57.6; pregen stopped: HypnoClip 20 stored files limit |
