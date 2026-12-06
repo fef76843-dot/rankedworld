@@ -45,3 +45,4 @@
 | 13:10 | - | fill | - | submitted 0; harvested 0; stopped_by HypnoClip 20 stored files cap (24h) |
 | 2026-12-06 15:20 | loop-20261205-170 | Thread Clash/lava/♪ Firstsight - RAWINTHEVOID | v_inbox_file~v2.7716209501577267230 | draft; harvested 0; length 68s; pregen submitted 0 (HypnoClip 20 files stored) |
 | 17:11 UTC | - | fill | - | submitted 0; harvested 0; stopped_by HypnoClip 20-file upload cap (24h); ready 47 |
+| 2026-12-06 17:55 | - | fill | - | SKIPPED_POST (recent draft); submitted 4; harvested 0; upload limit 20 files hit |

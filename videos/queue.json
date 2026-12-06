@@ -4,8 +4,13 @@
   "dk",
   "is",
   "jm",
-  "cn"
+  "cn",
+  "us",
+  "bj",
+  "ch",
+  "bg"
  ],
+ "rings_only": "2026-12-06 17:55",
  "sounds": {
   "Lirik_Soul_mp3.mp3": {
    "drop": 2.9,
@@ -74,6 +79,12 @@
    "shazam_retried": true,
    "song": null,
    "upload_id": "5e19d067f08b4a46ad47ab3e366b4c76"
+  },
+  "lyricstiktok_mp3 (19).mp3": {
+   "drop": 29.9,
+   "duration": 60.55,
+   "song": "Way down We Go (Slowed Down Version) - KALEO",
+   "upload_id": "6869d7f286cc42da9ae3608ecbef05b3"
   },
   "lyricstiktok_mp3 (2).mp3": {
    "drop": 44.5,
@@ -4829,7 +4840,7 @@
    "slug": "loop-20261205-159",
    "song": "Stolen From Each Other - Nova Charisma",
    "sound": "axhvsx_mp3.mp3",
-   "status": "ready",
+   "status": "retired",
    "template": "elimination",
    "theme": "candy"
   },
@@ -4879,7 +4890,7 @@
    "slug": "loop-20261205-160",
    "song": "Stolen From Each Other - Nova Charisma",
    "sound": "axhvsx_mp3.mp3",
-   "status": "ready",
+   "status": "retired",
    "template": "threadclash",
    "theme": "ocean"
   },
@@ -5001,7 +5012,7 @@
    "slug": "loop-20261205-164",
    "song": null,
    "sound": "lyricstiktok_mp3 (2).mp3",
-   "status": "ready",
+   "status": "retired",
    "template": "threadclash",
    "theme": "sunset"
   },
@@ -5109,7 +5120,7 @@
    "slug": "loop-20261205-169",
    "song": "Firstsight - RAWINTHEVOID",
    "sound": "lyricstiktok_mp3 (11).mp3",
-   "status": "ready",
+   "status": "retired",
    "template": "elimination",
    "theme": "sunset"
   },
@@ -5232,7 +5243,7 @@
    "slug": "loop-20261205-173",
    "song": "High Hopes - Panic! At the Disco",
    "sound": "Music_World_mp3.mp3",
-   "status": "ready",
+   "status": "retired",
    "template": "elimination",
    "theme": "forest"
   },
@@ -5282,7 +5293,7 @@
    "slug": "loop-20261205-174",
    "song": "High Hopes - Panic! At the Disco",
    "sound": "Music_World_mp3.mp3",
-   "status": "ready",
+   "status": "retired",
    "template": "threadclash",
    "theme": "aurore"
   },
@@ -5391,7 +5402,7 @@
    "slug": "loop-20261205-179",
    "song": "Right Round - Flo Rida Feat. Ke$ha",
    "sound": "lyricstiktok_mp3 (13).mp3",
-   "status": "ready",
+   "status": "retired",
    "template": "elimination",
    "theme": "cosmos"
   },
@@ -5441,7 +5452,7 @@
    "slug": "loop-20261205-180",
    "song": "Right Round - Flo Rida Feat. Ke$ha",
    "sound": "lyricstiktok_mp3 (13).mp3",
-   "status": "ready",
+   "status": "retired",
    "template": "threadclash",
    "theme": "arctique"
   },
@@ -5511,7 +5522,7 @@
    "slug": "loop-20261205-183",
    "song": null,
    "sound": "lyricstiktok_mp3 (6).mp3",
-   "status": "ready",
+   "status": "retired",
    "template": "elimination",
    "theme": "toxique"
   },
@@ -5561,7 +5572,7 @@
    "slug": "loop-20261205-184",
    "song": null,
    "sound": "lyricstiktok_mp3 (6).mp3",
-   "status": "ready",
+   "status": "retired",
    "template": "threadclash",
    "theme": "rosegold"
   },
@@ -5670,7 +5681,7 @@
    "slug": "loop-20261206-189",
    "song": "Prom Queen - Beach Bunny",
    "sound": "tiktok_mp3 (1).mp3",
-   "status": "ready",
+   "status": "retired",
    "template": "elimination",
    "theme": "aurore"
   },
@@ -5720,7 +5731,7 @@
    "slug": "loop-20261206-190",
    "song": "Prom Queen - Beach Bunny",
    "sound": "tiktok_mp3 (1).mp3",
-   "status": "ready",
+   "status": "retired",
    "template": "threadclash",
    "theme": "neon"
   },
@@ -5790,7 +5801,7 @@
    "slug": "loop-20261206-193",
    "song": "All I Want for Christmas Is You - Mariah Carey",
    "sound": "your_personal_music_mp3.mp3",
-   "status": "ready",
+   "status": "retired",
    "template": "elimination",
    "theme": "forest"
   },
@@ -5840,7 +5851,7 @@
    "slug": "loop-20261206-194",
    "song": "All I Want for Christmas Is You - Mariah Carey",
    "sound": "your_personal_music_mp3.mp3",
-   "status": "ready",
+   "status": "retired",
    "template": "threadclash",
    "theme": "neon"
   },
@@ -5947,7 +5958,7 @@
    "slug": "loop-20261206-199",
    "song": "Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr.",
    "sound": "your_personal_music_mp3 (3).mp3",
-   "status": "ready",
+   "status": "retired",
    "template": "elimination",
    "theme": "rubis"
   },
@@ -5997,7 +6008,7 @@
    "slug": "loop-20261206-200",
    "song": "Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr.",
    "sound": "your_personal_music_mp3 (3).mp3",
-   "status": "ready",
+   "status": "retired",
    "template": "threadclash",
    "theme": "cyber"
   },
@@ -6064,7 +6075,7 @@
    "slug": "loop-20261206-203",
    "song": null,
    "sound": "lyricstiktok_mp3 (23).mp3",
-   "status": "ready",
+   "status": "retired",
    "template": "elimination",
    "theme": "sunset"
   },
@@ -6114,7 +6125,7 @@
    "slug": "loop-20261206-204",
    "song": null,
    "sound": "lyricstiktok_mp3 (23).mp3",
-   "status": "ready",
+   "status": "retired",
    "template": "threadclash",
    "theme": "holo"
   },
@@ -6156,6 +6167,122 @@
    "status": "ready",
    "template": "anneaux3000",
    "theme": "rosegold"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-06 17:55",
+   "duration": 61,
+   "extra": {
+    "drop_at": 29.9,
+    "flow_after_drop": true,
+    "rings": 5000
+   },
+   "music_start": 0.0,
+   "render_id": "047f3fb70ac94d95a38dab4c69b4ddec",
+   "rings": 5000,
+   "slug": "loop-20261206-207",
+   "song": "Way down We Go (Slowed Down Version) - KALEO",
+   "sound": "lyricstiktok_mp3 (19).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "aurore"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-06 17:55",
+   "duration": 61,
+   "extra": {
+    "drop_at": 29.9,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "0c86d5855acc4b57b19df01eb4c5ecfa",
+   "rings": 3000,
+   "slug": "loop-20261206-208",
+   "song": "Way down We Go (Slowed Down Version) - KALEO",
+   "sound": "lyricstiktok_mp3 (19).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "holo"
+  },
+  {
+   "countries": [
+    "Switzerland",
+    "Argentina",
+    "Pakistan",
+    "Mexico",
+    "Thailand",
+    "Colombia",
+    "Costa Rica",
+    "Jamaica",
+    "Spain",
+    "Cameroon",
+    "Vietnam",
+    "Nigeria"
+   ],
+   "created": "2026-12-06 17:55",
+   "duration": 61,
+   "extra": {
+    "names": "Switzerland, Argentina, Pakistan, Mexico, Thailand, Colombia, Costa Rica, Jamaica, Spain, Cameroon, Vietnam, Nigeria"
+   },
+   "music_start": 0.0,
+   "render_id": "0699966aaf7b43cbab72dd75e899f1d8",
+   "rings": null,
+   "slug": "loop-20261206-209",
+   "song": "Way down We Go (Slowed Down Version) - KALEO",
+   "sound": "lyricstiktok_mp3 (19).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "neon"
+  },
+  {
+   "countries": [
+    "USA",
+    "Benin",
+    "Switzerland",
+    "Bulgaria"
+   ],
+   "created": "2026-12-06 17:55",
+   "duration": 61,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "us"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "bj"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ch"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "bg"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "181f3750a2eb45c180c062c740a8c189",
+   "rings": null,
+   "slug": "loop-20261206-210",
+   "song": "Way down We Go (Slowed Down Version) - KALEO",
+   "sound": "lyricstiktok_mp3 (19).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "glace"
   }
  ]
 }
