@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "👥 TOP 30 MOST POPULOUS COUNTRIES IN THE WORLD — 2023 🌏",
+  "mascot": "👥"
+ },
+ "chart": {
+  "headline": "Top 30 [most populous countries] in the world",
+  "subtitle": "Population, 1 July 2023 (UN estimate)",
+  "intro": "",
+  "note": "**Did you know?** India and China each have over 1.4 billion people — together about 2.86 billion people."
+ },
+ "badge": "flag",
+ "source": "UN World Population Prospects 2024 (1 July 2023 estimates) via Wikipedia",
+ "caption": "The 30 most populated countries on Earth 👥 Is yours in the top 30? 👇",
+ "extra_hashtags": [
+  "#population",
+  "#countries",
+  "#india",
+  "#china",
+  "#worldfacts"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "India",
+   "code": "IN",
+   "value": "1.44B"
+  },
+  {
+   "rank": 2,
+   "name": "China",
+   "code": "CN",
+   "value": "1.42B"
+  },
+  {
+   "rank": 3,
+   "name": "United States",
+   "code": "US",
+   "value": "343M"
+  },
+  {
+   "rank": 4,
+   "name": "Indonesia",
+   "code": "ID",
+   "value": "281M"
+  },
+  {
+   "rank": 5,
+   "name": "Pakistan",
+   "code": "PK",
+   "value": "248M"
+  },
+  {
+   "rank": 6,
+   "name": "Nigeria",
+   "code": "NG",
+   "value": "228M"
+  },
+  {
+   "rank": 7,
+   "name": "Brazil",
+   "code": "BR",
+   "value": "211M"
+  },
+  {
+   "rank": 8,
+   "name": "Bangladesh",
+   "code": "BD",
+   "value": "171M"
+  },
+  {
+   "rank": 9,
+   "name": "Russia",
+   "code": "RU",
+   "value": "145M"
+  },
+  {
+   "rank": 10,
+   "name": "Mexico",
+   "code": "MX",
+   "value": "130M"
+  },
+  {
+   "rank": 11,
+   "name": "Ethiopia",
+   "code": "ET",
+   "value": "129M"
+  },
+  {
+   "rank": 12,
+   "name": "Japan",
+   "code": "JP",
+   "value": "124M"
+  },
+  {
+   "rank": 13,
+   "name": "Philippines",
+   "code": "PH",
+   "value": "115M"
+  },
+  {
+   "rank": 14,
+   "name": "Egypt",
+   "code": "EG",
+   "value": "115M"
+  },
+  {
+   "rank": 15,
+   "name": "DR Congo",
+   "code": "CD",
+   "value": "106M"
+  },
+  {
+   "rank": 16,
+   "name": "Vietnam",
+   "code": "VN",
+   "value": "100M"
+  },
+  {
+   "rank": 17,
+   "name": "Iran",
+   "code": "IR",
+   "value": "90.6M"
+  },
+  {
+   "rank": 18,
+   "name": "Turkey",
+   "code": "TR",
+   "value": "87.3M"
+  },
+  {
+   "rank": 19,
+   "name": "Germany",
+   "code": "DE",
+   "value": "84.5M"
+  },
+  {
+   "rank": 20,
+   "name": "Thailand",
+   "code": "TH",
+   "value": "71.7M"
+  },
+  {
+   "rank": 21,
+   "name": "United Kingdom",
+   "code": "GB",
+   "value": "68.7M"
+  },
+  {
+   "rank": 22,
+   "name": "Tanzania",
+   "code": "TZ",
+   "value": "66.6M"
+  },
+  {
+   "rank": 23,
+   "name": "France",
+   "code": "FR",
+   "value": "66.4M"
+  },
+  {
+   "rank": 24,
+   "name": "South Africa",
+   "code": "ZA",
+   "value": "63.2M"
+  },
+  {
+   "rank": 25,
+   "name": "Italy",
+   "code": "IT",
+   "value": "59.5M"
+  },
+  {
+   "rank": 26,
+   "name": "Kenya",
+   "code": "KE",
+   "value": "55.3M"
+  },
+  {
+   "rank": 27,
+   "name": "Myanmar",
+   "code": "MM",
+   "value": "54.1M"
+  },
+  {
+   "rank": 28,
+   "name": "Colombia",
+   "code": "CO",
+   "value": "52.3M"
+  },
+  {
+   "rank": 29,
+   "name": "South Korea",
+   "code": "KR",
+   "value": "51.7M"
+  },
+  {
+   "rank": 30,
+   "name": "Sudan",
+   "code": "SD",
+   "value": "50.0M"
+  }
+ ]
+}

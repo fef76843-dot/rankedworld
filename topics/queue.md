@@ -19,7 +19,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [~] Countries with the best healthcare (skipped: no current global ranked table on allowed sources)
 - [x] Countries with the best education systems (best-education)
 - [x] Countries where people speak the most languages (most-languages)
-- [ ] Countries with the largest populations
+- [x] Countries with the largest populations (most-populous-countries)
 - [ ] Least-populated countries
 - [ ] Most densely populated countries
 - [ ] Countries with the most islands
