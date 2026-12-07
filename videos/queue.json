@@ -24,7 +24,15 @@
   "co",
   "ie",
   "mg",
-  "fi"
+  "fi",
+  "pt",
+  "se",
+  "cg",
+  "pe",
+  "lt",
+  "fr",
+  "bd",
+  "sn"
  ],
  "rings_only": "2026-12-06 17:55",
  "sounds": {
@@ -141,6 +149,18 @@
    "song": null,
    "upload_id": "8686e466c9c649eb8c41f0b0ceb04f1c"
   },
+  "lyricstiktok_mp3 (3).mp3": {
+   "drop": 31.7,
+   "duration": 60.53,
+   "song": "without me (slowed + reverb) - Tidiet & slowed + reverb songs",
+   "upload_id": "2041662a46614501933e77b4c474ba07"
+  },
+  "lyricstiktok_mp3 (4).mp3": {
+   "drop": 16.4,
+   "duration": 60.55,
+   "song": null,
+   "upload_id": "553f118843e6488884c2f7ace7c1f354"
+  },
   "lyricstiktok_mp3 (5).mp3": {
    "drop": 22.3,
    "duration": 60.55,
@@ -184,6 +204,12 @@
    "duration": 45.09,
    "song": "All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey",
    "upload_id": "1dcbe80a3e1a44a3880c4e93fc6af802"
+  },
+  "your_personal_music_mp3 (2).mp3": {
+   "drop": 16.1,
+   "duration": 32.86,
+   "song": "Dancin (feat. Luvli) [Krono Remix] - Aaron Smith",
+   "upload_id": "16bd735d4a75493fbd9c3d5dba08f018"
   },
   "your_personal_music_mp3 (3).mp3": {
    "drop": null,
@@ -5255,13 +5281,16 @@
     "rings": 3000
    },
    "music_start": 41.7,
+   "posted_at": "2026-12-07 01:14",
+   "posted_day": "2026-12-06",
+   "publish_id": "v_inbox_file~v2.7716364222715889694",
    "raw_len": 36.1,
    "render_id": "b24409348b034e3da269433811d98388",
    "rings": 3000,
    "slug": "loop-20261205-171",
    "song": "High Hopes - Panic! At the Disco",
    "sound": "Music_World_mp3.mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "synthwave"
   },
@@ -6642,12 +6671,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 31.83,
    "render_id": "6326e3a86c004a3798da599f150cbadc",
    "rings": 3000,
    "slug": "loop-20261206-221",
    "song": null,
    "sound": "lyricstiktok_mp3 (15).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "rosegold"
   },
@@ -6660,12 +6690,13 @@
     "rings": 5000
    },
    "music_start": 0.0,
+   "raw_len": 80.43,
    "render_id": "ef411e9a4599468ea5dcc28d8083c4c9",
    "rings": 5000,
    "slug": "loop-20261206-222",
    "song": null,
    "sound": "lyricstiktok_mp3 (15).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "holo"
   },
@@ -6690,12 +6721,13 @@
     "names": "Colombia, France, Ghana, Congo, Estonia, Indonesia, Hungary, Argentina, Belgium, Switzerland, Madagascar, Turkey"
    },
    "music_start": 0.0,
+   "raw_len": 39.7,
    "render_id": "e616c1ae5a8444e186385f3c21eba6a2",
    "rings": null,
    "slug": "loop-20261206-223",
    "song": null,
    "sound": "lyricstiktok_mp3 (15).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "toxique"
   },
@@ -6739,12 +6771,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 65.63,
    "render_id": "6bfde8fa6b0d4615a2363eaae3eb8cc3",
    "rings": null,
    "slug": "loop-20261206-224",
    "song": null,
    "sound": "lyricstiktok_mp3 (15).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "amethyste"
   },
@@ -6758,12 +6791,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 22.13,
    "render_id": "9e735ef7bc12482e9b098d93d3cc4214",
    "rings": 3000,
    "slug": "loop-20261206-225",
    "song": "平日の喧騒 - Anna marie izquierdo",
    "sound": "D_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "lava"
   },
@@ -6776,12 +6810,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 98.57,
    "render_id": "0474623e5ed446049f11ae38cfb6b9a9",
    "rings": 3000,
    "slug": "loop-20261206-226",
    "song": "平日の喧騒 - Anna marie izquierdo",
    "sound": "D_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "neon"
   },
@@ -6806,12 +6841,13 @@
     "names": "Czechia, Belgium, Ghana, Germany, China, Guinea, Portugal, Hungary, Romania, Canada, Poland, Cameroon"
    },
    "music_start": 0.0,
+   "raw_len": 49.37,
    "render_id": "a9caa8bd5b6b46fda01149928164e466",
    "rings": null,
    "slug": "loop-20261206-227",
    "song": "平日の喧騒 - Anna marie izquierdo",
    "sound": "D_mp3.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "toxique"
   },
@@ -6855,12 +6891,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 66.45,
    "render_id": "b4ebcef38c034f3b8545079d87439691",
    "rings": null,
    "slug": "loop-20261206-228",
    "song": "平日の喧騒 - Anna marie izquierdo",
    "sound": "D_mp3.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "arctique"
   },
@@ -6874,12 +6911,13 @@
     "rings": 3000
    },
    "music_start": 14.3,
+   "raw_len": 36.02,
    "render_id": "4fae089de92d4e71a5f4b4c771b46dad",
    "rings": 3000,
    "slug": "loop-20261206-229",
    "song": "Rockabye - Slowed+Reverb - Kausak",
    "sound": "lyricstiktok_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "candy"
   },
@@ -6892,14 +6930,285 @@
     "rings": 3000
    },
    "music_start": 14.3,
+   "raw_len": 36.35,
    "render_id": "dd0d1c63fef640ac94835245c77d2946",
    "rings": 3000,
    "slug": "loop-20261206-230",
    "song": "Rockabye - Slowed+Reverb - Kausak",
    "sound": "lyricstiktok_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "neon"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-07 01:14",
+   "duration": 61,
+   "extra": {
+    "drop_at": 16.4,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "8aef40976126404db1e416ae8e50a313",
+   "rings": 3000,
+   "slug": "loop-20261207-231",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (4).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "cosmos"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-07 01:14",
+   "duration": 61,
+   "extra": {
+    "drop_at": 16.4,
+    "rings": 1000
+   },
+   "music_start": 0.0,
+   "render_id": "205a07f53ac64788947ad286403d7b40",
+   "rings": 1000,
+   "slug": "loop-20261207-232",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (4).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "amethyste"
+  },
+  {
+   "countries": [
+    "USA",
+    "Mexico",
+    "Greece",
+    "Indonesia",
+    "Philippines",
+    "Bulgaria",
+    "Bangladesh",
+    "Madagascar",
+    "Mali",
+    "Gabon",
+    "Cameroon",
+    "Nigeria"
+   ],
+   "created": "2026-12-07 01:14",
+   "duration": 61,
+   "extra": {
+    "names": "USA, Mexico, Greece, Indonesia, Philippines, Bulgaria, Bangladesh, Madagascar, Mali, Gabon, Cameroon, Nigeria"
+   },
+   "music_start": 0.0,
+   "render_id": "1455c0649a6347f9ae0b0fbe51394401",
+   "rings": null,
+   "slug": "loop-20261207-233",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (4).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "synthwave"
+  },
+  {
+   "countries": [
+    "Portugal",
+    "Sweden",
+    "Congo",
+    "Peru"
+   ],
+   "created": "2026-12-07 01:14",
+   "duration": 61,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "pt"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "se"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cg"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "pe"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "6e6d0bf879494334aec245b14453eaa2",
+   "rings": null,
+   "slug": "loop-20261207-234",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (4).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "aurore"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-07 01:14",
+   "duration": 57,
+   "extra": {
+    "drop_at": 31.7,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 3.7,
+   "render_id": "efe31bad624c4f1b851e1d8e36ea85a5",
+   "rings": 3000,
+   "slug": "loop-20261207-235",
+   "song": "without me (slowed + reverb) - Tidiet & slowed + reverb songs",
+   "sound": "lyricstiktok_mp3 (3).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "sunset"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-07 01:14",
+   "duration": 57,
+   "extra": {
+    "drop_at": 31.7,
+    "rings": 3000
+   },
+   "music_start": 3.7,
+   "render_id": "3c2f9f21ca43455a970e3abfed8be741",
+   "rings": 3000,
+   "slug": "loop-20261207-236",
+   "song": "without me (slowed + reverb) - Tidiet & slowed + reverb songs",
+   "sound": "lyricstiktok_mp3 (3).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "candy"
+  },
+  {
+   "countries": [
+    "Indonesia",
+    "Lithuania",
+    "Armenia",
+    "Poland",
+    "Turkey",
+    "Algeria",
+    "Brazil",
+    "Pakistan",
+    "Switzerland",
+    "Netherlands",
+    "Austria",
+    "Vietnam"
+   ],
+   "created": "2026-12-07 01:14",
+   "duration": 61,
+   "extra": {
+    "names": "Indonesia, Lithuania, Armenia, Poland, Turkey, Algeria, Brazil, Pakistan, Switzerland, Netherlands, Austria, Vietnam"
+   },
+   "music_start": 0.0,
+   "render_id": "ee9660a731114f60b3d85d3cb16eb2ab",
+   "rings": null,
+   "slug": "loop-20261207-237",
+   "song": "without me (slowed + reverb) - Tidiet & slowed + reverb songs",
+   "sound": "lyricstiktok_mp3 (3).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "rubis"
+  },
+  {
+   "countries": [
+    "Lithuania",
+    "France",
+    "Bangladesh",
+    "Senegal"
+   ],
+   "created": "2026-12-07 01:14",
+   "duration": 61,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "lt"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "fr"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "bd"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "sn"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "9756e2bcb72f4063b4a2780a8ed71c38",
+   "rings": null,
+   "slug": "loop-20261207-238",
+   "song": "without me (slowed + reverb) - Tidiet & slowed + reverb songs",
+   "sound": "lyricstiktok_mp3 (3).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "neon"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-07 01:14",
+   "duration": 33,
+   "extra": {
+    "drop_at": 16.1,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "f2b2e03099c24a2ba598ab5659df7720",
+   "rings": 3000,
+   "slug": "loop-20261207-239",
+   "song": "Dancin (feat. Luvli) [Krono Remix] - Aaron Smith",
+   "sound": "your_personal_music_mp3 (2).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "forest"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-07 01:14",
+   "duration": 33,
+   "extra": {
+    "drop_at": 16.1,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "feb6c67bc47c46d6a91f776947ad061b",
+   "rings": 3000,
+   "slug": "loop-20261207-240",
+   "song": "Dancin (feat. Luvli) [Krono Remix] - Aaron Smith",
+   "sound": "your_personal_music_mp3 (2).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "rubis"
   }
  ]
 }

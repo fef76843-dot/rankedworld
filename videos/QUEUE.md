@@ -4,16 +4,26 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261206-230 | Rings 3000 / neon | Rockabye - Slowed+Reverb - Kausak | RENDERING |  |
-| loop-20261206-229 | Rings 3000 / candy | Rockabye - Slowed+Reverb - Kausak | RENDERING |  |
-| loop-20261206-228 | Thread Clash (Colombia, Ireland, Madagascar, Finland) / arctique | 平日の喧騒 - Anna marie izquierdo | RENDERING |  |
-| loop-20261206-227 | Elimination (Czechia, Belgium, Ghana, Germany, China…) / toxique | 平日の喧騒 - Anna marie izquierdo | RENDERING |  |
-| loop-20261206-226 | Rings 3000 / neon | 平日の喧騒 - Anna marie izquierdo | RENDERING |  |
-| loop-20261206-225 | Rings 3000 / lava | 平日の喧騒 - Anna marie izquierdo | RENDERING |  |
-| loop-20261206-224 | Thread Clash (Thailand, Hungary, Costa Rica, Estonia) / amethyste | lyricstiktok_mp3 (15).mp3 | RENDERING |  |
-| loop-20261206-223 | Elimination (Colombia, France, Ghana, Congo, Estonia…) / toxique | lyricstiktok_mp3 (15).mp3 | RENDERING |  |
-| loop-20261206-222 | Rings 5000 / holo | lyricstiktok_mp3 (15).mp3 | RENDERING |  |
-| loop-20261206-221 | Rings 3000 / rosegold | lyricstiktok_mp3 (15).mp3 | RENDERING |  |
+| loop-20261207-240 | Rings 3000 / rubis | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RENDERING |  |
+| loop-20261207-239 | Rings 3000 / forest | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RENDERING |  |
+| loop-20261207-238 | Thread Clash (Lithuania, France, Bangladesh, Senegal) / neon | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RENDERING |  |
+| loop-20261207-237 | Elimination (Indonesia, Lithuania, Armenia, Poland, Turkey…) / rubis | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RENDERING |  |
+| loop-20261207-236 | Rings 3000 / candy | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RENDERING |  |
+| loop-20261207-235 | Rings 3000 / sunset | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RENDERING |  |
+| loop-20261207-234 | Thread Clash (Portugal, Sweden, Congo, Peru) / aurore | lyricstiktok_mp3 (4).mp3 | RENDERING |  |
+| loop-20261207-233 | Elimination (USA, Mexico, Greece, Indonesia, Philippines…) / synthwave | lyricstiktok_mp3 (4).mp3 | RENDERING |  |
+| loop-20261207-232 | Rings 1000 / amethyste | lyricstiktok_mp3 (4).mp3 | RENDERING |  |
+| loop-20261207-231 | Rings 3000 / cosmos | lyricstiktok_mp3 (4).mp3 | RENDERING |  |
+| loop-20261206-230 | Rings 3000 / neon | Rockabye - Slowed+Reverb - Kausak | READY |  |
+| loop-20261206-229 | Rings 3000 / candy | Rockabye - Slowed+Reverb - Kausak | READY |  |
+| loop-20261206-228 | Thread Clash (Colombia, Ireland, Madagascar, Finland) / arctique | 平日の喧騒 - Anna marie izquierdo | RETIRED |  |
+| loop-20261206-227 | Elimination (Czechia, Belgium, Ghana, Germany, China…) / toxique | 平日の喧騒 - Anna marie izquierdo | RETIRED |  |
+| loop-20261206-226 | Rings 3000 / neon | 平日の喧騒 - Anna marie izquierdo | READY |  |
+| loop-20261206-225 | Rings 3000 / lava | 平日の喧騒 - Anna marie izquierdo | READY |  |
+| loop-20261206-224 | Thread Clash (Thailand, Hungary, Costa Rica, Estonia) / amethyste | lyricstiktok_mp3 (15).mp3 | RETIRED |  |
+| loop-20261206-223 | Elimination (Colombia, France, Ghana, Congo, Estonia…) / toxique | lyricstiktok_mp3 (15).mp3 | RETIRED |  |
+| loop-20261206-222 | Rings 5000 / holo | lyricstiktok_mp3 (15).mp3 | READY |  |
+| loop-20261206-221 | Rings 3000 / rosegold | lyricstiktok_mp3 (15).mp3 | READY |  |
 | loop-20261206-220 | Rings 3000 / lava | Love Yourself (Slowed) [Remix] - Music Factory | READY |  |
 | loop-20261206-219 | Rings 3000 / rubis | Love Yourself (Slowed) [Remix] - Music Factory | READY |  |
 | loop-20261206-218 | Thread Clash (Norway, Nigeria, DR Congo, Brazil) / synthwave | Headlock - Imogen Heap | RETIRED |  |
@@ -63,7 +73,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261205-174 | Thread Clash (Morocco, China, Turkey, Bangladesh) / aurore | High Hopes - Panic! At the Disco | RETIRED |  |
 | loop-20261205-173 | Elimination (Guinea, Peru, Turkey, Argentina, Italy…) / forest | High Hopes - Panic! At the Disco | RETIRED |  |
 | loop-20261205-172 | Rings 1000 / holo | High Hopes - Panic! At the Disco | READY |  |
-| loop-20261205-171 | Rings 3000 / synthwave | High Hopes - Panic! At the Disco | READY |  |
+| loop-20261205-171 | Rings 3000 / synthwave | High Hopes - Panic! At the Disco | UPLOADED | 2026-12-07 01:14 |
 | loop-20261205-170 | Thread Clash (Brazil, Gabon, Senegal, Ivory Coast) / lava | Firstsight - RAWINTHEVOID | UPLOADED | 2026-12-06 15:14 |
 | loop-20261205-169 | Elimination (Cameroon, Sweden, Morocco, Belgium, Chile…) / sunset | Firstsight - RAWINTHEVOID | RETIRED |  |
 | loop-20261205-168 | Rings 1000 / ocean | Firstsight - RAWINTHEVOID | READY |  |

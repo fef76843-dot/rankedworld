@@ -2,6 +2,14 @@
 
 Copy the caption for each draft and paste it when posting.
 
+## 2026-12-06 17:15 PT — Rings
+
+```text
+Comment your song requests! | Song name: High Hopes - Panic! At the Disco
+
+#rings #ballescape #satisfying #oddlysatisfying #asmr #satisfyingvideo #loop #relaxing #fyp #viral #foryou #foryoupage #xyzbca
+```
+
 ## 2026-12-06 10:00 PT — Rings
 ```text
 Comment your song requests! | Song name: Another Love (slowed down) - Tom Odell
