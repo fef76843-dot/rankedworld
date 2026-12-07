@@ -89,7 +89,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261205-178 | Rings 3000 / holo | Right Round - Flo Rida Feat. Ke$ha | READY |  |
 | loop-20261205-177 | Rings 3000 / neon | Right Round - Flo Rida Feat. Ke$ha | READY |  |
 | loop-20261205-176 | Rings 1000 / sunset | Don't Go Away - Gorbunoff | READY |  |
-| loop-20261205-175 | Rings 3000 / toxique | Don't Go Away - Gorbunoff | READY |  |
+| loop-20261205-175 | Rings 3000 / toxique | Don't Go Away - Gorbunoff | UPLOADED | 2026-12-07 15:16 |
 | loop-20261205-174 | Thread Clash (Morocco, China, Turkey, Bangladesh) / aurore | High Hopes - Panic! At the Disco | RETIRED |  |
 | loop-20261205-173 | Elimination (Guinea, Peru, Turkey, Argentina, Italy…) / forest | High Hopes - Panic! At the Disco | RETIRED |  |
 | loop-20261205-172 | Rings 1000 / holo | High Hopes - Panic! At the Disco | READY |  |

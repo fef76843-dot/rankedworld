@@ -5470,13 +5470,16 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "posted_at": "2026-12-07 15:16",
+   "posted_day": "2026-12-07",
+   "publish_id": "v_inbox_file~v2.7716579660775278623",
    "raw_len": 24.83,
    "render_id": "9c606cf8c776487c8a1422e9c0a82976",
    "rings": 3000,
    "slug": "loop-20261205-175",
    "song": "Don't Go Away - Gorbunoff",
    "sound": "lyricstiktok_mp3 (8).mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "toxique"
   },
