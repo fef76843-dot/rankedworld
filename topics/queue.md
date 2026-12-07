@@ -22,7 +22,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Countries with the largest populations (most-populous-countries)
 - [x] Least-populated countries (least-populated-countries)
 - [x] Most densely populated countries (densely-populated-countries)
-- [ ] Countries with the most islands
+- [x] Countries with the most islands (most-islands)
 - [ ] Countries with the most time zones
 - [ ] Countries with the tallest mountains
 - [ ] Countries with the longest coastlines

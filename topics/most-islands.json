@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🏝️ TOP 30 COUNTRIES WITH THE MOST ISLANDS IN THE WORLD 🌊",
+  "mascot": "🏝️"
+ },
+ "chart": {
+  "headline": "Top 30 countries with the [most islands] in the world",
+  "subtitle": "Number of islands (national counts, latest available)",
+  "intro": "",
+  "note": "**Did you know?** Sweden has the most islands of any country — over 267,000. In Finland, 81% of its islands are smaller than 0.5 hectares."
+ },
+ "badge": "flag",
+ "source": "National statistics offices & agencies, compiled by Wikipedia (List of countries by number of islands)",
+ "caption": "Which country has the most islands? 🏝️ Did you guess Sweden? Is your country on the list? 👇",
+ "extra_hashtags": [
+  "#islands",
+  "#geography",
+  "#countries",
+  "#worldfacts",
+  "#travel"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Sweden",
+   "code": "SE",
+   "value": "267,570"
+  },
+  {
+   "rank": 2,
+   "name": "Norway",
+   "code": "NO",
+   "value": "239,057"
+  },
+  {
+   "rank": 3,
+   "name": "Finland",
+   "code": "FI",
+   "value": "198,146"
+  },
+  {
+   "rank": 4,
+   "name": "Canada",
+   "code": "CA",
+   "value": "52,455"
+  },
+  {
+   "rank": 5,
+   "name": "Chile",
+   "code": "CL",
+   "value": "43,471"
+  },
+  {
+   "rank": 6,
+   "name": "United States",
+   "code": "US",
+   "value": "28,449"
+  },
+  {
+   "rank": 7,
+   "name": "Indonesia",
+   "code": "ID",
+   "value": "17,508"
+  },
+  {
+   "rank": 8,
+   "name": "Japan",
+   "code": "JP",
+   "value": "14,125"
+  },
+  {
+   "rank": 9,
+   "name": "Australia",
+   "code": "AU",
+   "value": "8,222"
+  },
+  {
+   "rank": 10,
+   "name": "Philippines",
+   "code": "PH",
+   "value": "7,641"
+  },
+  {
+   "rank": 11,
+   "name": "China",
+   "code": "CN",
+   "value": "7,226"
+  },
+  {
+   "rank": 12,
+   "name": "United Kingdom",
+   "code": "GB",
+   "value": "6,346"
+  },
+  {
+   "rank": 13,
+   "name": "Greece",
+   "code": "GR",
+   "value": "6,000"
+  },
+  {
+   "rank": 14,
+   "name": "Cuba",
+   "code": "CU",
+   "value": "4,195"
+  },
+  {
+   "rank": 15,
+   "name": "Laos",
+   "code": "LA",
+   "value": "4,000"
+  },
+  {
+   "rank": 16,
+   "name": "North Korea",
+   "code": "KP",
+   "value": "3,579"
+  },
+  {
+   "rank": 17,
+   "name": "South Korea",
+   "code": "KR",
+   "value": "3,358"
+  },
+  {
+   "rank": 18,
+   "name": "Vietnam",
+   "code": "VN",
+   "value": "3,000"
+  },
+  {
+   "rank": 19,
+   "name": "Estonia",
+   "code": "EE",
+   "value": "2,355"
+  },
+  {
+   "rank": 20,
+   "name": "Iceland",
+   "code": "IS",
+   "value": "2,000"
+  },
+  {
+   "rank": 21,
+   "name": "France",
+   "code": "FR",
+   "value": "1,900"
+  },
+  {
+   "rank": 22,
+   "name": "Thailand",
+   "code": "TH",
+   "value": "1,430"
+  },
+  {
+   "rank": 23,
+   "name": "India",
+   "code": "IN",
+   "value": "1,382"
+  },
+  {
+   "rank": 24,
+   "name": "Mexico",
+   "code": "MX",
+   "value": "1,356"
+  },
+  {
+   "rank": 25,
+   "name": "Russia",
+   "code": "RU",
+   "value": "1,338"
+  },
+  {
+   "rank": 26,
+   "name": "Saudi Arabia",
+   "code": "SA",
+   "value": "1,285"
+  },
+  {
+   "rank": 27,
+   "name": "Croatia",
+   "code": "HR",
+   "value": "1,246"
+  },
+  {
+   "rank": 28,
+   "name": "Brazil",
+   "code": "BR",
+   "value": "1,200"
+  },
+  {
+   "rank": 29,
+   "name": "Maldives",
+   "code": "MV",
+   "value": "1,192"
+  },
+  {
+   "rank": 30,
+   "name": "Egypt",
+   "code": "EG",
+   "value": "1,048"
+  }
+ ]
+}
