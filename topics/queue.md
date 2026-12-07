@@ -20,7 +20,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Countries with the best education systems (best-education)
 - [x] Countries where people speak the most languages (most-languages)
 - [x] Countries with the largest populations (most-populous-countries)
-- [ ] Least-populated countries
+- [x] Least-populated countries (least-populated-countries)
 - [ ] Most densely populated countries
 - [ ] Countries with the most islands
 - [ ] Countries with the most time zones

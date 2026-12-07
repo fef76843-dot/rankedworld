@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🏝️ TOP 30 LEAST POPULATED COUNTRIES IN THE WORLD — 2023 🌍",
+  "mascot": "🏝️"
+ },
+ "chart": {
+  "headline": "Top 30 [least populated countries] in the world",
+  "subtitle": "Population, 1 July 2023 (UN estimate)",
+  "intro": "",
+  "note": "**Did you know?** Vatican City has only about 505 people — fewer than many apartment blocks."
+ },
+ "badge": "flag",
+ "source": "UN World Population Prospects 2024 (1 July 2023 estimates) via Wikipedia",
+ "caption": "The 30 tiniest countries on Earth by population 🏝️ Would you live in one? 👇",
+ "extra_hashtags": [
+  "#population",
+  "#smallcountries",
+  "#countries",
+  "#vaticancity",
+  "#worldfacts"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Vatican City",
+   "code": "va",
+   "value": "505"
+  },
+  {
+   "rank": 2,
+   "name": "Tuvalu",
+   "code": "tv",
+   "value": "10.0K"
+  },
+  {
+   "rank": 3,
+   "name": "Nauru",
+   "code": "nr",
+   "value": "11.8K"
+  },
+  {
+   "rank": 4,
+   "name": "Palau",
+   "code": "pw",
+   "value": "17.8K"
+  },
+  {
+   "rank": 5,
+   "name": "San Marino",
+   "code": "sm",
+   "value": "34.1K"
+  },
+  {
+   "rank": 6,
+   "name": "Monaco",
+   "code": "mc",
+   "value": "38.9K"
+  },
+  {
+   "rank": 7,
+   "name": "Liechtenstein",
+   "code": "li",
+   "value": "39.3K"
+  },
+  {
+   "rank": 8,
+   "name": "Marshall Islands",
+   "code": "mh",
+   "value": "40.1K"
+  },
+  {
+   "rank": 9,
+   "name": "Saint Kitts & Nevis",
+   "code": "kn",
+   "value": "46.7K"
+  },
+  {
+   "rank": 10,
+   "name": "Dominica",
+   "code": "dm",
+   "value": "66.8K"
+  },
+  {
+   "rank": 11,
+   "name": "Andorra",
+   "code": "ad",
+   "value": "80.9K"
+  },
+  {
+   "rank": 12,
+   "name": "Antigua & Barbuda",
+   "code": "ag",
+   "value": "93.3K"
+  },
+  {
+   "rank": 13,
+   "name": "St Vincent",
+   "code": "vc",
+   "value": "101K"
+  },
+  {
+   "rank": 14,
+   "name": "Tonga",
+   "code": "to",
+   "value": "105K"
+  },
+  {
+   "rank": 15,
+   "name": "Micronesia",
+   "code": "fm",
+   "value": "113K"
+  },
+  {
+   "rank": 16,
+   "name": "Grenada",
+   "code": "gd",
+   "value": "117K"
+  },
+  {
+   "rank": 17,
+   "name": "Seychelles",
+   "code": "sc",
+   "value": "128K"
+  },
+  {
+   "rank": 18,
+   "name": "Kiribati",
+   "code": "ki",
+   "value": "133K"
+  },
+  {
+   "rank": 19,
+   "name": "Saint Lucia",
+   "code": "lc",
+   "value": "179K"
+  },
+  {
+   "rank": 20,
+   "name": "Samoa",
+   "code": "ws",
+   "value": "217K"
+  },
+  {
+   "rank": 21,
+   "name": "São Tomé",
+   "code": "st",
+   "value": "231K"
+  },
+  {
+   "rank": 22,
+   "name": "Barbados",
+   "code": "bb",
+   "value": "282K"
+  },
+  {
+   "rank": 23,
+   "name": "Vanuatu",
+   "code": "vu",
+   "value": "320K"
+  },
+  {
+   "rank": 24,
+   "name": "Iceland",
+   "code": "is",
+   "value": "388K"
+  },
+  {
+   "rank": 25,
+   "name": "Bahamas",
+   "code": "bs",
+   "value": "399K"
+  },
+  {
+   "rank": 26,
+   "name": "Belize",
+   "code": "bz",
+   "value": "411K"
+  },
+  {
+   "rank": 27,
+   "name": "Brunei",
+   "code": "bn",
+   "value": "459K"
+  },
+  {
+   "rank": 28,
+   "name": "Cape Verde",
+   "code": "cv",
+   "value": "522K"
+  },
+  {
+   "rank": 29,
+   "name": "Maldives",
+   "code": "mv",
+   "value": "526K"
+  },
+  {
+   "rank": 30,
+   "name": "Malta",
+   "code": "mt",
+   "value": "533K"
+  }
+ ]
+}
