@@ -4,16 +4,26 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261207-240 | Rings 3000 / rubis | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RENDERING |  |
-| loop-20261207-239 | Rings 3000 / forest | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RENDERING |  |
-| loop-20261207-238 | Thread Clash (Lithuania, France, Bangladesh, Senegal) / neon | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RENDERING |  |
-| loop-20261207-237 | Elimination (Indonesia, Lithuania, Armenia, Poland, Turkey…) / rubis | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RENDERING |  |
-| loop-20261207-236 | Rings 3000 / candy | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RENDERING |  |
-| loop-20261207-235 | Rings 3000 / sunset | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RENDERING |  |
-| loop-20261207-234 | Thread Clash (Portugal, Sweden, Congo, Peru) / aurore | lyricstiktok_mp3 (4).mp3 | RENDERING |  |
-| loop-20261207-233 | Elimination (USA, Mexico, Greece, Indonesia, Philippines…) / synthwave | lyricstiktok_mp3 (4).mp3 | RENDERING |  |
-| loop-20261207-232 | Rings 1000 / amethyste | lyricstiktok_mp3 (4).mp3 | RENDERING |  |
-| loop-20261207-231 | Rings 3000 / cosmos | lyricstiktok_mp3 (4).mp3 | RENDERING |  |
+| loop-20261207-250 | Rings 3000 / cyber | Umbrella - Rihanna Feat. Jay-Z | RENDERING |  |
+| loop-20261207-249 | Rings 3000 / amethyste | Umbrella - Rihanna Feat. Jay-Z | RENDERING |  |
+| loop-20261207-248 | Thread Clash (Algeria, Indonesia, Tunisia, Guinea) / glace | Sarqso for the Diamond - Wizard of Loneliness | RENDERING |  |
+| loop-20261207-247 | Elimination (Argentina, Vietnam, Ireland, Austria, Spain…) / toxique | Sarqso for the Diamond - Wizard of Loneliness | RENDERING |  |
+| loop-20261207-246 | Rings 1000 / neon | Sarqso for the Diamond - Wizard of Loneliness | RENDERING |  |
+| loop-20261207-245 | Rings 3000 / forest | Sarqso for the Diamond - Wizard of Loneliness | RENDERING |  |
+| loop-20261207-244 | Thread Clash (South Korea, Romania, Canada, Turkey) / candy | Boom Clap - Charli xcx | RENDERING |  |
+| loop-20261207-243 | Elimination (Portugal, Bangladesh, England, Vietnam, Germany…) / lava | Boom Clap - Charli xcx | RENDERING |  |
+| loop-20261207-242 | Rings 1000 / cyber | Boom Clap - Charli xcx | RENDERING |  |
+| loop-20261207-241 | Rings 3000 / ocean | Boom Clap - Charli xcx | RENDERING |  |
+| loop-20261207-240 | Rings 3000 / rubis | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | READY |  |
+| loop-20261207-239 | Rings 3000 / forest | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | READY |  |
+| loop-20261207-238 | Thread Clash (Lithuania, France, Bangladesh, Senegal) / neon | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RETIRED |  |
+| loop-20261207-237 | Elimination (Indonesia, Lithuania, Armenia, Poland, Turkey…) / rubis | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RETIRED |  |
+| loop-20261207-236 | Rings 3000 / candy | without me (slowed + reverb) - Tidiet & slowed + reverb songs | READY |  |
+| loop-20261207-235 | Rings 3000 / sunset | without me (slowed + reverb) - Tidiet & slowed + reverb songs | READY |  |
+| loop-20261207-234 | Thread Clash (Portugal, Sweden, Congo, Peru) / aurore | lyricstiktok_mp3 (4).mp3 | RETIRED |  |
+| loop-20261207-233 | Elimination (USA, Mexico, Greece, Indonesia, Philippines…) / synthwave | lyricstiktok_mp3 (4).mp3 | RETIRED |  |
+| loop-20261207-232 | Rings 1000 / amethyste | lyricstiktok_mp3 (4).mp3 | READY |  |
+| loop-20261207-231 | Rings 3000 / cosmos | lyricstiktok_mp3 (4).mp3 | READY |  |
 | loop-20261206-230 | Rings 3000 / neon | Rockabye - Slowed+Reverb - Kausak | READY |  |
 | loop-20261206-229 | Rings 3000 / candy | Rockabye - Slowed+Reverb - Kausak | READY |  |
 | loop-20261206-228 | Thread Clash (Colombia, Ireland, Madagascar, Finland) / arctique | 平日の喧騒 - Anna marie izquierdo | RETIRED |  |

@@ -32,7 +32,15 @@
   "lt",
   "fr",
   "bd",
-  "sn"
+  "sn",
+  "kr",
+  "ro",
+  "ca",
+  "tr",
+  "dz",
+  "id",
+  "tn",
+  "gn"
  ],
  "rings_only": "2026-12-06 17:55",
  "sounds": {
@@ -136,11 +144,23 @@
    "song": null,
    "upload_id": "f293579a6c264cfca36b37d988a0c881"
   },
+  "lyricstiktok_mp3 (20).mp3": {
+   "drop": 44.5,
+   "duration": 60.55,
+   "song": "Sarqso for the Diamond - Wizard of Loneliness",
+   "upload_id": "33bca26f13364feb880e9bd5fc63c52f"
+  },
   "lyricstiktok_mp3 (21).mp3": {
    "drop": 19.2,
    "duration": 60.58,
    "song": "DJ HOTEL ROOM - DJ Monte Gustavo",
    "upload_id": "0c72ae7c03ef4081a3311ca24db4d1b4"
+  },
+  "lyricstiktok_mp3 (22).mp3": {
+   "drop": 24.1,
+   "duration": 60.84,
+   "song": "Demons (Slow + Reverb) - Ashton Wolf",
+   "upload_id": "b7cc50828a1b4a96b87cffd1e8512e34"
   },
   "lyricstiktok_mp3 (23).mp3": {
    "drop": 1.6,
@@ -158,6 +178,7 @@
   "lyricstiktok_mp3 (4).mp3": {
    "drop": 16.4,
    "duration": 60.55,
+   "shazam_retried": true,
    "song": null,
    "upload_id": "553f118843e6488884c2f7ace7c1f354"
   },
@@ -187,11 +208,23 @@
    "song": "Don't Go Away - Gorbunoff",
    "upload_id": "9383ccc9232c4361b6c8bbe3f8c64df3"
   },
+  "lyricstiktok_mp3 (9).mp3": {
+   "drop": 29.4,
+   "duration": 60.55,
+   "song": "Umbrella - Rihanna Feat. Jay-Z",
+   "upload_id": "6448c66ad092450ea9c2d3a2118ec569"
+  },
   "lyricstiktok_mp3.mp3": {
    "drop": 42.3,
    "duration": 61.13,
    "song": "Rockabye - Slowed+Reverb - Kausak",
    "upload_id": "bd0984b2bc2843059fe9df85ba3937b8"
+  },
+  "shotpill_mp3.mp3": {
+   "drop": 20.6,
+   "duration": 24.63,
+   "song": "Boom Clap - Charli xcx",
+   "upload_id": "5af1163000564c8cbeebb646c44f49d8"
   },
   "tiktok_mp3 (1).mp3": {
    "drop": 7.2,
@@ -6950,12 +6983,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 24.77,
    "render_id": "8aef40976126404db1e416ae8e50a313",
    "rings": 3000,
    "slug": "loop-20261207-231",
    "song": null,
    "sound": "lyricstiktok_mp3 (4).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "cosmos"
   },
@@ -6968,12 +7002,13 @@
     "rings": 1000
    },
    "music_start": 0.0,
+   "raw_len": 85.2,
    "render_id": "205a07f53ac64788947ad286403d7b40",
    "rings": 1000,
    "slug": "loop-20261207-232",
    "song": null,
    "sound": "lyricstiktok_mp3 (4).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "amethyste"
   },
@@ -6998,12 +7033,13 @@
     "names": "USA, Mexico, Greece, Indonesia, Philippines, Bulgaria, Bangladesh, Madagascar, Mali, Gabon, Cameroon, Nigeria"
    },
    "music_start": 0.0,
+   "raw_len": 59.2,
    "render_id": "1455c0649a6347f9ae0b0fbe51394401",
    "rings": null,
    "slug": "loop-20261207-233",
    "song": null,
    "sound": "lyricstiktok_mp3 (4).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "synthwave"
   },
@@ -7047,12 +7083,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 65.57,
    "render_id": "6e6d0bf879494334aec245b14453eaa2",
    "rings": null,
    "slug": "loop-20261207-234",
    "song": null,
    "sound": "lyricstiktok_mp3 (4).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "aurore"
   },
@@ -7066,12 +7103,13 @@
     "rings": 3000
    },
    "music_start": 3.7,
+   "raw_len": 36.05,
    "render_id": "efe31bad624c4f1b851e1d8e36ea85a5",
    "rings": 3000,
    "slug": "loop-20261207-235",
    "song": "without me (slowed + reverb) - Tidiet & slowed + reverb songs",
    "sound": "lyricstiktok_mp3 (3).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "sunset"
   },
@@ -7084,12 +7122,13 @@
     "rings": 3000
    },
    "music_start": 3.7,
+   "raw_len": 87.65,
    "render_id": "3c2f9f21ca43455a970e3abfed8be741",
    "rings": 3000,
    "slug": "loop-20261207-236",
    "song": "without me (slowed + reverb) - Tidiet & slowed + reverb songs",
    "sound": "lyricstiktok_mp3 (3).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "candy"
   },
@@ -7114,12 +7153,13 @@
     "names": "Indonesia, Lithuania, Armenia, Poland, Turkey, Algeria, Brazil, Pakistan, Switzerland, Netherlands, Austria, Vietnam"
    },
    "music_start": 0.0,
+   "raw_len": 73.5,
    "render_id": "ee9660a731114f60b3d85d3cb16eb2ab",
    "rings": null,
    "slug": "loop-20261207-237",
    "song": "without me (slowed + reverb) - Tidiet & slowed + reverb songs",
    "sound": "lyricstiktok_mp3 (3).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "rubis"
   },
@@ -7163,12 +7203,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 66.93,
    "render_id": "9756e2bcb72f4063b4a2780a8ed71c38",
    "rings": null,
    "slug": "loop-20261207-238",
    "song": "without me (slowed + reverb) - Tidiet & slowed + reverb songs",
    "sound": "lyricstiktok_mp3 (3).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "neon"
   },
@@ -7182,12 +7223,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 23.9,
    "render_id": "f2b2e03099c24a2ba598ab5659df7720",
    "rings": 3000,
    "slug": "loop-20261207-239",
    "song": "Dancin (feat. Luvli) [Krono Remix] - Aaron Smith",
    "sound": "your_personal_music_mp3 (2).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "forest"
   },
@@ -7201,14 +7243,285 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 24.37,
    "render_id": "feb6c67bc47c46d6a91f776947ad061b",
    "rings": 3000,
    "slug": "loop-20261207-240",
    "song": "Dancin (feat. Luvli) [Krono Remix] - Aaron Smith",
    "sound": "your_personal_music_mp3 (2).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "rubis"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-07 04:12",
+   "duration": 25,
+   "extra": {
+    "drop_at": 20.6,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "a687640e84294bc692e8def980054502",
+   "rings": 3000,
+   "slug": "loop-20261207-241",
+   "song": "Boom Clap - Charli xcx",
+   "sound": "shotpill_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "ocean"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-07 04:12",
+   "duration": 25,
+   "extra": {
+    "drop_at": 20.6,
+    "flow_after_drop": true,
+    "rings": 1000
+   },
+   "music_start": 0.0,
+   "render_id": "f692b2353c0b43669ed5babd58afd056",
+   "rings": 1000,
+   "slug": "loop-20261207-242",
+   "song": "Boom Clap - Charli xcx",
+   "sound": "shotpill_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "cyber"
+  },
+  {
+   "countries": [
+    "Portugal",
+    "Bangladesh",
+    "England",
+    "Vietnam",
+    "Germany",
+    "Spain",
+    "UK",
+    "South Korea",
+    "Romania",
+    "China",
+    "Ghana",
+    "France"
+   ],
+   "created": "2026-12-07 04:12",
+   "duration": 25,
+   "extra": {
+    "names": "Portugal, Bangladesh, England, Vietnam, Germany, Spain, UK, South Korea, Romania, China, Ghana, France"
+   },
+   "music_start": 0.0,
+   "render_id": "a33da0b96ff34a27bbee8359f1dbc01b",
+   "rings": null,
+   "slug": "loop-20261207-243",
+   "song": "Boom Clap - Charli xcx",
+   "sound": "shotpill_mp3.mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "lava"
+  },
+  {
+   "countries": [
+    "South Korea",
+    "Romania",
+    "Canada",
+    "Turkey"
+   ],
+   "created": "2026-12-07 04:12",
+   "duration": 25,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "kr"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ro"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ca"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "tr"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "1ae8f21094f548f1ac5c4a1a86038ba4",
+   "rings": null,
+   "slug": "loop-20261207-244",
+   "song": "Boom Clap - Charli xcx",
+   "sound": "shotpill_mp3.mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "candy"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-07 04:12",
+   "duration": 44,
+   "extra": {
+    "drop_at": 44.5,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 16.5,
+   "render_id": "4f652ec7e7a743d19578e71ba6afd98e",
+   "rings": 3000,
+   "slug": "loop-20261207-245",
+   "song": "Sarqso for the Diamond - Wizard of Loneliness",
+   "sound": "lyricstiktok_mp3 (20).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "forest"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-07 04:12",
+   "duration": 44,
+   "extra": {
+    "drop_at": 44.5,
+    "rings": 1000
+   },
+   "music_start": 16.5,
+   "render_id": "65fca03f91ed454f8ca4f89ae4311779",
+   "rings": 1000,
+   "slug": "loop-20261207-246",
+   "song": "Sarqso for the Diamond - Wizard of Loneliness",
+   "sound": "lyricstiktok_mp3 (20).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "neon"
+  },
+  {
+   "countries": [
+    "Argentina",
+    "Vietnam",
+    "Ireland",
+    "Austria",
+    "Spain",
+    "Pakistan",
+    "Nigeria",
+    "Czechia",
+    "Guinea",
+    "England",
+    "Denmark",
+    "Portugal"
+   ],
+   "created": "2026-12-07 04:12",
+   "duration": 61,
+   "extra": {
+    "names": "Argentina, Vietnam, Ireland, Austria, Spain, Pakistan, Nigeria, Czechia, Guinea, England, Denmark, Portugal"
+   },
+   "music_start": 0.0,
+   "render_id": "5a3f002008e547c880ccf948104d554a",
+   "rings": null,
+   "slug": "loop-20261207-247",
+   "song": "Sarqso for the Diamond - Wizard of Loneliness",
+   "sound": "lyricstiktok_mp3 (20).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "toxique"
+  },
+  {
+   "countries": [
+    "Algeria",
+    "Indonesia",
+    "Tunisia",
+    "Guinea"
+   ],
+   "created": "2026-12-07 04:12",
+   "duration": 61,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "dz"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "id"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "tn"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "gn"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "066c5f27decf41d28087acd6a12d8a31",
+   "rings": null,
+   "slug": "loop-20261207-248",
+   "song": "Sarqso for the Diamond - Wizard of Loneliness",
+   "sound": "lyricstiktok_mp3 (20).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "glace"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-07 04:12",
+   "duration": 61,
+   "extra": {
+    "drop_at": 29.4,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "4357cafef57544b6a34d1fd08fc09d93",
+   "rings": 3000,
+   "slug": "loop-20261207-249",
+   "song": "Umbrella - Rihanna Feat. Jay-Z",
+   "sound": "lyricstiktok_mp3 (9).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "amethyste"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-07 04:12",
+   "duration": 61,
+   "extra": {
+    "drop_at": 29.4,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "0398d3d2fc7d431b90537c3bfbe80280",
+   "rings": 3000,
+   "slug": "loop-20261207-250",
+   "song": "Umbrella - Rihanna Feat. Jay-Z",
+   "sound": "lyricstiktok_mp3 (9).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "cyber"
   }
  ]
 }
