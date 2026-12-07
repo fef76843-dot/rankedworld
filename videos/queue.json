@@ -40,7 +40,15 @@
   "dz",
   "id",
   "tn",
-  "gn"
+  "gn",
+  "vn",
+  "cm",
+  "am",
+  "ph",
+  "pl",
+  "za",
+  "de",
+  "nl"
  ],
  "rings_only": "2026-12-06 17:55",
  "sounds": {
@@ -124,12 +132,25 @@
    "song": null,
    "upload_id": "922674678feb4d66bd91f246cdbaecba"
   },
+  "lyricstiktok_mp3 (16).mp3": {
+   "drop": 16.3,
+   "duration": 60.55,
+   "shazam_retried": true,
+   "song": null,
+   "upload_id": "0082da1fc1df449db68d2204495ccfb4"
+  },
   "lyricstiktok_mp3 (17).mp3": {
    "drop": 15.2,
    "duration": 60.55,
    "shazam_retried": true,
    "song": null,
    "upload_id": "5e19d067f08b4a46ad47ab3e366b4c76"
+  },
+  "lyricstiktok_mp3 (18).mp3": {
+   "drop": 13.4,
+   "duration": 60.55,
+   "song": "Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory",
+   "upload_id": "890c973c62df4f5fbab51fc5b2b2ad3e"
   },
   "lyricstiktok_mp3 (19).mp3": {
    "drop": 29.9,
@@ -232,11 +253,23 @@
    "song": "Prom Queen - Beach Bunny",
    "upload_id": "9148e30db4cb4dafa953796d1a232e5b"
   },
+  "tiktok_mp3 (2).mp3": {
+   "drop": null,
+   "duration": 26.23,
+   "song": "Happier (Slowed + Reverb) - Marshmello & Bastille",
+   "upload_id": "afe51e3ad824472588052433fb8b1d83"
+  },
   "tiktok_mp3.mp3": {
    "drop": 26,
    "duration": 45.09,
    "song": "All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey",
    "upload_id": "1dcbe80a3e1a44a3880c4e93fc6af802"
+  },
+  "your_personal_music_mp3 (1).mp3": {
+   "drop": 5.5,
+   "duration": 36.55,
+   "song": "Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara",
+   "upload_id": "c35b8fa03ab84277a9e4ba14010ab8ef"
   },
   "your_personal_music_mp3 (2).mp3": {
    "drop": 16.1,
@@ -7263,12 +7296,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 29.0,
    "render_id": "a687640e84294bc692e8def980054502",
    "rings": 3000,
    "slug": "loop-20261207-241",
    "song": "Boom Clap - Charli xcx",
    "sound": "shotpill_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "ocean"
   },
@@ -7282,12 +7316,13 @@
     "rings": 1000
    },
    "music_start": 0.0,
+   "raw_len": 26.08,
    "render_id": "f692b2353c0b43669ed5babd58afd056",
    "rings": 1000,
    "slug": "loop-20261207-242",
    "song": "Boom Clap - Charli xcx",
    "sound": "shotpill_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "cyber"
   },
@@ -7312,12 +7347,13 @@
     "names": "Portugal, Bangladesh, England, Vietnam, Germany, Spain, UK, South Korea, Romania, China, Ghana, France"
    },
    "music_start": 0.0,
+   "raw_len": 29.78,
    "render_id": "a33da0b96ff34a27bbee8359f1dbc01b",
    "rings": null,
    "slug": "loop-20261207-243",
    "song": "Boom Clap - Charli xcx",
    "sound": "shotpill_mp3.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "lava"
   },
@@ -7361,12 +7397,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 33.33,
    "render_id": "1ae8f21094f548f1ac5c4a1a86038ba4",
    "rings": null,
    "slug": "loop-20261207-244",
    "song": "Boom Clap - Charli xcx",
    "sound": "shotpill_mp3.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "candy"
   },
@@ -7380,12 +7417,13 @@
     "rings": 3000
    },
    "music_start": 16.5,
+   "raw_len": 36.18,
    "render_id": "4f652ec7e7a743d19578e71ba6afd98e",
    "rings": 3000,
    "slug": "loop-20261207-245",
    "song": "Sarqso for the Diamond - Wizard of Loneliness",
    "sound": "lyricstiktok_mp3 (20).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "forest"
   },
@@ -7398,12 +7436,13 @@
     "rings": 1000
    },
    "music_start": 16.5,
+   "raw_len": 50.6,
    "render_id": "65fca03f91ed454f8ca4f89ae4311779",
    "rings": 1000,
    "slug": "loop-20261207-246",
    "song": "Sarqso for the Diamond - Wizard of Loneliness",
    "sound": "lyricstiktok_mp3 (20).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "neon"
   },
@@ -7428,12 +7467,13 @@
     "names": "Argentina, Vietnam, Ireland, Austria, Spain, Pakistan, Nigeria, Czechia, Guinea, England, Denmark, Portugal"
    },
    "music_start": 0.0,
+   "raw_len": 51.63,
    "render_id": "5a3f002008e547c880ccf948104d554a",
    "rings": null,
    "slug": "loop-20261207-247",
    "song": "Sarqso for the Diamond - Wizard of Loneliness",
    "sound": "lyricstiktok_mp3 (20).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "toxique"
   },
@@ -7477,12 +7517,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 68.1,
    "render_id": "066c5f27decf41d28087acd6a12d8a31",
    "rings": null,
    "slug": "loop-20261207-248",
    "song": "Sarqso for the Diamond - Wizard of Loneliness",
    "sound": "lyricstiktok_mp3 (20).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "glace"
   },
@@ -7496,12 +7537,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 37.4,
    "render_id": "4357cafef57544b6a34d1fd08fc09d93",
    "rings": 3000,
    "slug": "loop-20261207-249",
    "song": "Umbrella - Rihanna Feat. Jay-Z",
    "sound": "lyricstiktok_mp3 (9).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "amethyste"
   },
@@ -7514,14 +7556,281 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 37.47,
    "render_id": "0398d3d2fc7d431b90537c3bfbe80280",
    "rings": 3000,
    "slug": "loop-20261207-250",
    "song": "Umbrella - Rihanna Feat. Jay-Z",
    "sound": "lyricstiktok_mp3 (9).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "cyber"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-07 07:09",
+   "duration": 61,
+   "extra": {
+    "drop_at": 16.3,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "0c3da7a77ed24d5995dba189f1025d7a",
+   "rings": 3000,
+   "slug": "loop-20261207-251",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (16).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "arctique"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-07 07:09",
+   "duration": 61,
+   "extra": {
+    "drop_at": 16.3,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "38ddde077193474e8a1cc7ba25c87dc7",
+   "rings": 3000,
+   "slug": "loop-20261207-252",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (16).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "glace"
+  },
+  {
+   "countries": [
+    "Lithuania",
+    "Cameroon",
+    "Poland",
+    "Greece",
+    "Pakistan",
+    "Italy",
+    "Senegal",
+    "Colombia",
+    "Belgium",
+    "Mexico",
+    "Congo",
+    "Bulgaria"
+   ],
+   "created": "2026-12-07 07:09",
+   "duration": 61,
+   "extra": {
+    "names": "Lithuania, Cameroon, Poland, Greece, Pakistan, Italy, Senegal, Colombia, Belgium, Mexico, Congo, Bulgaria"
+   },
+   "music_start": 0.0,
+   "render_id": "504278124ba94990860e9ce2860ee9bf",
+   "rings": null,
+   "slug": "loop-20261207-253",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (16).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "aurore"
+  },
+  {
+   "countries": [
+    "Vietnam",
+    "Cameroon",
+    "Armenia",
+    "Philippines"
+   ],
+   "created": "2026-12-07 07:09",
+   "duration": 61,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "vn"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cm"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "am"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ph"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "31d2aad66bb4454e9866e220448b90fb",
+   "rings": null,
+   "slug": "loop-20261207-254",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (16).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "amethyste"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-07 07:10",
+   "duration": 26,
+   "extra": {
+    "rings": 5000
+   },
+   "music_start": 0.0,
+   "render_id": "9e0bbdb103b64671b7823717ea9c0103",
+   "rings": 5000,
+   "slug": "loop-20261207-255",
+   "song": "Happier (Slowed + Reverb) - Marshmello & Bastille",
+   "sound": "tiktok_mp3 (2).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "holo"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-07 07:10",
+   "duration": 26,
+   "extra": {
+    "rings": 1000
+   },
+   "music_start": 0.0,
+   "render_id": "2f69b71c8f5a484f8982c3220495f502",
+   "rings": 1000,
+   "slug": "loop-20261207-256",
+   "song": "Happier (Slowed + Reverb) - Marshmello & Bastille",
+   "sound": "tiktok_mp3 (2).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "neon"
+  },
+  {
+   "countries": [
+    "Ghana",
+    "Canada",
+    "Nigeria",
+    "Austria",
+    "Jamaica",
+    "Madagascar",
+    "South Korea",
+    "Cameroon",
+    "Sweden",
+    "Hungary",
+    "Senegal",
+    "Mexico"
+   ],
+   "created": "2026-12-07 07:10",
+   "duration": 26,
+   "extra": {
+    "names": "Ghana, Canada, Nigeria, Austria, Jamaica, Madagascar, South Korea, Cameroon, Sweden, Hungary, Senegal, Mexico"
+   },
+   "music_start": 0.0,
+   "render_id": "8d5e51b4c7964dcd8e9440e0f1034005",
+   "rings": null,
+   "slug": "loop-20261207-257",
+   "song": "Happier (Slowed + Reverb) - Marshmello & Bastille",
+   "sound": "tiktok_mp3 (2).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "synthwave"
+  },
+  {
+   "countries": [
+    "Poland",
+    "South Africa",
+    "Germany",
+    "Netherlands"
+   ],
+   "created": "2026-12-07 07:10",
+   "duration": 26,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "pl"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "za"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "de"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "nl"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "503a15f17d5844158803ac583151f0d3",
+   "rings": null,
+   "slug": "loop-20261207-258",
+   "song": "Happier (Slowed + Reverb) - Marshmello & Bastille",
+   "sound": "tiktok_mp3 (2).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "glace"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-07 07:10",
+   "duration": 37,
+   "extra": {
+    "drop_at": 5.5,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "fda4b2584a7b483ea8a2f2945d4aa53c",
+   "rings": 3000,
+   "slug": "loop-20261207-259",
+   "song": "Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara",
+   "sound": "your_personal_music_mp3 (1).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "neon"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-07 07:10",
+   "duration": 37,
+   "extra": {
+    "drop_at": 5.5,
+    "rings": 1000
+   },
+   "music_start": 0.0,
+   "render_id": "2b89e45e95744114ae6183053d1235d2",
+   "rings": 1000,
+   "slug": "loop-20261207-260",
+   "song": "Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara",
+   "sound": "your_personal_music_mp3 (1).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "rosegold"
   }
  ]
 }
