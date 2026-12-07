@@ -5512,13 +5512,16 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "posted_at": "2026-12-07 19:13",
+   "posted_day": "2026-12-07",
+   "publish_id": "v_inbox_file~v2.7716642298410502174",
    "raw_len": 25.33,
    "render_id": "7e3f9f4c53714477b88136f6dad1ec37",
    "rings": 3000,
    "slug": "loop-20261205-177",
    "song": "Right Round - Flo Rida Feat. Ke$ha",
    "sound": "lyricstiktok_mp3 (13).mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "neon"
   },
