@@ -4,16 +4,16 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261207-260 | Rings 1000 / rosegold | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RENDERING |  |
-| loop-20261207-259 | Rings 3000 / neon | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RENDERING |  |
-| loop-20261207-258 | Thread Clash (Poland, South Africa, Germany, Netherlands) / glace | Happier (Slowed + Reverb) - Marshmello & Bastille | RENDERING |  |
-| loop-20261207-257 | Elimination (Ghana, Canada, Nigeria, Austria, Jamaica…) / synthwave | Happier (Slowed + Reverb) - Marshmello & Bastille | RENDERING |  |
-| loop-20261207-256 | Rings 1000 / neon | Happier (Slowed + Reverb) - Marshmello & Bastille | RENDERING |  |
-| loop-20261207-255 | Rings 5000 / holo | Happier (Slowed + Reverb) - Marshmello & Bastille | RENDERING |  |
-| loop-20261207-254 | Thread Clash (Vietnam, Cameroon, Armenia, Philippines) / amethyste | lyricstiktok_mp3 (16).mp3 | RENDERING |  |
-| loop-20261207-253 | Elimination (Lithuania, Cameroon, Poland, Greece, Pakistan…) / aurore | lyricstiktok_mp3 (16).mp3 | RENDERING |  |
-| loop-20261207-252 | Rings 3000 / glace | lyricstiktok_mp3 (16).mp3 | RENDERING |  |
-| loop-20261207-251 | Rings 3000 / arctique | lyricstiktok_mp3 (16).mp3 | RENDERING |  |
+| loop-20261207-260 | Rings 1000 / rosegold | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | READY |  |
+| loop-20261207-259 | Rings 3000 / neon | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | READY |  |
+| loop-20261207-258 | Thread Clash (Poland, South Africa, Germany, Netherlands) / glace | Happier (Slowed + Reverb) - Marshmello & Bastille | RETIRED |  |
+| loop-20261207-257 | Elimination (Ghana, Canada, Nigeria, Austria, Jamaica…) / synthwave | Happier (Slowed + Reverb) - Marshmello & Bastille | RETIRED |  |
+| loop-20261207-256 | Rings 1000 / neon | Happier (Slowed + Reverb) - Marshmello & Bastille | READY |  |
+| loop-20261207-255 | Rings 5000 / holo | Happier (Slowed + Reverb) - Marshmello & Bastille | READY |  |
+| loop-20261207-254 | Thread Clash (Vietnam, Cameroon, Armenia, Philippines) / amethyste | lyricstiktok_mp3 (16).mp3 | RETIRED |  |
+| loop-20261207-253 | Elimination (Lithuania, Cameroon, Poland, Greece, Pakistan…) / aurore | lyricstiktok_mp3 (16).mp3 | RETIRED |  |
+| loop-20261207-252 | Rings 3000 / glace | lyricstiktok_mp3 (16).mp3 | READY |  |
+| loop-20261207-251 | Rings 3000 / arctique | lyricstiktok_mp3 (16).mp3 | READY |  |
 | loop-20261207-250 | Rings 3000 / cyber | Umbrella - Rihanna Feat. Jay-Z | READY |  |
 | loop-20261207-249 | Rings 3000 / amethyste | Umbrella - Rihanna Feat. Jay-Z | READY |  |
 | loop-20261207-248 | Thread Clash (Algeria, Indonesia, Tunisia, Guinea) / glace | Sarqso for the Diamond - Wizard of Loneliness | RETIRED |  |
