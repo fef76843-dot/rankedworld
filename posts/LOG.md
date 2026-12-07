@@ -18,3 +18,4 @@
 | 2026-12-06 19:42 | most-populous-countries | UN World Population Prospects 2024 (2023 est.) via Wikipedia | p_inbox_url~v2.7716278559592990733 | SEND_TO_USER_INBOX |
 | 2026-12-07 01:43 | least-populated-countries | UN World Population Prospects 2024 (2023 est.) via Wikipedia | p_inbox_url~v2.7716371601398597645 | SEND_TO_USER_INBOX |
 | 2026-12-07 15:42 | densely-populated-countries | UN World Population Prospects & FAO via Wikipedia (2025) | p_inbox_url~v2.7716587836820162574 | SEND_TO_USER_INBOX |
+| 2026-12-07 19:42 | most-islands | National statistics via Wikipedia (List of countries by number of islands) | p_inbox_url~v2.7716649712769566733 | SEND_TO_USER_INBOX |
