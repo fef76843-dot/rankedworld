@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🌍 TOP 30 MOST CROWDED COUNTRIES IN THE WORLD — 2025 🚶",
+  "mascot": "🏙️"
+ },
+ "chart": {
+  "headline": "Top 30 [most densely populated countries] in the world",
+  "subtitle": "People per km², 2025",
+  "intro": "",
+  "note": "**Did you know?** Monaco packs about 19,400 people into every km² — more than twice as dense as #2 Singapore. Dependencies like Hong Kong and Macau are left out."
+ },
+ "badge": "flag",
+ "source": "UN World Population Prospects & FAO via Wikipedia (2025)",
+ "caption": "The most crowded countries on Earth 🏙️ Would you survive living in #1? Is your country on the list? 👇",
+ "extra_hashtags": [
+  "#population",
+  "#countries",
+  "#density",
+  "#geography",
+  "#worldfacts"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Monaco",
+   "code": "MC",
+   "value": "19,428"
+  },
+  {
+   "rank": 2,
+   "name": "Singapore",
+   "code": "SG",
+   "value": "8,290"
+  },
+  {
+   "rank": 3,
+   "name": "Bahrain",
+   "code": "BH",
+   "value": "2,034"
+  },
+  {
+   "rank": 4,
+   "name": "Maldives",
+   "code": "MV",
+   "value": "1,759"
+  },
+  {
+   "rank": 5,
+   "name": "Malta",
+   "code": "MT",
+   "value": "1,686"
+  },
+  {
+   "rank": 6,
+   "name": "Bangladesh",
+   "code": "BD",
+   "value": "1,362"
+  },
+  {
+   "rank": 7,
+   "name": "Vatican City",
+   "code": "VA",
+   "value": "924"
+  },
+  {
+   "rank": 8,
+   "name": "Palestine",
+   "code": "PS",
+   "value": "892"
+  },
+  {
+   "rank": 9,
+   "name": "Barbados",
+   "code": "BB",
+   "value": "657"
+  },
+  {
+   "rank": 10,
+   "name": "Taiwan",
+   "code": "TW",
+   "value": "656"
+  },
+  {
+   "rank": 11,
+   "name": "Mauritius",
+   "code": "MU",
+   "value": "637"
+  },
+  {
+   "rank": 12,
+   "name": "Nauru",
+   "code": "NR",
+   "value": "597"
+  },
+  {
+   "rank": 13,
+   "name": "Rwanda",
+   "code": "RW",
+   "value": "578"
+  },
+  {
+   "rank": 14,
+   "name": "Lebanon",
+   "code": "LB",
+   "value": "568"
+  },
+  {
+   "rank": 15,
+   "name": "San Marino",
+   "code": "SM",
+   "value": "560"
+  },
+  {
+   "rank": 16,
+   "name": "Burundi",
+   "code": "BI",
+   "value": "547"
+  },
+  {
+   "rank": 17,
+   "name": "Netherlands",
+   "code": "NL",
+   "value": "541"
+  },
+  {
+   "rank": 18,
+   "name": "South Korea",
+   "code": "KR",
+   "value": "530"
+  },
+  {
+   "rank": 19,
+   "name": "Israel",
+   "code": "IL",
+   "value": "468"
+  },
+  {
+   "rank": 20,
+   "name": "Comoros",
+   "code": "KM",
+   "value": "466"
+  },
+  {
+   "rank": 21,
+   "name": "India",
+   "code": "IN",
+   "value": "441"
+  },
+  {
+   "rank": 22,
+   "name": "Haiti",
+   "code": "HT",
+   "value": "427"
+  },
+  {
+   "rank": 23,
+   "name": "Philippines",
+   "code": "PH",
+   "value": "389"
+  },
+  {
+   "rank": 24,
+   "name": "Belgium",
+   "code": "BE",
+   "value": "385"
+  },
+  {
+   "rank": 25,
+   "name": "Sri Lanka",
+   "code": "LK",
+   "value": "373"
+  },
+  {
+   "rank": 26,
+   "name": "Grenada",
+   "code": "GD",
+   "value": "345"
+  },
+  {
+   "rank": 27,
+   "name": "Japan",
+   "code": "JP",
+   "value": "340"
+  },
+  {
+   "rank": 28,
+   "name": "Tuvalu",
+   "code": "TV",
+   "value": "322"
+  },
+  {
+   "rank": 29,
+   "name": "Vietnam",
+   "code": "VN",
+   "value": "309"
+  },
+  {
+   "rank": 30,
+   "name": "El Salvador",
+   "code": "SV",
+   "value": "306"
+  }
+ ]
+}

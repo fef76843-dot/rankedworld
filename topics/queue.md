@@ -21,7 +21,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Countries where people speak the most languages (most-languages)
 - [x] Countries with the largest populations (most-populous-countries)
 - [x] Least-populated countries (least-populated-countries)
-- [ ] Most densely populated countries
+- [x] Most densely populated countries (densely-populated-countries)
 - [ ] Countries with the most islands
 - [ ] Countries with the most time zones
 - [ ] Countries with the tallest mountains
