@@ -1,0 +1,198 @@
+{
+ "title_card": {
+  "text": "🏔️ TOP 29 COUNTRIES WITH THE HIGHEST MOUNTAINS IN THE WORLD ⛰️",
+  "mascot": "🏔️"
+ },
+ "chart": {
+  "headline": "Top 29 countries with the [highest peaks] in the world",
+  "subtitle": "Elevation of each country's highest point (metres)",
+  "intro": "",
+  "note": "**Did you know?** Mount Everest (8,849 m) sits on the Nepal–China border, so both countries share the #1 spot."
+ },
+ "badge": "flag",
+ "source": "Wikipedia, List of countries by highest point (Everest 8,849 m)",
+ "caption": "Which country has the highest mountain? 🏔️ Did you guess Nepal? Is your country on the list? 👇",
+ "extra_hashtags": [
+  "#mountains",
+  "#everest",
+  "#geography",
+  "#countries",
+  "#worldfacts"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Nepal",
+   "code": "NP",
+   "value": "8,849"
+  },
+  {
+   "rank": 2,
+   "name": "China",
+   "code": "CN",
+   "value": "8,849"
+  },
+  {
+   "rank": 3,
+   "name": "Pakistan",
+   "code": "PK",
+   "value": "8,611"
+  },
+  {
+   "rank": 4,
+   "name": "India",
+   "code": "IN",
+   "value": "8,586"
+  },
+  {
+   "rank": 5,
+   "name": "Bhutan",
+   "code": "BT",
+   "value": "7,571"
+  },
+  {
+   "rank": 6,
+   "name": "Tajikistan",
+   "code": "TJ",
+   "value": "7,495"
+  },
+  {
+   "rank": 7,
+   "name": "Afghanistan",
+   "code": "AF",
+   "value": "7,492"
+  },
+  {
+   "rank": 8,
+   "name": "Kyrgyzstan",
+   "code": "KG",
+   "value": "7,439"
+  },
+  {
+   "rank": 9,
+   "name": "Kazakhstan",
+   "code": "KZ",
+   "value": "7,010"
+  },
+  {
+   "rank": 10,
+   "name": "Argentina",
+   "code": "AR",
+   "value": "6,961"
+  },
+  {
+   "rank": 11,
+   "name": "Chile",
+   "code": "CL",
+   "value": "6,893"
+  },
+  {
+   "rank": 12,
+   "name": "Peru",
+   "code": "PE",
+   "value": "6,768"
+  },
+  {
+   "rank": 13,
+   "name": "Bolivia",
+   "code": "BO",
+   "value": "6,542"
+  },
+  {
+   "rank": 14,
+   "name": "Ecuador",
+   "code": "EC",
+   "value": "6,263"
+  },
+  {
+   "rank": 15,
+   "name": "United States",
+   "code": "US",
+   "value": "6,190"
+  },
+  {
+   "rank": 16,
+   "name": "Canada",
+   "code": "CA",
+   "value": "5,959"
+  },
+  {
+   "rank": 17,
+   "name": "Tanzania",
+   "code": "TZ",
+   "value": "5,895"
+  },
+  {
+   "rank": 18,
+   "name": "Myanmar",
+   "code": "MM",
+   "value": "5,881"
+  },
+  {
+   "rank": 19,
+   "name": "Colombia",
+   "code": "CO",
+   "value": "5,775"
+  },
+  {
+   "rank": 20,
+   "name": "Russia",
+   "code": "RU",
+   "value": "5,642"
+  },
+  {
+   "rank": 21,
+   "name": "Mexico",
+   "code": "MX",
+   "value": "5,636"
+  },
+  {
+   "rank": 22,
+   "name": "Iran",
+   "code": "IR",
+   "value": "5,609"
+  },
+  {
+   "rank": 23,
+   "name": "Georgia",
+   "code": "GE",
+   "value": "5,203"
+  },
+  {
+   "rank": 24,
+   "name": "Kenya",
+   "code": "KE",
+   "value": "5,199"
+  },
+  {
+   "rank": 25,
+   "name": "Turkey",
+   "code": "TR",
+   "value": "5,137"
+  },
+  {
+   "rank": 26,
+   "name": "DR Congo",
+   "code": "CD",
+   "value": "5,109"
+  },
+  {
+   "rank": 27,
+   "name": "Uganda",
+   "code": "UG",
+   "value": "5,109"
+  },
+  {
+   "rank": 28,
+   "name": "Venezuela",
+   "code": "VE",
+   "value": "4,978"
+  },
+  {
+   "rank": 29,
+   "name": "Indonesia",
+   "code": "ID",
+   "value": "4,884"
+  }
+ ]
+}
