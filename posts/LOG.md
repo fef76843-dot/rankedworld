@@ -21,3 +21,4 @@
 | 2026-12-07 19:42 | most-islands | National statistics via Wikipedia (List of countries by number of islands) | p_inbox_url~v2.7716649712769566733 | SEND_TO_USER_INBOX |
 | 2026-12-08 01:43 | most-time-zones | Wikipedia, List of countries by number of time zones | p_inbox_url~v2.7716742401158760462 | SEND_TO_USER_INBOX |
 | 2026-12-08 15:43 | highest-mountains | Wikipedia, List of countries by highest point | p_inbox_url~v2.7716959041293027342 | SEND_TO_USER_INBOX |
+| 2026-12-08 19:43 | longest-coastlines | CIA World Factbook via Wikipedia (List of countries by length of coastline) | p_inbox_url~v2.7717020827580925982 | SEND_TO_USER_INBOX |
