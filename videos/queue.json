@@ -5800,13 +5800,16 @@
     "rings": 1000
    },
    "music_start": 0.0,
+   "posted_at": "2026-12-08 19:15",
+   "posted_day": "2026-12-08",
+   "publish_id": "v_inbox_file~v2.7717013727509366814",
    "raw_len": 12.53,
    "render_id": "cb6aefc0a7b44eb49f39ed636b2fb94c",
    "rings": 1000,
    "slug": "loop-20261206-187",
    "song": "Prom Queen - Beach Bunny",
    "sound": "tiktok_mp3 (1).mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "cyber"
   },

@@ -65,3 +65,4 @@
 | 13:10 | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty |
 | 2026-12-08 15:15 UTC | loop-20261205-185 | Rings/glace/♪ unknown | v_inbox_file~v2.7716951514849495070 | draft ok; harvested 0; length_s 27.9 |
 | 17:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; sound vault empty |
+| 2026-12-08 19:15 | loop-20261206-187 | Rings/cyber/♪ Prom Queen - Beach Bunny | v_inbox_file~v2.7717013727509366814 | draft uploaded; harvested 0; length_s 12.5; caption emailed |
