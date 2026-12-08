@@ -83,7 +83,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261205-184 | Thread Clash (Peru, India, Armenia, Guinea) / rosegold | lyricstiktok_mp3 (6).mp3 | RETIRED |  |
 | loop-20261205-183 | Elimination (Bulgaria, Ghana, Japan, Chile, South Korea…) / toxique | lyricstiktok_mp3 (6).mp3 | RETIRED |  |
 | loop-20261205-182 | Rings 3000 / neon | lyricstiktok_mp3 (6).mp3 | READY |  |
-| loop-20261205-181 | Rings 3000 / holo | lyricstiktok_mp3 (6).mp3 | READY |  |
+| loop-20261205-181 | Rings 3000 / holo | lyricstiktok_mp3 (6).mp3 | UPLOADED | 2026-12-08 01:14 |
 | loop-20261205-180 | Thread Clash (Norway, Benin, Czechia, Vietnam) / arctique | Right Round - Flo Rida Feat. Ke$ha | RETIRED |  |
 | loop-20261205-179 | Elimination (Japan, Belgium, Algeria, Bangladesh, Portugal…) / cosmos | Right Round - Flo Rida Feat. Ke$ha | RETIRED |  |
 | loop-20261205-178 | Rings 3000 / holo | Right Round - Flo Rida Feat. Ke$ha | READY |  |

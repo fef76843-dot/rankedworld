@@ -5635,13 +5635,16 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "posted_at": "2026-12-08 01:14",
+   "posted_day": "2026-12-07",
+   "publish_id": "v_inbox_file~v2.7716735141468571679",
    "raw_len": 27.3,
    "render_id": "c959e8feb60a4f278ba0bdd0b15f9eae",
    "rings": 3000,
    "slug": "loop-20261205-181",
    "song": null,
    "sound": "lyricstiktok_mp3 (6).mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "holo"
   },
