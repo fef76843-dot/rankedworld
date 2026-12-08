@@ -25,7 +25,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Countries with the most islands (most-islands)
 - [x] Countries with the most time zones (most-time-zones)
 - [x] Countries with the tallest mountains (highest-mountains)
-- [ ] Countries with the longest coastlines
+- [x] Countries with the longest coastlines (longest-coastlines)
 - [ ] Greenest countries
 - [ ] Countries using the most renewable energy
 - [ ] Countries with the cleanest air

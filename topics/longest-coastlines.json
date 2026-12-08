@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🌊 TOP 30 COUNTRIES WITH THE LONGEST COASTLINES IN THE WORLD 🏖️",
+  "mascot": "🏖️"
+ },
+ "chart": {
+  "headline": "Top 30 countries with the [longest coastlines] in the world",
+  "subtitle": "Coastline length in km (CIA World Factbook)",
+  "intro": "",
+  "note": "**Did you know?** Canada's coastline is over 202,000 km — more than twice as long as second-placed Norway's, and longer than the next 3 countries combined."
+ },
+ "badge": "flag",
+ "source": "CIA World Factbook, coastline lengths via Wikipedia (List of countries by length of coastline)",
+ "caption": "Which country has the longest coastline? 🌊 Did you guess Canada? Is your country on the list? 👇",
+ "extra_hashtags": [
+  "#coastline",
+  "#geography",
+  "#countries",
+  "#worldfacts",
+  "#ocean"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Canada",
+   "code": "CA",
+   "value": "202,080"
+  },
+  {
+   "rank": 2,
+   "name": "Norway",
+   "code": "NO",
+   "value": "83,281"
+  },
+  {
+   "rank": 3,
+   "name": "Indonesia",
+   "code": "ID",
+   "value": "54,716"
+  },
+  {
+   "rank": 4,
+   "name": "Russia",
+   "code": "RU",
+   "value": "37,653"
+  },
+  {
+   "rank": 5,
+   "name": "Philippines",
+   "code": "PH",
+   "value": "36,289"
+  },
+  {
+   "rank": 6,
+   "name": "Japan",
+   "code": "JP",
+   "value": "29,751"
+  },
+  {
+   "rank": 7,
+   "name": "Australia",
+   "code": "AU",
+   "value": "25,760"
+  },
+  {
+   "rank": 8,
+   "name": "United States",
+   "code": "US",
+   "value": "19,924"
+  },
+  {
+   "rank": 9,
+   "name": "New Zealand",
+   "code": "NZ",
+   "value": "15,134"
+  },
+  {
+   "rank": 10,
+   "name": "China",
+   "code": "CN",
+   "value": "14,500"
+  },
+  {
+   "rank": 11,
+   "name": "Greece",
+   "code": "GR",
+   "value": "13,676"
+  },
+  {
+   "rank": 12,
+   "name": "United Kingdom",
+   "code": "GB",
+   "value": "12,429"
+  },
+  {
+   "rank": 13,
+   "name": "India",
+   "code": "IN",
+   "value": "11,098"
+  },
+  {
+   "rank": 14,
+   "name": "Mexico",
+   "code": "MX",
+   "value": "9,330"
+  },
+  {
+   "rank": 15,
+   "name": "Italy",
+   "code": "IT",
+   "value": "7,600"
+  },
+  {
+   "rank": 16,
+   "name": "Brazil",
+   "code": "BR",
+   "value": "7,491"
+  },
+  {
+   "rank": 17,
+   "name": "Denmark",
+   "code": "DK",
+   "value": "7,314"
+  },
+  {
+   "rank": 18,
+   "name": "Turkey",
+   "code": "TR",
+   "value": "7,200"
+  },
+  {
+   "rank": 19,
+   "name": "Chile",
+   "code": "CL",
+   "value": "6,435"
+  },
+  {
+   "rank": 20,
+   "name": "Micronesia",
+   "code": "FM",
+   "value": "6,112"
+  },
+  {
+   "rank": 21,
+   "name": "Croatia",
+   "code": "HR",
+   "value": "5,835"
+  },
+  {
+   "rank": 22,
+   "name": "Solomon Islands",
+   "code": "SB",
+   "value": "5,313"
+  },
+  {
+   "rank": 23,
+   "name": "Papua New Guinea",
+   "code": "PG",
+   "value": "5,152"
+  },
+  {
+   "rank": 24,
+   "name": "Argentina",
+   "code": "AR",
+   "value": "4,989"
+  },
+  {
+   "rank": 25,
+   "name": "Iceland",
+   "code": "IS",
+   "value": "4,970"
+  },
+  {
+   "rank": 26,
+   "name": "Spain",
+   "code": "ES",
+   "value": "4,964"
+  },
+  {
+   "rank": 27,
+   "name": "France",
+   "code": "FR",
+   "value": "4,853"
+  },
+  {
+   "rank": 28,
+   "name": "Madagascar",
+   "code": "MG",
+   "value": "4,828"
+  },
+  {
+   "rank": 29,
+   "name": "Malaysia",
+   "code": "MY",
+   "value": "4,675"
+  },
+  {
+   "rank": 30,
+   "name": "Estonia",
+   "code": "EE",
+   "value": "3,794"
+  }
+ ]
+}
