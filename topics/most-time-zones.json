@@ -1,0 +1,28 @@
+{
+  "title_card": {"text": "🕒 COUNTRIES WITH THE MOST TIME ZONES IN THE WORLD 🌐", "mascot": "⏰"},
+  "chart": {
+    "headline": "Countries with the [most time zones] in the world",
+    "subtitle": "Time zones incl. overseas territories (excl. DST)",
+    "intro": "",
+    "note": "**Did you know?** France has the most time zones of any country thanks to its overseas territories — 12, or 13 counting its Antarctic claim. Ties are listed in source order."
+  },
+  "badge": "flag",
+  "source": "Wikipedia, List of countries by number of time zones (counts include dependent territories)",
+  "caption": "France beats Russia and the USA for most time zones 🕒 Did you guess it? 👇",
+  "extra_hashtags": ["#timezones", "#geography", "#countries", "#facts", "#france"],
+  "items": [
+    {"rank":1,"name":"France","code":"fr","value":"12"},
+    {"rank":2,"name":"Russia","code":"ru","value":"11"},
+    {"rank":3,"name":"United States","code":"us","value":"11"},
+    {"rank":4,"name":"Australia","code":"au","value":"9"},
+    {"rank":5,"name":"United Kingdom","code":"gb","value":"9"},
+    {"rank":6,"name":"Canada","code":"ca","value":"5"},
+    {"rank":7,"name":"New Zealand","code":"nz","value":"5"},
+    {"rank":8,"name":"Brazil","code":"br","value":"4"},
+    {"rank":9,"name":"Denmark","code":"dk","value":"4"},
+    {"rank":10,"name":"Mexico","code":"mx","value":"4"},
+    {"rank":11,"name":"Chile","code":"cl","value":"3"},
+    {"rank":12,"name":"Indonesia","code":"id","value":"3"},
+    {"rank":13,"name":"Kiribati","code":"ki","value":"3"}
+  ]
+}
