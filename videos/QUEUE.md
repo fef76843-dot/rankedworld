@@ -79,7 +79,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261206-188 | Rings 3000 / toxique | Prom Queen - Beach Bunny | READY |  |
 | loop-20261206-187 | Rings 1000 / cyber | Prom Queen - Beach Bunny | READY |  |
 | loop-20261205-186 | Rings 3000 / cosmos | lyricstiktok_mp3 (10).mp3 | READY |  |
-| loop-20261205-185 | Rings 1000 / glace | lyricstiktok_mp3 (10).mp3 | READY |  |
+| loop-20261205-185 | Rings 1000 / glace | lyricstiktok_mp3 (10).mp3 | UPLOADED | 2026-12-08 15:14 |
 | loop-20261205-184 | Thread Clash (Peru, India, Armenia, Guinea) / rosegold | lyricstiktok_mp3 (6).mp3 | RETIRED |  |
 | loop-20261205-183 | Elimination (Bulgaria, Ghana, Japan, Chile, South Korea…) / toxique | lyricstiktok_mp3 (6).mp3 | RETIRED |  |
 | loop-20261205-182 | Rings 3000 / neon | lyricstiktok_mp3 (6).mp3 | READY |  |

@@ -5758,13 +5758,16 @@
     "rings": 1000
    },
    "music_start": 0.0,
+   "posted_at": "2026-12-08 15:14",
+   "posted_day": "2026-12-08",
+   "publish_id": "v_inbox_file~v2.7716951514849495070",
    "raw_len": 27.93,
    "render_id": "aea285ff802d4969abbf028816ba065d",
    "rings": 1000,
    "slug": "loop-20261205-185",
    "song": null,
    "sound": "lyricstiktok_mp3 (10).mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "glace"
   },
