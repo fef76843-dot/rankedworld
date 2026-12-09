@@ -5923,13 +5923,16 @@
     "rings": 1000
    },
    "music_start": 0.0,
+   "posted_at": "2026-12-09 01:13",
+   "posted_day": "2026-12-08",
+   "publish_id": "v_inbox_file~v2.7717106147127232543",
    "raw_len": 31.52,
    "render_id": "25ac93a01eb64d35b22ee5e66690dcea",
    "rings": 1000,
    "slug": "loop-20261206-191",
    "song": "All I Want for Christmas Is You - Mariah Carey",
    "sound": "your_personal_music_mp3.mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "candy"
   },

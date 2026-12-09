@@ -73,7 +73,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261206-194 | Thread Clash (Sweden, Argentina, Pakistan, DR Congo) / neon | All I Want for Christmas Is You - Mariah Carey | RETIRED |  |
 | loop-20261206-193 | Elimination (Hungary, Romania, Sweden, Thailand, Greece…) / forest | All I Want for Christmas Is You - Mariah Carey | RETIRED |  |
 | loop-20261206-192 | Rings 3000 / lava | All I Want for Christmas Is You - Mariah Carey | READY |  |
-| loop-20261206-191 | Rings 1000 / candy | All I Want for Christmas Is You - Mariah Carey | READY |  |
+| loop-20261206-191 | Rings 1000 / candy | All I Want for Christmas Is You - Mariah Carey | UPLOADED | 2026-12-09 01:13 |
 | loop-20261206-190 | Thread Clash (Canada, Finland, Switzerland, Indonesia) / neon | Prom Queen - Beach Bunny | RETIRED |  |
 | loop-20261206-189 | Elimination (Senegal, Finland, Costa Rica, Ivory Coast, Indonesia…) / aurore | Prom Queen - Beach Bunny | RETIRED |  |
 | loop-20261206-188 | Rings 3000 / toxique | Prom Queen - Beach Bunny | READY |  |

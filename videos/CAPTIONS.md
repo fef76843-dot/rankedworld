@@ -1,5 +1,13 @@
 # Loopify captions (newest first)
 
+## 2026-12-08 17:14 PT — Rings
+
+```text
+Comment your song requests! | Song name: All I Want for Christmas Is You - Mariah Carey
+
+#rings #ballescape #satisfying #oddlysatisfying #asmr #satisfyingvideo #loop #relaxing #fyp #viral #foryou #foryoupage #xyzbca
+```
+
 ## 2026-12-08 11:16 PT — Rings
 
 ```text
