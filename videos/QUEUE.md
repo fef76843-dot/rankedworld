@@ -63,7 +63,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261206-204 | Thread Clash (Denmark, Iceland, Jamaica, China) / holo | lyricstiktok_mp3 (23).mp3 | RETIRED |  |
 | loop-20261206-203 | Elimination (Poland, Jamaica, Guinea, Colombia, Norway…) / sunset | lyricstiktok_mp3 (23).mp3 | RETIRED |  |
 | loop-20261206-202 | Rings 3000 / rosegold | lyricstiktok_mp3 (23).mp3 | READY |  |
-| loop-20261206-201 | Rings 1000 / candy | lyricstiktok_mp3 (23).mp3 | READY |  |
+| loop-20261206-201 | Rings 1000 / candy | lyricstiktok_mp3 (23).mp3 | UPLOADED | 2026-12-09 19:14 |
 | loop-20261206-200 | Thread Clash (Hungary, Madagascar, Netherlands, Cameroon) / cyber | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RETIRED |  |
 | loop-20261206-199 | Elimination (Indonesia, France, Cameroon, Tunisia, Canada…) / rubis | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RETIRED |  |
 | loop-20261206-198 | Rings 3000 / rosegold | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | READY |  |

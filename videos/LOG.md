@@ -74,3 +74,4 @@
 | 13:09 UTC | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty (0 sounds), 53 ready |
 | 15:13 | loop-20261206-197 | Rings/lava/♪ Just the Two of Us | v_inbox_file~v2.7717322556453521439 | draft uploaded; length 21.6s; harvested 0; pregen submitted 0 |
 | 17:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty |
+| 2026-12-09 19:14 | loop-20261206-201 | Rings/candy/♪ none | v_inbox_file~v2.7717384653782403102 | draft uploaded; harvested 0; length_s 66.4; waiting_for_drop 0 |
