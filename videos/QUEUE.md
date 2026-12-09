@@ -67,7 +67,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261206-200 | Thread Clash (Hungary, Madagascar, Netherlands, Cameroon) / cyber | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RETIRED |  |
 | loop-20261206-199 | Elimination (Indonesia, France, Cameroon, Tunisia, Canada…) / rubis | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RETIRED |  |
 | loop-20261206-198 | Rings 3000 / rosegold | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | READY |  |
-| loop-20261206-197 | Rings 3000 / lava | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | READY |  |
+| loop-20261206-197 | Rings 3000 / lava | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | UPLOADED | 2026-12-09 15:13 |
 | loop-20261206-196 | Rings 3000 / cyber | prom dress - mxmtoon | READY |  |
 | loop-20261206-195 | Rings 3000 / holo | prom dress - mxmtoon | READY |  |
 | loop-20261206-194 | Thread Clash (Sweden, Argentina, Pakistan, DR Congo) / neon | All I Want for Christmas Is You - Mariah Carey | RETIRED |  |

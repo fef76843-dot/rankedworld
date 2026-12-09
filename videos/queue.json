@@ -6084,13 +6084,16 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "posted_at": "2026-12-09 15:13",
+   "posted_day": "2026-12-09",
+   "publish_id": "v_inbox_file~v2.7717322556453521439",
    "raw_len": 21.62,
    "render_id": "b644f565335c44afb4f16b434509e64f",
    "rings": 3000,
    "slug": "loop-20261206-197",
    "song": "Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr.",
    "sound": "your_personal_music_mp3 (3).mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "lava"
   },
