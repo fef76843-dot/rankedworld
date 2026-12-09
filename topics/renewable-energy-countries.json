@@ -1,0 +1,204 @@
+{
+  "title_card": {
+    "text": "⚡ TOP 30 COUNTRIES RUNNING ON RENEWABLE POWER — 2025 🌱",
+    "mascot": "☀️"
+  },
+  "chart": {
+    "headline": "Top 30 countries using the most [renewable energy]",
+    "subtitle": "Share of electricity from renewables, latest year (2022–2025)",
+    "intro": "",
+    "note": "**Did you know?** Ten countries generate 100% of their electricity from renewables, while the world average is just 33.7%."
+  },
+  "badge": "flag",
+  "source": "Ember (2022–2025 data) via Wikipedia, List of countries by renewable electricity production",
+  "caption": "Which countries run on pure clean power? ⚡🌱 Is yours in the top 30? 👇",
+  "extra_hashtags": [
+    "#renewableenergy",
+    "#cleanenergy",
+    "#solar",
+    "#sustainability",
+    "#countries"
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "name": "Iceland",
+      "code": "IS",
+      "value": "100%"
+    },
+    {
+      "rank": 2,
+      "name": "DR Congo",
+      "code": "CD",
+      "value": "100%"
+    },
+    {
+      "rank": 3,
+      "name": "Paraguay",
+      "code": "PY",
+      "value": "100%"
+    },
+    {
+      "rank": 4,
+      "name": "Costa Rica",
+      "code": "CR",
+      "value": "100%"
+    },
+    {
+      "rank": 5,
+      "name": "Bhutan",
+      "code": "BT",
+      "value": "100%"
+    },
+    {
+      "rank": 6,
+      "name": "Albania",
+      "code": "AL",
+      "value": "100%"
+    },
+    {
+      "rank": 7,
+      "name": "Central African Rep.",
+      "code": "CF",
+      "value": "100%"
+    },
+    {
+      "rank": 8,
+      "name": "Lesotho",
+      "code": "LS",
+      "value": "100%"
+    },
+    {
+      "rank": 9,
+      "name": "Ethiopia",
+      "code": "ET",
+      "value": "100%"
+    },
+    {
+      "rank": 10,
+      "name": "Nepal",
+      "code": "NP",
+      "value": "100%"
+    },
+    {
+      "rank": 11,
+      "name": "Norway",
+      "code": "NO",
+      "value": "98.9%"
+    },
+    {
+      "rank": 12,
+      "name": "Uruguay",
+      "code": "UY",
+      "value": "97.8%"
+    },
+    {
+      "rank": 13,
+      "name": "Namibia",
+      "code": "NA",
+      "value": "97.6%"
+    },
+    {
+      "rank": 14,
+      "name": "Uganda",
+      "code": "UG",
+      "value": "97.1%"
+    },
+    {
+      "rank": 15,
+      "name": "Eswatini",
+      "code": "SZ",
+      "value": "96.7%"
+    },
+    {
+      "rank": 16,
+      "name": "Malawi",
+      "code": "MW",
+      "value": "95.5%"
+    },
+    {
+      "rank": 17,
+      "name": "Sierra Leone",
+      "code": "SL",
+      "value": "95.2%"
+    },
+    {
+      "rank": 18,
+      "name": "Tajikistan",
+      "code": "TJ",
+      "value": "94.1%"
+    },
+    {
+      "rank": 19,
+      "name": "Luxembourg",
+      "code": "LU",
+      "value": "91.5%"
+    },
+    {
+      "rank": 20,
+      "name": "Denmark",
+      "code": "DK",
+      "value": "91.3%"
+    },
+    {
+      "rank": 21,
+      "name": "Venezuela",
+      "code": "VE",
+      "value": "91.1%"
+    },
+    {
+      "rank": 22,
+      "name": "Kenya",
+      "code": "KE",
+      "value": "89.9%"
+    },
+    {
+      "rank": 23,
+      "name": "New Zealand",
+      "code": "NZ",
+      "value": "88.5%"
+    },
+    {
+      "rank": 24,
+      "name": "Zambia",
+      "code": "ZM",
+      "value": "87.5%"
+    },
+    {
+      "rank": 25,
+      "name": "Belize",
+      "code": "BZ",
+      "value": "87.2%"
+    },
+    {
+      "rank": 26,
+      "name": "Afghanistan",
+      "code": "AF",
+      "value": "86.9%"
+    },
+    {
+      "rank": 27,
+      "name": "Brazil",
+      "code": "BR",
+      "value": "86.9%"
+    },
+    {
+      "rank": 28,
+      "name": "El Salvador",
+      "code": "SV",
+      "value": "86.5%"
+    },
+    {
+      "rank": 29,
+      "name": "Kyrgyzstan",
+      "code": "KG",
+      "value": "85.2%"
+    },
+    {
+      "rank": 30,
+      "name": "Austria",
+      "code": "AT",
+      "value": "83.6%"
+    }
+  ]
+}

@@ -27,7 +27,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Countries with the tallest mountains (highest-mountains)
 - [x] Countries with the longest coastlines (longest-coastlines)
 - [x] Greenest countries (greenest-countries)
-- [ ] Countries using the most renewable energy
+- [x] Countries using the most renewable energy (renewable-energy-countries)
 - [ ] Countries with the cleanest air
 - [ ] Countries with the most polluted air
 - [ ] Countries with the most forests
