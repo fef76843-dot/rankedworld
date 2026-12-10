@@ -84,3 +84,4 @@
 | 2026-12-10 15:14 | loop-20261206-207 | Rings/aurore/♪ Way down We Go - KALEO | v_inbox_file~v2.7717693751984097311 | draft; harvested 0; length_s 35.1 |
 | 17:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty, nothing waiting |
 | 19:13 | loop-20261206-211 | Rings/toxique/♪ All I Want for Christmas | v_inbox_file~v2.7717755545142216734 | draft ok; harvested 0; length_s 34 |
+| 22:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty (0 sounds, 0 waiting_for_drop) |
