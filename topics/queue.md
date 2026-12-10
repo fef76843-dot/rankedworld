@@ -30,7 +30,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Countries using the most renewable energy (renewable-energy-countries)
 - [x] Countries with the cleanest air (cleanest-air)
 - [x] Countries with the most polluted air (most-polluted-air)
-- [ ] Countries with the most forests
+- [x] Countries with the most forests (most-forests)
 - [ ] Countries with the most national parks
 - [ ] Countries with the most UNESCO World Heritage Sites
 - [ ] Countries with the most Olympic medals

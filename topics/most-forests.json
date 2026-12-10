@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🌳 TOP 30 COUNTRIES WITH THE MOST FORESTS — 2022 🌲",
+  "mascot": "🌲"
+ },
+ "chart": {
+  "headline": "Top 30 countries with the [most forests] in the world",
+  "subtitle": "Forest area, km², 2022",
+  "intro": "",
+  "note": "**Did you know?** Russia, Brazil, Canada, the US and China hold more than half of the world's forests."
+ },
+ "badge": "flag",
+ "source": "FAO (2022) via Wikipedia (List of countries by forest area)",
+ "caption": "Which country has the most forest? 🌳 Is yours in the top 30? 👇",
+ "extra_hashtags": [
+  "#forests",
+  "#nature",
+  "#trees",
+  "#environment",
+  "#countries"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Russia",
+   "code": "RU",
+   "value": "8.15M"
+  },
+  {
+   "rank": 2,
+   "name": "Brazil",
+   "code": "BR",
+   "value": "4.94M"
+  },
+  {
+   "rank": 3,
+   "name": "Canada",
+   "code": "CA",
+   "value": "3.47M"
+  },
+  {
+   "rank": 4,
+   "name": "United States",
+   "code": "US",
+   "value": "3.10M"
+  },
+  {
+   "rank": 5,
+   "name": "China",
+   "code": "CN",
+   "value": "2.24M"
+  },
+  {
+   "rank": 6,
+   "name": "Australia",
+   "code": "AU",
+   "value": "1.34M"
+  },
+  {
+   "rank": 7,
+   "name": "DR Congo",
+   "code": "CD",
+   "value": "1.24M"
+  },
+  {
+   "rank": 8,
+   "name": "Indonesia",
+   "code": "ID",
+   "value": "909K"
+  },
+  {
+   "rank": 9,
+   "name": "India",
+   "code": "IN",
+   "value": "727K"
+  },
+  {
+   "rank": 10,
+   "name": "Peru",
+   "code": "PE",
+   "value": "720K"
+  },
+  {
+   "rank": 11,
+   "name": "Angola",
+   "code": "AO",
+   "value": "655K"
+  },
+  {
+   "rank": 12,
+   "name": "Mexico",
+   "code": "MX",
+   "value": "654K"
+  },
+  {
+   "rank": 13,
+   "name": "Colombia",
+   "code": "CO",
+   "value": "587K"
+  },
+  {
+   "rank": 14,
+   "name": "Bolivia",
+   "code": "BO",
+   "value": "504K"
+  },
+  {
+   "rank": 15,
+   "name": "Venezuela",
+   "code": "VE",
+   "value": "461K"
+  },
+  {
+   "rank": 16,
+   "name": "Tanzania",
+   "code": "TZ",
+   "value": "448K"
+  },
+  {
+   "rank": 17,
+   "name": "Zambia",
+   "code": "ZM",
+   "value": "444K"
+  },
+  {
+   "rank": 18,
+   "name": "Mozambique",
+   "code": "MZ",
+   "value": "363K"
+  },
+  {
+   "rank": 19,
+   "name": "Papua New Guinea",
+   "code": "PG",
+   "value": "358K"
+  },
+  {
+   "rank": 20,
+   "name": "Argentina",
+   "code": "AR",
+   "value": "284K"
+  },
+  {
+   "rank": 21,
+   "name": "Sweden",
+   "code": "SE",
+   "value": "280K"
+  },
+  {
+   "rank": 22,
+   "name": "Myanmar",
+   "code": "MM",
+   "value": "280K"
+  },
+  {
+   "rank": 23,
+   "name": "Japan",
+   "code": "JP",
+   "value": "249K"
+  },
+  {
+   "rank": 24,
+   "name": "Gabon",
+   "code": "GA",
+   "value": "235K"
+  },
+  {
+   "rank": 25,
+   "name": "Turkey",
+   "code": "TR",
+   "value": "225K"
+  },
+  {
+   "rank": 26,
+   "name": "Finland",
+   "code": "FI",
+   "value": "224K"
+  },
+  {
+   "rank": 27,
+   "name": "Central African Rep.",
+   "code": "CF",
+   "value": "222K"
+  },
+  {
+   "rank": 28,
+   "name": "Congo",
+   "code": "CG",
+   "value": "219K"
+  },
+  {
+   "rank": 29,
+   "name": "Nigeria",
+   "code": "NG",
+   "value": "213K"
+  },
+  {
+   "rank": 30,
+   "name": "Cameroon",
+   "code": "CM",
+   "value": "202K"
+  }
+ ]
+}
