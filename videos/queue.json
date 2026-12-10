@@ -6491,13 +6491,16 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "posted_at": "2026-12-10 19:13",
+   "posted_day": "2026-12-10",
+   "publish_id": "v_inbox_file~v2.7717755545142216734",
    "raw_len": 33.97,
    "render_id": "12b99d6c12604f5ba4edfbf059f5014d",
    "rings": 3000,
    "slug": "loop-20261206-211",
    "song": "All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey",
    "sound": "tiktok_mp3.mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "toxique"
   },

@@ -53,7 +53,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261206-214 | Thread Clash (Spain, Belgium, Japan, Pakistan) / arctique | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RETIRED |  |
 | loop-20261206-213 | Elimination (Armenia, Chile, Gabon, Japan, Spain…) / rubis | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RETIRED |  |
 | loop-20261206-212 | Rings 3000 / ocean | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | READY |  |
-| loop-20261206-211 | Rings 3000 / toxique | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | READY |  |
+| loop-20261206-211 | Rings 3000 / toxique | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | UPLOADED | 2026-12-10 19:13 |
 | loop-20261206-210 | Thread Clash (USA, Benin, Switzerland, Bulgaria) / glace | Way down We Go (Slowed Down Version) - KALEO | RETIRED |  |
 | loop-20261206-209 | Elimination (Switzerland, Argentina, Pakistan, Mexico, Thailand…) / neon | Way down We Go (Slowed Down Version) - KALEO | RETIRED |  |
 | loop-20261206-208 | Rings 3000 / holo | Way down We Go (Slowed Down Version) - KALEO | READY |  |
