@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "😷 TOP 30 MOST POLLUTED AIR COUNTRIES IN THE WORLD — 2022 🏭",
+  "mascot": "😷"
+ },
+ "chart": {
+  "headline": "Top 30 [most polluted air] countries in the world",
+  "subtitle": "Avg annual PM2.5, µg/m³ (2022, higher = dirtier)",
+  "intro": "",
+  "note": "**Higher = more polluted.** WHO's guideline is 5 µg/m³ a year — India's air is more than 10x over it."
+ },
+ "badge": "flag",
+ "source": "University of Chicago EPIC, Air Quality Life Index (2022 data) via Wikipedia",
+ "caption": "Which country has the most polluted air on Earth? 😷 Is yours on the list? 👇",
+ "extra_hashtags": [
+  "#airpollution",
+  "#airquality",
+  "#environment",
+  "#pollution",
+  "#countries"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "India",
+   "code": "IN",
+   "value": "54.17"
+  },
+  {
+   "rank": 2,
+   "name": "Bangladesh",
+   "code": "BD",
+   "value": "41.39"
+  },
+  {
+   "rank": 3,
+   "name": "Nepal",
+   "code": "NP",
+   "value": "39.18"
+  },
+  {
+   "rank": 4,
+   "name": "Qatar",
+   "code": "QA",
+   "value": "39.16"
+  },
+  {
+   "rank": 5,
+   "name": "Pakistan",
+   "code": "PK",
+   "value": "38.90"
+  },
+  {
+   "rank": 6,
+   "name": "DR Congo",
+   "code": "CD",
+   "value": "34.20"
+  },
+  {
+   "rank": 7,
+   "name": "Burundi",
+   "code": "BI",
+   "value": "34.04"
+  },
+  {
+   "rank": 8,
+   "name": "Rwanda",
+   "code": "RW",
+   "value": "33.37"
+  },
+  {
+   "rank": 9,
+   "name": "Eq. Guinea",
+   "code": "GQ",
+   "value": "32.87"
+  },
+  {
+   "rank": 10,
+   "name": "Cameroon",
+   "code": "CM",
+   "value": "32.58"
+  },
+  {
+   "rank": 11,
+   "name": "Iraq",
+   "code": "IQ",
+   "value": "32.42"
+  },
+  {
+   "rank": 12,
+   "name": "Congo",
+   "code": "CG",
+   "value": "31.94"
+  },
+  {
+   "rank": 13,
+   "name": "Mongolia",
+   "code": "MN",
+   "value": "30.10"
+  },
+  {
+   "rank": 14,
+   "name": "Bolivia",
+   "code": "BO",
+   "value": "29.63"
+  },
+  {
+   "rank": 15,
+   "name": "Myanmar",
+   "code": "MM",
+   "value": "28.64"
+  },
+  {
+   "rank": 16,
+   "name": "China",
+   "code": "CN",
+   "value": "28.18"
+  },
+  {
+   "rank": 17,
+   "name": "Lesotho",
+   "code": "LS",
+   "value": "27.87"
+  },
+  {
+   "rank": 18,
+   "name": "Uganda",
+   "code": "UG",
+   "value": "27.81"
+  },
+  {
+   "rank": 19,
+   "name": "Saudi Arabia",
+   "code": "SA",
+   "value": "27.50"
+  },
+  {
+   "rank": 20,
+   "name": "El Salvador",
+   "code": "SV",
+   "value": "27.43"
+  },
+  {
+   "rank": 21,
+   "name": "Gabon",
+   "code": "GA",
+   "value": "25.65"
+  },
+  {
+   "rank": 22,
+   "name": "Peru",
+   "code": "PE",
+   "value": "25.48"
+  },
+  {
+   "rank": 23,
+   "name": "Guatemala",
+   "code": "GT",
+   "value": "25.13"
+  },
+  {
+   "rank": 24,
+   "name": "Nigeria",
+   "code": "NG",
+   "value": "25.02"
+  },
+  {
+   "rank": 25,
+   "name": "C. African Rep.",
+   "code": "CF",
+   "value": "24.99"
+  },
+  {
+   "rank": 26,
+   "name": "Honduras",
+   "code": "HN",
+   "value": "24.52"
+  },
+  {
+   "rank": 27,
+   "name": "Bosnia",
+   "code": "BA",
+   "value": "23.93"
+  },
+  {
+   "rank": 28,
+   "name": "Vietnam",
+   "code": "VN",
+   "value": "23.58"
+  },
+  {
+   "rank": 29,
+   "name": "Laos",
+   "code": "LA",
+   "value": "23.53"
+  },
+  {
+   "rank": 30,
+   "name": "South Africa",
+   "code": "ZA",
+   "value": "23.26"
+  }
+ ]
+}
