@@ -31,9 +31,9 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Countries with the cleanest air (cleanest-air)
 - [x] Countries with the most polluted air (most-polluted-air)
 - [x] Countries with the most forests (most-forests)
-- [ ] Countries with the most national parks
-- [ ] Countries with the most UNESCO World Heritage Sites
-- [ ] Countries with the most Olympic medals
+- [~] Countries with the most national parks (skipped: no consistent ranked source)
+- [~] Countries with the most UNESCO World Heritage Sites (skipped: Wikipedia fetch gave no per-country table)
+- [x] Countries with the most Olympic medals (olympic-medals)
 - [ ] Countries that consume the most coffee
 - [ ] Countries that consume the most chocolate
 - [ ] Countries that eat the spiciest food

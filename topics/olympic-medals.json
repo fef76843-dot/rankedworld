@@ -1,0 +1,180 @@
+{
+ "title_card": {
+  "text": "🏅 TOP 26 COUNTRIES WITH THE MOST OLYMPIC MEDALS EVER — 2026 🥇",
+  "mascot": "🥇"
+ },
+ "chart": {
+  "headline": "Top 26 countries with the [most Olympic medals] ever",
+  "subtitle": "All-time Summer + Winter medals, through 2026",
+  "intro": "",
+  "note": "**Did you know?** The USA has won 3,137 medals, more than 2.5x the next-best total. Defunct teams (USSR, East/West Germany) excluded."
+ },
+ "badge": "flag",
+ "source": "IOC via Wikipedia (All-time Olympic Games medal table, through 2026 Winter Games)",
+ "caption": "Which country rules the Olympics? 🏅 Is yours in the top 26? 👇",
+ "extra_hashtags": [
+  "#olympics",
+  "#olympicgames",
+  "#sports",
+  "#medals",
+  "#countries"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "United States",
+   "code": "US",
+   "value": "3,137"
+  },
+  {
+   "rank": 2,
+   "name": "Great Britain",
+   "code": "GB",
+   "value": "1,025"
+  },
+  {
+   "rank": 3,
+   "name": "France",
+   "code": "FR",
+   "value": "985"
+  },
+  {
+   "rank": 4,
+   "name": "Germany",
+   "code": "DE",
+   "value": "980"
+  },
+  {
+   "rank": 5,
+   "name": "Italy",
+   "code": "IT",
+   "value": "829"
+  },
+  {
+   "rank": 6,
+   "name": "China",
+   "code": "CN",
+   "value": "819"
+  },
+  {
+   "rank": 7,
+   "name": "Sweden",
+   "code": "SE",
+   "value": "709"
+  },
+  {
+   "rank": 8,
+   "name": "Japan",
+   "code": "JP",
+   "value": "642"
+  },
+  {
+   "rank": 9,
+   "name": "Australia",
+   "code": "AU",
+   "value": "619"
+  },
+  {
+   "rank": 10,
+   "name": "Norway",
+   "code": "NO",
+   "value": "616"
+  },
+  {
+   "rank": 11,
+   "name": "Canada",
+   "code": "CA",
+   "value": "597"
+  },
+  {
+   "rank": 12,
+   "name": "Hungary",
+   "code": "HU",
+   "value": "540"
+  },
+  {
+   "rank": 13,
+   "name": "Russia",
+   "code": "RU",
+   "value": "539"
+  },
+  {
+   "rank": 14,
+   "name": "Netherlands",
+   "code": "NL",
+   "value": "524"
+  },
+  {
+   "rank": 15,
+   "name": "Finland",
+   "code": "FI",
+   "value": "486"
+  },
+  {
+   "rank": 16,
+   "name": "South Korea",
+   "code": "KR",
+   "value": "409"
+  },
+  {
+   "rank": 17,
+   "name": "Switzerland",
+   "code": "CH",
+   "value": "403"
+  },
+  {
+   "rank": 18,
+   "name": "Austria",
+   "code": "AT",
+   "value": "367"
+  },
+  {
+   "rank": 19,
+   "name": "Poland",
+   "code": "PL",
+   "value": "335"
+  },
+  {
+   "rank": 20,
+   "name": "Romania",
+   "code": "RO",
+   "value": "318"
+  },
+  {
+   "rank": 21,
+   "name": "Cuba",
+   "code": "CU",
+   "value": "244"
+  },
+  {
+   "rank": 22,
+   "name": "Bulgaria",
+   "code": "BG",
+   "value": "239"
+  },
+  {
+   "rank": 23,
+   "name": "Denmark",
+   "code": "DK",
+   "value": "216"
+  },
+  {
+   "rank": 24,
+   "name": "Spain",
+   "code": "ES",
+   "value": "195"
+  },
+  {
+   "rank": 25,
+   "name": "Belgium",
+   "code": "BE",
+   "value": "177"
+  },
+  {
+   "rank": 26,
+   "name": "Brazil",
+   "code": "BR",
+   "value": "171"
+  }
+ ]
+}
