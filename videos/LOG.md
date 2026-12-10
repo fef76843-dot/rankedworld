@@ -81,3 +81,4 @@
 | 07:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty |
 | 10:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty |
 | 13:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty (0 sounds), 50 ready |
+| 2026-12-10 15:14 | loop-20261206-207 | Rings/aurore/♪ Way down We Go - KALEO | v_inbox_file~v2.7717693751984097311 | draft; harvested 0; length_s 35.1 |

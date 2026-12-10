@@ -1,5 +1,12 @@
 # Loopify captions (newest first)
 
+## 2026-12-10 07:20 PT — Rings
+```text
+Comment your song requests! | Song name: Way down We Go (Slowed Down Version) - KALEO
+
+#rings #ballescape #satisfying #oddlysatisfying #asmr #satisfyingvideo #loop #relaxing #fyp #viral #foryou #foryoupage #xyzbca
+```
+
 ## 2026-12-09 17:13 PST — Rings
 ```text
 Comment your song requests! | Song name: Royalty (Slowed) - slowed songs & Lethargic Sounds

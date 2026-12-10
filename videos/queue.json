@@ -6368,13 +6368,16 @@
     "rings": 5000
    },
    "music_start": 0.0,
+   "posted_at": "2026-12-10 15:13",
+   "posted_day": "2026-12-10",
+   "publish_id": "v_inbox_file~v2.7717693751984097311",
    "raw_len": 35.13,
    "render_id": "047f3fb70ac94d95a38dab4c69b4ddec",
    "rings": 5000,
    "slug": "loop-20261206-207",
    "song": "Way down We Go (Slowed Down Version) - KALEO",
    "sound": "lyricstiktok_mp3 (19).mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "aurore"
   },
