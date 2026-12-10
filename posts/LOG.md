@@ -26,3 +26,4 @@
 | 2026-12-09 15:43 | renewable-energy-countries | Ember via Wikipedia (List of countries by renewable electricity production) | p_inbox_url~v2.7717330076953544717 | SEND_TO_USER_INBOX |
 | 2026-12-09 19:43 | cleanest-air | University of Chicago AQLI 2022 via Wikipedia | p_inbox_url~v2.7717391876554311710 | SEND_TO_USER_INBOX |
 | 2026-12-10 01:43 | most-polluted-air | University of Chicago AQLI 2022 via Wikipedia | p_inbox_url~v2.7717484698516113421 | SEND_TO_USER_INBOX |
+| 2026-12-10 15:43 | most-forests | FAO (2022) via Wikipedia (List of countries by forest area) | p_inbox_url~v2.7717701240779753486 | SEND_TO_USER_INBOX |
