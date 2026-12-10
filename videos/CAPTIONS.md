@@ -1,5 +1,12 @@
 # Loopify captions (newest first)
 
+## 2026-12-09 17:13 PST — Rings
+```text
+Comment your song requests! | Song name: Royalty (Slowed) - slowed songs & Lethargic Sounds
+
+#rings #ballescape #satisfying #oddlysatisfying #asmr #satisfyingvideo #loop #relaxing #fyp #viral #foryou #foryoupage #xyzbca
+```
+
 ## 2026-12-09 11:14 PST — Rings
 ```text
 Comment your song requests! 🎵

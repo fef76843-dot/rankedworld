@@ -59,7 +59,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261206-208 | Rings 3000 / holo | Way down We Go (Slowed Down Version) - KALEO | READY |  |
 | loop-20261206-207 | Rings 5000 / aurore | Way down We Go (Slowed Down Version) - KALEO | READY |  |
 | loop-20261206-206 | Rings 5000 / rosegold | Royalty (Slowed) - slowed songs & Lethargic Sounds | READY |  |
-| loop-20261206-205 | Rings 3000 / lava | Royalty (Slowed) - slowed songs & Lethargic Sounds | READY |  |
+| loop-20261206-205 | Rings 3000 / lava | Royalty (Slowed) - slowed songs & Lethargic Sounds | UPLOADED | 2026-12-10 01:13 |
 | loop-20261206-204 | Thread Clash (Denmark, Iceland, Jamaica, China) / holo | lyricstiktok_mp3 (23).mp3 | RETIRED |  |
 | loop-20261206-203 | Elimination (Poland, Jamaica, Guinea, Colombia, Norway…) / sunset | lyricstiktok_mp3 (23).mp3 | RETIRED |  |
 | loop-20261206-202 | Rings 3000 / rosegold | lyricstiktok_mp3 (23).mp3 | READY |  |

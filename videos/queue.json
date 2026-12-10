@@ -6326,13 +6326,16 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "posted_at": "2026-12-10 01:13",
+   "posted_day": "2026-12-09",
+   "publish_id": "v_inbox_file~v2.7717477219098183711",
    "raw_len": 33.8,
    "render_id": "6921c8e95ed14239bb7665054b2ac8a4",
    "rings": 3000,
    "slug": "loop-20261206-205",
    "song": "Royalty (Slowed) - slowed songs & Lethargic Sounds",
    "sound": "lyricstiktok_mp3 (1).mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "lava"
   },
