@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🧒 TOP 30 YOUNGEST COUNTRIES IN THE WORLD — 2024 🌍",
+  "mascot": "👶"
+ },
+ "chart": {
+  "headline": "Top 30 [youngest] countries in the world",
+  "subtitle": "Median age (years), 2024",
+  "intro": "",
+  "note": "**Did you know?** Niger's median age is just 15.2, while Monaco's is 56.9 — the oldest in the world."
+ },
+ "badge": "flag",
+ "source": "CIA World Factbook (2024) via Wikipedia (List of countries by median age)",
+ "caption": "Which country is the youngest? 👶 Is yours in the top 30? 👇",
+ "extra_hashtags": [
+  "#population",
+  "#demographics",
+  "#youngest",
+  "#africa",
+  "#countries"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Niger",
+   "code": "NE",
+   "value": "15.2"
+  },
+  {
+   "rank": 2,
+   "name": "Uganda",
+   "code": "UG",
+   "value": "16.2"
+  },
+  {
+   "rank": 3,
+   "name": "Angola",
+   "code": "AO",
+   "value": "16.3"
+  },
+  {
+   "rank": 4,
+   "name": "Mali",
+   "code": "ML",
+   "value": "16.4"
+  },
+  {
+   "rank": 5,
+   "name": "Chad",
+   "code": "TD",
+   "value": "16.7"
+  },
+  {
+   "rank": 6,
+   "name": "DR Congo",
+   "code": "CD",
+   "value": "16.9"
+  },
+  {
+   "rank": 7,
+   "name": "Benin",
+   "code": "BJ",
+   "value": "17.2"
+  },
+  {
+   "rank": 8,
+   "name": "Mozambique",
+   "code": "MZ",
+   "value": "17.3"
+  },
+  {
+   "rank": 9,
+   "name": "Burundi",
+   "code": "BI",
+   "value": "18.4"
+  },
+  {
+   "rank": 10,
+   "name": "Guinea-Bissau",
+   "code": "GW",
+   "value": "18.4"
+  },
+  {
+   "rank": 11,
+   "name": "Zambia",
+   "code": "ZM",
+   "value": "18.4"
+  },
+  {
+   "rank": 12,
+   "name": "Burkina Faso",
+   "code": "BF",
+   "value": "18.7"
+  },
+  {
+   "rank": 13,
+   "name": "South Sudan",
+   "code": "SS",
+   "value": "18.7"
+  },
+  {
+   "rank": 14,
+   "name": "Cameroon",
+   "code": "CM",
+   "value": "18.9"
+  },
+  {
+   "rank": 15,
+   "name": "Tanzania",
+   "code": "TZ",
+   "value": "19.1"
+  },
+  {
+   "rank": 16,
+   "name": "Somalia",
+   "code": "SO",
+   "value": "19.1"
+  },
+  {
+   "rank": 17,
+   "name": "Senegal",
+   "code": "SN",
+   "value": "19.2"
+  },
+  {
+   "rank": 18,
+   "name": "Sudan",
+   "code": "SD",
+   "value": "19.3"
+  },
+  {
+   "rank": 19,
+   "name": "Nigeria",
+   "code": "NG",
+   "value": "19.3"
+  },
+  {
+   "rank": 20,
+   "name": "Guinea",
+   "code": "GN",
+   "value": "19.4"
+  },
+  {
+   "rank": 21,
+   "name": "Sierra Leone",
+   "code": "SL",
+   "value": "19.4"
+  },
+  {
+   "rank": 22,
+   "name": "Liberia",
+   "code": "LR",
+   "value": "19.9"
+  },
+  {
+   "rank": 23,
+   "name": "Afghanistan",
+   "code": "AF",
+   "value": "20.0"
+  },
+  {
+   "rank": 24,
+   "name": "Gambia",
+   "code": "GM",
+   "value": "20.2"
+  },
+  {
+   "rank": 25,
+   "name": "Malawi",
+   "code": "MW",
+   "value": "20.3"
+  },
+  {
+   "rank": 26,
+   "name": "Ethiopia",
+   "code": "ET",
+   "value": "20.4"
+  },
+  {
+   "rank": 27,
+   "name": "Central African Rep.",
+   "code": "CF",
+   "value": "20.4"
+  },
+  {
+   "rank": 28,
+   "name": "Timor-Leste",
+   "code": "TL",
+   "value": "20.6"
+  },
+  {
+   "rank": 29,
+   "name": "Rep. of the Congo",
+   "code": "CG",
+   "value": "20.7"
+  },
+  {
+   "rank": 30,
+   "name": "Togo",
+   "code": "TG",
+   "value": "20.7"
+  }
+ ]
+}

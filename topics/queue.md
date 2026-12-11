@@ -36,7 +36,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Countries with the most Olympic medals (olympic-medals)
 - [~] Countries that consume the most coffee (skipped: no reliable ranked Wikipedia table)
 - [~] Countries that consume the most chocolate (skipped: no Wikipedia ranking table found)
-- [ ] Countries that eat the spiciest food
+- [~] Countries that eat the spiciest food (skipped: no reliable ranked data)
 - [~] Countries with the most McDonald's locations (skipped: no Wikipedia ranking table found)
 - [ ] Countries with the biggest movie industries
 - [ ] Countries producing the most music streams
@@ -44,7 +44,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [ ] Countries with the most Instagram users
 - [ ] Countries with the most gamers
 - [ ] Countries with the fastest-growing cities
-- [ ] Countries with the youngest populations
+- [x] Countries with the youngest populations (youngest-populations)
 - [ ] Countries with the oldest populations
 - [ ] Countries with the highest literacy rates
 - [ ] Countries with the most billionaires
