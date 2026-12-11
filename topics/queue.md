@@ -34,10 +34,10 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [~] Countries with the most national parks (skipped: no consistent ranked source)
 - [~] Countries with the most UNESCO World Heritage Sites (skipped: Wikipedia fetch gave no per-country table)
 - [x] Countries with the most Olympic medals (olympic-medals)
-- [ ] Countries that consume the most coffee
-- [ ] Countries that consume the most chocolate
+- [~] Countries that consume the most coffee (skipped: no reliable ranked Wikipedia table)
+- [~] Countries that consume the most chocolate (skipped: no Wikipedia ranking table found)
 - [ ] Countries that eat the spiciest food
-- [ ] Countries with the most McDonald's locations
+- [~] Countries with the most McDonald's locations (skipped: no Wikipedia ranking table found)
 - [ ] Countries with the biggest movie industries
 - [ ] Countries producing the most music streams
 - [ ] Countries with the most TikTok users
