@@ -29,3 +29,4 @@
 | 2026-12-10 15:43 | most-forests | FAO (2022) via Wikipedia (List of countries by forest area) | p_inbox_url~v2.7717701240779753486 | SEND_TO_USER_INBOX |
 | 2026-12-10 19:32 | olympic-medals | IOC via Wikipedia (All-time Olympic medal table, through 2026 Winter) | p_inbox_url~v2.7717760535407757326 | SEND_TO_USER_INBOX |
 | 2026-12-11 01:31 | - | - | - | Stopped: 3 topics skipped (coffee, chocolate, McDonald's: Wikipedia list pages 404/no table). No draft made. |
+| 2026-12-11 15:33 | youngest-populations | CIA World Factbook (2024) via Wikipedia (median age) | p_inbox_url~v2.7718069631633672222 | SEND_TO_USER_INBOX |
