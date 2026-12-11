@@ -39,7 +39,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261206-228 | Thread Clash (Colombia, Ireland, Madagascar, Finland) / arctique | 平日の喧騒 - Anna marie izquierdo | RETIRED |  |
 | loop-20261206-227 | Elimination (Czechia, Belgium, Ghana, Germany, China…) / toxique | 平日の喧騒 - Anna marie izquierdo | RETIRED |  |
 | loop-20261206-226 | Rings 3000 / neon | 平日の喧騒 - Anna marie izquierdo | READY |  |
-| loop-20261206-225 | Rings 3000 / lava | 平日の喧騒 - Anna marie izquierdo | READY |  |
+| loop-20261206-225 | Rings 3000 / lava | 平日の喧騒 - Anna marie izquierdo | UPLOADED | 2026-12-11 19:13 |
 | loop-20261206-224 | Thread Clash (Thailand, Hungary, Costa Rica, Estonia) / amethyste | lyricstiktok_mp3 (15).mp3 | RETIRED |  |
 | loop-20261206-223 | Elimination (Colombia, France, Ghana, Congo, Estonia…) / toxique | lyricstiktok_mp3 (15).mp3 | RETIRED |  |
 | loop-20261206-222 | Rings 5000 / holo | lyricstiktok_mp3 (15).mp3 | READY |  |

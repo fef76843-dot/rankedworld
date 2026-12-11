@@ -6896,13 +6896,16 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "posted_at": "2026-12-11 19:13",
+   "posted_day": "2026-12-11",
+   "publish_id": "v_inbox_file~v2.7718126665406220319",
    "raw_len": 22.13,
    "render_id": "9e735ef7bc12482e9b098d93d3cc4214",
    "rings": 3000,
    "slug": "loop-20261206-225",
    "song": "平日の喧騒 - Anna marie izquierdo",
    "sound": "D_mp3.mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "lava"
   },
