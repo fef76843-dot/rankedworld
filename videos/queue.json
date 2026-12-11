@@ -6612,13 +6612,16 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "posted_at": "2026-12-11 01:14",
+   "posted_day": "2026-12-10",
+   "publish_id": "v_inbox_file~v2.7717847435996956685",
    "raw_len": 33.22,
    "render_id": "e288ca47a0364124a0c95a661b1f48ee",
    "rings": 3000,
    "slug": "loop-20261206-215",
    "song": "Headlock - Imogen Heap",
    "sound": "your_personal_music_mp3 (4).mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "aurore"
   },

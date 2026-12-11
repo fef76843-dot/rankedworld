@@ -1,5 +1,12 @@
 # Loopify captions (newest first)
 
+## 2026-12-10 17:13 PT — Rings
+```text
+Comment your song requests! | Song name: Headlock - Imogen Heap
+
+#rings #ballescape #satisfying #oddlysatisfying #asmr #satisfyingvideo #loop #relaxing #fyp #viral #foryou #foryoupage #xyzbca
+```
+
 ## 2026-12-10 11:15 PT — Rings
 ```text
 Comment your song requests! | Song name: All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey
