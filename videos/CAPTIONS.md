@@ -1,5 +1,12 @@
 # Loopify captions (newest first)
 
+## 2026-12-11 07:25 PT — Rings
+```text
+Comment your song requests! | Song name: Love Yourself (Slowed) [Remix] - Music Factory
+
+#rings #ballescape #satisfying #oddlysatisfying #asmr #satisfyingvideo #loop #relaxing #fyp #viral #foryou #foryoupage #xyzbca
+```
+
 ## 2026-12-10 17:13 PT — Rings
 ```text
 Comment your song requests! | Song name: Headlock - Imogen Heap

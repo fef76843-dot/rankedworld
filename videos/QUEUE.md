@@ -45,7 +45,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261206-222 | Rings 5000 / holo | lyricstiktok_mp3 (15).mp3 | READY |  |
 | loop-20261206-221 | Rings 3000 / rosegold | lyricstiktok_mp3 (15).mp3 | READY |  |
 | loop-20261206-220 | Rings 3000 / lava | Love Yourself (Slowed) [Remix] - Music Factory | READY |  |
-| loop-20261206-219 | Rings 3000 / rubis | Love Yourself (Slowed) [Remix] - Music Factory | READY |  |
+| loop-20261206-219 | Rings 3000 / rubis | Love Yourself (Slowed) [Remix] - Music Factory | UPLOADED | 2026-12-11 15:14 |
 | loop-20261206-218 | Thread Clash (Norway, Nigeria, DR Congo, Brazil) / synthwave | Headlock - Imogen Heap | RETIRED |  |
 | loop-20261206-217 | Elimination (Morocco, Guinea, Czechia, Estonia, Mali…) / neon | Headlock - Imogen Heap | RETIRED |  |
 | loop-20261206-216 | Rings 3000 / candy | Headlock - Imogen Heap | READY |  |
