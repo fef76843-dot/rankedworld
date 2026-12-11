@@ -1,0 +1,198 @@
+{
+ "title_card": {
+  "text": "🧓 TOP 29 OLDEST COUNTRIES IN THE WORLD — 2024 👴",
+  "mascot": "👵"
+ },
+ "chart": {
+  "headline": "Top 29 [oldest countries] in the world",
+  "subtitle": "Median age (years), 2024 est.",
+  "intro": "",
+  "note": "**Did you know?** Half of Monaco's residents are older than 56.9 years, the highest median age of any country. Ties keep the same value; sovereign states only."
+ },
+ "badge": "flag",
+ "source": "CIA World Factbook (2024 est.) via Wikipedia",
+ "caption": "Which countries have the oldest populations? 🧓 Is yours in the top 29? 👇",
+ "extra_hashtags": [
+  "#countries",
+  "#population",
+  "#medianage",
+  "#demographics",
+  "#facts"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Monaco",
+   "code": "MC",
+   "value": "56.9"
+  },
+  {
+   "rank": 2,
+   "name": "Japan",
+   "code": "JP",
+   "value": "49.9"
+  },
+  {
+   "rank": 3,
+   "name": "Andorra",
+   "code": "AD",
+   "value": "48.8"
+  },
+  {
+   "rank": 4,
+   "name": "Italy",
+   "code": "IT",
+   "value": "48.4"
+  },
+  {
+   "rank": 5,
+   "name": "Germany",
+   "code": "DE",
+   "value": "46.8"
+  },
+  {
+   "rank": 6,
+   "name": "Spain",
+   "code": "ES",
+   "value": "46.8"
+  },
+  {
+   "rank": 7,
+   "name": "Greece",
+   "code": "GR",
+   "value": "46.5"
+  },
+  {
+   "rank": 8,
+   "name": "Portugal",
+   "code": "PT",
+   "value": "46.4"
+  },
+  {
+   "rank": 9,
+   "name": "Slovenia",
+   "code": "SI",
+   "value": "46.3"
+  },
+  {
+   "rank": 10,
+   "name": "San Marino",
+   "code": "SM",
+   "value": "46.1"
+  },
+  {
+   "rank": 11,
+   "name": "South Korea",
+   "code": "KR",
+   "value": "45.5"
+  },
+  {
+   "rank": 12,
+   "name": "Latvia",
+   "code": "LV",
+   "value": "45.5"
+  },
+  {
+   "rank": 13,
+   "name": "Romania",
+   "code": "RO",
+   "value": "45.5"
+  },
+  {
+   "rank": 14,
+   "name": "Bulgaria",
+   "code": "BG",
+   "value": "45.1"
+  },
+  {
+   "rank": 15,
+   "name": "Croatia",
+   "code": "HR",
+   "value": "45.1"
+  },
+  {
+   "rank": 16,
+   "name": "Lithuania",
+   "code": "LT",
+   "value": "45.1"
+  },
+  {
+   "rank": 17,
+   "name": "Estonia",
+   "code": "EE",
+   "value": "45.0"
+  },
+  {
+   "rank": 18,
+   "name": "Ukraine",
+   "code": "UA",
+   "value": "44.9"
+  },
+  {
+   "rank": 19,
+   "name": "Austria",
+   "code": "AT",
+   "value": "44.9"
+  },
+  {
+   "rank": 20,
+   "name": "Hungary",
+   "code": "HU",
+   "value": "44.8"
+  },
+  {
+   "rank": 21,
+   "name": "Bosnia & Herz.",
+   "code": "BA",
+   "value": "44.8"
+  },
+  {
+   "rank": 22,
+   "name": "Switzerland",
+   "code": "CH",
+   "value": "44.2"
+  },
+  {
+   "rank": 23,
+   "name": "Liechtenstein",
+   "code": "LI",
+   "value": "44.2"
+  },
+  {
+   "rank": 24,
+   "name": "Czechia",
+   "code": "CZ",
+   "value": "44.2"
+  },
+  {
+   "rank": 25,
+   "name": "Serbia",
+   "code": "RS",
+   "value": "43.9"
+  },
+  {
+   "rank": 26,
+   "name": "Malta",
+   "code": "MT",
+   "value": "43.5"
+  },
+  {
+   "rank": 27,
+   "name": "Finland",
+   "code": "FI",
+   "value": "43.3"
+  },
+  {
+   "rank": 28,
+   "name": "Poland",
+   "code": "PL",
+   "value": "42.9"
+  },
+  {
+   "rank": 29,
+   "name": "Slovakia",
+   "code": "SK",
+   "value": "42.8"
+  }
+ ]
+}

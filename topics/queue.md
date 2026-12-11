@@ -38,14 +38,14 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [~] Countries that consume the most chocolate (skipped: no Wikipedia ranking table found)
 - [~] Countries that eat the spiciest food (skipped: no reliable ranked data)
 - [~] Countries with the most McDonald's locations (skipped: no Wikipedia ranking table found)
-- [ ] Countries with the biggest movie industries
+- [~] Countries with the biggest movie industries (skipped: mixed-year, only 14 rows, sources unnamed)
 - [ ] Countries producing the most music streams
-- [ ] Countries with the most TikTok users
+- [~] Countries with the most TikTok users (skipped: Wikipedia list 404)
 - [ ] Countries with the most Instagram users
 - [ ] Countries with the most gamers
 - [ ] Countries with the fastest-growing cities
 - [x] Countries with the youngest populations (youngest-populations)
-- [ ] Countries with the oldest populations
+- [x] Countries with the oldest populations (oldest-populations)
 - [ ] Countries with the highest literacy rates
 - [ ] Countries with the most billionaires
 - [ ] Countries with the highest GDP
