@@ -1,4 +1,4 @@
-# Loopify video routine (cloud agent) — @satisfy.loopz
+# Loopify video routine (cloud agent) — @satisfy.loopz + the D account (@loopifyyz)
 
 Each run posts one **pre-made** video from the vault, then keeps the vault filling up.
 - Every vault sound becomes 4 videos, rendered by HypnoClip (you never render video yourself), all submitted
@@ -25,8 +25,9 @@ Final reply: 3 short lines.
    and step 6, but **still post** from the vault (`next` without `--wait`) — the vault must keep working
    even after the HypnoClip subscription ends.
 2. **Prepare.** `python3 -m pip install -q shazamio audioop-lts imageio-ffmpeg` (ignore failure). `python3 loopq.py pregen`. Only songs the owner tagged on the drop tagger page (loopify-sounds/drops.json) are rendered; untagged songs wait (`waiting_for_drop`, put it in the LOG notes). Rings get `drop_at` from that list; a drop after 0:30 starts the song later (`music_start`) so it lands at 0:28, and the video is the rest of the song. Songs under 35 s also get `flow_after_drop` (the ball never stops after the drop); longer songs get it on 1 of their 2 Rings videos. Songs now stay in the sound vault after rendering.
-   **Max 3 drafts a day:** if `videos/queue.json` has a video with `posted_at` within the last 3 hours
-   (UTC), this run only fills the vault: skip steps 3–5 and log `SKIPPED_POST (recent draft)`.
+   **Max 3 drafts a day per account:** if `videos/queue.json` has a video with `posted_at` within the last 3 hours
+   (UTC) and no `pool` (or `pool` "main"), skip steps 3–5 for @satisfy.loopz and log `SKIPPED_POST (recent draft)`.
+   Same check for step 5b with `pool` "old".
 3. **Pick.** `python3 loopq.py next --wait 900` → `{file, slug, length_s, label, song, countries, title}`. Videos are posted in full, no fades or trimming (renders are asked for the song's exact length). Old videos (status `retired`, 2026-12-05) are kept for a separate TikTok and are never posted here; until new tagged renders are ready, `next` may return null — log `NO_VIDEO`. **Rings only (owner 2026-12-06):** `next` only returns Rings; Elimination, Thread clash and any other template are marked `retired` (kept in loopify-videos/ready/ for the next TikTok account) and are never posted here. It never reuses a song from the last 6 posts; don't override its choice. It skips videos whose theme is in `light_themes` (videos/config.json; owner wants black backgrounds). Put `length_s` in the LOG notes.
    If `file` is null → log `NO_VIDEO (<reason>)` and go to step 6.
 4. **Host** (TikTok pulls from a public URL; never commit videos to rankedworld). In the `loopify-media` checkout:
@@ -46,12 +47,19 @@ Final reply: 3 short lines.
      run prompt ONLY (never anyone else), subject `Loopify caption – <label> (<PT time>)`, plain-text body =
      exactly the caption. Only after the upload succeeded. Confirm the send returned an id.
    - Then `python3 loopq.py done <slug> <publish_id>`.
+5b. **D account (@loopifyyz, owner 2026-12-12): one old video per posting run.** `python3 loopq.py next --pool old`
+   picks a `retired` video (old renders, Elimination, Thread clash; own song/template history). If `file` is null,
+   log `NO_OLD_VIDEO` and skip. Otherwise do steps 4–5 again for it, with these differences: Composio TikTok
+   **account `d` only** (never `satisfy` or `rankedworld`); caption rules as in step 5 by its `label`; in CAPTIONS.md
+   and the email subject write `D – <label>`; finish with `python3 loopq.py done <slug> <publish_id> --pool old`.
+   A failure here must not undo the @satisfy.loopz post; log it and go on.
 6. **Fill the vault.** `python3 loopq.py harvest 8` (Bash timeout 600000). Repeat while
    `finished_renders_still_waiting` > 0, at most 3 calls in total.
 7. **Commit + push** (each with `pull --rebase` first; detached HEAD → `git push origin HEAD:main`):
    - rankedworld: `videos/queue.json videos/QUEUE.md videos/CAPTIONS.md videos/LOG.md` (+ append to
      `videos/LOG.md`: `| <UTC time> | <slug> | <label>/<theme>/♪ <song> | <publish_id or -> | <status; harvested N; notes> |`).
    - loopify-videos: `git add -A ready uploaded && git commit -qm "<slug> posted, N stored" && git push`.
+     Add one more LOG line for the D post: `| <UTC time> | <slug> | D/<label>/♪ <song> | <publish_id or -> | <status> |`.
      If a single push is refused for size, push in smaller commits.
    - loopify-sounds: never delete or commit changes to songs or drops.json (the owner manages them on the drop tagger page).
 

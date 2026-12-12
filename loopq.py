@@ -15,6 +15,9 @@ State: videos/queue.json (+ readable videos/QUEUE.md) in this repo.
                                               Rings only since 2026-12-06; no song from the last 6 posts), prints
                                               JSON {file, slug, label, song, title, countries}
     python3 loopq.py done <slug> <publish_id>  -> moves ready/<slug>.mp4 to uploaded/ and marks it UPLOADED
+
+    --pool old  (next and done): the "D" account (@loopifyyz, owner 2026-12-12) gets the RETIRED videos
+                (old v1 renders + Elimination/Thread clash), with its own song/template history.
 """
 import asyncio
 import datetime
@@ -344,12 +347,26 @@ def cmd_harvest(args):
 
 
 # ---------------------------------------------------------------- next / done
+def pool_of(args):
+    return "old" if "--pool" in args and args[args.index("--pool") + 1] == "old" else "main"
+
+
+def in_pool(v, pool):                            # which account a posted video belongs to
+    return v.get("pool", "main") == pool
+
+
 def cmd_next(args):
     wait = int(args[args.index("--wait") + 1]) if "--wait" in args else 0
+    pool = pool_of(args)
     q, repo = qload(), videos_repo()
-    busy = {v["sound"] for v in q["videos"] if v.get("posted_day") == today()}
-    ready = [v for v in q["videos"] if v["status"] == "ready" and v["sound"] not in busy and v["template"] == RINGS
-             and os.path.exists(os.path.join(repo, "ready", f"{v['slug']}.mp4"))]
+    busy = {v["sound"] for v in q["videos"] if v.get("posted_day") == today() and in_pool(v, pool)}
+    if pool == "old":                            # D account: any retired video still in ready/, any template
+        ready = [v for v in q["videos"] if v["status"] == "retired" and v["sound"] not in busy
+                 and os.path.exists(os.path.join(repo, "ready", f"{v['slug']}.mp4"))]
+        wait = 0
+    else:
+        ready = [v for v in q["videos"] if v["status"] == "ready" and v["sound"] not in busy and v["template"] == RINGS
+                 and os.path.exists(os.path.join(repo, "ready", f"{v['slug']}.mp4"))]
     if not ready and wait:                       # empty vault (first run): harvest the oldest render now
         for v in sorted((v for v in q["videos"] if v["status"] == "rendering" and v["sound"] not in busy and v["template"] == RINGS),
                         key=lambda v: v["created"])[:1]:
@@ -374,7 +391,7 @@ def cmd_next(args):
         ready = long_ or ready
     # No same song twice in a row (owner 2026-12-05): skip songs used in the last RECENT_SONGS posts,
     # then prefer the song posted longest ago (never-posted songs first).
-    posted = sorted((p for p in q["videos"] if p["status"] == "uploaded" and p.get("posted_at")),
+    posted = sorted((p for p in q["videos"] if p["status"] == "uploaded" and p.get("posted_at") and in_pool(p, pool)),
                     key=lambda p: p["posted_at"])
     keys = lambda x: {k.strip().lower() for k in (x.get("song"), x["sound"]) if k}   # same file OR same song name
     last_at = {k: p["posted_at"] for p in posted for k in keys(p)}
@@ -393,9 +410,9 @@ def cmd_next(args):
     title = None
     if tpl == RINGS:
         title = f"Comment your song requests! | Song name: {song}" if song else "Comment your song requests! 🎵"
-    print(json.dumps({"file": path, "slug": v["slug"], "length_s": round(video_len(path) or 0, 1),
+    print(json.dumps({"file": path, "slug": v["slug"], "pool": pool, "length_s": round(video_len(path) or 0, 1),
                       "min_len": min_len, "drop_at": (v.get("extra") or {}).get("drop_at"),
-                      "template": tpl, "label": LABEL[tpl], "theme": v["theme"], "song": song,
+                      "template": tpl, "label": LABEL.get(tpl, tpl), "theme": v["theme"], "song": song,
                       "countries": v.get("countries"), "title": title}, ensure_ascii=False))
 
 
@@ -407,7 +424,7 @@ def cmd_done(args):
     src = os.path.join(repo, "ready", f"{slug}.mp4")
     if os.path.exists(src):
         os.replace(src, os.path.join(repo, "uploaded", f"{slug}.mp4"))
-    v.update({"status": "uploaded", "publish_id": pid, "posted_at": now(), "posted_day": today()})
+    v.update({"status": "uploaded", "publish_id": pid, "posted_at": now(), "posted_day": today(), "pool": pool_of(args)})
     qsave(q)
     print(json.dumps({"slug": slug, "status": "uploaded"}))
 
