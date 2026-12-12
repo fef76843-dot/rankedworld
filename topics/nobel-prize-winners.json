@@ -1,0 +1,186 @@
+{
+ "title_card": {
+  "text": "🏅 TOP 27 COUNTRIES WITH THE MOST NOBEL PRIZE WINNERS 🧠",
+  "mascot": "🏆"
+ },
+ "chart": {
+  "headline": "Top 27 countries with the [most Nobel Prize winners]",
+  "subtitle": "Total Nobel laureates by country, all-time",
+  "intro": "",
+  "note": "**Did you know?** The United States has 426 laureates, nearly 3x the United Kingdom's 143."
+ },
+ "badge": "flag",
+ "source": "Nobel Foundation data via Wikipedia (Nobel laureates by country)",
+ "caption": "Which country wins the most Nobel Prizes? 🏅 Is yours in the top 27? 👇",
+ "extra_hashtags": [
+  "#nobelprize",
+  "#science",
+  "#genius",
+  "#countries",
+  "#facts"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "United States",
+   "code": "US",
+   "value": "426"
+  },
+  {
+   "rank": 2,
+   "name": "United Kingdom",
+   "code": "GB",
+   "value": "143"
+  },
+  {
+   "rank": 3,
+   "name": "Germany",
+   "code": "DE",
+   "value": "116"
+  },
+  {
+   "rank": 4,
+   "name": "France",
+   "code": "FR",
+   "value": "78"
+  },
+  {
+   "rank": 5,
+   "name": "Japan",
+   "code": "JP",
+   "value": "34"
+  },
+  {
+   "rank": 6,
+   "name": "Sweden",
+   "code": "SE",
+   "value": "34"
+  },
+  {
+   "rank": 7,
+   "name": "Russia",
+   "code": "RU",
+   "value": "30"
+  },
+  {
+   "rank": 8,
+   "name": "Canada",
+   "code": "CA",
+   "value": "30"
+  },
+  {
+   "rank": 9,
+   "name": "Switzerland",
+   "code": "CH",
+   "value": "27"
+  },
+  {
+   "rank": 10,
+   "name": "Austria",
+   "code": "AT",
+   "value": "25"
+  },
+  {
+   "rank": 11,
+   "name": "Netherlands",
+   "code": "NL",
+   "value": "22"
+  },
+  {
+   "rank": 12,
+   "name": "Italy",
+   "code": "IT",
+   "value": "21"
+  },
+  {
+   "rank": 13,
+   "name": "Poland",
+   "code": "PL",
+   "value": "19"
+  },
+  {
+   "rank": 14,
+   "name": "Hungary",
+   "code": "HU",
+   "value": "16"
+  },
+  {
+   "rank": 15,
+   "name": "Australia",
+   "code": "AU",
+   "value": "15"
+  },
+  {
+   "rank": 16,
+   "name": "Israel",
+   "code": "IL",
+   "value": "14"
+  },
+  {
+   "rank": 17,
+   "name": "Denmark",
+   "code": "DK",
+   "value": "14"
+  },
+  {
+   "rank": 18,
+   "name": "Norway",
+   "code": "NO",
+   "value": "14"
+  },
+  {
+   "rank": 19,
+   "name": "India",
+   "code": "IN",
+   "value": "13"
+  },
+  {
+   "rank": 20,
+   "name": "Belgium",
+   "code": "BE",
+   "value": "12"
+  },
+  {
+   "rank": 21,
+   "name": "South Africa",
+   "code": "ZA",
+   "value": "12"
+  },
+  {
+   "rank": 22,
+   "name": "Ireland",
+   "code": "IE",
+   "value": "11"
+  },
+  {
+   "rank": 23,
+   "name": "Spain",
+   "code": "ES",
+   "value": "8"
+  },
+  {
+   "rank": 24,
+   "name": "Ukraine",
+   "code": "UA",
+   "value": "7"
+  },
+  {
+   "rank": 25,
+   "name": "Belarus",
+   "code": "BY",
+   "value": "6"
+  },
+  {
+   "rank": 26,
+   "name": "Czechia",
+   "code": "CZ",
+   "value": "6"
+  },
+  {
+   "rank": 27,
+   "name": "Egypt",
+   "code": "EG",
+   "value": "6"
+  }
+ ]
+}

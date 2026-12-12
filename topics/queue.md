@@ -39,9 +39,9 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [~] Countries that eat the spiciest food (skipped: no reliable ranked data)
 - [~] Countries with the most McDonald's locations (skipped: no Wikipedia ranking table found)
 - [~] Countries with the biggest movie industries (skipped: mixed-year, only 14 rows, sources unnamed)
-- [ ] Countries producing the most music streams
+- [~] Countries producing the most music streams (skipped: no public ranked table)
 - [~] Countries with the most TikTok users (skipped: Wikipedia list 404)
-- [ ] Countries with the most Instagram users
+- [~] Countries with the most Instagram users (skipped: Wikipedia list 404)
 - [ ] Countries with the most gamers
 - [ ] Countries with the fastest-growing cities
 - [x] Countries with the youngest populations (youngest-populations)
@@ -64,7 +64,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [ ] Rainiest countries
 - [ ] Driest countries
 - [ ] Sunniest countries (sunshine hours)
-- [ ] Countries with the most Nobel Prize winners
+- [x] Countries with the most Nobel Prize winners (nobel-prize-winners)
 - [ ] Countries with the most FIFA World Cup appearances
 - [ ] Best countries in the FIFA world ranking
 - [ ] Countries with the most chess grandmasters
