@@ -7304,13 +7304,16 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "posted_at": "2026-12-12 19:13",
+   "posted_day": "2026-12-12",
+   "publish_id": "v_inbox_file~v2.7718497678568638495",
    "raw_len": 23.9,
    "render_id": "f2b2e03099c24a2ba598ab5659df7720",
    "rings": 3000,
    "slug": "loop-20261207-239",
    "song": "Dancin (feat. Luvli) [Krono Remix] - Aaron Smith",
    "sound": "your_personal_music_mp3 (2).mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "forest"
   },

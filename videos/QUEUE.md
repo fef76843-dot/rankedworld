@@ -25,7 +25,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261207-242 | Rings 1000 / cyber | Boom Clap - Charli xcx | READY |  |
 | loop-20261207-241 | Rings 3000 / ocean | Boom Clap - Charli xcx | READY |  |
 | loop-20261207-240 | Rings 3000 / rubis | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | READY |  |
-| loop-20261207-239 | Rings 3000 / forest | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | READY |  |
+| loop-20261207-239 | Rings 3000 / forest | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | UPLOADED | 2026-12-12 19:13 |
 | loop-20261207-238 | Thread Clash (Lithuania, France, Bangladesh, Senegal) / neon | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RETIRED |  |
 | loop-20261207-237 | Elimination (Indonesia, Lithuania, Armenia, Poland, Turkey…) / rubis | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RETIRED |  |
 | loop-20261207-236 | Rings 3000 / candy | without me (slowed + reverb) - Tidiet & slowed + reverb songs | READY |  |

@@ -1,5 +1,11 @@
 # Loopify captions (newest first)
 
+## 2026-12-12 11:13 PT — Rings
+```text
+Comment your song requests! | Song name: Dancin (feat. Luvli) [Krono Remix] - Aaron Smith
+
+#rings #ballescape #satisfying #oddlysatisfying #asmr #satisfyingvideo #loop #relaxing #fyp #viral #foryou #foryoupage #xyzbca
+```
 ## 2026-12-12 07:15 PT — Rings
 ```text
 Comment your song requests! | Song name: without me (slowed + reverb) - Tidiet & slowed + reverb songs
