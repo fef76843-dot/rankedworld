@@ -1,5 +1,13 @@
 # Loopify captions (newest first)
 
+## 2026-12-11 17:12 PT — Rings
+
+```text
+Comment your song requests! 🎵
+
+#rings #ballescape #satisfying #oddlysatisfying #asmr #satisfyingvideo #loop #relaxing #fyp #viral #foryou #foryoupage #xyzbca
+```
+
 ## 2026-12-11 11:14 PT — Rings
 ```text
 Comment your song requests! | Song name: 平日の喧騒 - Anna marie izquierdo
