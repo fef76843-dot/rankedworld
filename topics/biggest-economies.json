@@ -1,0 +1,204 @@
+{
+  "title_card": {
+    "text": "💰 TOP 30 BIGGEST ECONOMIES IN THE WORLD — 2026 📈",
+    "mascot": "🏦"
+  },
+  "chart": {
+    "headline": "Top 30 [biggest economies] in the world",
+    "subtitle": "Nominal GDP in US dollars, 2026 (IMF estimate)",
+    "intro": "",
+    "note": "**Did you know?** The US economy ($32.6T) is about 1.5x the size of China's ($21.5T). Figures are IMF projections from the Oct 2025 outlook."
+  },
+  "badge": "flag",
+  "source": "IMF, World Economic Outlook (Oct 2025) via Wikipedia — nominal GDP 2026",
+  "caption": "The 30 biggest economies on Earth 💰 Where does your country rank? 👇",
+  "extra_hashtags": [
+    "#economy",
+    "#gdp",
+    "#money",
+    "#countries",
+    "#finance"
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "name": "United States",
+      "code": "US",
+      "value": "$32.6T"
+    },
+    {
+      "rank": 2,
+      "name": "China",
+      "code": "CN",
+      "value": "$21.5T"
+    },
+    {
+      "rank": 3,
+      "name": "Germany",
+      "code": "DE",
+      "value": "$5.47T"
+    },
+    {
+      "rank": 4,
+      "name": "Japan",
+      "code": "JP",
+      "value": "$4.34T"
+    },
+    {
+      "rank": 5,
+      "name": "United Kingdom",
+      "code": "GB",
+      "value": "$4.27T"
+    },
+    {
+      "rank": 6,
+      "name": "India",
+      "code": "IN",
+      "value": "$4.06T"
+    },
+    {
+      "rank": 7,
+      "name": "France",
+      "code": "FR",
+      "value": "$3.55T"
+    },
+    {
+      "rank": 8,
+      "name": "Russia",
+      "code": "RU",
+      "value": "$2.86T"
+    },
+    {
+      "rank": 9,
+      "name": "Italy",
+      "code": "IT",
+      "value": "$2.70T"
+    },
+    {
+      "rank": 10,
+      "name": "Brazil",
+      "code": "BR",
+      "value": "$2.65T"
+    },
+    {
+      "rank": 11,
+      "name": "Canada",
+      "code": "CA",
+      "value": "$2.49T"
+    },
+    {
+      "rank": 12,
+      "name": "South Korea",
+      "code": "KR",
+      "value": "$2.25T"
+    },
+    {
+      "rank": 13,
+      "name": "Mexico",
+      "code": "MX",
+      "value": "$2.18T"
+    },
+    {
+      "rank": 14,
+      "name": "Australia",
+      "code": "AU",
+      "value": "$2.11T"
+    },
+    {
+      "rank": 15,
+      "name": "Spain",
+      "code": "ES",
+      "value": "$2.08T"
+    },
+    {
+      "rank": 16,
+      "name": "Turkey",
+      "code": "TR",
+      "value": "$1.82T"
+    },
+    {
+      "rank": 17,
+      "name": "Indonesia",
+      "code": "ID",
+      "value": "$1.48T"
+    },
+    {
+      "rank": 18,
+      "name": "Netherlands",
+      "code": "NL",
+      "value": "$1.42T"
+    },
+    {
+      "rank": 19,
+      "name": "Saudi Arabia",
+      "code": "SA",
+      "value": "$1.34T"
+    },
+    {
+      "rank": 20,
+      "name": "Switzerland",
+      "code": "CH",
+      "value": "$1.14T"
+    },
+    {
+      "rank": 21,
+      "name": "Poland",
+      "code": "PL",
+      "value": "$1.13T"
+    },
+    {
+      "rank": 22,
+      "name": "Taiwan",
+      "code": "TW",
+      "value": "$1.02T"
+    },
+    {
+      "rank": 23,
+      "name": "Belgium",
+      "code": "BE",
+      "value": "$773B"
+    },
+    {
+      "rank": 24,
+      "name": "Argentina",
+      "code": "AR",
+      "value": "$768B"
+    },
+    {
+      "rank": 25,
+      "name": "Israel",
+      "code": "IL",
+      "value": "$747B"
+    },
+    {
+      "rank": 26,
+      "name": "Sweden",
+      "code": "SE",
+      "value": "$745B"
+    },
+    {
+      "rank": 27,
+      "name": "Ireland",
+      "code": "IE",
+      "value": "$710B"
+    },
+    {
+      "rank": 28,
+      "name": "Singapore",
+      "code": "SG",
+      "value": "$668B"
+    },
+    {
+      "rank": 29,
+      "name": "UAE",
+      "code": "AE",
+      "value": "$661B"
+    },
+    {
+      "rank": 30,
+      "name": "Norway",
+      "code": "NO",
+      "value": "$652B"
+    }
+  ]
+}

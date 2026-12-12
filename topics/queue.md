@@ -42,13 +42,13 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [~] Countries producing the most music streams (skipped: no public ranked table)
 - [~] Countries with the most TikTok users (skipped: Wikipedia list 404)
 - [~] Countries with the most Instagram users (skipped: Wikipedia list 404)
-- [ ] Countries with the most gamers
+- [~] Countries with the most gamers (skipped: no reputable primary ranking; only secondary blogs)
 - [ ] Countries with the fastest-growing cities
 - [x] Countries with the youngest populations (youngest-populations)
 - [x] Countries with the oldest populations (oldest-populations)
-- [ ] Countries with the highest literacy rates
+- [~] Countries with the highest literacy rates (skipped: Wikipedia table alphabetical, mixed years, flagged sourcing)
 - [x] Countries with the most billionaires (most-billionaires)
-- [ ] Countries with the highest GDP
+- [x] Countries with the highest GDP (biggest-economies)
 - [ ] Countries with the biggest military budgets
 - [ ] Countries with the most female political representation
 - [ ] Countries where people report the highest life satisfaction
