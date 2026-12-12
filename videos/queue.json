@@ -602,12 +602,16 @@
    "extra": {
     "names": "Czechia, Algeria, DR Congo, Denmark, Colombia, Canada, Ivory Coast, Sweden, Mexico, Turkey, Austria, Vietnam"
    },
+   "pool": "old",
+   "posted_at": "2026-12-12 21:12",
+   "posted_day": "2026-12-12",
+   "publish_id": "v_inbox_file~v2.7718528086568781837",
    "render_id": "860ea95f226c47f3bf7fb252480396cc",
    "rings": null,
    "slug": "loop-20261203-003",
    "song": null,
    "sound": "axhvsx_mp3.mp3",
-   "status": "uploaded", "pool": "old", "publish_id": "v_inbox_file~v2.7718528086568781837", "posted_at": "2026-12-12 21:12", "posted_day": "2026-12-12",
+   "status": "uploaded",
    "template": "elimination",
    "theme": "rubis"
   },
