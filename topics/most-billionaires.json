@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "💰 TOP 30 COUNTRIES WITH THE MOST BILLIONAIRES — 2026 🤑",
+  "mascot": "💸"
+ },
+ "chart": {
+  "headline": "Top 30 countries with the [most billionaires]",
+  "subtitle": "Number of billionaires, Forbes 2026",
+  "intro": "",
+  "note": "**Did you know?** The United States alone has more billionaires than China and India combined (989 vs 768)."
+ },
+ "badge": "flag",
+ "source": "Forbes World's Billionaires List (Mar 2026) via Wikipedia",
+ "caption": "Which country has the most billionaires? 💰 Is yours in the top 30? 👇",
+ "extra_hashtags": [
+  "#billionaires",
+  "#money",
+  "#rich",
+  "#wealth",
+  "#forbes"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "United States",
+   "code": "US",
+   "value": "989"
+  },
+  {
+   "rank": 2,
+   "name": "China",
+   "code": "CN",
+   "value": "539"
+  },
+  {
+   "rank": 3,
+   "name": "India",
+   "code": "IN",
+   "value": "229"
+  },
+  {
+   "rank": 4,
+   "name": "Germany",
+   "code": "DE",
+   "value": "212"
+  },
+  {
+   "rank": 5,
+   "name": "Russia",
+   "code": "RU",
+   "value": "147"
+  },
+  {
+   "rank": 6,
+   "name": "Italy",
+   "code": "IT",
+   "value": "89"
+  },
+  {
+   "rank": 7,
+   "name": "Canada",
+   "code": "CA",
+   "value": "82"
+  },
+  {
+   "rank": 8,
+   "name": "Hong Kong",
+   "code": "HK",
+   "value": "71"
+  },
+  {
+   "rank": 9,
+   "name": "Brazil",
+   "code": "BR",
+   "value": "70"
+  },
+  {
+   "rank": 10,
+   "name": "Taiwan",
+   "code": "TW",
+   "value": "66"
+  },
+  {
+   "rank": 11,
+   "name": "United Kingdom",
+   "code": "GB",
+   "value": "56"
+  },
+  {
+   "rank": 12,
+   "name": "Singapore",
+   "code": "SG",
+   "value": "55"
+  },
+  {
+   "rank": 13,
+   "name": "France",
+   "code": "FR",
+   "value": "51"
+  },
+  {
+   "rank": 14,
+   "name": "Sweden",
+   "code": "SE",
+   "value": "50"
+  },
+  {
+   "rank": 15,
+   "name": "South Korea",
+   "code": "KR",
+   "value": "49"
+  },
+  {
+   "rank": 16,
+   "name": "Australia",
+   "code": "AU",
+   "value": "47"
+  },
+  {
+   "rank": 17,
+   "name": "Switzerland",
+   "code": "CH",
+   "value": "45"
+  },
+  {
+   "rank": 18,
+   "name": "Israel",
+   "code": "IL",
+   "value": "42"
+  },
+  {
+   "rank": 19,
+   "name": "Japan",
+   "code": "JP",
+   "value": "41"
+  },
+  {
+   "rank": 20,
+   "name": "Spain",
+   "code": "ES",
+   "value": "34"
+  },
+  {
+   "rank": 21,
+   "name": "Indonesia",
+   "code": "ID",
+   "value": "33"
+  },
+  {
+   "rank": 22,
+   "name": "Turkey",
+   "code": "TR",
+   "value": "32"
+  },
+  {
+   "rank": 23,
+   "name": "Thailand",
+   "code": "TH",
+   "value": "25"
+  },
+  {
+   "rank": 24,
+   "name": "Mexico",
+   "code": "MX",
+   "value": "22"
+  },
+  {
+   "rank": 25,
+   "name": "Malaysia",
+   "code": "MY",
+   "value": "19"
+  },
+  {
+   "rank": 26,
+   "name": "Norway",
+   "code": "NO",
+   "value": "17"
+  },
+  {
+   "rank": 27,
+   "name": "Greece",
+   "code": "GR",
+   "value": "16"
+  },
+  {
+   "rank": 28,
+   "name": "Philippines",
+   "code": "PH",
+   "value": "15"
+  },
+  {
+   "rank": 29,
+   "name": "Saudi Arabia",
+   "code": "SA",
+   "value": "15"
+  },
+  {
+   "rank": 30,
+   "name": "Netherlands",
+   "code": "NL",
+   "value": "13"
+  }
+ ]
+}

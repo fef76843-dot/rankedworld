@@ -47,7 +47,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Countries with the youngest populations (youngest-populations)
 - [x] Countries with the oldest populations (oldest-populations)
 - [ ] Countries with the highest literacy rates
-- [ ] Countries with the most billionaires
+- [x] Countries with the most billionaires (most-billionaires)
 - [ ] Countries with the highest GDP
 - [ ] Countries with the biggest military budgets
 - [ ] Countries with the most female political representation
