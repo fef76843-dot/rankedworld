@@ -33,3 +33,4 @@
 | 2026-12-11 19:32 | oldest-populations | CIA World Factbook (2024) via Wikipedia (median age) | p_inbox_url~v2.7718131612499757069 | SEND_TO_USER_INBOX |
 | 2026-12-12 01:33 | most-billionaires | Forbes (Mar 2026) via Wikipedia | p_inbox_url~v2.7718224288444123150 | SEND_TO_USER_INBOX |
 | 2026-12-12 15:32 | nobel-prize-winners | Nobel Foundation data via Wikipedia (laureates by country) | p_inbox_url~v2.7718440683077552141 | SEND_TO_USER_INBOX |
+| 2026-12-12 19:34 | biggest-economies | IMF WEO (Oct 2025) via Wikipedia (nominal GDP 2026) | p_inbox_url~v2.7718502641004840990 | SEND_TO_USER_INBOX (skipped: gamers, literacy) |
