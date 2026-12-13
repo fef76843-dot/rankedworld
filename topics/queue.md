@@ -50,9 +50,9 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Countries with the most billionaires (most-billionaires)
 - [x] Countries with the highest GDP (biggest-economies)
 - [x] Countries with the biggest military budgets (military-budgets)
-- [ ] Countries with the most female political representation
-- [ ] Countries where people report the highest life satisfaction
-- [ ] Countries with the most active volcanoes
+- [~] Countries with the most female political representation (skipped: no accessible ranked source)
+- [~] Countries where people report the highest life satisfaction (skipped: duplicate of happiest-countries)
+- [~] Countries with the most active volcanoes (skipped: no ranked country table on Wikipedia)
 - [ ] Countries hit by the most earthquakes
 - [ ] Countries with the most lakes
 - [ ] Countries with the most neighboring countries
