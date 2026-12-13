@@ -36,3 +36,4 @@
 | 2026-12-12 19:34 | biggest-economies | IMF WEO (Oct 2025) via Wikipedia (nominal GDP 2026) | p_inbox_url~v2.7718502641004840990 | SEND_TO_USER_INBOX (skipped: gamers, literacy) |
 | 2026-12-13 01:32 | military-budgets | SIPRI (2025) via Wikipedia | p_inbox_url~v2.7718595264201771022 | SEND_TO_USER_INBOX (skipped: fastest-growing cities) |
 | 2026-12-13 15:35 | - | - | - | NO DRAFT: 3 topics skipped (women in parliament: Wikipedia list URLs 404 + data.ipu.org 403, wanted domain data.ipu.org; life satisfaction dup; volcanoes no table) |
+| 2026-12-13 19:31 | - | - | - | NO DRAFT: 3 topics skipped (earthquakes: no reputable ranked source; lakes: Wikipedia list 404; neighboring countries: Wikipedia table uncited/unranked) |

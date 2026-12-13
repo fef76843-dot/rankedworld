@@ -53,9 +53,9 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [~] Countries with the most female political representation (skipped: no accessible ranked source)
 - [~] Countries where people report the highest life satisfaction (skipped: duplicate of happiest-countries)
 - [~] Countries with the most active volcanoes (skipped: no ranked country table on Wikipedia)
-- [ ] Countries hit by the most earthquakes
-- [ ] Countries with the most lakes
-- [ ] Countries with the most neighboring countries
+- [~] Countries hit by the most earthquakes (skipped: no reputable ranked source; Wikipedia list 404)
+- [~] Countries with the most lakes (skipped: Wikipedia list 404)
+- [~] Countries with the most neighboring countries (skipped: Wikipedia table uncited and unranked)
 - [ ] Countries with the longest land borders
 - [ ] Highest countries by average elevation
 - [ ] Lowest-lying countries
