@@ -114,3 +114,5 @@
 | 2026-12-13 15:3x UTC | loop-20261207-245 | Rings/forest/♪ Sarqso for the Diamond - Wizard of Loneliness | v_inbox_file~v2.7718808137964292126 | draft ok; harvested 0; length_s 36.2 |
 | 2026-12-13 15:3x UTC | loop-20261203-008 | D/Thread Clash/♪ - | v_inbox_file~v2.7718808183233398798 | draft ok |
 | 17:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty (0 sounds, 0 waiting_for_drop) |
+| 19:13 UTC | loop-20261207-249 | Rings/amethyste/♪ Umbrella - Rihanna Feat. Jay-Z | v_inbox_file~v2.7718868811004348446 | draft; length 37.4s; harvested 0; pregen submitted 0 |
+| 19:13 UTC | loop-20261203-021 | D/Rings/♪ - | v_inbox_file~v2.7718868811277879309 | draft (old pool) |

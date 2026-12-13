@@ -1139,12 +1139,16 @@
    "extra": {
     "rings": 1000
    },
+   "pool": "old",
+   "posted_at": "2026-12-13 19:13",
+   "posted_day": "2026-12-13",
+   "publish_id": "v_inbox_file~v2.7718868811277879309",
    "render_id": "dc581a90b00e4d268d09b3e522c76259",
    "rings": 1000,
    "slug": "loop-20261203-021",
    "song": null,
    "sound": "lyricstiktok_mp3 (7).mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "rubis"
   },
@@ -7608,13 +7612,17 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "pool": "main",
+   "posted_at": "2026-12-13 19:13",
+   "posted_day": "2026-12-13",
+   "publish_id": "v_inbox_file~v2.7718868811004348446",
    "raw_len": 37.4,
    "render_id": "4357cafef57544b6a34d1fd08fc09d93",
    "rings": 3000,
    "slug": "loop-20261207-249",
    "song": "Umbrella - Rihanna Feat. Jay-Z",
    "sound": "lyricstiktok_mp3 (9).mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "amethyste"
   },

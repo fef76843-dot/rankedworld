@@ -15,7 +15,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261207-252 | Rings 3000 / glace | lyricstiktok_mp3 (16).mp3 | READY |  |
 | loop-20261207-251 | Rings 3000 / arctique | lyricstiktok_mp3 (16).mp3 | READY |  |
 | loop-20261207-250 | Rings 3000 / cyber | Umbrella - Rihanna Feat. Jay-Z | READY |  |
-| loop-20261207-249 | Rings 3000 / amethyste | Umbrella - Rihanna Feat. Jay-Z | READY |  |
+| loop-20261207-249 | Rings 3000 / amethyste | Umbrella - Rihanna Feat. Jay-Z | UPLOADED | 2026-12-13 19:13 |
 | loop-20261207-248 | Thread Clash (Algeria, Indonesia, Tunisia, Guinea) / glace | Sarqso for the Diamond - Wizard of Loneliness | RETIRED |  |
 | loop-20261207-247 | Elimination (Argentina, Vietnam, Ireland, Austria, Spain…) / toxique | Sarqso for the Diamond - Wizard of Loneliness | RETIRED |  |
 | loop-20261207-246 | Rings 1000 / neon | Sarqso for the Diamond - Wizard of Loneliness | READY |  |
@@ -243,7 +243,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-024 | Thread Clash (South Korea, Pakistan, Turkey, Denmark) / glace | lyricstiktok_mp3 (7).mp3 | RETIRED |  |
 | loop-20261203-023 | Elimination (Costa Rica, Hungary, Bulgaria, Nigeria, Italy…) / pastel | lyricstiktok_mp3 (7).mp3 | RETIRED |  |
 | loop-20261203-022 | Rings 3000 / toxique | lyricstiktok_mp3 (7).mp3 | RETIRED |  |
-| loop-20261203-021 | Rings 1000 / rubis | lyricstiktok_mp3 (7).mp3 | RETIRED |  |
+| loop-20261203-021 | Rings 1000 / rubis | lyricstiktok_mp3 (7).mp3 | UPLOADED | 2026-12-13 19:13 |
 | loop-20261203-020 | Thread Clash (Benin, China, Greece, Japan) / sunset | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | RETIRED |  |
 | loop-20261203-019 | Elimination (Netherlands, Peru, Japan, South Korea, China…) / synthwave | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | RETIRED |  |
 | loop-20261203-018 | Rings 3000 / toxique | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | UPLOADED | 2026-12-13 01:13 |

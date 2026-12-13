@@ -1,5 +1,19 @@
 # Loopify captions (newest first)
 
+## 2026-12-13 11:20 PT — Rings
+```text
+Comment your song requests! | Song name: Umbrella - Rihanna Feat. Jay-Z
+
+#rings #ballescape #satisfying #oddlysatisfying #asmr #satisfyingvideo #loop #relaxing #fyp #viral #foryou #foryoupage #xyzbca
+```
+
+## 2026-12-13 11:20 PT — D – Rings
+```text
+Comment your song requests! 🎵
+
+#rings #ballescape #satisfying #oddlysatisfying #asmr #satisfyingvideo #loop #relaxing #fyp #viral #foryou #foryoupage #xyzbca
+```
+
 ## 2026-12-13 07:20 PT — D – Thread Clash
 ```text
 Which country wins? 🌍
