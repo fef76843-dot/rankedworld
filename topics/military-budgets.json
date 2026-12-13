@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "💰 TOP 30 BIGGEST MILITARY BUDGETS IN THE WORLD — 2025 🛡️",
+  "mascot": "🪖"
+ },
+ "chart": {
+  "headline": "Top 30 countries with the [biggest military budgets]",
+  "subtitle": "Military spending, US$ billions, 2025",
+  "intro": "",
+  "note": "**Did you know?** The US alone spends more than the next two countries, China and Russia, combined."
+ },
+ "badge": "flag",
+ "source": "SIPRI Military Expenditure Database (2025) via Wikipedia",
+ "caption": "Which country spends the most on its military? 🪖 Is yours in the top 30? 👇",
+ "extra_hashtags": [
+  "#military",
+  "#defense",
+  "#geopolitics",
+  "#army",
+  "#countries"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "United States",
+   "code": "US",
+   "value": "$954B"
+  },
+  {
+   "rank": 2,
+   "name": "China",
+   "code": "CN",
+   "value": "$336B"
+  },
+  {
+   "rank": 3,
+   "name": "Russia",
+   "code": "RU",
+   "value": "$190B"
+  },
+  {
+   "rank": 4,
+   "name": "Germany",
+   "code": "DE",
+   "value": "$114B"
+  },
+  {
+   "rank": 5,
+   "name": "India",
+   "code": "IN",
+   "value": "$92.1B"
+  },
+  {
+   "rank": 6,
+   "name": "United Kingdom",
+   "code": "GB",
+   "value": "$89.0B"
+  },
+  {
+   "rank": 7,
+   "name": "Ukraine",
+   "code": "UA",
+   "value": "$84.1B"
+  },
+  {
+   "rank": 8,
+   "name": "Saudi Arabia",
+   "code": "SA",
+   "value": "$83.2B"
+  },
+  {
+   "rank": 9,
+   "name": "France",
+   "code": "FR",
+   "value": "$68.0B"
+  },
+  {
+   "rank": 10,
+   "name": "Japan",
+   "code": "JP",
+   "value": "$62.2B"
+  },
+  {
+   "rank": 11,
+   "name": "Israel",
+   "code": "IL",
+   "value": "$48.3B"
+  },
+  {
+   "rank": 12,
+   "name": "Italy",
+   "code": "IT",
+   "value": "$48.1B"
+  },
+  {
+   "rank": 13,
+   "name": "South Korea",
+   "code": "KR",
+   "value": "$47.8B"
+  },
+  {
+   "rank": 14,
+   "name": "Poland",
+   "code": "PL",
+   "value": "$46.8B"
+  },
+  {
+   "rank": 15,
+   "name": "Spain",
+   "code": "ES",
+   "value": "$40.2B"
+  },
+  {
+   "rank": 16,
+   "name": "Canada",
+   "code": "CA",
+   "value": "$37.5B"
+  },
+  {
+   "rank": 17,
+   "name": "Australia",
+   "code": "AU",
+   "value": "$35.3B"
+  },
+  {
+   "rank": 18,
+   "name": "Turkey",
+   "code": "TR",
+   "value": "$30.0B"
+  },
+  {
+   "rank": 19,
+   "name": "Netherlands",
+   "code": "NL",
+   "value": "$28.9B"
+  },
+  {
+   "rank": 20,
+   "name": "Algeria",
+   "code": "DZ",
+   "value": "$25.4B"
+  },
+  {
+   "rank": 21,
+   "name": "Brazil",
+   "code": "BR",
+   "value": "$23.9B"
+  },
+  {
+   "rank": 22,
+   "name": "Taiwan",
+   "code": "TW",
+   "value": "$18.2B"
+  },
+  {
+   "rank": 23,
+   "name": "Singapore",
+   "code": "SG",
+   "value": "$17.4B"
+  },
+  {
+   "rank": 24,
+   "name": "Norway",
+   "code": "NO",
+   "value": "$17.0B"
+  },
+  {
+   "rank": 25,
+   "name": "Sweden",
+   "code": "SE",
+   "value": "$16.5B"
+  },
+  {
+   "rank": 26,
+   "name": "Indonesia",
+   "code": "ID",
+   "value": "$15.0B"
+  },
+  {
+   "rank": 27,
+   "name": "Denmark",
+   "code": "DK",
+   "value": "$14.9B"
+  },
+  {
+   "rank": 28,
+   "name": "Belgium",
+   "code": "BE",
+   "value": "$14.5B"
+  },
+  {
+   "rank": 29,
+   "name": "Colombia",
+   "code": "CO",
+   "value": "$14.5B"
+  },
+  {
+   "rank": 30,
+   "name": "Mexico",
+   "code": "MX",
+   "value": "$13.6B"
+  }
+ ]
+}
