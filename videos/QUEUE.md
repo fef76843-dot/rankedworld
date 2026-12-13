@@ -23,7 +23,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261207-244 | Thread Clash (South Korea, Romania, Canada, Turkey) / candy | Boom Clap - Charli xcx | RETIRED |  |
 | loop-20261207-243 | Elimination (Portugal, Bangladesh, England, Vietnam, Germany…) / lava | Boom Clap - Charli xcx | RETIRED |  |
 | loop-20261207-242 | Rings 1000 / cyber | Boom Clap - Charli xcx | READY |  |
-| loop-20261207-241 | Rings 3000 / ocean | Boom Clap - Charli xcx | READY |  |
+| loop-20261207-241 | Rings 3000 / ocean | Boom Clap - Charli xcx | UPLOADED | 2026-12-13 01:13 |
 | loop-20261207-240 | Rings 3000 / rubis | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | READY |  |
 | loop-20261207-239 | Rings 3000 / forest | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | UPLOADED | 2026-12-12 19:13 |
 | loop-20261207-238 | Thread Clash (Lithuania, France, Bangladesh, Senegal) / neon | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RETIRED |  |
@@ -246,7 +246,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-021 | Rings 1000 / rubis | lyricstiktok_mp3 (7).mp3 | RETIRED |  |
 | loop-20261203-020 | Thread Clash (Benin, China, Greece, Japan) / sunset | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | RETIRED |  |
 | loop-20261203-019 | Elimination (Netherlands, Peru, Japan, South Korea, China…) / synthwave | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | RETIRED |  |
-| loop-20261203-018 | Rings 3000 / toxique | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | RETIRED |  |
+| loop-20261203-018 | Rings 3000 / toxique | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | UPLOADED | 2026-12-13 01:13 |
 | loop-20261203-017 | Rings 3000 / pastel | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | UPLOADED | 2026-12-05 05:29 |
 | loop-20261203-016 | Thread Clash (France, Ghana, Mali, Vietnam) / aurore | The One That Got Away - Katy Perry | RETIRED |  |
 | loop-20261203-015 | Elimination (Iceland, Denmark, England, Senegal, Estonia…) / toxique | The One That Got Away - Katy Perry | RETIRED |  |

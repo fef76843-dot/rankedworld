@@ -1038,12 +1038,16 @@
    "extra": {
     "rings": 3000
    },
+   "pool": "old",
+   "posted_at": "2026-12-13 01:13",
+   "posted_day": "2026-12-12",
+   "publish_id": "v_inbox_file~v2.7718590549523187743",
    "render_id": "c730417fc1a54d96ac7677cf353760b6",
    "rings": 3000,
    "slug": "loop-20261203-018",
    "song": "DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO",
    "sound": "lyricstiktok_mp3.mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "toxique"
   },
@@ -7351,13 +7355,17 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "pool": "main",
+   "posted_at": "2026-12-13 01:13",
+   "posted_day": "2026-12-12",
+   "publish_id": "v_inbox_file~v2.7718590481785096223",
    "raw_len": 29.0,
    "render_id": "a687640e84294bc692e8def980054502",
    "rings": 3000,
    "slug": "loop-20261207-241",
    "song": "Boom Clap - Charli xcx",
    "sound": "shotpill_mp3.mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "ocean"
   },

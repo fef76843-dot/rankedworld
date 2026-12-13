@@ -105,3 +105,5 @@
 | 21:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; sounds_left_in_vault 0 |
 | 2026-12-12 21:12 | loop-20261203-003 | D/Elimination/rubis (test, by hand) | v_inbox_file~v2.7718528086568781837 | draft ok; first D-account test |
 | 22:09 | - | fill | - | submitted 0; harvested 0; sound vault empty; notes: none |
+| 2026-12-13 01:20 | loop-20261207-241 | Rings/ocean/♪ Boom Clap - Charli xcx | v_inbox_file~v2.7718590481785096223 | draft ok; length 29.0s; harvested 0 |
+| 2026-12-13 01:20 | loop-20261203-018 | D/Rings/♪ DJ ROCKABYE JEDAG JEDUG | v_inbox_file~v2.7718590549523187743 | draft ok (account d) |
