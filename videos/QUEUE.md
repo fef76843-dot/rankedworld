@@ -19,7 +19,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261207-248 | Thread Clash (Algeria, Indonesia, Tunisia, Guinea) / glace | Sarqso for the Diamond - Wizard of Loneliness | RETIRED |  |
 | loop-20261207-247 | Elimination (Argentina, Vietnam, Ireland, Austria, Spain…) / toxique | Sarqso for the Diamond - Wizard of Loneliness | RETIRED |  |
 | loop-20261207-246 | Rings 1000 / neon | Sarqso for the Diamond - Wizard of Loneliness | READY |  |
-| loop-20261207-245 | Rings 3000 / forest | Sarqso for the Diamond - Wizard of Loneliness | READY |  |
+| loop-20261207-245 | Rings 3000 / forest | Sarqso for the Diamond - Wizard of Loneliness | UPLOADED | 2026-12-13 15:18 |
 | loop-20261207-244 | Thread Clash (South Korea, Romania, Canada, Turkey) / candy | Boom Clap - Charli xcx | RETIRED |  |
 | loop-20261207-243 | Elimination (Portugal, Bangladesh, England, Vietnam, Germany…) / lava | Boom Clap - Charli xcx | RETIRED |  |
 | loop-20261207-242 | Rings 1000 / cyber | Boom Clap - Charli xcx | READY |  |
@@ -256,7 +256,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-011 | Elimination (Brazil, Czechia, Pakistan, Armenia, France…) / sunset | lyricstiktok_mp3 (15).mp3 | RETIRED |  |
 | loop-20261203-010 | Rings 3000 / rubis | lyricstiktok_mp3 (15).mp3 | UPLOADED | 2026-12-04 19:15 |
 | loop-20261203-009 | Rings 5000 / cosmos | lyricstiktok_mp3 (15).mp3 | UPLOADED | 2026-12-04 01:15 |
-| loop-20261203-008 | Thread Clash (Iceland, Estonia, Germany, Costa Rica) / rubis | lyrics_4_u_mp3.mp3 | RETIRED |  |
+| loop-20261203-008 | Thread Clash (Iceland, Estonia, Germany, Costa Rica) / rubis | lyrics_4_u_mp3.mp3 | UPLOADED | 2026-12-13 15:18 |
 | loop-20261203-007 | Elimination (Bulgaria, Hungary, Mali, Philippines, Costa Rica…) / rosegold | lyrics_4_u_mp3.mp3 | RETIRED |  |
 | loop-20261203-006 | Rings 3000 / lava | lyrics_4_u_mp3.mp3 | UPLOADED | 2026-12-04 15:15 |
 | loop-20261203-005 | Rings 3000 / sunset | lyrics_4_u_mp3.mp3 | UPLOADED | 2026-12-03 19:15 |

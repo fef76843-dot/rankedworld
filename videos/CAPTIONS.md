@@ -1,5 +1,19 @@
 # Loopify captions (newest first)
 
+## 2026-12-13 07:20 PT — D – Thread Clash
+```text
+Which country wins? 🌍
+
+#threadclash #countries #countryballs #satisfying #oddlysatisfying #asmr #satisfyingvideo #loop #relaxing #fyp #viral #foryou #foryoupage #xyzbca
+```
+
+## 2026-12-13 07:20 PT — Rings
+```text
+Comment your song requests! | Song name: Sarqso for the Diamond - Wizard of Loneliness
+
+#rings #ballescape #satisfying #oddlysatisfying #asmr #satisfyingvideo #loop #relaxing #fyp #viral #foryou #foryoupage #xyzbca
+```
+
 ## 2026-12-12 17:15 PT — D – Rings
 ```text
 Comment your song requests! | Song name: DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO
