@@ -38,3 +38,4 @@
 | 2026-12-13 15:35 | - | - | - | NO DRAFT: 3 topics skipped (women in parliament: Wikipedia list URLs 404 + data.ipu.org 403, wanted domain data.ipu.org; life satisfaction dup; volcanoes no table) |
 | 2026-12-13 19:31 | - | - | - | NO DRAFT: 3 topics skipped (earthquakes: no reputable ranked source; lakes: Wikipedia list 404; neighboring countries: Wikipedia table uncited/unranked) |
 | 2026-12-14 01:33 | highest-countries-elevation | CIA World Factbook via Wikipedia | p_inbox_url~v2.7718966588363540494 | SEND_TO_USER_INBOX (skipped: longest land borders, truncated table) |
+| 2026-12-14 15:32 | lowest-lying-countries | CIA World Factbook via Wikipedia | p_inbox_url~v2.7719182922338863117 | SEND_TO_USER_INBOX |
