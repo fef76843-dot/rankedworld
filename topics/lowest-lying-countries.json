@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🌊 TOP 30 LOWEST-LYING COUNTRIES IN THE WORLD (AVG ELEVATION) 🏝️",
+  "mascot": "🏝️"
+ },
+ "chart": {
+  "headline": "Top 30 [lowest-lying countries] in the world",
+  "subtitle": "Average elevation above sea level, metres",
+  "intro": "",
+  "note": "**Did you know?** The Maldives averages just 1.5 m above sea level, while Bhutan averages 3,280 m. Poland ties Belize at 173 m. Dependent territories are left out."
+ },
+ "badge": "flag",
+ "source": "CIA World Factbook (elevation) via Wikipedia",
+ "caption": "Which country is closest to sea level? 🌊 Is yours in the top 30? 👇",
+ "extra_hashtags": [
+  "#geography",
+  "#elevation",
+  "#sealevel",
+  "#maldives",
+  "#countries"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Maldives",
+   "code": "MV",
+   "value": "1.5"
+  },
+  {
+   "rank": 2,
+   "name": "Tuvalu",
+   "code": "TV",
+   "value": "1.8"
+  },
+  {
+   "rank": 3,
+   "name": "Kiribati",
+   "code": "KI",
+   "value": "2"
+  },
+  {
+   "rank": 4,
+   "name": "Marshall Islands",
+   "code": "MH",
+   "value": "2"
+  },
+  {
+   "rank": 5,
+   "name": "Singapore",
+   "code": "SG",
+   "value": "15"
+  },
+  {
+   "rank": 6,
+   "name": "Qatar",
+   "code": "QA",
+   "value": "28"
+  },
+  {
+   "rank": 7,
+   "name": "Netherlands",
+   "code": "NL",
+   "value": "30"
+  },
+  {
+   "rank": 8,
+   "name": "Denmark",
+   "code": "DK",
+   "value": "34"
+  },
+  {
+   "rank": 9,
+   "name": "Gambia",
+   "code": "GM",
+   "value": "34"
+  },
+  {
+   "rank": 10,
+   "name": "Estonia",
+   "code": "EE",
+   "value": "61"
+  },
+  {
+   "rank": 11,
+   "name": "Senegal",
+   "code": "SN",
+   "value": "69"
+  },
+  {
+   "rank": 12,
+   "name": "Guinea-Bissau",
+   "code": "GW",
+   "value": "70"
+  },
+  {
+   "rank": 13,
+   "name": "Trinidad & Tobago",
+   "code": "TT",
+   "value": "83"
+  },
+  {
+   "rank": 14,
+   "name": "Bangladesh",
+   "code": "BD",
+   "value": "85"
+  },
+  {
+   "rank": 15,
+   "name": "Latvia",
+   "code": "LV",
+   "value": "87"
+  },
+  {
+   "rank": 16,
+   "name": "Cyprus",
+   "code": "CY",
+   "value": "91"
+  },
+  {
+   "rank": 17,
+   "name": "Cuba",
+   "code": "CU",
+   "value": "108"
+  },
+  {
+   "rank": 18,
+   "name": "Kuwait",
+   "code": "KW",
+   "value": "108"
+  },
+  {
+   "rank": 19,
+   "name": "Uruguay",
+   "code": "UY",
+   "value": "109"
+  },
+  {
+   "rank": 20,
+   "name": "Lithuania",
+   "code": "LT",
+   "value": "110"
+  },
+  {
+   "rank": 21,
+   "name": "Ireland",
+   "code": "IE",
+   "value": "118"
+  },
+  {
+   "rank": 22,
+   "name": "Cambodia",
+   "code": "KH",
+   "value": "126"
+  },
+  {
+   "rank": 23,
+   "name": "Moldova",
+   "code": "MD",
+   "value": "139"
+  },
+  {
+   "rank": 24,
+   "name": "Hungary",
+   "code": "HU",
+   "value": "143"
+  },
+  {
+   "rank": 25,
+   "name": "UAE",
+   "code": "AE",
+   "value": "149"
+  },
+  {
+   "rank": 26,
+   "name": "Belarus",
+   "code": "BY",
+   "value": "160"
+  },
+  {
+   "rank": 27,
+   "name": "UK",
+   "code": "GB",
+   "value": "162"
+  },
+  {
+   "rank": 28,
+   "name": "Finland",
+   "code": "FI",
+   "value": "164"
+  },
+  {
+   "rank": 29,
+   "name": "Belize",
+   "code": "BZ",
+   "value": "173"
+  },
+  {
+   "rank": 30,
+   "name": "Poland",
+   "code": "PL",
+   "value": "173"
+  }
+ ]
+}

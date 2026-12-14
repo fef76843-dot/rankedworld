@@ -58,7 +58,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [~] Countries with the most neighboring countries (skipped: Wikipedia table uncited and unranked)
 - [~] Countries with the longest land borders (skipped: Wikipedia table truncated, Russia missing)
 - [x] Highest countries by average elevation (highest-countries-elevation)
-- [ ] Lowest-lying countries
+- [x] Lowest-lying countries (lowest-lying-countries)
 - [ ] Hottest countries (average temperature)
 - [ ] Coldest countries (average temperature)
 - [ ] Rainiest countries
