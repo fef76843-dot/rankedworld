@@ -59,7 +59,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [~] Countries with the longest land borders (skipped: Wikipedia table truncated, Russia missing)
 - [x] Highest countries by average elevation (highest-countries-elevation)
 - [x] Lowest-lying countries (lowest-lying-countries)
-- [ ] Hottest countries (average temperature)
+- [x] Hottest countries (average temperature) (hottest-countries)
 - [ ] Coldest countries (average temperature)
 - [ ] Rainiest countries
 - [ ] Driest countries
