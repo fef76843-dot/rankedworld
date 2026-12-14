@@ -842,12 +842,16 @@
    "extra": {
     "names": "Brazil, Czechia, Pakistan, Armenia, France, Tunisia, Congo, UK, China, Senegal, Algeria, Cameroon"
    },
+   "pool": "old",
+   "posted_at": "2026-12-14 15:13",
+   "posted_day": "2026-12-14",
+   "publish_id": "v_inbox_file~v2.7719178015414142989",
    "render_id": "d4bff3983e3a42bca7358a2f80abf7d5",
    "rings": null,
    "slug": "loop-20261203-011",
    "song": null,
    "sound": "lyricstiktok_mp3 (15).mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "elimination",
    "theme": "sunset"
   },
@@ -7781,13 +7785,17 @@
     "rings": 5000
    },
    "music_start": 0.0,
+   "pool": "main",
+   "posted_at": "2026-12-14 15:13",
+   "posted_day": "2026-12-14",
+   "publish_id": "v_inbox_file~v2.7719177947097204766",
    "raw_len": 38.3,
    "render_id": "9e0bbdb103b64671b7823717ea9c0103",
    "rings": 5000,
    "slug": "loop-20261207-255",
    "song": "Happier (Slowed + Reverb) - Marshmello & Bastille",
    "sound": "tiktok_mp3 (2).mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "holo"
   },

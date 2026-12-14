@@ -9,7 +9,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261207-258 | Thread Clash (Poland, South Africa, Germany, Netherlands) / glace | Happier (Slowed + Reverb) - Marshmello & Bastille | RETIRED |  |
 | loop-20261207-257 | Elimination (Ghana, Canada, Nigeria, Austria, Jamaica…) / synthwave | Happier (Slowed + Reverb) - Marshmello & Bastille | RETIRED |  |
 | loop-20261207-256 | Rings 1000 / neon | Happier (Slowed + Reverb) - Marshmello & Bastille | READY |  |
-| loop-20261207-255 | Rings 5000 / holo | Happier (Slowed + Reverb) - Marshmello & Bastille | READY |  |
+| loop-20261207-255 | Rings 5000 / holo | Happier (Slowed + Reverb) - Marshmello & Bastille | UPLOADED | 2026-12-14 15:13 |
 | loop-20261207-254 | Thread Clash (Vietnam, Cameroon, Armenia, Philippines) / amethyste | lyricstiktok_mp3 (16).mp3 | RETIRED |  |
 | loop-20261207-253 | Elimination (Lithuania, Cameroon, Poland, Greece, Pakistan…) / aurore | lyricstiktok_mp3 (16).mp3 | RETIRED |  |
 | loop-20261207-252 | Rings 3000 / glace | lyricstiktok_mp3 (16).mp3 | READY |  |
@@ -253,7 +253,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-014 | Rings 3000 / rubis | The One That Got Away - Katy Perry | UPLOADED | 2026-12-05 15:14 |
 | loop-20261203-013 | Rings 1000 / rosegold | The One That Got Away - Katy Perry | UPLOADED | 2026-12-05 01:14 |
 | loop-20261203-012 | Thread Clash (Norway, Guinea, Ukraine, India) / candy | lyricstiktok_mp3 (15).mp3 | RETIRED |  |
-| loop-20261203-011 | Elimination (Brazil, Czechia, Pakistan, Armenia, France…) / sunset | lyricstiktok_mp3 (15).mp3 | RETIRED |  |
+| loop-20261203-011 | Elimination (Brazil, Czechia, Pakistan, Armenia, France…) / sunset | lyricstiktok_mp3 (15).mp3 | UPLOADED | 2026-12-14 15:13 |
 | loop-20261203-010 | Rings 3000 / rubis | lyricstiktok_mp3 (15).mp3 | UPLOADED | 2026-12-04 19:15 |
 | loop-20261203-009 | Rings 5000 / cosmos | lyricstiktok_mp3 (15).mp3 | UPLOADED | 2026-12-04 01:15 |
 | loop-20261203-008 | Thread Clash (Iceland, Estonia, Germany, Costa Rica) / rubis | lyrics_4_u_mp3.mp3 | UPLOADED | 2026-12-13 15:18 |

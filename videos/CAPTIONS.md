@@ -1,5 +1,19 @@
 # Loopify captions (newest first)
 
+## 12-14 07:15 PT — Rings
+```text
+Comment your song requests! 🎵 | Song name: Happier (Slowed + Reverb) - Marshmello & Bastille
+
+#rings #ballescape #satisfying #oddlysatisfying #asmr #satisfyingvideo #loop #relaxing #fyp #viral #foryou #foryoupage #xyzbca
+```
+
+## 12-14 07:15 PT — D – Elimination
+```text
+Who will be the last to survive? 🌍
+
+#elimination #countryballs #marblerace #satisfying #oddlysatisfying #asmr #satisfyingvideo #loop #relaxing #fyp #viral #foryou #foryoupage #xyzbca
+```
+
 ## 12-13 17:14 PT — Rings
 ```text
 Comment your song requests! 🎵

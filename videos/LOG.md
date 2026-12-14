@@ -123,3 +123,5 @@
 | 07:09 | - | fill | - | submitted 0; harvested 0; sounds_left_in_vault 0 |
 | 10:09 | - | fill | - | submitted 0; harvested 0; vault empty, nothing waiting_for_drop |
 | 13:10 | - | fill | - | submitted 0; harvested 0; vault empty (0 sounds, 0 waiting_for_drop); login ok |
+| 15:13 | loop-20261207-255 | Rings/holo/♪ Happier (Slowed + Reverb) | v_inbox_file~v2.7719177947097204766 | draft uploaded; harvested 0; length 38.3s; waiting_for_drop 0 |
+| 15:13 | loop-20261203-011 | D/Elimination/♪ - | v_inbox_file~v2.7719178015414142989 | draft uploaded |
