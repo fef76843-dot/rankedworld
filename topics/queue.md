@@ -56,8 +56,8 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [~] Countries hit by the most earthquakes (skipped: no reputable ranked source; Wikipedia list 404)
 - [~] Countries with the most lakes (skipped: Wikipedia list 404)
 - [~] Countries with the most neighboring countries (skipped: Wikipedia table uncited and unranked)
-- [ ] Countries with the longest land borders
-- [ ] Highest countries by average elevation
+- [~] Countries with the longest land borders (skipped: Wikipedia table truncated, Russia missing)
+- [x] Highest countries by average elevation (highest-countries-elevation)
 - [ ] Lowest-lying countries
 - [ ] Hottest countries (average temperature)
 - [ ] Coldest countries (average temperature)

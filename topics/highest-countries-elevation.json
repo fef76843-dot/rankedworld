@@ -1,0 +1,192 @@
+{
+ "title_card": {
+  "text": "🏔️ TOP 28 HIGHEST COUNTRIES IN THE WORLD (AVG ELEVATION) ⛰️",
+  "mascot": "🏔️"
+ },
+ "chart": {
+  "headline": "Top 28 [highest countries] in the world",
+  "subtitle": "Average elevation above sea level, metres",
+  "intro": "",
+  "note": "**Did you know?** Bhutan averages 3,280 m above sea level, while the Netherlands sits at just 30 m. Antarctica and Greenland are left out (not independent countries)."
+ },
+ "badge": "flag",
+ "source": "CIA World Factbook (elevation) via Wikipedia",
+ "caption": "Which country lives closest to the clouds? 🏔️ Is yours in the top 28? 👇",
+ "extra_hashtags": [
+  "#mountains",
+  "#geography",
+  "#elevation",
+  "#himalayas",
+  "#countries"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Bhutan",
+   "code": "BT",
+   "value": "3,280"
+  },
+  {
+   "rank": 2,
+   "name": "Nepal",
+   "code": "NP",
+   "value": "3,265"
+  },
+  {
+   "rank": 3,
+   "name": "Tajikistan",
+   "code": "TJ",
+   "value": "3,186"
+  },
+  {
+   "rank": 4,
+   "name": "Kyrgyzstan",
+   "code": "KG",
+   "value": "2,988"
+  },
+  {
+   "rank": 5,
+   "name": "Lesotho",
+   "code": "LS",
+   "value": "2,161"
+  },
+  {
+   "rank": 6,
+   "name": "Andorra",
+   "code": "AD",
+   "value": "1,996"
+  },
+  {
+   "rank": 7,
+   "name": "Afghanistan",
+   "code": "AF",
+   "value": "1,884"
+  },
+  {
+   "rank": 8,
+   "name": "Chile",
+   "code": "CL",
+   "value": "1,871"
+  },
+  {
+   "rank": 9,
+   "name": "China",
+   "code": "CN",
+   "value": "1,840"
+  },
+  {
+   "rank": 10,
+   "name": "Armenia",
+   "code": "AM",
+   "value": "1,792"
+  },
+  {
+   "rank": 11,
+   "name": "Rwanda",
+   "code": "RW",
+   "value": "1,598"
+  },
+  {
+   "rank": 12,
+   "name": "Mongolia",
+   "code": "MN",
+   "value": "1,580"
+  },
+  {
+   "rank": 13,
+   "name": "Peru",
+   "code": "PE",
+   "value": "1,555"
+  },
+  {
+   "rank": 14,
+   "name": "Burundi",
+   "code": "BI",
+   "value": "1,504"
+  },
+  {
+   "rank": 15,
+   "name": "Georgia",
+   "code": "GE",
+   "value": "1,432"
+  },
+  {
+   "rank": 16,
+   "name": "Switzerland",
+   "code": "CH",
+   "value": "1,350"
+  },
+  {
+   "rank": 17,
+   "name": "Ethiopia",
+   "code": "ET",
+   "value": "1,330"
+  },
+  {
+   "rank": 18,
+   "name": "Iran",
+   "code": "IR",
+   "value": "1,305"
+  },
+  {
+   "rank": 19,
+   "name": "Lebanon",
+   "code": "LB",
+   "value": "1,250"
+  },
+  {
+   "rank": 20,
+   "name": "Bolivia",
+   "code": "BO",
+   "value": "1,192"
+  },
+  {
+   "rank": 21,
+   "name": "Taiwan",
+   "code": "TW",
+   "value": "1,150"
+  },
+  {
+   "rank": 22,
+   "name": "Turkey",
+   "code": "TR",
+   "value": "1,141"
+  },
+  {
+   "rank": 23,
+   "name": "Namibia",
+   "code": "NA",
+   "value": "1,141"
+  },
+  {
+   "rank": 24,
+   "name": "Zambia",
+   "code": "ZM",
+   "value": "1,138"
+  },
+  {
+   "rank": 25,
+   "name": "Ecuador",
+   "code": "EC",
+   "value": "1,117"
+  },
+  {
+   "rank": 26,
+   "name": "Angola",
+   "code": "AO",
+   "value": "1,112"
+  },
+  {
+   "rank": 27,
+   "name": "Mexico",
+   "code": "MX",
+   "value": "1,111"
+  },
+  {
+   "rank": 28,
+   "name": "Uganda",
+   "code": "UG",
+   "value": "1,100"
+  }
+ ]
+}
