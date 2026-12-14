@@ -13,7 +13,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261207-254 | Thread Clash (Vietnam, Cameroon, Armenia, Philippines) / amethyste | lyricstiktok_mp3 (16).mp3 | RETIRED |  |
 | loop-20261207-253 | Elimination (Lithuania, Cameroon, Poland, Greece, Pakistan…) / aurore | lyricstiktok_mp3 (16).mp3 | RETIRED |  |
 | loop-20261207-252 | Rings 3000 / glace | lyricstiktok_mp3 (16).mp3 | READY |  |
-| loop-20261207-251 | Rings 3000 / arctique | lyricstiktok_mp3 (16).mp3 | READY |  |
+| loop-20261207-251 | Rings 3000 / arctique | lyricstiktok_mp3 (16).mp3 | UPLOADED | 2026-12-14 01:14 |
 | loop-20261207-250 | Rings 3000 / cyber | Umbrella - Rihanna Feat. Jay-Z | READY |  |
 | loop-20261207-249 | Rings 3000 / amethyste | Umbrella - Rihanna Feat. Jay-Z | UPLOADED | 2026-12-13 19:13 |
 | loop-20261207-248 | Thread Clash (Algeria, Indonesia, Tunisia, Guinea) / glace | Sarqso for the Diamond - Wizard of Loneliness | RETIRED |  |
@@ -239,7 +239,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-028 | Thread Clash (Ireland, Bulgaria, Indonesia, Bangladesh) / arctique | lyricstiktok_mp3 (2).mp3 | RETIRED |  |
 | loop-20261203-027 | Elimination (Bangladesh, Costa Rica, Italy, Denmark, Spain…) / glace | lyricstiktok_mp3 (2).mp3 | RETIRED |  |
 | loop-20261203-026 | Rings 5000 / amethyste | lyricstiktok_mp3 (2).mp3 | RETIRED |  |
-| loop-20261203-025 | Rings 1000 / aurore | lyricstiktok_mp3 (2).mp3 | RETIRED |  |
+| loop-20261203-025 | Rings 1000 / aurore | lyricstiktok_mp3 (2).mp3 | UPLOADED | 2026-12-14 01:14 |
 | loop-20261203-024 | Thread Clash (South Korea, Pakistan, Turkey, Denmark) / glace | lyricstiktok_mp3 (7).mp3 | RETIRED |  |
 | loop-20261203-023 | Elimination (Costa Rica, Hungary, Bulgaria, Nigeria, Italy…) / pastel | lyricstiktok_mp3 (7).mp3 | RETIRED |  |
 | loop-20261203-022 | Rings 3000 / toxique | lyricstiktok_mp3 (7).mp3 | RETIRED |  |

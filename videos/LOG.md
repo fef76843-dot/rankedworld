@@ -117,3 +117,5 @@
 | 19:13 UTC | loop-20261207-249 | Rings/amethyste/♪ Umbrella - Rihanna Feat. Jay-Z | v_inbox_file~v2.7718868811004348446 | draft; length 37.4s; harvested 0; pregen submitted 0 |
 | 19:13 UTC | loop-20261203-021 | D/Rings/♪ - | v_inbox_file~v2.7718868811277879309 | draft (old pool) |
 | 2026-12-13 22:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; sound vault empty |
+| 2026-12-14 01:15 | loop-20261207-251 | Rings/arctique/♪ - | v_inbox_file~v2.7718961611972675598 | draft ok; len 24.6s; harvested 0; pregen 0 submitted, no tagged songs |
+| 2026-12-14 01:15 | loop-20261203-025 | D/Rings/♪ - | v_inbox_file~v2.7718961750934145038 | draft ok (pool old) |
