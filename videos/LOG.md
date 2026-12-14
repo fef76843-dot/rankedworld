@@ -126,3 +126,5 @@
 | 15:13 | loop-20261207-255 | Rings/holo/♪ Happier (Slowed + Reverb) | v_inbox_file~v2.7719177947097204766 | draft uploaded; harvested 0; length 38.3s; waiting_for_drop 0 |
 | 15:13 | loop-20261203-011 | D/Elimination/♪ - | v_inbox_file~v2.7719178015414142989 | draft uploaded |
 | 17:09 UTC | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty, nothing to render |
+| 19:14 | loop-20261207-259 | Rings/neon/♪ Mayonaka No Door | v_inbox_file~v2.7719238980725737502 | draft ok; harvested 0; len 14.2s; waiting_for_drop 0 |
+| 19:14 | loop-20261203-016 | D/Thread Clash/♪ The One That Got Away | v_inbox_file~v2.7719239936096061454 | draft ok |

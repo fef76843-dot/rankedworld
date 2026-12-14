@@ -1,5 +1,19 @@
 # Loopify captions (newest first)
 
+## 2026-12-14 11:15 PT — D – Thread Clash
+```text
+Which country wins? 🌍
+
+#threadclash #countries #countryballs #satisfying #oddlysatisfying #asmr #satisfyingvideo #loop #relaxing #fyp #viral #foryou #foryoupage #xyzbca
+```
+
+## 2026-12-14 11:15 PT — Rings
+```text
+Comment your song requests! | Song name: Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara
+
+#rings #ballescape #satisfying #oddlysatisfying #asmr #satisfyingvideo #loop #relaxing #fyp #viral #foryou #foryoupage #xyzbca
+```
+
 ## 12-14 07:15 PT — Rings
 ```text
 Comment your song requests! 🎵 | Song name: Happier (Slowed + Reverb) - Marshmello & Bastille

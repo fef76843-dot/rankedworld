@@ -5,7 +5,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
 | loop-20261207-260 | Rings 1000 / rosegold | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | READY |  |
-| loop-20261207-259 | Rings 3000 / neon | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | READY |  |
+| loop-20261207-259 | Rings 3000 / neon | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | UPLOADED | 2026-12-14 19:14 |
 | loop-20261207-258 | Thread Clash (Poland, South Africa, Germany, Netherlands) / glace | Happier (Slowed + Reverb) - Marshmello & Bastille | RETIRED |  |
 | loop-20261207-257 | Elimination (Ghana, Canada, Nigeria, Austria, Jamaica…) / synthwave | Happier (Slowed + Reverb) - Marshmello & Bastille | RETIRED |  |
 | loop-20261207-256 | Rings 1000 / neon | Happier (Slowed + Reverb) - Marshmello & Bastille | READY |  |
@@ -248,7 +248,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-019 | Elimination (Netherlands, Peru, Japan, South Korea, China…) / synthwave | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | RETIRED |  |
 | loop-20261203-018 | Rings 3000 / toxique | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | UPLOADED | 2026-12-13 01:13 |
 | loop-20261203-017 | Rings 3000 / pastel | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | UPLOADED | 2026-12-05 05:29 |
-| loop-20261203-016 | Thread Clash (France, Ghana, Mali, Vietnam) / aurore | The One That Got Away - Katy Perry | RETIRED |  |
+| loop-20261203-016 | Thread Clash (France, Ghana, Mali, Vietnam) / aurore | The One That Got Away - Katy Perry | UPLOADED | 2026-12-14 19:14 |
 | loop-20261203-015 | Elimination (Iceland, Denmark, England, Senegal, Estonia…) / toxique | The One That Got Away - Katy Perry | RETIRED |  |
 | loop-20261203-014 | Rings 3000 / rubis | The One That Got Away - Katy Perry | UPLOADED | 2026-12-05 15:14 |
 | loop-20261203-013 | Rings 1000 / rosegold | The One That Got Away - Katy Perry | UPLOADED | 2026-12-05 01:14 |
