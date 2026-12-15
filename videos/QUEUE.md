@@ -43,7 +43,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261206-224 | Thread Clash (Thailand, Hungary, Costa Rica, Estonia) / amethyste | lyricstiktok_mp3 (15).mp3 | RETIRED |  |
 | loop-20261206-223 | Elimination (Colombia, France, Ghana, Congo, Estonia…) / toxique | lyricstiktok_mp3 (15).mp3 | RETIRED |  |
 | loop-20261206-222 | Rings 5000 / holo | lyricstiktok_mp3 (15).mp3 | READY |  |
-| loop-20261206-221 | Rings 3000 / rosegold | lyricstiktok_mp3 (15).mp3 | READY |  |
+| loop-20261206-221 | Rings 3000 / rosegold | lyricstiktok_mp3 (15).mp3 | UPLOADED | 2026-12-15 15:14 |
 | loop-20261206-220 | Rings 3000 / lava | Love Yourself (Slowed) [Remix] - Music Factory | READY |  |
 | loop-20261206-219 | Rings 3000 / rubis | Love Yourself (Slowed) [Remix] - Music Factory | UPLOADED | 2026-12-11 15:14 |
 | loop-20261206-218 | Thread Clash (Norway, Nigeria, DR Congo, Brazil) / synthwave | Headlock - Imogen Heap | RETIRED |  |
@@ -231,7 +231,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-036 | Thread Clash (Belgium, Romania, Peru, Morocco) / cosmos | lyricstiktok_mp3 (17).mp3 | RETIRED |  |
 | loop-20261203-035 | Elimination (USA, Turkey, India, Belgium, Congo…) / pastel | lyricstiktok_mp3 (17).mp3 | RETIRED |  |
 | loop-20261203-034 | Rings 3000 / toxique | lyricstiktok_mp3 (17).mp3 | RETIRED |  |
-| loop-20261203-033 | Rings 3000 / synthwave | lyricstiktok_mp3 (17).mp3 | RETIRED |  |
+| loop-20261203-033 | Rings 3000 / synthwave | lyricstiktok_mp3 (17).mp3 | UPLOADED | 2026-12-15 15:14 |
 | loop-20261203-032 | Thread Clash (Congo, DR Congo, Senegal, Colombia) / cosmos | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | RETIRED |  |
 | loop-20261203-031 | Elimination (Romania, Philippines, Lithuania, Mali, Benin…) / cyber | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | RETIRED |  |
 | loop-20261203-030 | Rings 3000 / sunset | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | RETIRED |  |

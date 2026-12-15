@@ -1486,12 +1486,16 @@
    "extra": {
     "rings": 3000
    },
+   "pool": "old",
+   "posted_at": "2026-12-15 15:14",
+   "posted_day": "2026-12-15",
+   "publish_id": "v_inbox_file~v2.7719549342255826957",
    "render_id": "bb39a59074ae4ba9a1fafe1d1d709a4a",
    "rings": 3000,
    "slug": "loop-20261203-033",
    "song": null,
    "sound": "lyricstiktok_mp3 (17).mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "synthwave"
   },
@@ -6812,13 +6816,17 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "pool": "main",
+   "posted_at": "2026-12-15 15:14",
+   "posted_day": "2026-12-15",
+   "publish_id": "v_inbox_file~v2.7719549283841902623",
    "raw_len": 31.83,
    "render_id": "6326e3a86c004a3798da599f150cbadc",
    "rings": 3000,
    "slug": "loop-20261206-221",
    "song": null,
    "sound": "lyricstiktok_mp3 (15).mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "rosegold"
   },
