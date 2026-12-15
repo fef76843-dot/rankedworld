@@ -1644,12 +1644,16 @@
    "extra": {
     "names": "Estonia, Romania, Costa Rica, England, Thailand, Senegal, Sweden, Germany, Tunisia, Ivory Coast, Armenia, Hungary"
    },
+   "pool": "old",
+   "posted_at": "2026-12-15 19:19",
+   "posted_day": "2026-12-15",
+   "publish_id": "v_inbox_file~v2.7719612470679128078",
    "render_id": "ade7e755c0ec4378b672d854f8808f3b",
    "rings": null,
    "slug": "loop-20261203-039",
    "song": null,
    "sound": "lyricstiktok_mp3 (4).mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "elimination",
    "theme": "rubis"
   },
@@ -7063,13 +7067,17 @@
     "rings": 3000
    },
    "music_start": 14.3,
+   "pool": "main",
+   "posted_at": "2026-12-15 19:18",
+   "posted_day": "2026-12-15",
+   "publish_id": "v_inbox_file~v2.7719612288466159646",
    "raw_len": 36.02,
    "render_id": "4fae089de92d4e71a5f4b4c771b46dad",
    "rings": 3000,
    "slug": "loop-20261206-229",
    "song": "Rockabye - Slowed+Reverb - Kausak",
    "sound": "lyricstiktok_mp3.mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "candy"
   },

@@ -138,3 +138,5 @@
 | 15:14 | loop-20261206-221 | Rings/rosegold/♪ - | v_inbox_file~v2.7719549283841902623 | draft; 31.8s; harvested 0; nothing waiting_for_drop |
 | 15:14 | loop-20261203-033 | D/Rings/♪ - | v_inbox_file~v2.7719549342255826957 | draft (old pool) |
 | 17:09 UTC | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty, nothing waiting_for_drop |
+| 2026-12-15 19:25 | loop-20261206-229 | Rings/candy/♪ Rockabye - Slowed+Reverb - Kausak | v_inbox_file~v2.7719612288466159646 | uploaded draft; length 36.0s; LOGIN_FAILED (no link in email payload), harvest skipped |
+| 2026-12-15 19:25 | loop-20261203-039 | D/Elimination/♪ - | v_inbox_file~v2.7719612470679128078 | uploaded draft |
