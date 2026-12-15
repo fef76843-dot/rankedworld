@@ -42,3 +42,4 @@
 | 2026-12-14 19:33 | hottest-countries | World Bank CCKP via Wikipedia | p_inbox_url~v2.7719244743514933261 | SEND_TO_USER_INBOX (top 20: dependent territories excluded) |
 | 2026-12-15 01:32 | coldest-countries | World Bank CCKP via Wikipedia | p_inbox_url~v2.7719337482097510414 | SEND_TO_USER_INBOX |
 | 2026-12-15 15:32 | rainiest-countries | World Bank via Wikipedia | p_inbox_url~v2.7719553966039631886 | SEND_TO_USER_INBOX (Puerto Rico excluded: territory) |
+| 2026-12-15 19:32 | driest-countries | World Bank via Wikipedia | p_inbox_url~v2.7719615721109702669 | SEND_TO_USER_INBOX |
