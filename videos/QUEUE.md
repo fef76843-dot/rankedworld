@@ -69,7 +69,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261206-198 | Rings 3000 / rosegold | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | READY |  |
 | loop-20261206-197 | Rings 3000 / lava | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | UPLOADED | 2026-12-09 15:13 |
 | loop-20261206-196 | Rings 3000 / cyber | prom dress - mxmtoon | READY |  |
-| loop-20261206-195 | Rings 3000 / holo | prom dress - mxmtoon | READY |  |
+| loop-20261206-195 | Rings 3000 / holo | prom dress - mxmtoon | UPLOADED | 2026-12-15 01:15 |
 | loop-20261206-194 | Thread Clash (Sweden, Argentina, Pakistan, DR Congo) / neon | All I Want for Christmas Is You - Mariah Carey | RETIRED |  |
 | loop-20261206-193 | Elimination (Hungary, Romania, Sweden, Thailand, Greece…) / forest | All I Want for Christmas Is You - Mariah Carey | RETIRED |  |
 | loop-20261206-192 | Rings 3000 / lava | All I Want for Christmas Is You - Mariah Carey | READY |  |
@@ -235,7 +235,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-032 | Thread Clash (Congo, DR Congo, Senegal, Colombia) / cosmos | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | RETIRED |  |
 | loop-20261203-031 | Elimination (Romania, Philippines, Lithuania, Mali, Benin…) / cyber | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | RETIRED |  |
 | loop-20261203-030 | Rings 3000 / sunset | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | RETIRED |  |
-| loop-20261203-029 | Rings 3000 / glace | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | RETIRED |  |
+| loop-20261203-029 | Rings 3000 / glace | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | UPLOADED | 2026-12-15 01:15 |
 | loop-20261203-028 | Thread Clash (Ireland, Bulgaria, Indonesia, Bangladesh) / arctique | lyricstiktok_mp3 (2).mp3 | RETIRED |  |
 | loop-20261203-027 | Elimination (Bangladesh, Costa Rica, Italy, Denmark, Spain…) / glace | lyricstiktok_mp3 (2).mp3 | RETIRED |  |
 | loop-20261203-026 | Rings 5000 / amethyste | lyricstiktok_mp3 (2).mp3 | RETIRED |  |

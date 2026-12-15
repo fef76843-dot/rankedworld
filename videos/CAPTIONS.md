@@ -1,5 +1,19 @@
 # Loopify captions (newest first)
 
+## 2026-12-14 17:17 PT — Rings
+```text
+Comment your song requests! | Song name: prom dress - mxmtoon
+
+#rings #ballescape #satisfying #oddlysatisfying #asmr #satisfyingvideo #loop #relaxing #fyp #viral #foryou #foryoupage #xyzbca
+```
+
+## 2026-12-14 17:17 PT — D – Rings
+```text
+Comment your song requests! | Song name: Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory
+
+#rings #ballescape #satisfying #oddlysatisfying #asmr #satisfyingvideo #loop #relaxing #fyp #viral #foryou #foryoupage #xyzbca
+```
+
 ## 2026-12-14 11:15 PT — D – Thread Clash
 ```text
 Which country wins? 🌍
