@@ -61,7 +61,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Lowest-lying countries (lowest-lying-countries)
 - [x] Hottest countries (average temperature) (hottest-countries)
 - [x] Coldest countries (average temperature) (coldest-countries)
-- [ ] Rainiest countries
+- [x] Rainiest countries (rainiest-countries)
 - [ ] Driest countries
 - [ ] Sunniest countries (sunshine hours)
 - [x] Countries with the most Nobel Prize winners (nobel-prize-winners)

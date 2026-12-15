@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🌧️ TOP 30 RAINIEST COUNTRIES IN THE WORLD ☔",
+  "mascot": "🌦️"
+ },
+ "chart": {
+  "headline": "Top 30 [rainiest countries] in the world",
+  "subtitle": "Average annual precipitation, mm per year (2017)",
+  "intro": "",
+  "note": "**Did you know?** Colombia tops the list with about 3,240 mm of rain a year. Bhutan and Trinidad & Tobago tie at 2,200 mm. Dependent territories (e.g. Puerto Rico) are left out."
+ },
+ "badge": "flag",
+ "source": "World Bank, Average precipitation in depth (2017) via Wikipedia",
+ "caption": "Which country gets the most rain? 🌧️ Would you survive living in the top 30? 👇",
+ "extra_hashtags": [
+  "#rain",
+  "#weather",
+  "#countries",
+  "#geography",
+  "#climate"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Colombia",
+   "code": "CO",
+   "value": "3,240"
+  },
+  {
+   "rank": 2,
+   "name": "São Tomé",
+   "code": "ST",
+   "value": "3,200"
+  },
+  {
+   "rank": 3,
+   "name": "Tuvalu",
+   "code": "TV",
+   "value": "3,200"
+  },
+  {
+   "rank": 4,
+   "name": "Papua N. Guinea",
+   "code": "PG",
+   "value": "3,142"
+  },
+  {
+   "rank": 5,
+   "name": "Solomon Islands",
+   "code": "SB",
+   "value": "3,028"
+  },
+  {
+   "rank": 6,
+   "name": "Panama",
+   "code": "PA",
+   "value": "2,928"
+  },
+  {
+   "rank": 7,
+   "name": "Costa Rica",
+   "code": "CR",
+   "value": "2,926"
+  },
+  {
+   "rank": 8,
+   "name": "Samoa",
+   "code": "WS",
+   "value": "2,880"
+  },
+  {
+   "rank": 9,
+   "name": "Malaysia",
+   "code": "MY",
+   "value": "2,875"
+  },
+  {
+   "rank": 10,
+   "name": "Brunei",
+   "code": "BN",
+   "value": "2,722"
+  },
+  {
+   "rank": 11,
+   "name": "Indonesia",
+   "code": "ID",
+   "value": "2,702"
+  },
+  {
+   "rank": 12,
+   "name": "Tonga",
+   "code": "TO",
+   "value": "2,700"
+  },
+  {
+   "rank": 13,
+   "name": "Bangladesh",
+   "code": "BD",
+   "value": "2,666"
+  },
+  {
+   "rank": 14,
+   "name": "Fiji",
+   "code": "FJ",
+   "value": "2,592"
+  },
+  {
+   "rank": 15,
+   "name": "Sierra Leone",
+   "code": "SL",
+   "value": "2,526"
+  },
+  {
+   "rank": 16,
+   "name": "Singapore",
+   "code": "SG",
+   "value": "2,497"
+  },
+  {
+   "rank": 17,
+   "name": "Liberia",
+   "code": "LR",
+   "value": "2,391"
+  },
+  {
+   "rank": 18,
+   "name": "Guyana",
+   "code": "GY",
+   "value": "2,387"
+  },
+  {
+   "rank": 19,
+   "name": "Grenada",
+   "code": "GD",
+   "value": "2,350"
+  },
+  {
+   "rank": 20,
+   "name": "Philippines",
+   "code": "PH",
+   "value": "2,348"
+  },
+  {
+   "rank": 21,
+   "name": "Suriname",
+   "code": "SR",
+   "value": "2,331"
+  },
+  {
+   "rank": 22,
+   "name": "Seychelles",
+   "code": "SC",
+   "value": "2,330"
+  },
+  {
+   "rank": 23,
+   "name": "Saint Lucia",
+   "code": "LC",
+   "value": "2,301"
+  },
+  {
+   "rank": 24,
+   "name": "Nicaragua",
+   "code": "NI",
+   "value": "2,280"
+  },
+  {
+   "rank": 25,
+   "name": "Ecuador",
+   "code": "EC",
+   "value": "2,274"
+  },
+  {
+   "rank": 26,
+   "name": "Bhutan",
+   "code": "BT",
+   "value": "2,200"
+  },
+  {
+   "rank": 27,
+   "name": "Trinidad",
+   "code": "TT",
+   "value": "2,200"
+  },
+  {
+   "rank": 28,
+   "name": "Eq. Guinea",
+   "code": "GQ",
+   "value": "2,156"
+  },
+  {
+   "rank": 29,
+   "name": "Myanmar",
+   "code": "MM",
+   "value": "2,091"
+  },
+  {
+   "rank": 30,
+   "name": "Dominica",
+   "code": "DM",
+   "value": "2,083"
+  }
+ ]
+}
