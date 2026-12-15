@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🏜️ TOP 30 DRIEST COUNTRIES IN THE WORLD 🌵",
+  "mascot": "🐪"
+ },
+ "chart": {
+  "headline": "Top 30 [driest countries] in the world",
+  "subtitle": "Average annual precipitation, mm per year (2017) — least rain first",
+  "intro": "",
+  "note": "**Did you know?** Egypt is the driest country with just 18 mm of rain a year. Dependent territories are left out."
+ },
+ "badge": "flag",
+ "source": "World Bank, Average precipitation in depth (2017) via Wikipedia",
+ "caption": "Which country gets the least rain? 🏜️ Could you live in the driest places on Earth? 👇",
+ "extra_hashtags": [
+  "#desert",
+  "#weather",
+  "#countries",
+  "#geography",
+  "#climate"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Egypt",
+   "code": "EG",
+   "value": "18"
+  },
+  {
+   "rank": 2,
+   "name": "Saudi Arabia",
+   "code": "SA",
+   "value": "59"
+  },
+  {
+   "rank": 3,
+   "name": "Qatar",
+   "code": "QA",
+   "value": "74"
+  },
+  {
+   "rank": 4,
+   "name": "UAE",
+   "code": "AE",
+   "value": "78"
+  },
+  {
+   "rank": 5,
+   "name": "Bahrain",
+   "code": "BH",
+   "value": "83"
+  },
+  {
+   "rank": 6,
+   "name": "Algeria",
+   "code": "DZ",
+   "value": "89"
+  },
+  {
+   "rank": 7,
+   "name": "Mauritania",
+   "code": "MR",
+   "value": "92"
+  },
+  {
+   "rank": 8,
+   "name": "Jordan",
+   "code": "JO",
+   "value": "111"
+  },
+  {
+   "rank": 9,
+   "name": "Kuwait",
+   "code": "KW",
+   "value": "121"
+  },
+  {
+   "rank": 10,
+   "name": "Oman",
+   "code": "OM",
+   "value": "125"
+  },
+  {
+   "rank": 11,
+   "name": "Niger",
+   "code": "NE",
+   "value": "151"
+  },
+  {
+   "rank": 12,
+   "name": "Turkmenistan",
+   "code": "TM",
+   "value": "161"
+  },
+  {
+   "rank": 13,
+   "name": "Yemen",
+   "code": "YE",
+   "value": "167"
+  },
+  {
+   "rank": 14,
+   "name": "Uzbekistan",
+   "code": "UZ",
+   "value": "206"
+  },
+  {
+   "rank": 15,
+   "name": "Tunisia",
+   "code": "TN",
+   "value": "207"
+  },
+  {
+   "rank": 16,
+   "name": "Iraq",
+   "code": "IQ",
+   "value": "216"
+  },
+  {
+   "rank": 17,
+   "name": "Djibouti",
+   "code": "DJ",
+   "value": "220"
+  },
+  {
+   "rank": 18,
+   "name": "Iran",
+   "code": "IR",
+   "value": "228"
+  },
+  {
+   "rank": 19,
+   "name": "Cape Verde",
+   "code": "CV",
+   "value": "228"
+  },
+  {
+   "rank": 20,
+   "name": "Mongolia",
+   "code": "MN",
+   "value": "241"
+  },
+  {
+   "rank": 21,
+   "name": "Kazakhstan",
+   "code": "KZ",
+   "value": "250"
+  },
+  {
+   "rank": 22,
+   "name": "Sudan",
+   "code": "SD",
+   "value": "250"
+  },
+  {
+   "rank": 23,
+   "name": "Libya",
+   "code": "LY",
+   "value": "250"
+  },
+  {
+   "rank": 24,
+   "name": "Syria",
+   "code": "SY",
+   "value": "252"
+  },
+  {
+   "rank": 25,
+   "name": "Mali",
+   "code": "ML",
+   "value": "282"
+  },
+  {
+   "rank": 26,
+   "name": "Somalia",
+   "code": "SO",
+   "value": "282"
+  },
+  {
+   "rank": 27,
+   "name": "Namibia",
+   "code": "NA",
+   "value": "285"
+  },
+  {
+   "rank": 28,
+   "name": "Chad",
+   "code": "TD",
+   "value": "322"
+  },
+  {
+   "rank": 29,
+   "name": "Afghanistan",
+   "code": "AF",
+   "value": "327"
+  },
+  {
+   "rank": 30,
+   "name": "Morocco",
+   "code": "MA",
+   "value": "346"
+  }
+ ]
+}

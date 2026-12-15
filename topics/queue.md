@@ -62,7 +62,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Hottest countries (average temperature) (hottest-countries)
 - [x] Coldest countries (average temperature) (coldest-countries)
 - [x] Rainiest countries (rainiest-countries)
-- [ ] Driest countries
+- [x] Driest countries (driest-countries)
 - [ ] Sunniest countries (sunshine hours)
 - [x] Countries with the most Nobel Prize winners (nobel-prize-winners)
 - [ ] Countries with the most FIFA World Cup appearances
