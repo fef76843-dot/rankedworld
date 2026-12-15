@@ -60,7 +60,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Highest countries by average elevation (highest-countries-elevation)
 - [x] Lowest-lying countries (lowest-lying-countries)
 - [x] Hottest countries (average temperature) (hottest-countries)
-- [ ] Coldest countries (average temperature)
+- [x] Coldest countries (average temperature) (coldest-countries)
 - [ ] Rainiest countries
 - [ ] Driest countries
 - [ ] Sunniest countries (sunshine hours)

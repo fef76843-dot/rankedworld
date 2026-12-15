@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🥶 TOP 30 COLDEST COUNTRIES IN THE WORLD ❄️",
+  "mascot": "🧊"
+ },
+ "chart": {
+  "headline": "Top 30 [coldest countries] in the world",
+  "subtitle": "Average yearly temperature, °C (1991–2020)",
+  "intro": "",
+  "note": "**Did you know?** Canada averages −4.03 °C all year. Ranking covers sovereign countries only; territories like Greenland are left out."
+ },
+ "badge": "flag",
+ "source": "World Bank Climate Change Knowledge Portal (1991–2020) via Wikipedia",
+ "caption": "Which country is the coldest all year round? 🥶 Could you handle the winters there? 👇",
+ "extra_hashtags": [
+  "#cold",
+  "#temperature",
+  "#climate",
+  "#winter",
+  "#countries"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Canada",
+   "code": "CA",
+   "value": "-4.03"
+  },
+  {
+   "rank": 2,
+   "name": "Russia",
+   "code": "RU",
+   "value": "-3.79"
+  },
+  {
+   "rank": 3,
+   "name": "Mongolia",
+   "code": "MN",
+   "value": "1.07"
+  },
+  {
+   "rank": 4,
+   "name": "Iceland",
+   "code": "IS",
+   "value": "1.85"
+  },
+  {
+   "rank": 5,
+   "name": "Norway",
+   "code": "NO",
+   "value": "2.21"
+  },
+  {
+   "rank": 6,
+   "name": "Finland",
+   "code": "FI",
+   "value": "2.46"
+  },
+  {
+   "rank": 7,
+   "name": "Kyrgyzstan",
+   "code": "KG",
+   "value": "2.65"
+  },
+  {
+   "rank": 8,
+   "name": "Sweden",
+   "code": "SE",
+   "value": "3.23"
+  },
+  {
+   "rank": 9,
+   "name": "Tajikistan",
+   "code": "TJ",
+   "value": "3.85"
+  },
+  {
+   "rank": 10,
+   "name": "Estonia",
+   "code": "EE",
+   "value": "6.34"
+  },
+  {
+   "rank": 11,
+   "name": "Switzerland",
+   "code": "CH",
+   "value": "6.47"
+  },
+  {
+   "rank": 12,
+   "name": "Latvia",
+   "code": "LV",
+   "value": "6.87"
+  },
+  {
+   "rank": 13,
+   "name": "North Korea",
+   "code": "KP",
+   "value": "7.00"
+  },
+  {
+   "rank": 14,
+   "name": "Kazakhstan",
+   "code": "KZ",
+   "value": "7.11"
+  },
+  {
+   "rank": 15,
+   "name": "Lithuania",
+   "code": "LT",
+   "value": "7.38"
+  },
+  {
+   "rank": 16,
+   "name": "Austria",
+   "code": "AT",
+   "value": "7.44"
+  },
+  {
+   "rank": 17,
+   "name": "Belarus",
+   "code": "BY",
+   "value": "7.45"
+  },
+  {
+   "rank": 18,
+   "name": "Liechtenstein",
+   "code": "LI",
+   "value": "7.55"
+  },
+  {
+   "rank": 19,
+   "name": "China",
+   "code": "CN",
+   "value": "7.60"
+  },
+  {
+   "rank": 20,
+   "name": "Armenia",
+   "code": "AM",
+   "value": "7.82"
+  },
+  {
+   "rank": 21,
+   "name": "Andorra",
+   "code": "AD",
+   "value": "8.27"
+  },
+  {
+   "rank": 22,
+   "name": "Czechia",
+   "code": "CZ",
+   "value": "8.60"
+  },
+  {
+   "rank": 23,
+   "name": "Poland",
+   "code": "PL",
+   "value": "8.78"
+  },
+  {
+   "rank": 24,
+   "name": "Slovakia",
+   "code": "SK",
+   "value": "8.83"
+  },
+  {
+   "rank": 25,
+   "name": "Denmark",
+   "code": "DK",
+   "value": "8.90"
+  },
+  {
+   "rank": 26,
+   "name": "Georgia",
+   "code": "GE",
+   "value": "9.01"
+  },
+  {
+   "rank": 27,
+   "name": "United Kingdom",
+   "code": "GB",
+   "value": "9.24"
+  },
+  {
+   "rank": 28,
+   "name": "Ukraine",
+   "code": "UA",
+   "value": "9.27"
+  },
+  {
+   "rank": 29,
+   "name": "Chile",
+   "code": "CL",
+   "value": "9.39"
+  },
+  {
+   "rank": 30,
+   "name": "United States",
+   "code": "US",
+   "value": "9.46"
+  }
+ ]
+}
