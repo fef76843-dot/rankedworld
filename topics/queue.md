@@ -67,10 +67,10 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Countries with the most Nobel Prize winners (nobel-prize-winners)
 - [~] Countries with the most FIFA World Cup appearances (skipped: no clean appearances table fetchable)
 - [x] Best countries in the FIFA world ranking (fifa-world-ranking)
-- [ ] Countries with the most chess grandmasters
+- [~] Countries with the most chess grandmasters (skipped: no country table on allowed pages)
 - [ ] Countries with the most Michelin-starred restaurants
 - [ ] Countries that drink the most tea
-- [ ] Countries that drink the most beer
+- [x] Countries that drink the most beer (most-beer)
 - [ ] Countries that drink the most wine
 - [ ] Countries that eat the most meat
 - [ ] Countries that eat the most rice

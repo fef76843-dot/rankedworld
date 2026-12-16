@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🍺 TOP 30 COUNTRIES THAT DRINK THE MOST BEER 🍻",
+  "mascot": "🍺"
+ },
+ "chart": {
+  "headline": "Top 30 countries that drink the [most beer]",
+  "subtitle": "Litres per person per year (mostly 2019)",
+  "intro": "",
+  "note": "**Did you know?** Czechia leads with 126 litres per person a year (2024 figure). Other entries are mostly Kirin 2019 data; South Africa is 2018."
+ },
+ "badge": "flag",
+ "source": "Kirin Beer University Report (2019) & Czech Brewers and Maltsters Association (2024) via Wikipedia",
+ "caption": "Which country drinks the most beer? 🍺 Is yours in the top 30? 👇",
+ "extra_hashtags": [
+  "#beer",
+  "#drinks",
+  "#cheers",
+  "#countries",
+  "#oktoberfest"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Czechia",
+   "code": "CZ",
+   "value": "126.0"
+  },
+  {
+   "rank": 2,
+   "name": "Austria",
+   "code": "AT",
+   "value": "107.8"
+  },
+  {
+   "rank": 3,
+   "name": "Romania",
+   "code": "RO",
+   "value": "100.3"
+  },
+  {
+   "rank": 4,
+   "name": "Germany",
+   "code": "DE",
+   "value": "99.0"
+  },
+  {
+   "rank": 5,
+   "name": "Poland",
+   "code": "PL",
+   "value": "97.7"
+  },
+  {
+   "rank": 6,
+   "name": "Namibia",
+   "code": "NA",
+   "value": "95.5"
+  },
+  {
+   "rank": 7,
+   "name": "Ireland",
+   "code": "IE",
+   "value": "92.9"
+  },
+  {
+   "rank": 8,
+   "name": "Spain",
+   "code": "ES",
+   "value": "88.8"
+  },
+  {
+   "rank": 9,
+   "name": "Croatia",
+   "code": "HR",
+   "value": "85.5"
+  },
+  {
+   "rank": 10,
+   "name": "Latvia",
+   "code": "LV",
+   "value": "81.4"
+  },
+  {
+   "rank": 11,
+   "name": "Estonia",
+   "code": "EE",
+   "value": "80.5"
+  },
+  {
+   "rank": 12,
+   "name": "Slovenia",
+   "code": "SI",
+   "value": "80.0"
+  },
+  {
+   "rank": 13,
+   "name": "Netherlands",
+   "code": "NL",
+   "value": "79.3"
+  },
+  {
+   "rank": 14,
+   "name": "Bulgaria",
+   "code": "BG",
+   "value": "78.7"
+  },
+  {
+   "rank": 15,
+   "name": "Panama",
+   "code": "PA",
+   "value": "78.3"
+  },
+  {
+   "rank": 16,
+   "name": "Slovakia",
+   "code": "SK",
+   "value": "76.1"
+  },
+  {
+   "rank": 17,
+   "name": "Australia",
+   "code": "AU",
+   "value": "75.1"
+  },
+  {
+   "rank": 18,
+   "name": "Lithuania",
+   "code": "LT",
+   "value": "74.4"
+  },
+  {
+   "rank": 19,
+   "name": "Hungary",
+   "code": "HU",
+   "value": "73.7"
+  },
+  {
+   "rank": 20,
+   "name": "United States",
+   "code": "US",
+   "value": "72.7"
+  },
+  {
+   "rank": 21,
+   "name": "Finland",
+   "code": "FI",
+   "value": "72.0"
+  },
+  {
+   "rank": 22,
+   "name": "Mexico",
+   "code": "MX",
+   "value": "70.5"
+  },
+  {
+   "rank": 23,
+   "name": "United Kingdom",
+   "code": "GB",
+   "value": "70.3"
+  },
+  {
+   "rank": 24,
+   "name": "Bosnia & Herz.",
+   "code": "BA",
+   "value": "68.6"
+  },
+  {
+   "rank": 25,
+   "name": "Gabon",
+   "code": "GA",
+   "value": "67.0"
+  },
+  {
+   "rank": 26,
+   "name": "Belgium",
+   "code": "BE",
+   "value": "65.9"
+  },
+  {
+   "rank": 27,
+   "name": "New Zealand",
+   "code": "NZ",
+   "value": "61.0"
+  },
+  {
+   "rank": 28,
+   "name": "South Africa",
+   "code": "ZA",
+   "value": "60.1"
+  },
+  {
+   "rank": 29,
+   "name": "Denmark",
+   "code": "DK",
+   "value": "59.8"
+  },
+  {
+   "rank": 30,
+   "name": "Cambodia",
+   "code": "KH",
+   "value": "59.2"
+  }
+ ]
+}
