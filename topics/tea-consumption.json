@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🍵 TOP 30 COUNTRIES THAT DRINK THE MOST TEA ☕",
+  "mascot": "🍵"
+ },
+ "chart": {
+  "headline": "Top 30 countries that drink the [most tea]",
+  "subtitle": "Kg of tea per person per year (2016)",
+  "intro": "",
+  "note": "**Did you know?** Turkey drinks about 3.16 kg of tea per person a year — more than any other country, and over 9x India's 0.33 kg."
+ },
+ "badge": "flag",
+ "source": "Statista, Annual per capita tea consumption (2016) via Wikipedia",
+ "caption": "Which country is the biggest tea drinker? 🍵 Is yours in the top 30? 👇",
+ "extra_hashtags": [
+  "#tea",
+  "#teatime",
+  "#drinks",
+  "#countries",
+  "#turkey"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Turkey",
+   "code": "TR",
+   "value": "3.16"
+  },
+  {
+   "rank": 2,
+   "name": "Ireland",
+   "code": "IE",
+   "value": "2.36"
+  },
+  {
+   "rank": 3,
+   "name": "Azerbaijan",
+   "code": "AZ",
+   "value": "2.10"
+  },
+  {
+   "rank": 4,
+   "name": "United Kingdom",
+   "code": "GB",
+   "value": "1.82"
+  },
+  {
+   "rank": 5,
+   "name": "Pakistan",
+   "code": "PK",
+   "value": "1.50"
+  },
+  {
+   "rank": 6,
+   "name": "Iran",
+   "code": "IR",
+   "value": "1.50"
+  },
+  {
+   "rank": 7,
+   "name": "Russia",
+   "code": "RU",
+   "value": "1.38"
+  },
+  {
+   "rank": 8,
+   "name": "Morocco",
+   "code": "MA",
+   "value": "1.22"
+  },
+  {
+   "rank": 9,
+   "name": "New Zealand",
+   "code": "NZ",
+   "value": "1.19"
+  },
+  {
+   "rank": 10,
+   "name": "Chile",
+   "code": "CL",
+   "value": "1.19"
+  },
+  {
+   "rank": 11,
+   "name": "Egypt",
+   "code": "EG",
+   "value": "1.01"
+  },
+  {
+   "rank": 12,
+   "name": "Poland",
+   "code": "PL",
+   "value": "1.00"
+  },
+  {
+   "rank": 13,
+   "name": "Japan",
+   "code": "JP",
+   "value": "0.97"
+  },
+  {
+   "rank": 14,
+   "name": "Saudi Arabia",
+   "code": "SA",
+   "value": "0.90"
+  },
+  {
+   "rank": 15,
+   "name": "South Africa",
+   "code": "ZA",
+   "value": "0.81"
+  },
+  {
+   "rank": 16,
+   "name": "Netherlands",
+   "code": "NL",
+   "value": "0.78"
+  },
+  {
+   "rank": 17,
+   "name": "Australia",
+   "code": "AU",
+   "value": "0.75"
+  },
+  {
+   "rank": 18,
+   "name": "UAE",
+   "code": "AE",
+   "value": "0.72"
+  },
+  {
+   "rank": 19,
+   "name": "Germany",
+   "code": "DE",
+   "value": "0.69"
+  },
+  {
+   "rank": 20,
+   "name": "Hong Kong",
+   "code": "HK",
+   "value": "0.65"
+  },
+  {
+   "rank": 21,
+   "name": "Ukraine",
+   "code": "UA",
+   "value": "0.58"
+  },
+  {
+   "rank": 22,
+   "name": "China",
+   "code": "CN",
+   "value": "0.57"
+  },
+  {
+   "rank": 23,
+   "name": "Canada",
+   "code": "CA",
+   "value": "0.51"
+  },
+  {
+   "rank": 24,
+   "name": "Malaysia",
+   "code": "MY",
+   "value": "0.48"
+  },
+  {
+   "rank": 25,
+   "name": "Indonesia",
+   "code": "ID",
+   "value": "0.46"
+  },
+  {
+   "rank": 26,
+   "name": "Switzerland",
+   "code": "CH",
+   "value": "0.44"
+  },
+  {
+   "rank": 27,
+   "name": "Czechia",
+   "code": "CZ",
+   "value": "0.42"
+  },
+  {
+   "rank": 28,
+   "name": "Singapore",
+   "code": "SG",
+   "value": "0.37"
+  },
+  {
+   "rank": 29,
+   "name": "Slovakia",
+   "code": "SK",
+   "value": "0.36"
+  },
+  {
+   "rank": 30,
+   "name": "India",
+   "code": "IN",
+   "value": "0.33"
+  }
+ ]
+}

@@ -68,8 +68,8 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [~] Countries with the most FIFA World Cup appearances (skipped: no clean appearances table fetchable)
 - [x] Best countries in the FIFA world ranking (fifa-world-ranking)
 - [~] Countries with the most chess grandmasters (skipped: no country table on allowed pages)
-- [ ] Countries with the most Michelin-starred restaurants
-- [ ] Countries that drink the most tea
+- [~] Countries with the most Michelin-starred restaurants (skipped: no single-year country table)
+- [x] Countries that drink the most tea (tea-consumption)
 - [x] Countries that drink the most beer (most-beer)
 - [ ] Countries that drink the most wine
 - [ ] Countries that eat the most meat
