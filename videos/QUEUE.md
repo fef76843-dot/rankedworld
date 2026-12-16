@@ -97,7 +97,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261205-170 | Thread Clash (Brazil, Gabon, Senegal, Ivory Coast) / lava | Firstsight - RAWINTHEVOID | UPLOADED | 2026-12-06 15:14 |
 | loop-20261205-169 | Elimination (Cameroon, Sweden, Morocco, Belgium, Chile…) / sunset | Firstsight - RAWINTHEVOID | RETIRED |  |
 | loop-20261205-168 | Rings 1000 / ocean | Firstsight - RAWINTHEVOID | READY |  |
-| loop-20261205-167 | Rings 3000 / cosmos | Firstsight - RAWINTHEVOID | READY |  |
+| loop-20261205-167 | Rings 3000 / cosmos | Firstsight - RAWINTHEVOID | UPLOADED | 2026-12-16 19:05 |
 | loop-20261205-166 | Rings 3000 / holo | Another Love (slowed down) - Tom Odell | READY |  |
 | loop-20261205-165 | Rings 3000 / candy | Another Love (slowed down) - Tom Odell | UPLOADED | 2026-12-06 18:00 |
 | loop-20261205-164 | Thread Clash (Thailand, England, Jamaica, Costa Rica) / sunset | lyricstiktok_mp3 (2).mp3 | RETIRED |  |
@@ -215,7 +215,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-052 | Thread Clash (USA, Poland, Thailand, South Africa) / cyber | Firstsight - RAWINTHEVOID | RETIRED |  |
 | loop-20261203-051 | Elimination (Greece, Ukraine, Costa Rica, Portugal, Pakistan…) / arctique | Firstsight - RAWINTHEVOID | RETIRED |  |
 | loop-20261203-050 | Rings 1000 / aurore | Firstsight - RAWINTHEVOID | RETIRED |  |
-| loop-20261203-049 | Rings 3000 / synthwave | Firstsight - RAWINTHEVOID | RETIRED |  |
+| loop-20261203-049 | Rings 3000 / synthwave | Firstsight - RAWINTHEVOID | UPLOADED | 2026-12-16 19:05 |
 | loop-20261203-048 | Thread Clash (Argentina, Netherlands, Sweden, Tunisia) / aurore | Just Give Me a Reason (feat. Nate Ruess) - P!nk | UPLOADED | 2026-12-16 15:03 |
 | loop-20261203-047 | Elimination (Germany, South Korea, India, Iceland, Brazil…) / neon | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RETIRED |  |
 | loop-20261203-046 | Rings 3000 / toxique | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RETIRED |  |

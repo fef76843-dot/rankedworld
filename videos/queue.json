@@ -1938,12 +1938,16 @@
    "extra": {
     "rings": 3000
    },
+   "pool": "old",
+   "posted_at": "2026-12-16 19:05",
+   "posted_day": "2026-12-16",
+   "publish_id": "v_inbox_file~v2.7719979791999289358",
    "render_id": "245d4c50e1ba4e4e8cae96167444d5e7",
    "rings": 3000,
    "slug": "loop-20261203-049",
    "song": "Firstsight - RAWINTHEVOID",
    "sound": "lyricstiktok_mp3 (11).mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "synthwave"
   },
@@ -5280,13 +5284,17 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "pool": "main",
+   "posted_at": "2026-12-16 19:05",
+   "posted_day": "2026-12-16",
+   "publish_id": "v_inbox_file~v2.7719980027101595679",
    "raw_len": 25.0,
    "render_id": "0db9336f16464300b17705a2e9d7e5ed",
    "rings": 3000,
    "slug": "loop-20261205-167",
    "song": "Firstsight - RAWINTHEVOID",
    "sound": "lyricstiktok_mp3 (11).mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "cosmos"
   },
