@@ -63,10 +63,10 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Coldest countries (average temperature) (coldest-countries)
 - [x] Rainiest countries (rainiest-countries)
 - [x] Driest countries (driest-countries)
-- [ ] Sunniest countries (sunshine hours)
+- [~] Sunniest countries (sunshine hours) (skipped: no reputable country-level ranked source)
 - [x] Countries with the most Nobel Prize winners (nobel-prize-winners)
-- [ ] Countries with the most FIFA World Cup appearances
-- [ ] Best countries in the FIFA world ranking
+- [~] Countries with the most FIFA World Cup appearances (skipped: no clean appearances table fetchable)
+- [x] Best countries in the FIFA world ranking (fifa-world-ranking)
 - [ ] Countries with the most chess grandmasters
 - [ ] Countries with the most Michelin-starred restaurants
 - [ ] Countries that drink the most tea

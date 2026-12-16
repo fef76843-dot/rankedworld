@@ -1,0 +1,38 @@
+{
+  "title_card": {
+    "text": "⚽ TOP 20 BEST FOOTBALL TEAMS IN THE WORLD — 2026 🏆",
+    "mascot": "⚽"
+  },
+  "chart": {
+    "headline": "Top 20 [best football teams] in the world",
+    "subtitle": "FIFA/Coca-Cola Men's World Ranking points, Nov 2026",
+    "intro": "",
+    "note": "**Did you know?** Spain leads the November 2026 FIFA ranking with 2004.48 points — the only team above 2,000."
+  },
+  "badge": "flag",
+  "source": "FIFA/Coca-Cola Men's World Ranking (18 Nov 2026) via Wikipedia",
+  "caption": "The 20 best national football teams on Earth ⚽ Is your team in the top 20? 👇",
+  "extra_hashtags": ["#football", "#soccer", "#fifa", "#worldcup", "#nationalteam"],
+  "items": [
+    { "rank": 1, "name": "Spain", "code": "ES", "value": "2004" },
+    { "rank": 2, "name": "Argentina", "code": "AR", "value": "1966" },
+    { "rank": 3, "name": "France", "code": "FR", "value": "1951" },
+    { "rank": 4, "name": "England", "code": "gb-eng", "value": "1939" },
+    { "rank": 5, "name": "Portugal", "code": "PT", "value": "1801" },
+    { "rank": 6, "name": "Brazil", "code": "BR", "value": "1801" },
+    { "rank": 7, "name": "Morocco", "code": "MA", "value": "1791" },
+    { "rank": 8, "name": "Belgium", "code": "BE", "value": "1790" },
+    { "rank": 9, "name": "Netherlands", "code": "NL", "value": "1774" },
+    { "rank": 10, "name": "Colombia", "code": "CO", "value": "1736" },
+    { "rank": 11, "name": "Germany", "code": "DE", "value": "1730" },
+    { "rank": 12, "name": "Switzerland", "code": "CH", "value": "1726" },
+    { "rank": 13, "name": "Mexico", "code": "MX", "value": "1724" },
+    { "rank": 14, "name": "Italy", "code": "IT", "value": "1717" },
+    { "rank": 15, "name": "Croatia", "code": "HR", "value": "1714" },
+    { "rank": 16, "name": "United States", "code": "US", "value": "1714" },
+    { "rank": 17, "name": "Japan", "code": "JP", "value": "1685" },
+    { "rank": 18, "name": "Senegal", "code": "SN", "value": "1680" },
+    { "rank": 19, "name": "Norway", "code": "NO", "value": "1651" },
+    { "rank": 20, "name": "Uruguay", "code": "UY", "value": "1644" }
+  ]
+}
