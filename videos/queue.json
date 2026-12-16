@@ -1712,12 +1712,16 @@
    "extra": {
     "rings": 3000
    },
+   "pool": "old",
+   "posted_at": "2026-12-16 01:04",
+   "posted_day": "2026-12-15",
+   "publish_id": "v_inbox_file~v2.7719701400821090317",
    "render_id": "ade5dadc6eae405eb61e3b54083804bc",
    "rings": 3000,
    "slug": "loop-20261203-041",
    "song": "Prom Queen - Beach Bunny",
    "sound": "tiktok_mp3 (1).mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "holo"
   },
@@ -5000,13 +5004,17 @@
     "rings": 1000
    },
    "music_start": 0.0,
+   "pool": "main",
+   "posted_at": "2026-12-16 01:04",
+   "posted_day": "2026-12-15",
+   "publish_id": "v_inbox_file~v2.7719701257136424990",
    "raw_len": 30.47,
    "render_id": "b84953db61a045009b84d1f312fee4e7",
    "rings": 1000,
    "slug": "loop-20261205-158",
    "song": "Stolen From Each Other - Nova Charisma",
    "sound": "axhvsx_mp3.mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "arctique"
   },

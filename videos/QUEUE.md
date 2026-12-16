@@ -106,7 +106,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261205-161 | Rings 3000 / rubis | lyricstiktok_mp3 (2).mp3 | READY |  |
 | loop-20261205-160 | Thread Clash (USA, Mali, Colombia, Iceland) / ocean | Stolen From Each Other - Nova Charisma | RETIRED |  |
 | loop-20261205-159 | Elimination (Romania, Brazil, Hungary, England, Italy…) / candy | Stolen From Each Other - Nova Charisma | RETIRED |  |
-| loop-20261205-158 | Rings 1000 / arctique | Stolen From Each Other - Nova Charisma | READY |  |
+| loop-20261205-158 | Rings 1000 / arctique | Stolen From Each Other - Nova Charisma | UPLOADED | 2026-12-16 01:04 |
 | loop-20261205-157 | Rings 3000 / synthwave | Stolen From Each Other - Nova Charisma | UPLOADED | 2026-12-05 19:14 |
 | loop-20261204-156 | Thread Clash (Germany, Italy, Greece, South Africa) / toxique | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RETIRED |  |
 | loop-20261204-155 | Elimination (Philippines, DR Congo, Norway, India, Vietnam…) / forest | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RETIRED |  |
@@ -223,7 +223,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-044 | Thread Clash (Nigeria, UK, England, Portugal) / cosmos | Prom Queen - Beach Bunny | RETIRED |  |
 | loop-20261203-043 | Elimination (Thailand, Hungary, Greece, Algeria, Romania…) / arctique | Prom Queen - Beach Bunny | RETIRED |  |
 | loop-20261203-042 | Rings 3000 / candy | Prom Queen - Beach Bunny | RETIRED |  |
-| loop-20261203-041 | Rings 3000 / holo | Prom Queen - Beach Bunny | RETIRED |  |
+| loop-20261203-041 | Rings 3000 / holo | Prom Queen - Beach Bunny | UPLOADED | 2026-12-16 01:04 |
 | loop-20261203-040 | Thread Clash (Mexico, Czechia, Armenia, Algeria) / toxique | lyricstiktok_mp3 (4).mp3 | RETIRED |  |
 | loop-20261203-039 | Elimination (Estonia, Romania, Costa Rica, England, Thailand…) / rubis | lyricstiktok_mp3 (4).mp3 | UPLOADED | 2026-12-15 19:19 |
 | loop-20261203-038 | Rings 3000 / glace | lyricstiktok_mp3 (4).mp3 | RETIRED |  |

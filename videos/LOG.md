@@ -141,3 +141,5 @@
 | 2026-12-15 19:25 | loop-20261206-229 | Rings/candy/♪ Rockabye - Slowed+Reverb - Kausak | v_inbox_file~v2.7719612288466159646 | uploaded draft; length 36.0s; LOGIN_FAILED (no link in email payload), harvest skipped |
 | 2026-12-15 19:25 | loop-20261203-039 | D/Elimination/♪ - | v_inbox_file~v2.7719612470679128078 | uploaded draft |
 | 22:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; no sounds in vault (0 waiting_for_drop) |
+| 2026-12-16 01:10 | loop-20261205-158 | Rings/arctique/♪ Stolen From Each Other - Nova Charisma | v_inbox_file~v2.7719701257136424990 | draft uploaded; length_s 30.5; harvested 0 |
+| 2026-12-16 01:10 | loop-20261203-041 | D/Rings/♪ Prom Queen - Beach Bunny | v_inbox_file~v2.7719701400821090317 | draft uploaded (D) |
