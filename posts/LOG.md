@@ -45,3 +45,4 @@
 | 2026-12-15 19:32 | driest-countries | World Bank via Wikipedia | p_inbox_url~v2.7719615721109702669 | SEND_TO_USER_INBOX |
 | 2026-12-16 01:33 | fifa-world-ranking | FIFA Men's World Ranking (18 Nov 2026) via Wikipedia | p_inbox_url~v2.7719708597810366478 | SEND_TO_USER_INBOX (top 20 only; skipped sunniest-countries & world-cup-appearances: no clean source) |
 | 2026-12-16 15:33 | most-beer | Kirin Beer University Report 2019 / Czech Brewers 2024 via Wikipedia | p_inbox_url~v2.7719925224623622175 | SEND_TO_USER_INBOX (skipped chess-grandmasters: no country table) |
+| 2026-12-16 19:33 | tea-consumption | Statista (2016) via Wikipedia | p_inbox_url~v2.7719986993257596941 | SEND_TO_USER_INBOX (skipped michelin-stars: no single-year country table) |
