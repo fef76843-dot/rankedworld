@@ -147,3 +147,5 @@
 | 07:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty |
 | 10:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty, 0 waiting_for_drop |
 | 13:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty, nothing waiting |
+| 2026-12-16 15:10 | loop-20261205-161 | Rings/rubis/♪ - | v_inbox_file~v2.7719917740974409758 | draft; harvested 0; length_s 36.1 |
+| 2026-12-16 15:10 | loop-20261203-048 | D/Thread Clash/♪ Just Give Me a Reason - P!nk | v_inbox_file~v2.7719917774436435982 | draft |

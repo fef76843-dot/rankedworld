@@ -103,7 +103,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261205-164 | Thread Clash (Thailand, England, Jamaica, Costa Rica) / sunset | lyricstiktok_mp3 (2).mp3 | RETIRED |  |
 | loop-20261205-163 | Elimination (England, Colombia, USA, Nigeria, Philippines…) / cyber | lyricstiktok_mp3 (2).mp3 | UPLOADED | 2026-12-06 01:14 |
 | loop-20261205-162 | Rings 1000 / synthwave | lyricstiktok_mp3 (2).mp3 | READY |  |
-| loop-20261205-161 | Rings 3000 / rubis | lyricstiktok_mp3 (2).mp3 | READY |  |
+| loop-20261205-161 | Rings 3000 / rubis | lyricstiktok_mp3 (2).mp3 | UPLOADED | 2026-12-16 15:03 |
 | loop-20261205-160 | Thread Clash (USA, Mali, Colombia, Iceland) / ocean | Stolen From Each Other - Nova Charisma | RETIRED |  |
 | loop-20261205-159 | Elimination (Romania, Brazil, Hungary, England, Italy…) / candy | Stolen From Each Other - Nova Charisma | RETIRED |  |
 | loop-20261205-158 | Rings 1000 / arctique | Stolen From Each Other - Nova Charisma | UPLOADED | 2026-12-16 01:04 |
@@ -216,7 +216,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-051 | Elimination (Greece, Ukraine, Costa Rica, Portugal, Pakistan…) / arctique | Firstsight - RAWINTHEVOID | RETIRED |  |
 | loop-20261203-050 | Rings 1000 / aurore | Firstsight - RAWINTHEVOID | RETIRED |  |
 | loop-20261203-049 | Rings 3000 / synthwave | Firstsight - RAWINTHEVOID | RETIRED |  |
-| loop-20261203-048 | Thread Clash (Argentina, Netherlands, Sweden, Tunisia) / aurore | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RETIRED |  |
+| loop-20261203-048 | Thread Clash (Argentina, Netherlands, Sweden, Tunisia) / aurore | Just Give Me a Reason (feat. Nate Ruess) - P!nk | UPLOADED | 2026-12-16 15:03 |
 | loop-20261203-047 | Elimination (Germany, South Korea, India, Iceland, Brazil…) / neon | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RETIRED |  |
 | loop-20261203-046 | Rings 3000 / toxique | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RETIRED |  |
 | loop-20261203-045 | Rings 1000 / glace | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RETIRED |  |
