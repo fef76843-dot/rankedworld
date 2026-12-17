@@ -1,0 +1,144 @@
+{
+ "title_card": {
+  "text": "🍌 TOP 20 BANANA PRODUCERS IN THE WORLD — 2022 🌴",
+  "mascot": "🍌"
+ },
+ "chart": {
+  "headline": "Top 20 [banana producers] in the world",
+  "subtitle": "Bananas + plantains, million tonnes, 2022",
+  "intro": "",
+  "note": "**Did you know?** India alone grows about 19% of the world's bananas and plantains (34.5M of 179.3M tonnes)."
+ },
+ "badge": "flag",
+ "source": "FAO FAOSTAT (2022) via Wikipedia",
+ "caption": "Which country grows the most bananas? 🍌 Did you guess India? 👇",
+ "extra_hashtags": [
+  "#bananas",
+  "#fruit",
+  "#farming",
+  "#food",
+  "#countries"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "India",
+   "code": "IN",
+   "value": "34.5"
+  },
+  {
+   "rank": 2,
+   "name": "China",
+   "code": "CN",
+   "value": "11.8"
+  },
+  {
+   "rank": 3,
+   "name": "Uganda",
+   "code": "UG",
+   "value": "10.4"
+  },
+  {
+   "rank": 4,
+   "name": "Indonesia",
+   "code": "ID",
+   "value": "9.2"
+  },
+  {
+   "rank": 5,
+   "name": "Philippines",
+   "code": "PH",
+   "value": "9.0"
+  },
+  {
+   "rank": 6,
+   "name": "Nigeria",
+   "code": "NG",
+   "value": "8.0"
+  },
+  {
+   "rank": 7,
+   "name": "Ecuador",
+   "code": "EC",
+   "value": "6.9"
+  },
+  {
+   "rank": 8,
+   "name": "Brazil",
+   "code": "BR",
+   "value": "6.9"
+  },
+  {
+   "rank": 9,
+   "name": "DR Congo",
+   "code": "CD",
+   "value": "5.7"
+  },
+  {
+   "rank": 10,
+   "name": "Cameroon",
+   "code": "CM",
+   "value": "5.5"
+  },
+  {
+   "rank": 11,
+   "name": "Colombia",
+   "code": "CO",
+   "value": "5.0"
+  },
+  {
+   "rank": 12,
+   "name": "Guatemala",
+   "code": "GT",
+   "value": "5.0"
+  },
+  {
+   "rank": 13,
+   "name": "Ghana",
+   "code": "GH",
+   "value": "4.9"
+  },
+  {
+   "rank": 14,
+   "name": "Angola",
+   "code": "AO",
+   "value": "4.6"
+  },
+  {
+   "rank": 15,
+   "name": "Tanzania",
+   "code": "TZ",
+   "value": "4.1"
+  },
+  {
+   "rank": 16,
+   "name": "Rwanda",
+   "code": "RW",
+   "value": "3.1"
+  },
+  {
+   "rank": 17,
+   "name": "Costa Rica",
+   "code": "CR",
+   "value": "2.6"
+  },
+  {
+   "rank": 18,
+   "name": "Ivory Coast",
+   "code": "CI",
+   "value": "2.6"
+  },
+  {
+   "rank": 19,
+   "name": "Mexico",
+   "code": "MX",
+   "value": "2.6"
+  },
+  {
+   "rank": 20,
+   "name": "Dominican Rep.",
+   "code": "DO",
+   "value": "2.5"
+  }
+ ]
+}

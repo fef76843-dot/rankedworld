@@ -74,10 +74,10 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [~] Countries that drink the most wine (skipped: no clean per-capita table on allowed sources)
 - [x] Countries that eat the most meat (meat-consumption)
 - [~] Countries that eat the most rice (skipped: no clean per-capita table)
-- [ ] Countries that eat the most fish and seafood
+- [~] Countries that eat the most fish and seafood (skipped: no clean single-year table)
 - [x] Countries that produce the most coffee (coffee-production)
-- [ ] Countries that produce the most cocoa
-- [ ] Countries that produce the most bananas
+- [~] Countries that produce the most cocoa (skipped: only 7 ranked entries)
+- [x] Countries that produce the most bananas (banana-production)
 - [ ] Countries that produce the most wine
 - [ ] Countries with the most cattle
 - [ ] Countries with the most sheep
