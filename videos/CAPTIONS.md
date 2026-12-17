@@ -1,3 +1,17 @@
+## D – Dec 16 5:15 PM PT — Rings
+```text
+Comment your song requests! | Song name: Umbrella - Rihanna Feat. Jay-Z
+
+#rings #ballescape #satisfying #oddlysatisfying #asmr #satisfyingvideo #loop #relaxing #fyp #viral #foryou #foryoupage #xyzbca
+```
+
+## Dec 16 5:10 PM PT — Rings
+```text
+Comment your song requests! | Song name: Another Love (slowed down) - Tom Odell
+
+#rings #ballescape #satisfying #oddlysatisfying #asmr #satisfyingvideo #loop #relaxing #fyp #viral #foryou #foryoupage #xyzbca
+```
+
 ## 2026-12-16 12:05 PT — D – Rings
 ```text
 Comment your song requests! | Song name: Firstsight - RAWINTHEVOID

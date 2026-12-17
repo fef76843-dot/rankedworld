@@ -98,7 +98,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261205-169 | Elimination (Cameroon, Sweden, Morocco, Belgium, Chile…) / sunset | Firstsight - RAWINTHEVOID | RETIRED |  |
 | loop-20261205-168 | Rings 1000 / ocean | Firstsight - RAWINTHEVOID | READY |  |
 | loop-20261205-167 | Rings 3000 / cosmos | Firstsight - RAWINTHEVOID | UPLOADED | 2026-12-16 19:05 |
-| loop-20261205-166 | Rings 3000 / holo | Another Love (slowed down) - Tom Odell | READY |  |
+| loop-20261205-166 | Rings 3000 / holo | Another Love (slowed down) - Tom Odell | UPLOADED | 2026-12-17 01:04 |
 | loop-20261205-165 | Rings 3000 / candy | Another Love (slowed down) - Tom Odell | UPLOADED | 2026-12-06 18:00 |
 | loop-20261205-164 | Thread Clash (Thailand, England, Jamaica, Costa Rica) / sunset | lyricstiktok_mp3 (2).mp3 | RETIRED |  |
 | loop-20261205-163 | Elimination (England, Colombia, USA, Nigeria, Philippines…) / cyber | lyricstiktok_mp3 (2).mp3 | UPLOADED | 2026-12-06 01:14 |
@@ -210,7 +210,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-057 | Rings 3000 / glace | Another Love (slowed down) - Tom Odell | RETIRED |  |
 | loop-20261203-056 | Thread Clash (Finland, Ivory Coast, Hungary, Canada) / aurore | Umbrella - Rihanna Feat. Jay-Z | RETIRED |  |
 | loop-20261203-055 | Elimination (Switzerland, Costa Rica, Colombia, Argentina, Hungary…) / lava | Umbrella - Rihanna Feat. Jay-Z | RETIRED |  |
-| loop-20261203-054 | Rings 3000 / rubis | Umbrella - Rihanna Feat. Jay-Z | RETIRED |  |
+| loop-20261203-054 | Rings 3000 / rubis | Umbrella - Rihanna Feat. Jay-Z | UPLOADED | 2026-12-17 01:04 |
 | loop-20261203-053 | Rings 1000 / pastel | Umbrella - Rihanna Feat. Jay-Z | RETIRED |  |
 | loop-20261203-052 | Thread Clash (USA, Poland, Thailand, South Africa) / cyber | Firstsight - RAWINTHEVOID | RETIRED |  |
 | loop-20261203-051 | Elimination (Greece, Ukraine, Costa Rica, Portugal, Pakistan…) / arctique | Firstsight - RAWINTHEVOID | RETIRED |  |
