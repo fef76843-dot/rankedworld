@@ -161,3 +161,4 @@
 | 13:13 | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty, nothing to render |
 | 2026-12-17 15:10 | loop-20261205-172 | Rings/holo/♪ High Hopes - Panic! At the Disco | v_inbox_file~v2.7720288918662334494 | draft ok; harvested 0; length_s 119 |
 | 2026-12-17 15:10 | loop-20261203-059 | D/Elimination/♪ Another Love (slowed down) - Tom Odell | v_inbox_file~v2.7720288943681619999 | draft ok |
+| 17:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; sounds_left_in_vault 0, waiting_for_drop 0 |
