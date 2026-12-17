@@ -2209,12 +2209,16 @@
    "extra": {
     "names": "Nigeria, England, Vietnam, Argentina, Philippines, Guinea, Congo, Costa Rica, Germany, Pakistan, Canada, Thailand"
    },
+   "pool": "old",
+   "posted_at": "2026-12-17 15:04",
+   "posted_day": "2026-12-17",
+   "publish_id": "v_inbox_file~v2.7720288943681619999",
    "render_id": "5f54afc225394feaa3cf7ed6b8485c9a",
    "rings": null,
    "slug": "loop-20261203-059",
    "song": "Another Love (slowed down) - Tom Odell",
    "sound": "lyricstiktok_mp3 (12).mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "elimination",
    "theme": "toxique"
   },
@@ -5441,13 +5445,17 @@
     "rings": 1000
    },
    "music_start": 41.7,
+   "pool": "main",
+   "posted_at": "2026-12-17 15:04",
+   "posted_day": "2026-12-17",
+   "publish_id": "v_inbox_file~v2.7720288918662334494",
    "raw_len": 118.97,
    "render_id": "4254e0fd8bcb48d59e90d32efc552e60",
    "rings": 1000,
    "slug": "loop-20261205-172",
    "song": "High Hopes - Panic! At the Disco",
    "sound": "Music_World_mp3.mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "holo"
   },

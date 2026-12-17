@@ -1,3 +1,17 @@
+## D – Dec 17 7:05 AM PT — Elimination
+```text
+Which country wins? 🌍
+
+#elimination #countryballs #marblerace #satisfying #oddlysatisfying #asmr #satisfyingvideo #loop #relaxing #fyp #viral #foryou #foryoupage #xyzbca
+```
+
+## Dec 17 7:05 AM PT — Rings
+```text
+Comment your song requests! | Song name: High Hopes - Panic! At the Disco
+
+#rings #ballescape #satisfying #oddlysatisfying #asmr #satisfyingvideo #loop #relaxing #fyp #viral #foryou #foryoupage #xyzbca
+```
+
 ## D – Dec 16 5:15 PM PT — Rings
 ```text
 Comment your song requests! | Song name: Umbrella - Rihanna Feat. Jay-Z

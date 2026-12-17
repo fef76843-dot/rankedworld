@@ -92,7 +92,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261205-175 | Rings 3000 / toxique | Don't Go Away - Gorbunoff | UPLOADED | 2026-12-07 15:16 |
 | loop-20261205-174 | Thread Clash (Morocco, China, Turkey, Bangladesh) / aurore | High Hopes - Panic! At the Disco | RETIRED |  |
 | loop-20261205-173 | Elimination (Guinea, Peru, Turkey, Argentina, Italy…) / forest | High Hopes - Panic! At the Disco | RETIRED |  |
-| loop-20261205-172 | Rings 1000 / holo | High Hopes - Panic! At the Disco | READY |  |
+| loop-20261205-172 | Rings 1000 / holo | High Hopes - Panic! At the Disco | UPLOADED | 2026-12-17 15:04 |
 | loop-20261205-171 | Rings 3000 / synthwave | High Hopes - Panic! At the Disco | UPLOADED | 2026-12-07 01:14 |
 | loop-20261205-170 | Thread Clash (Brazil, Gabon, Senegal, Ivory Coast) / lava | Firstsight - RAWINTHEVOID | UPLOADED | 2026-12-06 15:14 |
 | loop-20261205-169 | Elimination (Cameroon, Sweden, Morocco, Belgium, Chile…) / sunset | Firstsight - RAWINTHEVOID | RETIRED |  |
@@ -205,7 +205,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-062 | Rings 3000 / rubis | High Hopes - Panic! At the Disco | RETIRED |  |
 | loop-20261203-061 | Rings 3000 / candy | High Hopes - Panic! At the Disco | RETIRED |  |
 | loop-20261203-060 | Thread Clash (Cameroon, Switzerland, Austria, Brazil) / forest | Another Love (slowed down) - Tom Odell | RETIRED |  |
-| loop-20261203-059 | Elimination (Nigeria, England, Vietnam, Argentina, Philippines…) / toxique | Another Love (slowed down) - Tom Odell | RETIRED |  |
+| loop-20261203-059 | Elimination (Nigeria, England, Vietnam, Argentina, Philippines…) / toxique | Another Love (slowed down) - Tom Odell | UPLOADED | 2026-12-17 15:04 |
 | loop-20261203-058 | Rings 3000 / lava | Another Love (slowed down) - Tom Odell | RETIRED |  |
 | loop-20261203-057 | Rings 3000 / glace | Another Love (slowed down) - Tom Odell | RETIRED |  |
 | loop-20261203-056 | Thread Clash (Finland, Ivory Coast, Hungary, Canada) / aurore | Umbrella - Rihanna Feat. Jay-Z | RETIRED |  |
