@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🥩 TOP 30 COUNTRIES THAT EAT THE MOST MEAT — 2020 🍖",
+  "mascot": "🥩"
+ },
+ "chart": {
+  "headline": "Top 30 countries that eat the [most meat]",
+  "subtitle": "Meat supply per person, kg per year, 2020",
+  "intro": "",
+  "note": "**Did you know?** These are FAO food-supply figures (carcass weight ÷ population), so they show meat available per person, not what's actually eaten."
+ },
+ "badge": "flag",
+ "source": "Our World in Data / FAO, Meat supply per person (2020) via Wikipedia",
+ "caption": "The 30 biggest meat-eating countries on Earth 🥩 Is yours in the top 30? 👇",
+ "extra_hashtags": [
+  "#meat",
+  "#food",
+  "#carnivore",
+  "#bbq",
+  "#countries"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Hong Kong",
+   "code": "HK",
+   "value": "137.1"
+  },
+  {
+   "rank": 2,
+   "name": "United States",
+   "code": "US",
+   "value": "124.1"
+  },
+  {
+   "rank": 3,
+   "name": "Australia",
+   "code": "AU",
+   "value": "121.6"
+  },
+  {
+   "rank": 4,
+   "name": "Argentina",
+   "code": "AR",
+   "value": "109.4"
+  },
+  {
+   "rank": 5,
+   "name": "Macao",
+   "code": "MO",
+   "value": "103.2"
+  },
+  {
+   "rank": 6,
+   "name": "New Zealand",
+   "code": "NZ",
+   "value": "100.9"
+  },
+  {
+   "rank": 7,
+   "name": "Spain",
+   "code": "ES",
+   "value": "100.3"
+  },
+  {
+   "rank": 8,
+   "name": "Israel",
+   "code": "IL",
+   "value": "97.0"
+  },
+  {
+   "rank": 9,
+   "name": "Samoa",
+   "code": "WS",
+   "value": "96.7"
+  },
+  {
+   "rank": 10,
+   "name": "Fr. Polynesia",
+   "code": "PF",
+   "value": "96.1"
+  },
+  {
+   "rank": 11,
+   "name": "Portugal",
+   "code": "PT",
+   "value": "94.1"
+  },
+  {
+   "rank": 12,
+   "name": "St Vincent",
+   "code": "VC",
+   "value": "91.1"
+  },
+  {
+   "rank": 13,
+   "name": "Iceland",
+   "code": "IS",
+   "value": "91.0"
+  },
+  {
+   "rank": 14,
+   "name": "Saint Lucia",
+   "code": "LC",
+   "value": "90.9"
+  },
+  {
+   "rank": 15,
+   "name": "Canada",
+   "code": "CA",
+   "value": "90.9"
+  },
+  {
+   "rank": 16,
+   "name": "Poland",
+   "code": "PL",
+   "value": "88.7"
+  },
+  {
+   "rank": 17,
+   "name": "Mongolia",
+   "code": "MN",
+   "value": "88.4"
+  },
+  {
+   "rank": 18,
+   "name": "Russia",
+   "code": "RU",
+   "value": "87.8"
+  },
+  {
+   "rank": 19,
+   "name": "Germany",
+   "code": "DE",
+   "value": "87.8"
+  },
+  {
+   "rank": 20,
+   "name": "Uruguay",
+   "code": "UY",
+   "value": "87.3"
+  },
+  {
+   "rank": 21,
+   "name": "Austria",
+   "code": "AT",
+   "value": "87.2"
+  },
+  {
+   "rank": 22,
+   "name": "Chile",
+   "code": "CL",
+   "value": "83.2"
+  },
+  {
+   "rank": 23,
+   "name": "France",
+   "code": "FR",
+   "value": "83.1"
+  },
+  {
+   "rank": 24,
+   "name": "Czechia",
+   "code": "CZ",
+   "value": "82.8"
+  },
+  {
+   "rank": 25,
+   "name": "St Kitts",
+   "code": "KN",
+   "value": "82.5"
+  },
+  {
+   "rank": 26,
+   "name": "Malta",
+   "code": "MT",
+   "value": "82.1"
+  },
+  {
+   "rank": 27,
+   "name": "Belarus",
+   "code": "BY",
+   "value": "81.5"
+  },
+  {
+   "rank": 28,
+   "name": "Lithuania",
+   "code": "LT",
+   "value": "81.3"
+  },
+  {
+   "rank": 29,
+   "name": "Italy",
+   "code": "IT",
+   "value": "81.0"
+  },
+  {
+   "rank": 30,
+   "name": "Luxembourg",
+   "code": "LU",
+   "value": "80.1"
+  }
+ ]
+}
