@@ -48,3 +48,4 @@
 | 2026-12-16 19:33 | tea-consumption | Statista (2016) via Wikipedia | p_inbox_url~v2.7719986993257596941 | SEND_TO_USER_INBOX (skipped michelin-stars: no single-year country table) |
 | 2026-12-17 01:33 | meat-consumption | Our World in Data / FAO (2020) via Wikipedia | p_inbox_url~v2.7720079945669789710 | SEND_TO_USER_INBOX (skipped wine: no clean per-capita table) |
 | 2026-12-17 15:32 | coffee-production | FAO FAOSTAT (2023) via Wikipedia | p_inbox_url~v2.7720296220438415373 | SEND_TO_USER_INBOX (top 25; skipped rice-consumption: no clean per-capita table) |
+| 2026-12-17 19:33 | banana-production | FAO FAOSTAT (2022) via Wikipedia | p_inbox_url~v2.7720357989546330126 | SEND_TO_USER_INBOX (top 20; skipped fish-consumption: no clean table, cocoa: only 7 entries) |
