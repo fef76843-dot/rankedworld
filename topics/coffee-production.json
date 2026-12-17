@@ -1,0 +1,174 @@
+{
+ "title_card": {
+  "text": "☕ TOP 25 COFFEE PRODUCING COUNTRIES — 2023 🌱",
+  "mascot": "☕"
+ },
+ "chart": {
+  "headline": "Top 25 countries that produce the [most coffee]",
+  "subtitle": "Green coffee production in tonnes (2023)",
+  "intro": "",
+  "note": "**Did you know?** Brazil alone grows about 30.8% of the world's coffee — more than 3.4 million tonnes in 2023."
+ },
+ "badge": "flag",
+ "source": "FAO, FAOSTAT green coffee production (2023) via Wikipedia",
+ "caption": "Which country grows the coffee in your cup? ☕ Is yours in the top 25? 👇",
+ "extra_hashtags": [
+  "#coffee",
+  "#coffeelover",
+  "#brazil",
+  "#countries",
+  "#coffeetok"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Brazil",
+   "code": "BR",
+   "value": "3.41M"
+  },
+  {
+   "rank": 2,
+   "name": "Vietnam",
+   "code": "VN",
+   "value": "1.96M"
+  },
+  {
+   "rank": 3,
+   "name": "Indonesia",
+   "code": "ID",
+   "value": "760K"
+  },
+  {
+   "rank": 4,
+   "name": "Colombia",
+   "code": "CO",
+   "value": "681K"
+  },
+  {
+   "rank": 5,
+   "name": "Ethiopia",
+   "code": "ET",
+   "value": "559K"
+  },
+  {
+   "rank": 6,
+   "name": "Honduras",
+   "code": "HN",
+   "value": "384K"
+  },
+  {
+   "rank": 7,
+   "name": "Uganda",
+   "code": "UG",
+   "value": "384K"
+  },
+  {
+   "rank": 8,
+   "name": "Peru",
+   "code": "PE",
+   "value": "370K"
+  },
+  {
+   "rank": 9,
+   "name": "India",
+   "code": "IN",
+   "value": "333K"
+  },
+  {
+   "rank": 10,
+   "name": "C. African Rep.",
+   "code": "CF",
+   "value": "316K"
+  },
+  {
+   "rank": 11,
+   "name": "Guatemala",
+   "code": "GT",
+   "value": "225K"
+  },
+  {
+   "rank": 12,
+   "name": "Guinea",
+   "code": "GN",
+   "value": "200K"
+  },
+  {
+   "rank": 13,
+   "name": "Mexico",
+   "code": "MX",
+   "value": "195K"
+  },
+  {
+   "rank": 14,
+   "name": "Laos",
+   "code": "LA",
+   "value": "178K"
+  },
+  {
+   "rank": 15,
+   "name": "Nicaragua",
+   "code": "NI",
+   "value": "143K"
+  },
+  {
+   "rank": 16,
+   "name": "China",
+   "code": "CN",
+   "value": "108K"
+  },
+  {
+   "rank": 17,
+   "name": "Ivory Coast",
+   "code": "CI",
+   "value": "91.3K"
+  },
+  {
+   "rank": 18,
+   "name": "Costa Rica",
+   "code": "CR",
+   "value": "78.8K"
+  },
+  {
+   "rank": 19,
+   "name": "Tanzania",
+   "code": "TZ",
+   "value": "62.9K"
+  },
+  {
+   "rank": 20,
+   "name": "DR Congo",
+   "code": "CD",
+   "value": "62.2K"
+  },
+  {
+   "rank": 21,
+   "name": "Venezuela",
+   "code": "VE",
+   "value": "56.4K"
+  },
+  {
+   "rank": 22,
+   "name": "Madagascar",
+   "code": "MG",
+   "value": "49.3K"
+  },
+  {
+   "rank": 23,
+   "name": "Kenya",
+   "code": "KE",
+   "value": "48.7K"
+  },
+  {
+   "rank": 24,
+   "name": "Papua N. Guinea",
+   "code": "PG",
+   "value": "45.4K"
+  },
+  {
+   "rank": 25,
+   "name": "El Salvador",
+   "code": "SV",
+   "value": "32.3K"
+  }
+ ]
+}
