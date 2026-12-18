@@ -78,7 +78,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261206-189 | Elimination (Senegal, Finland, Costa Rica, Ivory Coast, Indonesia…) / aurore | Prom Queen - Beach Bunny | RETIRED |  |
 | loop-20261206-188 | Rings 3000 / toxique | Prom Queen - Beach Bunny | READY |  |
 | loop-20261206-187 | Rings 1000 / cyber | Prom Queen - Beach Bunny | UPLOADED | 2026-12-08 19:15 |
-| loop-20261205-186 | Rings 3000 / cosmos | lyricstiktok_mp3 (10).mp3 | READY |  |
+| loop-20261205-186 | Rings 3000 / cosmos | lyricstiktok_mp3 (10).mp3 | UPLOADED | 2026-12-18 19:04 |
 | loop-20261205-185 | Rings 1000 / glace | lyricstiktok_mp3 (10).mp3 | UPLOADED | 2026-12-08 15:14 |
 | loop-20261205-184 | Thread Clash (Peru, India, Armenia, Guinea) / rosegold | lyricstiktok_mp3 (6).mp3 | RETIRED |  |
 | loop-20261205-183 | Elimination (Bulgaria, Ghana, Japan, Chile, South Korea…) / toxique | lyricstiktok_mp3 (6).mp3 | RETIRED |  |
@@ -181,7 +181,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261204-086 | Rings 3000 / glace | Right Round - Flo Rida Feat. Ke$ha | RETIRED |  |
 | loop-20261204-085 | Rings 3000 / cyber | Right Round - Flo Rida Feat. Ke$ha | RETIRED |  |
 | loop-20261204-084 | Thread Clash (Pakistan, Argentina, Peru, DR Congo) / cosmos | 平日の喧騒 - Anna marie izquierdo | RETIRED |  |
-| loop-20261204-083 | Elimination (Netherlands, Guinea, Canada, Brazil, Costa Rica…) / rosegold | 平日の喧騒 - Anna marie izquierdo | RETIRED |  |
+| loop-20261204-083 | Elimination (Netherlands, Guinea, Canada, Brazil, Costa Rica…) / rosegold | 平日の喧騒 - Anna marie izquierdo | UPLOADED | 2026-12-18 19:04 |
 | loop-20261204-082 | Rings 1000 / glace | 平日の喧騒 - Anna marie izquierdo | RETIRED |  |
 | loop-20261204-081 | Rings 3000 / rubis | 平日の喧騒 - Anna marie izquierdo | RETIRED |  |
 | loop-20261204-080 | Thread Clash (Tunisia, South Korea, Netherlands, South Africa) / ocean | lyricstiktok_mp3 (10).mp3 | RETIRED |  |

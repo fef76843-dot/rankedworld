@@ -174,3 +174,5 @@
 | 2026-12-18 15:04 | loop-20261205-182 | Rings/neon/♪ - | v_inbox_file~v2.7720659968986236959 | draft ok; harvested 0; length 82.1s |
 | 2026-12-18 15:04 | loop-20261203-069 | D/Rings/♪ Demons (Slow + Reverb) | v_inbox_file~v2.7720660047537326093 | draft ok |
 | 17:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty (0 sounds, 0 waiting_for_drop) |
+| 2026-12-18 19:05 | loop-20261205-186 | Rings/cosmos/♪ ? (100.7s) | v_inbox_file~v2.7720721734919538701 | draft; harvested 0; login via email |
+| 2026-12-18 19:05 | loop-20261204-083 | D/Elimination/♪ 平日の喧騒 | v_inbox_file~v2.7720721811788302349 | draft |

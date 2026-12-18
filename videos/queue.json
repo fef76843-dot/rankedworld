@@ -2889,13 +2889,17 @@
    "extra": {
     "names": "Netherlands, Guinea, Canada, Brazil, Costa Rica, Tunisia, Norway, Argentina, England, Pakistan, Nigeria, Mexico"
    },
+   "pool": "old",
+   "posted_at": "2026-12-18 19:04",
+   "posted_day": "2026-12-18",
+   "publish_id": "v_inbox_file~v2.7720721811788302349",
    "raw_len": 43.88,
    "render_id": "e278b9fbf20844ea9037e5efc1ca7c8f",
    "rings": null,
    "slug": "loop-20261204-083",
    "song": "平日の喧騒 - Anna marie izquierdo",
    "sound": "D_mp3.mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "elimination",
    "theme": "rosegold"
   },
@@ -5884,13 +5888,17 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "pool": "main",
+   "posted_at": "2026-12-18 19:04",
+   "posted_day": "2026-12-18",
+   "publish_id": "v_inbox_file~v2.7720721734919538701",
    "raw_len": 100.72999999999999,
    "render_id": "306a7b8af91b4b3f88bfe490c2b10a65",
    "rings": 3000,
    "slug": "loop-20261205-186",
    "song": null,
    "sound": "lyricstiktok_mp3 (10).mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "cosmos"
   },
