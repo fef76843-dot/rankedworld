@@ -80,9 +80,9 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Countries that produce the most bananas (banana-production)
 - [x] Countries that produce the most wine (wine-production)
 - [x] Countries with the most cattle (most-cattle)
-- [ ] Countries with the most sheep
-- [ ] Countries with the tallest people
-- [ ] Countries with the shortest people
+- [~] Countries with the most sheep (skipped: no clean ranked table on Wikipedia or OWID)
+- [~] Countries with the tallest people (skipped: Wikipedia table unsorted, mixed methods and years)
+- [~] Countries with the shortest people (skipped: same height-table problem as tallest)
 - [ ] Countries with the highest birth rates
 - [ ] Countries with the lowest birth rates
 - [ ] Countries with the biggest diaspora abroad
