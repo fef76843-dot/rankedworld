@@ -86,7 +86,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261205-181 | Rings 3000 / holo | lyricstiktok_mp3 (6).mp3 | UPLOADED | 2026-12-08 01:14 |
 | loop-20261205-180 | Thread Clash (Norway, Benin, Czechia, Vietnam) / arctique | Right Round - Flo Rida Feat. Ke$ha | RETIRED |  |
 | loop-20261205-179 | Elimination (Japan, Belgium, Algeria, Bangladesh, Portugal…) / cosmos | Right Round - Flo Rida Feat. Ke$ha | RETIRED |  |
-| loop-20261205-178 | Rings 3000 / holo | Right Round - Flo Rida Feat. Ke$ha | READY |  |
+| loop-20261205-178 | Rings 3000 / holo | Right Round - Flo Rida Feat. Ke$ha | UPLOADED | 2026-12-18 01:07 |
 | loop-20261205-177 | Rings 3000 / neon | Right Round - Flo Rida Feat. Ke$ha | UPLOADED | 2026-12-07 19:13 |
 | loop-20261205-176 | Rings 1000 / sunset | Don't Go Away - Gorbunoff | UPLOADED | 2026-12-17 19:04 |
 | loop-20261205-175 | Rings 3000 / toxique | Don't Go Away - Gorbunoff | UPLOADED | 2026-12-07 15:16 |
@@ -199,7 +199,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-068 | Thread Clash (Thailand, USA, Costa Rica, Cameroon) / candy | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RETIRED |  |
 | loop-20261203-067 | Elimination (Mexico, Iceland, Netherlands, Costa Rica, Thailand…) / amethyste | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RETIRED |  |
 | loop-20261203-066 | Rings 3000 / pastel | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RETIRED |  |
-| loop-20261203-065 | Rings 3000 / sunset | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RETIRED |  |
+| loop-20261203-065 | Rings 3000 / sunset | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | UPLOADED | 2026-12-18 01:07 |
 | loop-20261203-064 | Thread Clash (Jamaica, Madagascar, Spain, Lithuania) / toxique | High Hopes - Panic! At the Disco | UPLOADED | 2026-12-17 19:04 |
 | loop-20261203-063 | Elimination (Madagascar, Ghana, Netherlands, Mali, Germany…) / pastel | High Hopes - Panic! At the Disco | RETIRED |  |
 | loop-20261203-062 | Rings 3000 / rubis | High Hopes - Panic! At the Disco | RETIRED |  |
