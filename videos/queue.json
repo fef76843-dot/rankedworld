@@ -2503,12 +2503,16 @@
    "extra": {
     "rings": 3000
    },
+   "pool": "old",
+   "posted_at": "2026-12-18 15:04",
+   "posted_day": "2026-12-18",
+   "publish_id": "v_inbox_file~v2.7720660047537326093",
    "render_id": "d4f94911a57e4e8cbb310fef611f3e23",
    "rings": 3000,
    "slug": "loop-20261203-069",
    "song": "Demons (Slow + Reverb) - Ashton Wolf",
    "sound": "lyricstiktok_mp3 (22).mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "rosegold"
   },
@@ -5753,13 +5757,17 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "pool": "main",
+   "posted_at": "2026-12-18 15:04",
+   "posted_day": "2026-12-18",
+   "publish_id": "v_inbox_file~v2.7720659968986236959",
    "raw_len": 82.07,
    "render_id": "301ad505af134cc89be832d39c8df682",
    "rings": 3000,
    "slug": "loop-20261205-182",
    "song": null,
    "sound": "lyricstiktok_mp3 (6).mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "neon"
   },

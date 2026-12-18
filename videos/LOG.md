@@ -171,3 +171,5 @@
 | 07:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; sound vault empty |
 | 10:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty, 0 sounds |
 | 13:09 | - | fill | - | submitted 0; harvested 0; sound vault empty |
+| 2026-12-18 15:04 | loop-20261205-182 | Rings/neon/♪ - | v_inbox_file~v2.7720659968986236959 | draft ok; harvested 0; length 82.1s |
+| 2026-12-18 15:04 | loop-20261203-069 | D/Rings/♪ Demons (Slow + Reverb) | v_inbox_file~v2.7720660047537326093 | draft ok |

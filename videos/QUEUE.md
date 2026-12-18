@@ -82,7 +82,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261205-185 | Rings 1000 / glace | lyricstiktok_mp3 (10).mp3 | UPLOADED | 2026-12-08 15:14 |
 | loop-20261205-184 | Thread Clash (Peru, India, Armenia, Guinea) / rosegold | lyricstiktok_mp3 (6).mp3 | RETIRED |  |
 | loop-20261205-183 | Elimination (Bulgaria, Ghana, Japan, Chile, South Korea…) / toxique | lyricstiktok_mp3 (6).mp3 | RETIRED |  |
-| loop-20261205-182 | Rings 3000 / neon | lyricstiktok_mp3 (6).mp3 | READY |  |
+| loop-20261205-182 | Rings 3000 / neon | lyricstiktok_mp3 (6).mp3 | UPLOADED | 2026-12-18 15:04 |
 | loop-20261205-181 | Rings 3000 / holo | lyricstiktok_mp3 (6).mp3 | UPLOADED | 2026-12-08 01:14 |
 | loop-20261205-180 | Thread Clash (Norway, Benin, Czechia, Vietnam) / arctique | Right Round - Flo Rida Feat. Ke$ha | RETIRED |  |
 | loop-20261205-179 | Elimination (Japan, Belgium, Algeria, Bangladesh, Portugal…) / cosmos | Right Round - Flo Rida Feat. Ke$ha | RETIRED |  |
@@ -195,7 +195,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-072 | Thread Clash (Switzerland, UK, Chile, Bulgaria) / rubis | Demons (Slow + Reverb) - Ashton Wolf | RETIRED |  |
 | loop-20261203-071 | Elimination (Bulgaria, Pakistan, Estonia, Japan, Peru…) / pastel | Demons (Slow + Reverb) - Ashton Wolf | RETIRED |  |
 | loop-20261203-070 | Rings 1000 / glace | Demons (Slow + Reverb) - Ashton Wolf | RETIRED |  |
-| loop-20261203-069 | Rings 3000 / rosegold | Demons (Slow + Reverb) - Ashton Wolf | RETIRED |  |
+| loop-20261203-069 | Rings 3000 / rosegold | Demons (Slow + Reverb) - Ashton Wolf | UPLOADED | 2026-12-18 15:04 |
 | loop-20261203-068 | Thread Clash (Thailand, USA, Costa Rica, Cameroon) / candy | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RETIRED |  |
 | loop-20261203-067 | Elimination (Mexico, Iceland, Netherlands, Costa Rica, Thailand…) / amethyste | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RETIRED |  |
 | loop-20261203-066 | Rings 3000 / pastel | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RETIRED |  |
