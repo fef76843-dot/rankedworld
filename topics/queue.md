@@ -78,7 +78,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Countries that produce the most coffee (coffee-production)
 - [~] Countries that produce the most cocoa (skipped: only 7 ranked entries)
 - [x] Countries that produce the most bananas (banana-production)
-- [ ] Countries that produce the most wine
+- [x] Countries that produce the most wine (wine-production)
 - [ ] Countries with the most cattle
 - [ ] Countries with the most sheep
 - [ ] Countries with the tallest people

@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🍷 TOP 30 WINE PRODUCING COUNTRIES IN THE WORLD — 2021 🍇",
+  "mascot": "🍷"
+ },
+ "chart": {
+  "headline": "Top 30 [wine producing countries] in the world",
+  "subtitle": "Wine production, tonnes, 2021",
+  "intro": "",
+  "note": "**Did you know?** Italy, France and Spain together produced about 12.5 million tonnes of wine in 2021 — nearly half of the top 30 total."
+ },
+ "badge": "flag",
+ "source": "FAO, FAOSTAT wine production (2021) via Wikipedia",
+ "caption": "Which country makes the most wine? 🍷 Is yours in the top 30? 👇",
+ "extra_hashtags": [
+  "#wine",
+  "#winetok",
+  "#vineyard",
+  "#drinks",
+  "#countries"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Italy",
+   "code": "IT",
+   "value": "5.09M"
+  },
+  {
+   "rank": 2,
+   "name": "France",
+   "code": "FR",
+   "value": "3.71M"
+  },
+  {
+   "rank": 3,
+   "name": "Spain",
+   "code": "ES",
+   "value": "3.70M"
+  },
+  {
+   "rank": 4,
+   "name": "United States",
+   "code": "US",
+   "value": "2.06M"
+  },
+  {
+   "rank": 5,
+   "name": "China",
+   "code": "CN",
+   "value": "1.81M"
+  },
+  {
+   "rank": 6,
+   "name": "Australia",
+   "code": "AU",
+   "value": "1.48M"
+  },
+  {
+   "rank": 7,
+   "name": "Chile",
+   "code": "CL",
+   "value": "1.34M"
+  },
+  {
+   "rank": 8,
+   "name": "Argentina",
+   "code": "AR",
+   "value": "1.25M"
+  },
+  {
+   "rank": 9,
+   "name": "South Africa",
+   "code": "ZA",
+   "value": "1.13M"
+  },
+  {
+   "rank": 10,
+   "name": "Portugal",
+   "code": "PT",
+   "value": "719K"
+  },
+  {
+   "rank": 11,
+   "name": "Romania",
+   "code": "RO",
+   "value": "530K"
+  },
+  {
+   "rank": 12,
+   "name": "Germany",
+   "code": "DE",
+   "value": "453K"
+  },
+  {
+   "rank": 13,
+   "name": "Russia",
+   "code": "RU",
+   "value": "450K"
+  },
+  {
+   "rank": 14,
+   "name": "Brazil",
+   "code": "BR",
+   "value": "348K"
+  },
+  {
+   "rank": 15,
+   "name": "Hungary",
+   "code": "HU",
+   "value": "310K"
+  },
+  {
+   "rank": 16,
+   "name": "Greece",
+   "code": "GR",
+   "value": "290K"
+  },
+  {
+   "rank": 17,
+   "name": "Turkey",
+   "code": "TR",
+   "value": "267K"
+  },
+  {
+   "rank": 18,
+   "name": "New Zealand",
+   "code": "NZ",
+   "value": "266K"
+  },
+  {
+   "rank": 19,
+   "name": "Austria",
+   "code": "AT",
+   "value": "246K"
+  },
+  {
+   "rank": 20,
+   "name": "Moldova",
+   "code": "MD",
+   "value": "168K"
+  },
+  {
+   "rank": 21,
+   "name": "Georgia",
+   "code": "GE",
+   "value": "120K"
+  },
+  {
+   "rank": 22,
+   "name": "North Macedonia",
+   "code": "MK",
+   "value": "94K"
+  },
+  {
+   "rank": 23,
+   "name": "Bulgaria",
+   "code": "BG",
+   "value": "82K"
+  },
+  {
+   "rank": 24,
+   "name": "Peru",
+   "code": "PE",
+   "value": "81K"
+  },
+  {
+   "rank": 25,
+   "name": "Uruguay",
+   "code": "UY",
+   "value": "75K"
+  },
+  {
+   "rank": 26,
+   "name": "Ukraine",
+   "code": "UA",
+   "value": "68K"
+  },
+  {
+   "rank": 27,
+   "name": "Croatia",
+   "code": "HR",
+   "value": "66K"
+  },
+  {
+   "rank": 28,
+   "name": "Canada",
+   "code": "CA",
+   "value": "65K"
+  },
+  {
+   "rank": 29,
+   "name": "Switzerland",
+   "code": "CH",
+   "value": "61K"
+  },
+  {
+   "rank": 30,
+   "name": "Czech Republic",
+   "code": "CZ",
+   "value": "59K"
+  }
+ ]
+}
