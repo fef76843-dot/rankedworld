@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🐄 TOP 30 COUNTRIES WITH THE MOST CATTLE — 2024 🥩",
+  "mascot": "🐄"
+ },
+ "chart": {
+  "headline": "Top 30 countries with the most [cattle]",
+  "subtitle": "Cattle head count, millions, 2024",
+  "intro": "",
+  "note": "**Did you know?** Brazil has about 238M cattle, the most of any country and far ahead of #2 India (195M)."
+ },
+ "badge": "flag",
+ "source": "FAO FAOSTAT (2024) via Our World in Data",
+ "caption": "Which country has the most cows? 🐄 Did you guess Brazil? 👇",
+ "extra_hashtags": [
+  "#cattle",
+  "#cows",
+  "#farming",
+  "#livestock",
+  "#countries"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Brazil",
+   "code": "BR",
+   "value": "238.2M"
+  },
+  {
+   "rank": 2,
+   "name": "India",
+   "code": "IN",
+   "value": "194.8M"
+  },
+  {
+   "rank": 3,
+   "name": "USA",
+   "code": "US",
+   "value": "87.2M"
+  },
+  {
+   "rank": 4,
+   "name": "Ethiopia",
+   "code": "ET",
+   "value": "71.9M"
+  },
+  {
+   "rank": 5,
+   "name": "China",
+   "code": "CN",
+   "value": "70.3M"
+  },
+  {
+   "rank": 6,
+   "name": "Pakistan",
+   "code": "PK",
+   "value": "57.5M"
+  },
+  {
+   "rank": 7,
+   "name": "Argentina",
+   "code": "AR",
+   "value": "52.8M"
+  },
+  {
+   "rank": 8,
+   "name": "Chad",
+   "code": "TD",
+   "value": "39.6M"
+  },
+  {
+   "rank": 9,
+   "name": "Tanzania",
+   "code": "TZ",
+   "value": "39.1M"
+  },
+  {
+   "rank": 10,
+   "name": "Mexico",
+   "code": "MX",
+   "value": "36.9M"
+  },
+  {
+   "rank": 11,
+   "name": "Sudan",
+   "code": "SD",
+   "value": "31.3M"
+  },
+  {
+   "rank": 12,
+   "name": "Australia",
+   "code": "AU",
+   "value": "30.4M"
+  },
+  {
+   "rank": 13,
+   "name": "Colombia",
+   "code": "CO",
+   "value": "30.3M"
+  },
+  {
+   "rank": 14,
+   "name": "Bangladesh",
+   "code": "BD",
+   "value": "25.0M"
+  },
+  {
+   "rank": 15,
+   "name": "Kenya",
+   "code": "KE",
+   "value": "22.4M"
+  },
+  {
+   "rank": 16,
+   "name": "Nigeria",
+   "code": "NG",
+   "value": "20.9M"
+  },
+  {
+   "rank": 17,
+   "name": "Niger",
+   "code": "NE",
+   "value": "20.4M"
+  },
+  {
+   "rank": 18,
+   "name": "Indonesia",
+   "code": "ID",
+   "value": "18.1M"
+  },
+  {
+   "rank": 19,
+   "name": "Russia",
+   "code": "RU",
+   "value": "17.4M"
+  },
+  {
+   "rank": 20,
+   "name": "Turkey",
+   "code": "TR",
+   "value": "16.8M"
+  },
+  {
+   "rank": 21,
+   "name": "France",
+   "code": "FR",
+   "value": "16.5M"
+  },
+  {
+   "rank": 22,
+   "name": "Venezuela",
+   "code": "VE",
+   "value": "15.7M"
+  },
+  {
+   "rank": 23,
+   "name": "Uganda",
+   "code": "UG",
+   "value": "14.7M"
+  },
+  {
+   "rank": 24,
+   "name": "Uzbekistan",
+   "code": "UZ",
+   "value": "14.4M"
+  },
+  {
+   "rank": 25,
+   "name": "South Sudan",
+   "code": "SS",
+   "value": "14.3M"
+  },
+  {
+   "rank": 26,
+   "name": "Mali",
+   "code": "ML",
+   "value": "14.0M"
+  },
+  {
+   "rank": 27,
+   "name": "Paraguay",
+   "code": "PY",
+   "value": "13.6M"
+  },
+  {
+   "rank": 28,
+   "name": "South Africa",
+   "code": "ZA",
+   "value": "12.1M"
+  },
+  {
+   "rank": 29,
+   "name": "Uruguay",
+   "code": "UY",
+   "value": "12.0M"
+  },
+  {
+   "rank": 30,
+   "name": "Bolivia",
+   "code": "BO",
+   "value": "11.2M"
+  }
+ ]
+}
