@@ -186,3 +186,5 @@
 | 15:04 | loop-20261206-192 | Rings/lava/♪ All I Want for Christmas Is You - Mariah Carey | v_inbox_file~v2.7721031024045721613 | uploaded draft (satisfy); len 49.8s; harvested 0; waiting_for_drop 0 |
 | 15:04 | loop-20261204-080 | D/Thread Clash/♪ - | v_inbox_file~v2.7721031099937474574 | uploaded draft (d) |
 | 17:14 | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty, nothing waiting_for_drop |
+| 2026-12-19 19:05 | loop-20261206-198 | Rings/rosegold/♪ Just the Two of Us | v_inbox_file~v2.7721092947533400094 | draft; harvested 0; 26.0s |
+| 2026-12-19 19:05 | loop-20261204-085 | D/Rings/♪ Right Round | v_inbox_file~v2.7721092981440268302 | draft |

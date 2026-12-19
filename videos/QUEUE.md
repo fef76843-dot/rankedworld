@@ -66,7 +66,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261206-201 | Rings 1000 / candy | lyricstiktok_mp3 (23).mp3 | UPLOADED | 2026-12-09 19:14 |
 | loop-20261206-200 | Thread Clash (Hungary, Madagascar, Netherlands, Cameroon) / cyber | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RETIRED |  |
 | loop-20261206-199 | Elimination (Indonesia, France, Cameroon, Tunisia, Canada…) / rubis | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RETIRED |  |
-| loop-20261206-198 | Rings 3000 / rosegold | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | READY |  |
+| loop-20261206-198 | Rings 3000 / rosegold | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | UPLOADED | 2026-12-19 19:04 |
 | loop-20261206-197 | Rings 3000 / lava | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | UPLOADED | 2026-12-09 15:13 |
 | loop-20261206-196 | Rings 3000 / cyber | prom dress - mxmtoon | READY |  |
 | loop-20261206-195 | Rings 3000 / holo | prom dress - mxmtoon | UPLOADED | 2026-12-15 01:15 |
@@ -179,7 +179,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261204-088 | Thread Clash (Ivory Coast, Turkey, Algeria, Ireland) / pastel | Right Round - Flo Rida Feat. Ke$ha | RETIRED |  |
 | loop-20261204-087 | Elimination (Belgium, Estonia, India, Italy, Switzerland…) / rosegold | Right Round - Flo Rida Feat. Ke$ha | RETIRED |  |
 | loop-20261204-086 | Rings 3000 / glace | Right Round - Flo Rida Feat. Ke$ha | RETIRED |  |
-| loop-20261204-085 | Rings 3000 / cyber | Right Round - Flo Rida Feat. Ke$ha | RETIRED |  |
+| loop-20261204-085 | Rings 3000 / cyber | Right Round - Flo Rida Feat. Ke$ha | UPLOADED | 2026-12-19 19:04 |
 | loop-20261204-084 | Thread Clash (Pakistan, Argentina, Peru, DR Congo) / cosmos | 平日の喧騒 - Anna marie izquierdo | RETIRED |  |
 | loop-20261204-083 | Elimination (Netherlands, Guinea, Canada, Brazil, Costa Rica…) / rosegold | 平日の喧騒 - Anna marie izquierdo | UPLOADED | 2026-12-18 19:04 |
 | loop-20261204-082 | Rings 1000 / glace | 平日の喧騒 - Anna marie izquierdo | RETIRED |  |
