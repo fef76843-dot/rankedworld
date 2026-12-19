@@ -1,0 +1,204 @@
+{
+  "title_card": {
+    "text": "👶 TOP 30 HIGHEST BIRTH RATES IN THE WORLD — 2023 🍼",
+    "mascot": "👶"
+  },
+  "chart": {
+    "headline": "Top 30 countries with the [highest birth rates]",
+    "subtitle": "Births per 1,000 people, 2023 est.",
+    "intro": "",
+    "note": "**Did you know?** 28 of the top 30 are in Africa (only Afghanistan and Timor-Leste are not). Niger tops the list at 46.86 births per 1,000 people."
+  },
+  "badge": "flag",
+  "source": "CIA World Factbook (2023 est.) via Wikipedia",
+  "caption": "Which countries have the most babies? 👶 Did you expect #1? 👇",
+  "extra_hashtags": [
+    "#birthrate",
+    "#population",
+    "#countries",
+    "#demographics",
+    "#babies"
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "name": "Niger",
+      "code": "NE",
+      "value": "46.86"
+    },
+    {
+      "rank": 2,
+      "name": "Angola",
+      "code": "AO",
+      "value": "41.42"
+    },
+    {
+      "rank": 3,
+      "name": "Benin",
+      "code": "BJ",
+      "value": "40.72"
+    },
+    {
+      "rank": 4,
+      "name": "Mali",
+      "code": "ML",
+      "value": "40.54"
+    },
+    {
+      "rank": 5,
+      "name": "Uganda",
+      "code": "UG",
+      "value": "40.27"
+    },
+    {
+      "rank": 6,
+      "name": "Chad",
+      "code": "TD",
+      "value": "39.85"
+    },
+    {
+      "rank": 7,
+      "name": "DR Congo",
+      "code": "CD",
+      "value": "39.64"
+    },
+    {
+      "rank": 8,
+      "name": "Somalia",
+      "code": "SO",
+      "value": "37.71"
+    },
+    {
+      "rank": 9,
+      "name": "South Sudan",
+      "code": "SS",
+      "value": "37.07"
+    },
+    {
+      "rank": 10,
+      "name": "Mozambique",
+      "code": "MZ",
+      "value": "36.94"
+    },
+    {
+      "rank": 11,
+      "name": "Liberia",
+      "code": "LR",
+      "value": "36.26"
+    },
+    {
+      "rank": 12,
+      "name": "Guinea-Bissau",
+      "code": "GW",
+      "value": "36.25"
+    },
+    {
+      "rank": 13,
+      "name": "Guinea",
+      "code": "GN",
+      "value": "35.47"
+    },
+    {
+      "rank": 14,
+      "name": "Cameroon",
+      "code": "CM",
+      "value": "35.13"
+    },
+    {
+      "rank": 15,
+      "name": "Burundi",
+      "code": "BI",
+      "value": "34.87"
+    },
+    {
+      "rank": 16,
+      "name": "Afghanistan",
+      "code": "AF",
+      "value": "34.79"
+    },
+    {
+      "rank": 17,
+      "name": "Zambia",
+      "code": "ZM",
+      "value": "34.48"
+    },
+    {
+      "rank": 18,
+      "name": "Nigeria",
+      "code": "NG",
+      "value": "34.00"
+    },
+    {
+      "rank": 19,
+      "name": "Sudan",
+      "code": "SD",
+      "value": "33.32"
+    },
+    {
+      "rank": 20,
+      "name": "Tanzania",
+      "code": "TZ",
+      "value": "32.90"
+    },
+    {
+      "rank": 21,
+      "name": "Zimbabwe",
+      "code": "ZW",
+      "value": "32.77"
+    },
+    {
+      "rank": 22,
+      "name": "Burkina Faso",
+      "code": "BF",
+      "value": "32.71"
+    },
+    {
+      "rank": 23,
+      "name": "Central African Rep.",
+      "code": "CF",
+      "value": "32.37"
+    },
+    {
+      "rank": 24,
+      "name": "Congo",
+      "code": "CG",
+      "value": "31.55"
+    },
+    {
+      "rank": 25,
+      "name": "Sierra Leone",
+      "code": "SL",
+      "value": "31.49"
+    },
+    {
+      "rank": 26,
+      "name": "Togo",
+      "code": "TG",
+      "value": "31.39"
+    },
+    {
+      "rank": 27,
+      "name": "Senegal",
+      "code": "SN",
+      "value": "30.84"
+    },
+    {
+      "rank": 28,
+      "name": "Timor-Leste",
+      "code": "TL",
+      "value": "30.36"
+    },
+    {
+      "rank": 29,
+      "name": "Ethiopia",
+      "code": "ET",
+      "value": "29.97"
+    },
+    {
+      "rank": 30,
+      "name": "Equatorial Guinea",
+      "code": "GQ",
+      "value": "29.46"
+    }
+  ]
+}

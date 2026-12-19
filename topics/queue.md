@@ -83,7 +83,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [~] Countries with the most sheep (skipped: no clean ranked table on Wikipedia or OWID)
 - [~] Countries with the tallest people (skipped: Wikipedia table unsorted, mixed methods and years)
 - [~] Countries with the shortest people (skipped: same height-table problem as tallest)
-- [ ] Countries with the highest birth rates
+- [x] Countries with the highest birth rates (highest-birth-rates)
 - [ ] Countries with the lowest birth rates
 - [ ] Countries with the biggest diaspora abroad
 - [ ] Countries with the most immigrants
