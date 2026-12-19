@@ -1,0 +1,204 @@
+{
+  "title_card": {
+    "text": "👵 TOP 30 LOWEST BIRTH RATES IN THE WORLD — 2023 📉",
+    "mascot": "👵"
+  },
+  "chart": {
+    "headline": "Top 30 countries with the [lowest birth rates]",
+    "subtitle": "Births per 1,000 people, 2023 est.",
+    "intro": "",
+    "note": "**Did you know?** Most of the 30 are in Europe or East Asia. Monaco has the lowest rate at 6.61 births per 1,000 people."
+  },
+  "badge": "flag",
+  "source": "CIA World Factbook (2023 est.) via Wikipedia",
+  "caption": "Where are the fewest babies born? 📉 Is your country on the list? 👇",
+  "extra_hashtags": [
+    "#birthrate",
+    "#population",
+    "#countries",
+    "#demographics",
+    "#europe"
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "name": "Monaco",
+      "code": "MC",
+      "value": "6.61"
+    },
+    {
+      "rank": 2,
+      "name": "Andorra",
+      "code": "AD",
+      "value": "6.87"
+    },
+    {
+      "rank": 3,
+      "name": "Japan",
+      "code": "JP",
+      "value": "6.90"
+    },
+    {
+      "rank": 4,
+      "name": "South Korea",
+      "code": "KR",
+      "value": "6.95"
+    },
+    {
+      "rank": 5,
+      "name": "Italy",
+      "code": "IT",
+      "value": "7.00"
+    },
+    {
+      "rank": 6,
+      "name": "Spain",
+      "code": "ES",
+      "value": "7.12"
+    },
+    {
+      "rank": 7,
+      "name": "Taiwan",
+      "code": "TW",
+      "value": "7.33"
+    },
+    {
+      "rank": 8,
+      "name": "Greece",
+      "code": "GR",
+      "value": "7.52"
+    },
+    {
+      "rank": 9,
+      "name": "Bulgaria",
+      "code": "BG",
+      "value": "7.97"
+    },
+    {
+      "rank": 10,
+      "name": "Portugal",
+      "code": "PT",
+      "value": "7.99"
+    },
+    {
+      "rank": 11,
+      "name": "Slovenia",
+      "code": "SI",
+      "value": "8.12"
+    },
+    {
+      "rank": 12,
+      "name": "Poland",
+      "code": "PL",
+      "value": "8.31"
+    },
+    {
+      "rank": 13,
+      "name": "Bosnia & Herz.",
+      "code": "BA",
+      "value": "8.31"
+    },
+    {
+      "rank": 14,
+      "name": "Czechia",
+      "code": "CZ",
+      "value": "8.43"
+    },
+    {
+      "rank": 15,
+      "name": "Estonia",
+      "code": "EE",
+      "value": "8.48"
+    },
+    {
+      "rank": 16,
+      "name": "Latvia",
+      "code": "LV",
+      "value": "8.50"
+    },
+    {
+      "rank": 17,
+      "name": "Hungary",
+      "code": "HU",
+      "value": "8.58"
+    },
+    {
+      "rank": 18,
+      "name": "Croatia",
+      "code": "HR",
+      "value": "8.60"
+    },
+    {
+      "rank": 19,
+      "name": "Romania",
+      "code": "RO",
+      "value": "8.63"
+    },
+    {
+      "rank": 20,
+      "name": "Slovakia",
+      "code": "SK",
+      "value": "8.78"
+    },
+    {
+      "rank": 21,
+      "name": "Ukraine",
+      "code": "UA",
+      "value": "8.79"
+    },
+    {
+      "rank": 22,
+      "name": "Serbia",
+      "code": "RS",
+      "value": "8.87"
+    },
+    {
+      "rank": 23,
+      "name": "Belarus",
+      "code": "BY",
+      "value": "8.87"
+    },
+    {
+      "rank": 24,
+      "name": "San Marino",
+      "code": "SM",
+      "value": "8.88"
+    },
+    {
+      "rank": 25,
+      "name": "Singapore",
+      "code": "SG",
+      "value": "8.94"
+    },
+    {
+      "rank": 26,
+      "name": "Germany",
+      "code": "DE",
+      "value": "9.02"
+    },
+    {
+      "rank": 27,
+      "name": "Lithuania",
+      "code": "LT",
+      "value": "9.09"
+    },
+    {
+      "rank": 28,
+      "name": "Russia",
+      "code": "RU",
+      "value": "9.22"
+    },
+    {
+      "rank": 29,
+      "name": "Qatar",
+      "code": "QA",
+      "value": "9.27"
+    },
+    {
+      "rank": 30,
+      "name": "Austria",
+      "code": "AT",
+      "value": "9.39"
+    }
+  ]
+}
