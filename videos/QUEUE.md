@@ -76,7 +76,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261206-191 | Rings 1000 / candy | All I Want for Christmas Is You - Mariah Carey | UPLOADED | 2026-12-09 01:13 |
 | loop-20261206-190 | Thread Clash (Canada, Finland, Switzerland, Indonesia) / neon | Prom Queen - Beach Bunny | RETIRED |  |
 | loop-20261206-189 | Elimination (Senegal, Finland, Costa Rica, Ivory Coast, Indonesia…) / aurore | Prom Queen - Beach Bunny | RETIRED |  |
-| loop-20261206-188 | Rings 3000 / toxique | Prom Queen - Beach Bunny | READY |  |
+| loop-20261206-188 | Rings 3000 / toxique | Prom Queen - Beach Bunny | UPLOADED | 2026-12-19 01:03 |
 | loop-20261206-187 | Rings 1000 / cyber | Prom Queen - Beach Bunny | UPLOADED | 2026-12-08 19:15 |
 | loop-20261205-186 | Rings 3000 / cosmos | lyricstiktok_mp3 (10).mp3 | UPLOADED | 2026-12-18 19:04 |
 | loop-20261205-185 | Rings 1000 / glace | lyricstiktok_mp3 (10).mp3 | UPLOADED | 2026-12-08 15:14 |
@@ -191,7 +191,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-076 | Thread Clash (Nigeria, Guinea, Iceland, France) / sunset | Headlock - Imogen Heap | RETIRED |  |
 | loop-20261203-075 | Elimination (England, DR Congo, Congo, Guinea, Morocco…) / pastel | Headlock - Imogen Heap | RETIRED |  |
 | loop-20261203-074 | Rings 1000 / cyber | Headlock - Imogen Heap | RETIRED |  |
-| loop-20261203-073 | Rings 3000 / forest | Headlock - Imogen Heap | RETIRED |  |
+| loop-20261203-073 | Rings 3000 / forest | Headlock - Imogen Heap | UPLOADED | 2026-12-19 01:03 |
 | loop-20261203-072 | Thread Clash (Switzerland, UK, Chile, Bulgaria) / rubis | Demons (Slow + Reverb) - Ashton Wolf | RETIRED |  |
 | loop-20261203-071 | Elimination (Bulgaria, Pakistan, Estonia, Japan, Peru…) / pastel | Demons (Slow + Reverb) - Ashton Wolf | RETIRED |  |
 | loop-20261203-070 | Rings 1000 / glace | Demons (Slow + Reverb) - Ashton Wolf | RETIRED |  |
