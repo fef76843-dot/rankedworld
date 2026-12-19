@@ -85,10 +85,10 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [~] Countries with the shortest people (skipped: same height-table problem as tallest)
 - [x] Countries with the highest birth rates (highest-birth-rates)
 - [x] Countries with the lowest birth rates (lowest-birth-rates)
-- [ ] Countries with the biggest diaspora abroad
-- [ ] Countries with the most immigrants
+- [~] Countries with the biggest diaspora abroad (skipped: no sorted Wikipedia table)
+- [~] Countries with the most immigrants (skipped: Wikipedia table unsorted)
 - [ ] Countries with the highest share of immigrants
-- [ ] Countries hosting the most refugees
+- [~] Countries hosting the most refugees (skipped: Wikipedia table unsorted)
 - [ ] Countries with the most top-ranked universities
 - [ ] Countries sending the most students abroad
 - [ ] Countries with the best English skills (non-native)

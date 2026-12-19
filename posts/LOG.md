@@ -54,3 +54,4 @@
 | 2026-12-18 19:35 | - | - | - | No draft: hit 3-skip limit (sheep: no clean table; tallest and shortest people: Wikipedia height table unsorted/mixed). Next run starts at highest birth rates |
 | 2026-12-19 01:32 | highest-birth-rates | CIA World Factbook (2023 est.) via Wikipedia | p_inbox_url~v2.7720821792583862302 | SEND_TO_USER_INBOX |
 | 2026-12-19 15:33 | lowest-birth-rates | CIA World Factbook (2023 est.) via Wikipedia | p_inbox_url~v2.7721038335309334542 | SEND_TO_USER_INBOX |
+| 2026-12-19 19:31 | - | - | - | No draft: hit 3-skip limit (diaspora: no sorted table; most immigrants + refugees hosted: Wikipedia tables alphabetical). Idea: allow OWID/UN DESA/UNHCR data sites; 'highest share of immigrants' likely same issue |
