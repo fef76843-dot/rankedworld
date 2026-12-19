@@ -72,7 +72,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261206-195 | Rings 3000 / holo | prom dress - mxmtoon | UPLOADED | 2026-12-15 01:15 |
 | loop-20261206-194 | Thread Clash (Sweden, Argentina, Pakistan, DR Congo) / neon | All I Want for Christmas Is You - Mariah Carey | RETIRED |  |
 | loop-20261206-193 | Elimination (Hungary, Romania, Sweden, Thailand, Greece…) / forest | All I Want for Christmas Is You - Mariah Carey | RETIRED |  |
-| loop-20261206-192 | Rings 3000 / lava | All I Want for Christmas Is You - Mariah Carey | READY |  |
+| loop-20261206-192 | Rings 3000 / lava | All I Want for Christmas Is You - Mariah Carey | UPLOADED | 2026-12-19 15:04 |
 | loop-20261206-191 | Rings 1000 / candy | All I Want for Christmas Is You - Mariah Carey | UPLOADED | 2026-12-09 01:13 |
 | loop-20261206-190 | Thread Clash (Canada, Finland, Switzerland, Indonesia) / neon | Prom Queen - Beach Bunny | RETIRED |  |
 | loop-20261206-189 | Elimination (Senegal, Finland, Costa Rica, Ivory Coast, Indonesia…) / aurore | Prom Queen - Beach Bunny | RETIRED |  |
@@ -184,7 +184,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261204-083 | Elimination (Netherlands, Guinea, Canada, Brazil, Costa Rica…) / rosegold | 平日の喧騒 - Anna marie izquierdo | UPLOADED | 2026-12-18 19:04 |
 | loop-20261204-082 | Rings 1000 / glace | 平日の喧騒 - Anna marie izquierdo | RETIRED |  |
 | loop-20261204-081 | Rings 3000 / rubis | 平日の喧騒 - Anna marie izquierdo | RETIRED |  |
-| loop-20261204-080 | Thread Clash (Tunisia, South Korea, Netherlands, South Africa) / ocean | lyricstiktok_mp3 (10).mp3 | RETIRED |  |
+| loop-20261204-080 | Thread Clash (Tunisia, South Korea, Netherlands, South Africa) / ocean | lyricstiktok_mp3 (10).mp3 | UPLOADED | 2026-12-19 15:04 |
 | loop-20261204-079 | Elimination (Brazil, Thailand, Belgium, Mexico, Turkey…) / pastel | lyricstiktok_mp3 (10).mp3 | RETIRED |  |
 | loop-20261204-078 | Rings 1000 / amethyste | lyricstiktok_mp3 (10).mp3 | RETIRED |  |
 | loop-20261204-077 | Rings 3000 / rubis | lyricstiktok_mp3 (10).mp3 | RETIRED |  |

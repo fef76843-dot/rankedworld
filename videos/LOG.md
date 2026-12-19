@@ -183,3 +183,5 @@
 | 07:10 UTC | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty, 0 waiting_for_drop |
 | 10:09 UTC | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty, nothing waiting |
 | 2026-12-19 13:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty, 0 waiting_for_drop |
+| 15:04 | loop-20261206-192 | Rings/lava/♪ All I Want for Christmas Is You - Mariah Carey | v_inbox_file~v2.7721031024045721613 | uploaded draft (satisfy); len 49.8s; harvested 0; waiting_for_drop 0 |
+| 15:04 | loop-20261204-080 | D/Thread Clash/♪ - | v_inbox_file~v2.7721031099937474574 | uploaded draft (d) |
