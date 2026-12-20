@@ -189,3 +189,5 @@
 | 2026-12-19 19:05 | loop-20261206-198 | Rings/rosegold/♪ Just the Two of Us | v_inbox_file~v2.7721092947533400094 | draft; harvested 0; 26.0s |
 | 2026-12-19 19:05 | loop-20261204-085 | D/Rings/♪ Right Round | v_inbox_file~v2.7721092981440268302 | draft |
 | 22:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty |
+| 01:04 UTC | loop-20261206-202 | Rings/rosegold/♪ - | v_inbox_file~v2.7721185709825984526 | draft uploaded; harvested 0; sound vault empty, pregen 0 |
+| 01:04 UTC | loop-20261204-089 | D/Rings/♪ Love Yourself (Slowed) | v_inbox_file~v2.7721185729346340877 | draft uploaded (old pool) |
