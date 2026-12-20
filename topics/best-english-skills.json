@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🗣️ TOP 30 BEST ENGLISH SKILLS (NON-NATIVE) IN THE WORLD — 2026 🇬🇧",
+  "mascot": "💬"
+ },
+ "chart": {
+  "headline": "Top 30 [best English skills] in the world",
+  "subtitle": "EF EPI score, 2026",
+  "intro": "",
+  "note": "**Did you know?** Sweden leads with 615, and Poland and Zimbabwe tie at 587 — 4 African countries make the top 21."
+ },
+ "badge": "flag",
+ "source": "EF Education First, English Proficiency Index (2026) via Wikipedia",
+ "caption": "Which country speaks the best English as a second language? 🗣️ Is yours in the top 30? 👇",
+ "extra_hashtags": [
+  "#english",
+  "#languages",
+  "#learnenglish",
+  "#countries",
+  "#education"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Sweden",
+   "code": "SE",
+   "value": "615"
+  },
+  {
+   "rank": 2,
+   "name": "Austria",
+   "code": "AT",
+   "value": "613"
+  },
+  {
+   "rank": 3,
+   "name": "Denmark",
+   "code": "DK",
+   "value": "612"
+  },
+  {
+   "rank": 4,
+   "name": "Germany",
+   "code": "DE",
+   "value": "611"
+  },
+  {
+   "rank": 5,
+   "name": "Netherlands",
+   "code": "NL",
+   "value": "609"
+  },
+  {
+   "rank": 6,
+   "name": "Croatia",
+   "code": "HR",
+   "value": "608"
+  },
+  {
+   "rank": 7,
+   "name": "Portugal",
+   "code": "PT",
+   "value": "605"
+  },
+  {
+   "rank": 8,
+   "name": "Norway",
+   "code": "NO",
+   "value": "603"
+  },
+  {
+   "rank": 9,
+   "name": "Belgium",
+   "code": "BE",
+   "value": "597"
+  },
+  {
+   "rank": 10,
+   "name": "Greece",
+   "code": "GR",
+   "value": "595"
+  },
+  {
+   "rank": 11,
+   "name": "Slovakia",
+   "code": "SK",
+   "value": "594"
+  },
+  {
+   "rank": 12,
+   "name": "Romania",
+   "code": "RO",
+   "value": "593"
+  },
+  {
+   "rank": 13,
+   "name": "Latvia",
+   "code": "LV",
+   "value": "592"
+  },
+  {
+   "rank": 14,
+   "name": "South Africa",
+   "code": "ZA",
+   "value": "588"
+  },
+  {
+   "rank": 15,
+   "name": "Poland",
+   "code": "PL",
+   "value": "587"
+  },
+  {
+   "rank": 16,
+   "name": "Zimbabwe",
+   "code": "ZW",
+   "value": "587"
+  },
+  {
+   "rank": 17,
+   "name": "Finland",
+   "code": "FI",
+   "value": "586"
+  },
+  {
+   "rank": 18,
+   "name": "Hungary",
+   "code": "HU",
+   "value": "585"
+  },
+  {
+   "rank": 19,
+   "name": "Bulgaria",
+   "code": "BG",
+   "value": "583"
+  },
+  {
+   "rank": 20,
+   "name": "Kenya",
+   "code": "KE",
+   "value": "582"
+  },
+  {
+   "rank": 21,
+   "name": "Nigeria",
+   "code": "NG",
+   "value": "578"
+  },
+  {
+   "rank": 22,
+   "name": "Serbia",
+   "code": "RS",
+   "value": "577"
+  },
+  {
+   "rank": 23,
+   "name": "Malaysia",
+   "code": "MY",
+   "value": "574"
+  },
+  {
+   "rank": 24,
+   "name": "Czechia",
+   "code": "CZ",
+   "value": "569"
+  },
+  {
+   "rank": 25,
+   "name": "Philippines",
+   "code": "PH",
+   "value": "565"
+  },
+  {
+   "rank": 26,
+   "name": "Argentina",
+   "code": "AR",
+   "value": "563"
+  },
+  {
+   "rank": 27,
+   "name": "Switzerland",
+   "code": "CH",
+   "value": "557"
+  },
+  {
+   "rank": 28,
+   "name": "Honduras",
+   "code": "HN",
+   "value": "554"
+  },
+  {
+   "rank": 29,
+   "name": "Lithuania",
+   "code": "LT",
+   "value": "552"
+  },
+  {
+   "rank": 30,
+   "name": "Uruguay",
+   "code": "UY",
+   "value": "547"
+  }
+ ]
+}
