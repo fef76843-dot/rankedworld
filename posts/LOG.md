@@ -55,3 +55,4 @@
 | 2026-12-19 01:32 | highest-birth-rates | CIA World Factbook (2023 est.) via Wikipedia | p_inbox_url~v2.7720821792583862302 | SEND_TO_USER_INBOX |
 | 2026-12-19 15:33 | lowest-birth-rates | CIA World Factbook (2023 est.) via Wikipedia | p_inbox_url~v2.7721038335309334542 | SEND_TO_USER_INBOX |
 | 2026-12-19 19:31 | - | - | - | No draft: hit 3-skip limit (diaspora: no sorted table; most immigrants + refugees hosted: Wikipedia tables alphabetical). Idea: allow OWID/UN DESA/UNHCR data sites; 'highest share of immigrants' likely same issue |
+| 2026-12-20 01:33 | best-english-skills | EF EPI (2026) via Wikipedia | p_inbox_url~v2.7721192984091363341 | SEND_TO_USER_INBOX (skipped immigrants share: Wikipedia table alphabetical) |
