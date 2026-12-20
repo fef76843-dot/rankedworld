@@ -1,3 +1,17 @@
+## 2026-12-20 11:05 PT — Rings
+```text
+Comment your song requests! | Song name: Royalty (Slowed) - slowed songs & Lethargic Sounds
+
+#rings #ballescape #satisfying #oddlysatisfying #asmr #satisfyingvideo #loop #relaxing #fyp #viral #foryou #foryoupage #xyzbca
+```
+
+## 2026-12-20 11:05 PT — D – Elimination
+```text
+Who will be the last to survive? 🌍
+
+#elimination #countryballs #marblerace #satisfying #oddlysatisfying #asmr #satisfyingvideo #loop #relaxing #fyp #viral #foryou #foryoupage #xyzbca
+```
+
 ## 2026-12-19 17:04 PT — Rings
 ```text
 Comment your song requests! 🎵

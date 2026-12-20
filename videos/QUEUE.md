@@ -58,7 +58,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261206-209 | Elimination (Switzerland, Argentina, Pakistan, Mexico, Thailand…) / neon | Way down We Go (Slowed Down Version) - KALEO | RETIRED |  |
 | loop-20261206-208 | Rings 3000 / holo | Way down We Go (Slowed Down Version) - KALEO | READY |  |
 | loop-20261206-207 | Rings 5000 / aurore | Way down We Go (Slowed Down Version) - KALEO | UPLOADED | 2026-12-10 15:13 |
-| loop-20261206-206 | Rings 5000 / rosegold | Royalty (Slowed) - slowed songs & Lethargic Sounds | READY |  |
+| loop-20261206-206 | Rings 5000 / rosegold | Royalty (Slowed) - slowed songs & Lethargic Sounds | UPLOADED | 2026-12-20 19:04 |
 | loop-20261206-205 | Rings 3000 / lava | Royalty (Slowed) - slowed songs & Lethargic Sounds | UPLOADED | 2026-12-10 01:13 |
 | loop-20261206-204 | Thread Clash (Denmark, Iceland, Jamaica, China) / holo | lyricstiktok_mp3 (23).mp3 | RETIRED |  |
 | loop-20261206-203 | Elimination (Poland, Jamaica, Guinea, Colombia, Norway…) / sunset | lyricstiktok_mp3 (23).mp3 | RETIRED |  |
@@ -169,7 +169,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261204-098 | Rings 3000 / cosmos | lyricstiktok_mp3 (23).mp3 | RETIRED |  |
 | loop-20261204-097 | Rings 3000 / cyber | lyricstiktok_mp3 (23).mp3 | RETIRED |  |
 | loop-20261204-096 | Thread Clash (Vietnam, India, Morocco, Finland) / pastel | lyricstiktok_mp3 (16).mp3 | RETIRED |  |
-| loop-20261204-095 | Elimination (Gabon, Bulgaria, Thailand, Tunisia, Nigeria…) / cosmos | lyricstiktok_mp3 (16).mp3 | RETIRED |  |
+| loop-20261204-095 | Elimination (Gabon, Bulgaria, Thailand, Tunisia, Nigeria…) / cosmos | lyricstiktok_mp3 (16).mp3 | UPLOADED | 2026-12-20 19:04 |
 | loop-20261204-094 | Rings 3000 / neon | lyricstiktok_mp3 (16).mp3 | RETIRED |  |
 | loop-20261204-093 | Rings 3000 / cyber | lyricstiktok_mp3 (16).mp3 | RETIRED |  |
 | loop-20261204-092 | Thread Clash (Spain, Denmark, Greece, Armenia) / holo | Love Yourself (Slowed) [Remix] - Music Factory | RETIRED |  |

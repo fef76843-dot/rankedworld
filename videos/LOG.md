@@ -192,3 +192,5 @@
 | 01:04 UTC | loop-20261206-202 | Rings/rosegold/♪ - | v_inbox_file~v2.7721185709825984526 | draft uploaded; harvested 0; sound vault empty, pregen 0 |
 | 01:04 UTC | loop-20261204-089 | D/Rings/♪ Love Yourself (Slowed) | v_inbox_file~v2.7721185729346340877 | draft uploaded (old pool) |
 | 2026-12-20 04:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; sound vault empty (0 sounds, 0 waiting_for_drop) |
+| 2026-12-20 19:05 | loop-20261206-206 | Rings/rosegold/♪ Royalty (Slowed) | v_inbox_file~v2.7721463933370042382 | draft uploaded; harvested 0; length 101.3s; login via email |
+| 2026-12-20 19:05 | loop-20261204-095 | D/Elimination/♪ - | v_inbox_file~v2.7721463971286419470 | draft uploaded |

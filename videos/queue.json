@@ -3254,13 +3254,17 @@
    "extra": {
     "names": "Gabon, Bulgaria, Thailand, Tunisia, Nigeria, Armenia, Norway, Argentina, Poland, Belgium, Indonesia, Ghana"
    },
+   "pool": "old",
+   "posted_at": "2026-12-20 19:04",
+   "posted_day": "2026-12-20",
+   "publish_id": "v_inbox_file~v2.7721463971286419470",
    "raw_len": 61.95,
    "render_id": "9e3c326274a74b95b78d3635e68533a5",
    "rings": null,
    "slug": "loop-20261204-095",
    "song": null,
    "sound": "lyricstiktok_mp3 (16).mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "elimination",
    "theme": "cosmos"
   },
@@ -6496,13 +6500,17 @@
     "rings": 5000
    },
    "music_start": 0.0,
+   "pool": "main",
+   "posted_at": "2026-12-20 19:04",
+   "posted_day": "2026-12-20",
+   "publish_id": "v_inbox_file~v2.7721463933370042382",
    "raw_len": 101.3,
    "render_id": "63bd90a61ea345e8aae2ed90e429ac84",
    "rings": 5000,
    "slug": "loop-20261206-206",
    "song": "Royalty (Slowed) - slowed songs & Lethargic Sounds",
    "sound": "lyricstiktok_mp3 (1).mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "rosegold"
   },
