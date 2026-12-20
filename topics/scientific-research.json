@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🔬 TOP 30 COUNTRIES PUBLISHING THE MOST SCIENCE IN THE WORLD — 2025 🧪",
+  "mascot": "🔬"
+ },
+ "chart": {
+  "headline": "Top 30 countries publishing the [most science] in the world",
+  "subtitle": "Nature Index Share, 2025",
+  "intro": "",
+  "note": "**Did you know?** China's Share (52.7K) is roughly double the United States' (26.0K). Nature Index tracks articles in elite natural-science journals."
+ },
+ "badge": "flag",
+ "source": "Springer Nature, Nature Index Country/territory tables (2026 edition, 2025 data) via Wikipedia",
+ "caption": "Which country leads the world in science? 🔬 Is yours in the top 30? 👇",
+ "extra_hashtags": [
+  "#science",
+  "#research",
+  "#natureindex",
+  "#countries",
+  "#education"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "China",
+   "code": "CN",
+   "value": "52.7K"
+  },
+  {
+   "rank": 2,
+   "name": "United States",
+   "code": "US",
+   "value": "26.0K"
+  },
+  {
+   "rank": 3,
+   "name": "Germany",
+   "code": "DE",
+   "value": "5.8K"
+  },
+  {
+   "rank": 4,
+   "name": "United Kingdom",
+   "code": "GB",
+   "value": "4.8K"
+  },
+  {
+   "rank": 5,
+   "name": "Japan",
+   "code": "JP",
+   "value": "3.9K"
+  },
+  {
+   "rank": 6,
+   "name": "France",
+   "code": "FR",
+   "value": "2.9K"
+  },
+  {
+   "rank": 7,
+   "name": "South Korea",
+   "code": "KR",
+   "value": "2.8K"
+  },
+  {
+   "rank": 8,
+   "name": "India",
+   "code": "IN",
+   "value": "2.4K"
+  },
+  {
+   "rank": 9,
+   "name": "Canada",
+   "code": "CA",
+   "value": "2.4K"
+  },
+  {
+   "rank": 10,
+   "name": "Australia",
+   "code": "AU",
+   "value": "1.9K"
+  },
+  {
+   "rank": 11,
+   "name": "Italy",
+   "code": "IT",
+   "value": "1.9K"
+  },
+  {
+   "rank": 12,
+   "name": "Spain",
+   "code": "ES",
+   "value": "1.9K"
+  },
+  {
+   "rank": 13,
+   "name": "Switzerland",
+   "code": "CH",
+   "value": "1.8K"
+  },
+  {
+   "rank": 14,
+   "name": "Netherlands",
+   "code": "NL",
+   "value": "1.5K"
+  },
+  {
+   "rank": 15,
+   "name": "Sweden",
+   "code": "SE",
+   "value": "1.0K"
+  },
+  {
+   "rank": 16,
+   "name": "Singapore",
+   "code": "SG",
+   "value": "900"
+  },
+  {
+   "rank": 17,
+   "name": "Denmark",
+   "code": "DK",
+   "value": "827"
+  },
+  {
+   "rank": 18,
+   "name": "Taiwan",
+   "code": "TW",
+   "value": "752"
+  },
+  {
+   "rank": 19,
+   "name": "Israel",
+   "code": "IL",
+   "value": "708"
+  },
+  {
+   "rank": 20,
+   "name": "Belgium",
+   "code": "BE",
+   "value": "688"
+  },
+  {
+   "rank": 21,
+   "name": "Austria",
+   "code": "AT",
+   "value": "580"
+  },
+  {
+   "rank": 22,
+   "name": "Brazil",
+   "code": "BR",
+   "value": "564"
+  },
+  {
+   "rank": 23,
+   "name": "Poland",
+   "code": "PL",
+   "value": "528"
+  },
+  {
+   "rank": 24,
+   "name": "Russia",
+   "code": "RU",
+   "value": "463"
+  },
+  {
+   "rank": 25,
+   "name": "Finland",
+   "code": "FI",
+   "value": "436"
+  },
+  {
+   "rank": 26,
+   "name": "Iran",
+   "code": "IR",
+   "value": "377"
+  },
+  {
+   "rank": 27,
+   "name": "Norway",
+   "code": "NO",
+   "value": "372"
+  },
+  {
+   "rank": 28,
+   "name": "Czechia",
+   "code": "CZ",
+   "value": "369"
+  },
+  {
+   "rank": 29,
+   "name": "Turkey",
+   "code": "TR",
+   "value": "318"
+  },
+  {
+   "rank": 30,
+   "name": "Portugal",
+   "code": "PT",
+   "value": "297"
+  }
+ ]
+}
