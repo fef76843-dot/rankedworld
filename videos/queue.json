@@ -3324,13 +3324,17 @@
    "extra": {
     "rings": 3000
    },
+   "pool": "old",
+   "posted_at": "2026-12-21 15:04",
+   "posted_day": "2026-12-21",
+   "publish_id": "v_inbox_file~v2.7721773333352613919",
    "raw_len": 59.03,
    "render_id": "e9cc785f02e84491b0acdbf5c00d0271",
    "rings": 3000,
    "slug": "loop-20261204-097",
    "song": null,
    "sound": "lyricstiktok_mp3 (23).mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "cyber"
   },
@@ -6677,13 +6681,17 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "pool": "main",
+   "posted_at": "2026-12-21 15:04",
+   "posted_day": "2026-12-21",
+   "publish_id": "v_inbox_file~v2.7721773184646809631",
    "raw_len": 45.27,
    "render_id": "8b1a4f515e874e0b8a9a507c99126e51",
    "rings": 3000,
    "slug": "loop-20261206-212",
    "song": "All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey",
    "sound": "tiktok_mp3.mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "ocean"
   },

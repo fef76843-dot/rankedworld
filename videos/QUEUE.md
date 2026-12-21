@@ -52,7 +52,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261206-215 | Rings 3000 / aurore | Headlock - Imogen Heap | UPLOADED | 2026-12-11 01:14 |
 | loop-20261206-214 | Thread Clash (Spain, Belgium, Japan, Pakistan) / arctique | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RETIRED |  |
 | loop-20261206-213 | Elimination (Armenia, Chile, Gabon, Japan, Spain…) / rubis | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RETIRED |  |
-| loop-20261206-212 | Rings 3000 / ocean | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | READY |  |
+| loop-20261206-212 | Rings 3000 / ocean | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | UPLOADED | 2026-12-21 15:04 |
 | loop-20261206-211 | Rings 3000 / toxique | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | UPLOADED | 2026-12-10 19:13 |
 | loop-20261206-210 | Thread Clash (USA, Benin, Switzerland, Bulgaria) / glace | Way down We Go (Slowed Down Version) - KALEO | RETIRED |  |
 | loop-20261206-209 | Elimination (Switzerland, Argentina, Pakistan, Mexico, Thailand…) / neon | Way down We Go (Slowed Down Version) - KALEO | RETIRED |  |
@@ -167,7 +167,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261204-100 | Thread Clash (Senegal, Germany, Romania, Benin) / pastel | lyricstiktok_mp3 (23).mp3 | RETIRED |  |
 | loop-20261204-099 | Elimination (Ghana, Senegal, Congo, Switzerland, Indonesia…) / ocean | lyricstiktok_mp3 (23).mp3 | RETIRED |  |
 | loop-20261204-098 | Rings 3000 / cosmos | lyricstiktok_mp3 (23).mp3 | RETIRED |  |
-| loop-20261204-097 | Rings 3000 / cyber | lyricstiktok_mp3 (23).mp3 | RETIRED |  |
+| loop-20261204-097 | Rings 3000 / cyber | lyricstiktok_mp3 (23).mp3 | UPLOADED | 2026-12-21 15:04 |
 | loop-20261204-096 | Thread Clash (Vietnam, India, Morocco, Finland) / pastel | lyricstiktok_mp3 (16).mp3 | RETIRED |  |
 | loop-20261204-095 | Elimination (Gabon, Bulgaria, Thailand, Tunisia, Nigeria…) / cosmos | lyricstiktok_mp3 (16).mp3 | UPLOADED | 2026-12-20 19:04 |
 | loop-20261204-094 | Rings 3000 / neon | lyricstiktok_mp3 (16).mp3 | RETIRED |  |
