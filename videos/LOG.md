@@ -204,3 +204,5 @@
 | 2026-12-21 15:05 | loop-20261206-212 | Rings/ocean/♪ All I Want for Christmas Is You | v_inbox_file~v2.7721773184646809631 | draft ok; length 45.3s; harvested 0; no sounds waiting |
 | 2026-12-21 15:05 | loop-20261204-097 | D/Rings/♪ - | v_inbox_file~v2.7721773333352613919 | draft ok |
 | 17:09 | - | fill | - | submitted 0; harvested 0; sound vault empty (0 left, 0 waiting_for_drop) |
+| 2026-12-21 19:10 | loop-20261206-216 | Rings/candy/♪ Headlock - Imogen Heap | v_inbox_file~v2.7721834942904191007 | draft; harvested 0; len 27.0s; login via email |
+| 2026-12-21 19:10 | loop-20261204-105 | D/Rings/♪ Boom Clap - Charli xcx | v_inbox_file~v2.7721835062932785165 | draft |
