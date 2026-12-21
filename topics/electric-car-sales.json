@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "⚡ TOP 30 COUNTRIES WITH THE MOST ELECTRIC CAR SALES — 2025 🚗",
+  "mascot": "🔌"
+ },
+ "chart": {
+  "headline": "Top 30 countries with the [most electric car sales]",
+  "subtitle": "Plug-in share of new car sales, 2025",
+  "intro": "",
+  "note": "**Did you know?** Norway's plug-in share of new car sales rose from 6.1% in 2013 to 97.4% in 2025."
+ },
+ "badge": "flag",
+ "source": "National sales statistics (2025) via Wikipedia, Electric car use by country",
+ "caption": "Which country is going electric the fastest? ⚡ Is yours in the top 30? 👇",
+ "extra_hashtags": [
+  "#electriccars",
+  "#ev",
+  "#tesla",
+  "#cars",
+  "#countries"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Norway",
+   "code": "NO",
+   "value": "97.4%"
+  },
+  {
+   "rank": 2,
+   "name": "Nepal",
+   "code": "NP",
+   "value": "73.0%"
+  },
+  {
+   "rank": 3,
+   "name": "Denmark",
+   "code": "DK",
+   "value": "71.1%"
+  },
+  {
+   "rank": 4,
+   "name": "Sweden",
+   "code": "SE",
+   "value": "63.2%"
+  },
+  {
+   "rank": 5,
+   "name": "Iceland",
+   "code": "IS",
+   "value": "61.4%"
+  },
+  {
+   "rank": 6,
+   "name": "Ethiopia",
+   "code": "ET",
+   "value": "60.0%"
+  },
+  {
+   "rank": 7,
+   "name": "Finland",
+   "code": "FI",
+   "value": "56.8%"
+  },
+  {
+   "rank": 8,
+   "name": "Netherlands",
+   "code": "NL",
+   "value": "56.5%"
+  },
+  {
+   "rank": 9,
+   "name": "China",
+   "code": "CN",
+   "value": "54.0%"
+  },
+  {
+   "rank": 10,
+   "name": "Albania",
+   "code": "AL",
+   "value": "46.4%"
+  },
+  {
+   "rank": 11,
+   "name": "Singapore",
+   "code": "SG",
+   "value": "45.0%"
+  },
+  {
+   "rank": 12,
+   "name": "Belgium",
+   "code": "BE",
+   "value": "43.8%"
+  },
+  {
+   "rank": 13,
+   "name": "Portugal",
+   "code": "PT",
+   "value": "38.4%"
+  },
+  {
+   "rank": 14,
+   "name": "Vietnam",
+   "code": "VN",
+   "value": "36.8%"
+  },
+  {
+   "rank": 15,
+   "name": "United Kingdom",
+   "code": "GB",
+   "value": "34.6%"
+  },
+  {
+   "rank": 16,
+   "name": "Switzerland",
+   "code": "CH",
+   "value": "34.0%"
+  },
+  {
+   "rank": 17,
+   "name": "Ireland",
+   "code": "IE",
+   "value": "34.0%"
+  },
+  {
+   "rank": 18,
+   "name": "Romania",
+   "code": "RO",
+   "value": "31.8%"
+  },
+  {
+   "rank": 19,
+   "name": "Austria",
+   "code": "AT",
+   "value": "31.4%"
+  },
+  {
+   "rank": 20,
+   "name": "Germany",
+   "code": "DE",
+   "value": "30.0%"
+  },
+  {
+   "rank": 21,
+   "name": "France",
+   "code": "FR",
+   "value": "26.7%"
+  },
+  {
+   "rank": 22,
+   "name": "Thailand",
+   "code": "TH",
+   "value": "23.7%"
+  },
+  {
+   "rank": 23,
+   "name": "Uruguay",
+   "code": "UY",
+   "value": "20.2%"
+  },
+  {
+   "rank": 24,
+   "name": "Spain",
+   "code": "ES",
+   "value": "20.1%"
+  },
+  {
+   "rank": 25,
+   "name": "Israel",
+   "code": "IL",
+   "value": "20.0%"
+  },
+  {
+   "rank": 26,
+   "name": "Latvia",
+   "code": "LV",
+   "value": "19.3%"
+  },
+  {
+   "rank": 27,
+   "name": "Turkey",
+   "code": "TR",
+   "value": "17.7%"
+  },
+  {
+   "rank": 28,
+   "name": "Costa Rica",
+   "code": "CR",
+   "value": "17.0%"
+  },
+  {
+   "rank": 29,
+   "name": "Indonesia",
+   "code": "ID",
+   "value": "16.4%"
+  },
+  {
+   "rank": 30,
+   "name": "Greece",
+   "code": "GR",
+   "value": "14.3%"
+  }
+ ]
+}
