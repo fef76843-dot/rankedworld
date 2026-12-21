@@ -56,7 +56,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261206-211 | Rings 3000 / toxique | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | UPLOADED | 2026-12-10 19:13 |
 | loop-20261206-210 | Thread Clash (USA, Benin, Switzerland, Bulgaria) / glace | Way down We Go (Slowed Down Version) - KALEO | RETIRED |  |
 | loop-20261206-209 | Elimination (Switzerland, Argentina, Pakistan, Mexico, Thailand…) / neon | Way down We Go (Slowed Down Version) - KALEO | RETIRED |  |
-| loop-20261206-208 | Rings 3000 / holo | Way down We Go (Slowed Down Version) - KALEO | READY |  |
+| loop-20261206-208 | Rings 3000 / holo | Way down We Go (Slowed Down Version) - KALEO | UPLOADED | 2026-12-21 01:04 |
 | loop-20261206-207 | Rings 5000 / aurore | Way down We Go (Slowed Down Version) - KALEO | UPLOADED | 2026-12-10 15:13 |
 | loop-20261206-206 | Rings 5000 / rosegold | Royalty (Slowed) - slowed songs & Lethargic Sounds | UPLOADED | 2026-12-20 19:04 |
 | loop-20261206-205 | Rings 3000 / lava | Royalty (Slowed) - slowed songs & Lethargic Sounds | UPLOADED | 2026-12-10 01:13 |
@@ -160,7 +160,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261204-107 | Elimination (Germany, Bangladesh, China, Ireland, Madagascar…) / glace | Boom Clap - Charli xcx | RETIRED |  |
 | loop-20261204-106 | Rings 1000 / neon | Boom Clap - Charli xcx | RETIRED |  |
 | loop-20261204-105 | Rings 3000 / toxique | Boom Clap - Charli xcx | RETIRED |  |
-| loop-20261204-104 | Thread Clash (Ghana, Czechia, Sweden, Lithuania) / rubis | Unstoppable (Slowed & Reverb) - Sia & Slater | RETIRED |  |
+| loop-20261204-104 | Thread Clash (Ghana, Czechia, Sweden, Lithuania) / rubis | Unstoppable (Slowed & Reverb) - Sia & Slater | UPLOADED | 2026-12-21 01:04 |
 | loop-20261204-103 | Elimination (Italy, Jamaica, Portugal, Philippines, Bangladesh…) / cyber | Unstoppable (Slowed & Reverb) - Sia & Slater | RETIRED |  |
 | loop-20261204-102 | Rings 1000 / neon | Unstoppable (Slowed & Reverb) - Sia & Slater | RETIRED |  |
 | loop-20261204-101 | Rings 3000 / holo | Unstoppable (Slowed & Reverb) - Sia & Slater | RETIRED |  |

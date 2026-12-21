@@ -195,3 +195,5 @@
 | 2026-12-20 19:05 | loop-20261206-206 | Rings/rosegold/♪ Royalty (Slowed) | v_inbox_file~v2.7721463933370042382 | draft uploaded; harvested 0; length 101.3s; login via email |
 | 2026-12-20 19:05 | loop-20261204-095 | D/Elimination/♪ - | v_inbox_file~v2.7721463971286419470 | draft uploaded |
 | 22:09 | - | fill | - | submitted 0; harvested 0; sound vault empty; notes: none waiting |
+| 2026-12-21 01:10 | loop-20261206-208 | Rings/holo/♪ Way down We Go - KALEO | v_inbox_file~v2.7721556664071112718 | draft ok; harvested 0; length_s 93.0 |
+| 2026-12-21 01:10 | loop-20261204-104 | D/Thread Clash/♪ Unstoppable - Sia & Slater | v_inbox_file~v2.7721556743993657357 | draft ok |
