@@ -90,10 +90,10 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [~] Countries with the highest share of immigrants (skipped: Wikipedia table alphabetical, mixes territories)
 - [~] Countries hosting the most refugees (skipped: Wikipedia table unsorted)
 - [~] Countries with the most top-ranked universities (skipped: no per-country table on Wikipedia QS/THE/ARWU pages)
-- [ ] Countries sending the most students abroad
+- [~] Countries sending the most students abroad (skipped: no sorted worldwide Wikipedia table)
 - [x] Countries with the best English skills (non-native) (best-english-skills)
 - [x] Countries publishing the most scientific research (scientific-research)
-- [ ] Countries filing the most patents
+- [x] Countries filing the most patents (patents)
 - [ ] Countries with the most unicorn startups
 - [ ] Countries with the highest electric car sales share
 - [ ] Countries with the most cars per person

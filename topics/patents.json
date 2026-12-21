@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "💡 TOP 30 COUNTRIES GRANTING THE MOST PATENTS — 2024 🔬",
+  "mascot": "💡"
+ },
+ "chart": {
+  "headline": "Top 30 countries granting the [most patents]",
+  "subtitle": "Patent grants by office, 2024",
+  "intro": "",
+  "note": "**Did you know?** China granted more than 1 million patents in 2024 — about 1.7x as many as the United States."
+ },
+ "badge": "flag",
+ "source": "WIPO, World Intellectual Property Indicators (2024 data) via Wikipedia",
+ "caption": "Which country invents the most? 💡 Is yours in the top 30? 👇",
+ "extra_hashtags": [
+  "#patents",
+  "#innovation",
+  "#technology",
+  "#invention",
+  "#countries"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "China",
+   "code": "CN",
+   "value": "1.04M"
+  },
+  {
+   "rank": 2,
+   "name": "United States",
+   "code": "US",
+   "value": "603K"
+  },
+  {
+   "rank": 3,
+   "name": "Japan",
+   "code": "JP",
+   "value": "307K"
+  },
+  {
+   "rank": 4,
+   "name": "South Korea",
+   "code": "KR",
+   "value": "246K"
+  },
+  {
+   "rank": 5,
+   "name": "India",
+   "code": "IN",
+   "value": "64.9K"
+  },
+  {
+   "rank": 6,
+   "name": "Russia",
+   "code": "RU",
+   "value": "26.7K"
+  },
+  {
+   "rank": 7,
+   "name": "Germany",
+   "code": "DE",
+   "value": "23.9K"
+  },
+  {
+   "rank": 8,
+   "name": "Australia",
+   "code": "AU",
+   "value": "19.3K"
+  },
+  {
+   "rank": 9,
+   "name": "United Kingdom",
+   "code": "GB",
+   "value": "19.0K"
+  },
+  {
+   "rank": 10,
+   "name": "Mexico",
+   "code": "MX",
+   "value": "16.2K"
+  },
+  {
+   "rank": 11,
+   "name": "Singapore",
+   "code": "SG",
+   "value": "13.4K"
+  },
+  {
+   "rank": 12,
+   "name": "Brazil",
+   "code": "BR",
+   "value": "12.1K"
+  },
+  {
+   "rank": 13,
+   "name": "Turkey",
+   "code": "TR",
+   "value": "10.4K"
+  },
+  {
+   "rank": 14,
+   "name": "Italy",
+   "code": "IT",
+   "value": "10.3K"
+  },
+  {
+   "rank": 15,
+   "name": "Hong Kong",
+   "code": "HK",
+   "value": "10.1K"
+  },
+  {
+   "rank": 16,
+   "name": "Vietnam",
+   "code": "VN",
+   "value": "9.9K"
+  },
+  {
+   "rank": 17,
+   "name": "France",
+   "code": "FR",
+   "value": "9.6K"
+  },
+  {
+   "rank": 18,
+   "name": "South Africa",
+   "code": "ZA",
+   "value": "8.9K"
+  },
+  {
+   "rank": 19,
+   "name": "Thailand",
+   "code": "TH",
+   "value": "8.7K"
+  },
+  {
+   "rank": 20,
+   "name": "Israel",
+   "code": "IL",
+   "value": "8.3K"
+  },
+  {
+   "rank": 21,
+   "name": "Saudi Arabia",
+   "code": "SA",
+   "value": "8.0K"
+  },
+  {
+   "rank": 22,
+   "name": "New Zealand",
+   "code": "NZ",
+   "value": "6.0K"
+  },
+  {
+   "rank": 23,
+   "name": "Indonesia",
+   "code": "ID",
+   "value": "5.8K"
+  },
+  {
+   "rank": 24,
+   "name": "Philippines",
+   "code": "PH",
+   "value": "4.6K"
+  },
+  {
+   "rank": 25,
+   "name": "North Korea",
+   "code": "KP",
+   "value": "4.0K"
+  },
+  {
+   "rank": 26,
+   "name": "Luxembourg",
+   "code": "LU",
+   "value": "3.8K"
+  },
+  {
+   "rank": 27,
+   "name": "UAE",
+   "code": "AE",
+   "value": "3.6K"
+  },
+  {
+   "rank": 28,
+   "name": "Poland",
+   "code": "PL",
+   "value": "3.5K"
+  },
+  {
+   "rank": 29,
+   "name": "Morocco",
+   "code": "MA",
+   "value": "2.9K"
+  },
+  {
+   "rank": 30,
+   "name": "Ukraine",
+   "code": "UA",
+   "value": "2.6K"
+  }
+ ]
+}
