@@ -57,3 +57,4 @@
 | 2026-12-19 19:31 | - | - | - | No draft: hit 3-skip limit (diaspora: no sorted table; most immigrants + refugees hosted: Wikipedia tables alphabetical). Idea: allow OWID/UN DESA/UNHCR data sites; 'highest share of immigrants' likely same issue |
 | 2026-12-20 01:33 | best-english-skills | EF EPI (2026) via Wikipedia | p_inbox_url~v2.7721192984091363341 | SEND_TO_USER_INBOX (skipped immigrants share: Wikipedia table alphabetical) |
 | 2026-12-20 19:33 | scientific-research | Nature Index 2026 (2025 data) via Wikipedia | p_inbox_url~v2.7721471269899798541 | SEND_TO_USER_INBOX (skipped universities: no per-country table) |
+| 2026-12-21 01:33 | patents | WIPO WIPI (2024 data) via Wikipedia | p_inbox_url~v2.7721563834905004045 | SEND_TO_USER_INBOX (skipped students abroad: no sorted Wikipedia table) |
