@@ -59,3 +59,4 @@
 | 2026-12-20 19:33 | scientific-research | Nature Index 2026 (2025 data) via Wikipedia | p_inbox_url~v2.7721471269899798541 | SEND_TO_USER_INBOX (skipped universities: no per-country table) |
 | 2026-12-21 01:33 | patents | WIPO WIPI (2024 data) via Wikipedia | p_inbox_url~v2.7721563834905004045 | SEND_TO_USER_INBOX (skipped students abroad: no sorted Wikipedia table) |
 | 2026-12-21 15:33 | unicorn-startups | CB Insights (Mar 2026) via Wikipedia | p_inbox_url~v2.7721780489904146463 | SEND_TO_USER_INBOX |
+| 2026-12-21 19:33 | electric-car-sales | National sales stats (2025) via Wikipedia | p_inbox_url~v2.7721842257821288479 | SEND_TO_USER_INBOX |
