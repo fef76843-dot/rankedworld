@@ -32,7 +32,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261207-235 | Rings 3000 / sunset | without me (slowed + reverb) - Tidiet & slowed + reverb songs | UPLOADED | 2026-12-12 15:13 |
 | loop-20261207-234 | Thread Clash (Portugal, Sweden, Congo, Peru) / aurore | lyricstiktok_mp3 (4).mp3 | RETIRED |  |
 | loop-20261207-233 | Elimination (USA, Mexico, Greece, Indonesia, Philippines…) / synthwave | lyricstiktok_mp3 (4).mp3 | RETIRED |  |
-| loop-20261207-232 | Rings 1000 / amethyste | lyricstiktok_mp3 (4).mp3 | READY |  |
+| loop-20261207-232 | Rings 1000 / amethyste | lyricstiktok_mp3 (4).mp3 | UPLOADED | 2026-12-22 19:04 |
 | loop-20261207-231 | Rings 3000 / cosmos | lyricstiktok_mp3 (4).mp3 | UPLOADED | 2026-12-12 01:13 |
 | loop-20261206-230 | Rings 3000 / neon | Rockabye - Slowed+Reverb - Kausak | READY |  |
 | loop-20261206-229 | Rings 3000 / candy | Rockabye - Slowed+Reverb - Kausak | UPLOADED | 2026-12-15 19:18 |
@@ -144,7 +144,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261204-123 | Elimination (DR Congo, Senegal, Spain, Canada, Thailand…) / glace | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RETIRED |  |
 | loop-20261204-122 | Rings 3000 / amethyste | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RETIRED |  |
 | loop-20261204-121 | Rings 3000 / holo | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RETIRED |  |
-| loop-20261204-120 | Thread Clash (Colombia, Madagascar, Bangladesh, Estonia) / sunset | lyricstiktok_mp3 (6).mp3 | RETIRED |  |
+| loop-20261204-120 | Thread Clash (Colombia, Madagascar, Bangladesh, Estonia) / sunset | lyricstiktok_mp3 (6).mp3 | UPLOADED | 2026-12-22 19:04 |
 | loop-20261204-119 | Elimination (Armenia, Switzerland, Morocco, South Korea, Ghana…) / arctique | lyricstiktok_mp3 (6).mp3 | RETIRED |  |
 | loop-20261204-118 | Rings 3000 / glace | lyricstiktok_mp3 (6).mp3 | RETIRED |  |
 | loop-20261204-117 | Rings 3000 / amethyste | lyricstiktok_mp3 (6).mp3 | RETIRED |  |

@@ -216,3 +216,5 @@
 | 15:14 | loop-20261206-226 | Rings/neon/♪ 平日の喧騒 | v_inbox_file~v2.7722146559491737631 | draft ok; len 98.6s; harvested 0; sound vault empty; login via email link |
 | 15:14 | loop-20261204-113 | D/Rings/♪ Way down We Go | v_inbox_file~v2.7722146671752284174 | draft ok (d) |
 | 2026-12-22 17:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty |
+| 2026-12-22 19:05 | loop-20261207-232 | Rings/amethyste/♪ - | v_inbox_file~v2.7722206093593675806 | draft uploaded; harvested 0; length 85.2s; login re-done |
+| 2026-12-22 19:05 | loop-20261204-120 | D/Thread Clash/♪ - | v_inbox_file~v2.7722206214993692686 | draft uploaded (d) |
