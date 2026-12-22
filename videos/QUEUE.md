@@ -38,7 +38,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261206-229 | Rings 3000 / candy | Rockabye - Slowed+Reverb - Kausak | UPLOADED | 2026-12-15 19:18 |
 | loop-20261206-228 | Thread Clash (Colombia, Ireland, Madagascar, Finland) / arctique | 平日の喧騒 - Anna marie izquierdo | RETIRED |  |
 | loop-20261206-227 | Elimination (Czechia, Belgium, Ghana, Germany, China…) / toxique | 平日の喧騒 - Anna marie izquierdo | RETIRED |  |
-| loop-20261206-226 | Rings 3000 / neon | 平日の喧騒 - Anna marie izquierdo | READY |  |
+| loop-20261206-226 | Rings 3000 / neon | 平日の喧騒 - Anna marie izquierdo | UPLOADED | 2026-12-22 15:13 |
 | loop-20261206-225 | Rings 3000 / lava | 平日の喧騒 - Anna marie izquierdo | UPLOADED | 2026-12-11 19:13 |
 | loop-20261206-224 | Thread Clash (Thailand, Hungary, Costa Rica, Estonia) / amethyste | lyricstiktok_mp3 (15).mp3 | RETIRED |  |
 | loop-20261206-223 | Elimination (Colombia, France, Ghana, Congo, Estonia…) / toxique | lyricstiktok_mp3 (15).mp3 | RETIRED |  |
@@ -151,7 +151,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261204-116 | Thread Clash (China, Hungary, Canada, Norway) / cosmos | Way down We Go (Slowed Down Version) - KALEO | RETIRED |  |
 | loop-20261204-115 | Elimination (Mali, Thailand, Benin, Gabon, Spain…) / ocean | Way down We Go (Slowed Down Version) - KALEO | RETIRED |  |
 | loop-20261204-114 | Rings 1000 / forest | Way down We Go (Slowed Down Version) - KALEO | RETIRED |  |
-| loop-20261204-113 | Rings 3000 / lava | Way down We Go (Slowed Down Version) - KALEO | RETIRED |  |
+| loop-20261204-113 | Rings 3000 / lava | Way down We Go (Slowed Down Version) - KALEO | UPLOADED | 2026-12-22 15:13 |
 | loop-20261204-112 | Thread Clash (Gabon, Brazil, Jamaica, Poland) / synthwave | Don't Go Away - Gorbunoff | RETIRED |  |
 | loop-20261204-111 | Elimination (Bangladesh, Congo, Greece, Colombia, Gabon…) / neon | Don't Go Away - Gorbunoff | UPLOADED | 2026-12-22 01:08 |
 | loop-20261204-110 | Rings 3000 / forest | Don't Go Away - Gorbunoff | RETIRED |  |

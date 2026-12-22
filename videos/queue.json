@@ -3796,13 +3796,17 @@
    "extra": {
     "rings": 3000
    },
+   "pool": "old",
+   "posted_at": "2026-12-22 15:13",
+   "posted_day": "2026-12-22",
+   "publish_id": "v_inbox_file~v2.7722146671752284174",
    "raw_len": 57.57,
    "render_id": "28f2f8e26f694acb8552d725424e3d65",
    "rings": 3000,
    "slug": "loop-20261204-113",
    "song": "Way down We Go (Slowed Down Version) - KALEO",
    "sound": "lyricstiktok_mp3 (19).mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "lava"
   },
@@ -7110,13 +7114,17 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "pool": "main",
+   "posted_at": "2026-12-22 15:13",
+   "posted_day": "2026-12-22",
+   "publish_id": "v_inbox_file~v2.7722146559491737631",
    "raw_len": 98.57,
    "render_id": "0474623e5ed446049f11ae38cfb6b9a9",
    "rings": 3000,
    "slug": "loop-20261206-226",
    "song": "平日の喧騒 - Anna marie izquierdo",
    "sound": "D_mp3.mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "neon"
   },
