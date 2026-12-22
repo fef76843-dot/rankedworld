@@ -98,8 +98,8 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Countries with the highest electric car sales share (electric-car-sales)
 - [x] Countries with the most vehicles per person (most-vehicles-per-person)
 - [x] Countries with the longest railway networks (longest-railway-networks)
-- [ ] Countries with the most airports
-- [ ] Busiest airports in the world
+- [~] Countries with the most airports (skipped: CIA Factbook retired, no citable table fetched)
+- [x] Busiest airports in the world (busiest-airports)
 - [ ] Countries with the most skyscrapers
 - [ ] Tallest buildings in the world
 - [ ] Countries with the most nuclear reactors

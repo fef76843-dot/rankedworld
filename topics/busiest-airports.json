@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "✈️ TOP 30 BUSIEST AIRPORTS IN THE WORLD — 2025 🛫",
+  "mascot": "🛬"
+ },
+ "chart": {
+  "headline": "Top 30 [busiest airports] in the world",
+  "subtitle": "Total passengers, 2025",
+  "intro": "",
+  "note": "**Did you know?** 14 of the 30 busiest airports are in just two countries: the US (9) and China (5)."
+ },
+ "badge": "flag",
+ "source": "Airports Council International (ACI), annual traffic (2025) via Wikipedia",
+ "caption": "The 30 busiest airports on Earth ✈️ Which one have you flown through? 👇",
+ "extra_hashtags": [
+  "#airport",
+  "#travel",
+  "#aviation",
+  "#flights",
+  "#airports"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Atlanta",
+   "code": "US",
+   "value": "106.3M"
+  },
+  {
+   "rank": 2,
+   "name": "Dubai",
+   "code": "AE",
+   "value": "95.2M"
+  },
+  {
+   "rank": 3,
+   "name": "Tokyo",
+   "code": "JP",
+   "value": "91.7M"
+  },
+  {
+   "rank": 4,
+   "name": "Dallas",
+   "code": "US",
+   "value": "85.7M"
+  },
+  {
+   "rank": 5,
+   "name": "Shanghai",
+   "code": "CN",
+   "value": "85.0M"
+  },
+  {
+   "rank": 6,
+   "name": "Chicago",
+   "code": "US",
+   "value": "84.9M"
+  },
+  {
+   "rank": 7,
+   "name": "London",
+   "code": "GB",
+   "value": "84.5M"
+  },
+  {
+   "rank": 8,
+   "name": "Istanbul",
+   "code": "TR",
+   "value": "84.4M"
+  },
+  {
+   "rank": 9,
+   "name": "Guangzhou",
+   "code": "CN",
+   "value": "83.6M"
+  },
+  {
+   "rank": 10,
+   "name": "Denver",
+   "code": "US",
+   "value": "82.4M"
+  },
+  {
+   "rank": 11,
+   "name": "Delhi",
+   "code": "IN",
+   "value": "78.1M"
+  },
+  {
+   "rank": 12,
+   "name": "Seoul",
+   "code": "KR",
+   "value": "74.1M"
+  },
+  {
+   "rank": 13,
+   "name": "Los Angeles",
+   "code": "US",
+   "value": "73.7M"
+  },
+  {
+   "rank": 14,
+   "name": "Paris CDG",
+   "code": "FR",
+   "value": "72.0M"
+  },
+  {
+   "rank": 15,
+   "name": "Beijing",
+   "code": "CN",
+   "value": "70.7M"
+  },
+  {
+   "rank": 16,
+   "name": "Singapore",
+   "code": "SG",
+   "value": "70.0M"
+  },
+  {
+   "rank": 17,
+   "name": "Amsterdam",
+   "code": "NL",
+   "value": "68.8M"
+  },
+  {
+   "rank": 18,
+   "name": "Madrid",
+   "code": "ES",
+   "value": "68.1M"
+  },
+  {
+   "rank": 19,
+   "name": "Shenzhen",
+   "code": "CN",
+   "value": "66.5M"
+  },
+  {
+   "rank": 20,
+   "name": "K. Lumpur",
+   "code": "MY",
+   "value": "63.4M"
+  },
+  {
+   "rank": 21,
+   "name": "Frankfurt",
+   "code": "DE",
+   "value": "63.2M"
+  },
+  {
+   "rank": 22,
+   "name": "Bangkok",
+   "code": "TH",
+   "value": "62.9M"
+  },
+  {
+   "rank": 23,
+   "name": "New York JFK",
+   "code": "US",
+   "value": "62.6M"
+  },
+  {
+   "rank": 24,
+   "name": "Hong Kong",
+   "code": "HK",
+   "value": "61.0M"
+  },
+  {
+   "rank": 25,
+   "name": "Orlando",
+   "code": "US",
+   "value": "57.7M"
+  },
+  {
+   "rank": 26,
+   "name": "Barcelona",
+   "code": "ES",
+   "value": "57.5M"
+  },
+  {
+   "rank": 27,
+   "name": "Chengdu",
+   "code": "CN",
+   "value": "56.7M"
+  },
+  {
+   "rank": 28,
+   "name": "Mumbai",
+   "code": "IN",
+   "value": "55.5M"
+  },
+  {
+   "rank": 29,
+   "name": "Miami",
+   "code": "US",
+   "value": "55.3M"
+  },
+  {
+   "rank": 30,
+   "name": "Las Vegas",
+   "code": "US",
+   "value": "55.0M"
+  }
+ ]
+}
