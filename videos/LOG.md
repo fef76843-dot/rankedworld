@@ -207,3 +207,5 @@
 | 2026-12-21 19:10 | loop-20261206-216 | Rings/candy/♪ Headlock - Imogen Heap | v_inbox_file~v2.7721834942904191007 | draft; harvested 0; len 27.0s; login via email |
 | 2026-12-21 19:10 | loop-20261204-105 | D/Rings/♪ Boom Clap - Charli xcx | v_inbox_file~v2.7721835062932785165 | draft |
 | 22:19 | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty, nothing waiting_for_drop |
+| 2026-12-22 01:15 | loop-20261206-220 | Rings/lava/♪ Love Yourself (Slowed) [Remix] | v_inbox_file~v2.7721928717421037598 | draft; harvested 0; length_s 67.7 |
+| 2026-12-22 01:15 | loop-20261204-111 | D/Elimination/♪ Don't Go Away - Gorbunoff | v_inbox_file~v2.7721928930684405774 | draft |

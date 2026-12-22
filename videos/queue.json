@@ -3726,13 +3726,17 @@
    "extra": {
     "names": "Bangladesh, Congo, Greece, Colombia, Gabon, Germany, Guinea, Nigeria, Norway, Vietnam, Netherlands, Austria"
    },
+   "pool": "old",
+   "posted_at": "2026-12-22 01:08",
+   "posted_day": "2026-12-21",
+   "publish_id": "v_inbox_file~v2.7721928930684405774",
    "raw_len": 45.73,
    "render_id": "8c4ef30fd4e44cbeaedc52fcaef02240",
    "rings": null,
    "slug": "loop-20261204-111",
    "song": "Don't Go Away - Gorbunoff",
    "sound": "lyricstiktok_mp3 (8).mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "elimination",
    "theme": "neon"
   },
@@ -6936,13 +6940,17 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "pool": "main",
+   "posted_at": "2026-12-22 01:08",
+   "posted_day": "2026-12-21",
+   "publish_id": "v_inbox_file~v2.7721928717421037598",
    "raw_len": 67.67,
    "render_id": "80afc129123646f28e0aa501dcff9713",
    "rings": 3000,
    "slug": "loop-20261206-220",
    "song": "Love Yourself (Slowed) [Remix] - Music Factory",
    "sound": "lyricstiktok_mp3 (5).mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "lava"
   },

@@ -44,7 +44,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261206-223 | Elimination (Colombia, France, Ghana, Congo, Estonia…) / toxique | lyricstiktok_mp3 (15).mp3 | RETIRED |  |
 | loop-20261206-222 | Rings 5000 / holo | lyricstiktok_mp3 (15).mp3 | READY |  |
 | loop-20261206-221 | Rings 3000 / rosegold | lyricstiktok_mp3 (15).mp3 | UPLOADED | 2026-12-15 15:14 |
-| loop-20261206-220 | Rings 3000 / lava | Love Yourself (Slowed) [Remix] - Music Factory | READY |  |
+| loop-20261206-220 | Rings 3000 / lava | Love Yourself (Slowed) [Remix] - Music Factory | UPLOADED | 2026-12-22 01:08 |
 | loop-20261206-219 | Rings 3000 / rubis | Love Yourself (Slowed) [Remix] - Music Factory | UPLOADED | 2026-12-11 15:14 |
 | loop-20261206-218 | Thread Clash (Norway, Nigeria, DR Congo, Brazil) / synthwave | Headlock - Imogen Heap | RETIRED |  |
 | loop-20261206-217 | Elimination (Morocco, Guinea, Czechia, Estonia, Mali…) / neon | Headlock - Imogen Heap | RETIRED |  |
@@ -153,7 +153,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261204-114 | Rings 1000 / forest | Way down We Go (Slowed Down Version) - KALEO | RETIRED |  |
 | loop-20261204-113 | Rings 3000 / lava | Way down We Go (Slowed Down Version) - KALEO | RETIRED |  |
 | loop-20261204-112 | Thread Clash (Gabon, Brazil, Jamaica, Poland) / synthwave | Don't Go Away - Gorbunoff | RETIRED |  |
-| loop-20261204-111 | Elimination (Bangladesh, Congo, Greece, Colombia, Gabon…) / neon | Don't Go Away - Gorbunoff | RETIRED |  |
+| loop-20261204-111 | Elimination (Bangladesh, Congo, Greece, Colombia, Gabon…) / neon | Don't Go Away - Gorbunoff | UPLOADED | 2026-12-22 01:08 |
 | loop-20261204-110 | Rings 3000 / forest | Don't Go Away - Gorbunoff | RETIRED |  |
 | loop-20261204-109 | Rings 3000 / holo | Don't Go Away - Gorbunoff | RETIRED |  |
 | loop-20261204-108 | Thread Clash (England, Japan, Mexico, Portugal) / amethyste | Boom Clap - Charli xcx | RETIRED |  |
