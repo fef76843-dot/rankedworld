@@ -61,3 +61,4 @@
 | 2026-12-21 15:33 | unicorn-startups | CB Insights (Mar 2026) via Wikipedia | p_inbox_url~v2.7721780489904146463 | SEND_TO_USER_INBOX |
 | 2026-12-21 19:33 | electric-car-sales | National sales stats (2025) via Wikipedia | p_inbox_url~v2.7721842257821288479 | SEND_TO_USER_INBOX |
 | 2026-12-22 01:33 | most-vehicles-per-person | National statistics & Eurostat (2022–2026) via Wikipedia | p_inbox_url~v2.7721935108009101342 | SEND_TO_USER_INBOX (all road vehicles, not cars only) |
+| 2026-12-22 15:33 | longest-railway-networks | National rail data (2006–2026) via Wikipedia | p_inbox_url~v2.7722151741269198861 | SEND_TO_USER_INBOX |
