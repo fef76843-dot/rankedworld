@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🚗 TOP 30 COUNTRIES WITH THE MOST VEHICLES PER PERSON 🛣️",
+  "mascot": "🚙"
+ },
+ "chart": {
+  "headline": "Top 30 countries with the [most vehicles] per person",
+  "subtitle": "Road vehicles per 1,000 people, latest year",
+  "intro": "",
+  "note": "**Did you know?** San Marino has 1,606 registered vehicles per 1,000 people — more vehicles than residents."
+ },
+ "badge": "flag",
+ "source": "National statistics & Eurostat (2022–2026) via Wikipedia, List of countries by vehicles per capita",
+ "caption": "Which country has the most cars per person? 🚗 Is yours in the top 30? 👇",
+ "extra_hashtags": [
+  "#cars",
+  "#vehicles",
+  "#driving",
+  "#automotive",
+  "#countries"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "San Marino",
+   "code": "SM",
+   "value": "1,606"
+  },
+  {
+   "rank": 2,
+   "name": "Guernsey",
+   "code": "GG",
+   "value": "1,389"
+  },
+  {
+   "rank": 3,
+   "name": "Jersey",
+   "code": "JE",
+   "value": "1,234"
+  },
+  {
+   "rank": 4,
+   "name": "Andorra",
+   "code": "AD",
+   "value": "1,214"
+  },
+  {
+   "rank": 5,
+   "name": "Malaysia",
+   "code": "MY",
+   "value": "1,102"
+  },
+  {
+   "rank": 6,
+   "name": "Brunei",
+   "code": "BN",
+   "value": "1,040"
+  },
+  {
+   "rank": 7,
+   "name": "Taiwan",
+   "code": "TW",
+   "value": "1,009"
+  },
+  {
+   "rank": 8,
+   "name": "New Zealand",
+   "code": "NZ",
+   "value": "881"
+  },
+  {
+   "rank": 9,
+   "name": "Luxembourg",
+   "code": "LU",
+   "value": "818"
+  },
+  {
+   "rank": 10,
+   "name": "United States",
+   "code": "US",
+   "value": "800"
+  },
+  {
+   "rank": 11,
+   "name": "Guam",
+   "code": "GU",
+   "value": "790"
+  },
+  {
+   "rank": 12,
+   "name": "Australia",
+   "code": "AU",
+   "value": "781"
+  },
+  {
+   "rank": 13,
+   "name": "Liechtenstein",
+   "code": "LI",
+   "value": "767"
+  },
+  {
+   "rank": 14,
+   "name": "Italy",
+   "code": "IT",
+   "value": "753"
+  },
+  {
+   "rank": 15,
+   "name": "Finland",
+   "code": "FI",
+   "value": "752"
+  },
+  {
+   "rank": 16,
+   "name": "Canada",
+   "code": "CA",
+   "value": "750"
+  },
+  {
+   "rank": 17,
+   "name": "Estonia",
+   "code": "EE",
+   "value": "740"
+  },
+  {
+   "rank": 18,
+   "name": "Japan",
+   "code": "JP",
+   "value": "720"
+  },
+  {
+   "rank": 19,
+   "name": "Portugal",
+   "code": "PT",
+   "value": "691"
+  },
+  {
+   "rank": 20,
+   "name": "Poland",
+   "code": "PL",
+   "value": "671"
+  },
+  {
+   "rank": 21,
+   "name": "France",
+   "code": "FR",
+   "value": "667"
+  },
+  {
+   "rank": 22,
+   "name": "Czech Republic",
+   "code": "CZ",
+   "value": "661"
+  },
+  {
+   "rank": 23,
+   "name": "Cyprus",
+   "code": "CY",
+   "value": "661"
+  },
+  {
+   "rank": 24,
+   "name": "Bahamas",
+   "code": "BS",
+   "value": "650"
+  },
+  {
+   "rank": 25,
+   "name": "Lithuania",
+   "code": "LT",
+   "value": "643"
+  },
+  {
+   "rank": 26,
+   "name": "Spain",
+   "code": "ES",
+   "value": "642"
+  },
+  {
+   "rank": 27,
+   "name": "Iceland",
+   "code": "IS",
+   "value": "639"
+  },
+  {
+   "rank": 28,
+   "name": "Norway",
+   "code": "NO",
+   "value": "630"
+  },
+  {
+   "rank": 29,
+   "name": "Germany",
+   "code": "DE",
+   "value": "627"
+  },
+  {
+   "rank": 30,
+   "name": "Denmark",
+   "code": "DK",
+   "value": "609"
+  }
+ ]
+}

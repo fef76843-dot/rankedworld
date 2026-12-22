@@ -96,7 +96,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Countries filing the most patents (patents)
 - [x] Countries with the most unicorn startups (unicorn-startups)
 - [x] Countries with the highest electric car sales share (electric-car-sales)
-- [ ] Countries with the most cars per person
+- [x] Countries with the most vehicles per person (most-vehicles-per-person)
 - [ ] Countries with the longest railway networks
 - [ ] Countries with the most airports
 - [ ] Busiest airports in the world
