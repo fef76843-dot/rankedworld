@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🚆 TOP 30 LONGEST RAILWAY NETWORKS IN THE WORLD 🛤️",
+  "mascot": "🚄"
+ },
+ "chart": {
+  "headline": "Top 30 [longest railway networks] in the world",
+  "subtitle": "Total rail length, thousand km (latest available year)",
+  "intro": "",
+  "note": "**Did you know?** The US network (about 220,000 km) is roughly 55,000 km longer than runner-up China. Data years vary by country."
+ },
+ "badge": "flag",
+ "source": "National rail data (various years, 2006–2026) via Wikipedia, List of countries by rail transport network size",
+ "caption": "Which country has the most train tracks? 🚆 Is yours in the top 30? 👇",
+ "extra_hashtags": [
+  "#trains",
+  "#railway",
+  "#train",
+  "#transport",
+  "#countries"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "United States",
+   "code": "US",
+   "value": "220K"
+  },
+  {
+   "rank": 2,
+   "name": "China",
+   "code": "CN",
+   "value": "165K"
+  },
+  {
+   "rank": 3,
+   "name": "Russia",
+   "code": "RU",
+   "value": "92.0K"
+  },
+  {
+   "rank": 4,
+   "name": "India",
+   "code": "IN",
+   "value": "70.6K"
+  },
+  {
+   "rank": 5,
+   "name": "Canada",
+   "code": "CA",
+   "value": "49.4K"
+  },
+  {
+   "rank": 6,
+   "name": "Germany",
+   "code": "DE",
+   "value": "39.8K"
+  },
+  {
+   "rank": 7,
+   "name": "South Africa",
+   "code": "ZA",
+   "value": "36.0K"
+  },
+  {
+   "rank": 8,
+   "name": "Australia",
+   "code": "AU",
+   "value": "32.9K"
+  },
+  {
+   "rank": 9,
+   "name": "Brazil",
+   "code": "BR",
+   "value": "29.8K"
+  },
+  {
+   "rank": 10,
+   "name": "France",
+   "code": "FR",
+   "value": "27.5K"
+  },
+  {
+   "rank": 11,
+   "name": "Japan",
+   "code": "JP",
+   "value": "27.3K"
+  },
+  {
+   "rank": 12,
+   "name": "Italy",
+   "code": "IT",
+   "value": "24.6K"
+  },
+  {
+   "rank": 13,
+   "name": "Mexico",
+   "code": "MX",
+   "value": "23.4K"
+  },
+  {
+   "rank": 14,
+   "name": "Ukraine",
+   "code": "UA",
+   "value": "19.8K"
+  },
+  {
+   "rank": 15,
+   "name": "Poland",
+   "code": "PL",
+   "value": "19.7K"
+  },
+  {
+   "rank": 16,
+   "name": "Argentina",
+   "code": "AR",
+   "value": "17.9K"
+  },
+  {
+   "rank": 17,
+   "name": "Iran",
+   "code": "IR",
+   "value": "17.0K"
+  },
+  {
+   "rank": 18,
+   "name": "Kazakhstan",
+   "code": "KZ",
+   "value": "16.6K"
+  },
+  {
+   "rank": 19,
+   "name": "Spain",
+   "code": "ES",
+   "value": "16.4K"
+  },
+  {
+   "rank": 20,
+   "name": "United Kingdom",
+   "code": "GB",
+   "value": "16.2K"
+  },
+  {
+   "rank": 21,
+   "name": "Turkey",
+   "code": "TR",
+   "value": "13.9K"
+  },
+  {
+   "rank": 22,
+   "name": "Myanmar",
+   "code": "MM",
+   "value": "11.0K"
+  },
+  {
+   "rank": 23,
+   "name": "Sweden",
+   "code": "SE",
+   "value": "10.9K"
+  },
+  {
+   "rank": 24,
+   "name": "Romania",
+   "code": "RO",
+   "value": "10.6K"
+  },
+  {
+   "rank": 25,
+   "name": "Czechia",
+   "code": "CZ",
+   "value": "9.6K"
+  },
+  {
+   "rank": 26,
+   "name": "Indonesia",
+   "code": "ID",
+   "value": "8.3K"
+  },
+  {
+   "rank": 27,
+   "name": "Cuba",
+   "code": "CU",
+   "value": "8.2K"
+  },
+  {
+   "rank": 28,
+   "name": "Hungary",
+   "code": "HU",
+   "value": "7.9K"
+  },
+  {
+   "rank": 29,
+   "name": "Pakistan",
+   "code": "PK",
+   "value": "7.5K"
+  },
+  {
+   "rank": 30,
+   "name": "Egypt",
+   "code": "EG",
+   "value": "7.0K"
+  }
+ ]
+}
