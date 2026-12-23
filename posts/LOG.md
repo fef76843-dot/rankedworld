@@ -65,3 +65,4 @@
 | 2026-12-22 19:41 | busiest-airports | ACI annual traffic (2025) via Wikipedia | p_inbox_url~v2.7722215405552502797 | SEND_TO_USER_INBOX (also skipped 'most airports': CIA Factbook retired) |
 | 2026-12-23 01:36 | nuclear-reactors | IAEA PRIS (2026) via Wikipedia | p_inbox_url~v2.7722306459827996686 | SEND_TO_USER_INBOX (also skipped 'most skyscrapers' [no country table] and 'tallest buildings' [missing heights]) |
 | 2026-12-23 15:33 | oil-reserves | U.S. EIA proven reserves via Wikipedia | p_inbox_url~v2.7722522816536463373 | SEND_TO_USER_INBOX (excluded Somalia/Sierra Leone: unproven claims; ranked by EIA column, 28 entries) |
+| 2026-12-23 19:33 | oil-production | U.S. EIA crude + lease condensate (Jan 2026) via Wikipedia | p_inbox_url~v2.7722584568280418317 | SEND_TO_USER_INBOX (shortened USA/UAE/UK to fix clipped column) |
