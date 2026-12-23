@@ -1,0 +1,186 @@
+{
+ "title_card": {
+  "text": "⚛️ TOP 27 COUNTRIES WITH THE MOST NUCLEAR REACTORS — 2026 🔋",
+  "mascot": "☢️"
+ },
+ "chart": {
+  "headline": "Top 27 countries with the [most nuclear reactors]",
+  "subtitle": "Operating reactors, 2026",
+  "intro": "",
+  "note": "**Did you know?** The US, China and France alone operate 212 of the world's roughly 428 reactors in use."
+ },
+ "badge": "flag",
+ "source": "IAEA Power Reactor Information System (PRIS) via Wikipedia (2026)",
+ "caption": "Which countries run the most nuclear reactors? ⚛️ Surprised by the top 3? 👇",
+ "extra_hashtags": [
+  "#nuclear",
+  "#energy",
+  "#science",
+  "#countries",
+  "#nuclearpower"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "United States",
+   "code": "US",
+   "value": "94"
+  },
+  {
+   "rank": 2,
+   "name": "China",
+   "code": "CN",
+   "value": "61"
+  },
+  {
+   "rank": 3,
+   "name": "France",
+   "code": "FR",
+   "value": "57"
+  },
+  {
+   "rank": 4,
+   "name": "Russia",
+   "code": "RU",
+   "value": "37"
+  },
+  {
+   "rank": 5,
+   "name": "South Korea",
+   "code": "KR",
+   "value": "26"
+  },
+  {
+   "rank": 6,
+   "name": "India",
+   "code": "IN",
+   "value": "20"
+  },
+  {
+   "rank": 7,
+   "name": "Canada",
+   "code": "CA",
+   "value": "19"
+  },
+  {
+   "rank": 8,
+   "name": "Japan",
+   "code": "JP",
+   "value": "15"
+  },
+  {
+   "rank": 9,
+   "name": "Ukraine",
+   "code": "UA",
+   "value": "15"
+  },
+  {
+   "rank": 10,
+   "name": "United Kingdom",
+   "code": "GB",
+   "value": "9"
+  },
+  {
+   "rank": 11,
+   "name": "Spain",
+   "code": "ES",
+   "value": "7"
+  },
+  {
+   "rank": 12,
+   "name": "Sweden",
+   "code": "SE",
+   "value": "6"
+  },
+  {
+   "rank": 13,
+   "name": "Pakistan",
+   "code": "PK",
+   "value": "6"
+  },
+  {
+   "rank": 14,
+   "name": "Czechia",
+   "code": "CZ",
+   "value": "6"
+  },
+  {
+   "rank": 15,
+   "name": "Slovakia",
+   "code": "SK",
+   "value": "6"
+  },
+  {
+   "rank": 16,
+   "name": "Belgium",
+   "code": "BE",
+   "value": "5"
+  },
+  {
+   "rank": 17,
+   "name": "Finland",
+   "code": "FI",
+   "value": "5"
+  },
+  {
+   "rank": 18,
+   "name": "Hungary",
+   "code": "HU",
+   "value": "4"
+  },
+  {
+   "rank": 19,
+   "name": "Switzerland",
+   "code": "CH",
+   "value": "4"
+  },
+  {
+   "rank": 20,
+   "name": "UAE",
+   "code": "AE",
+   "value": "4"
+  },
+  {
+   "rank": 21,
+   "name": "Argentina",
+   "code": "AR",
+   "value": "3"
+  },
+  {
+   "rank": 22,
+   "name": "Brazil",
+   "code": "BR",
+   "value": "2"
+  },
+  {
+   "rank": 23,
+   "name": "Belarus",
+   "code": "BY",
+   "value": "2"
+  },
+  {
+   "rank": 24,
+   "name": "Bulgaria",
+   "code": "BG",
+   "value": "2"
+  },
+  {
+   "rank": 25,
+   "name": "Mexico",
+   "code": "MX",
+   "value": "2"
+  },
+  {
+   "rank": 26,
+   "name": "Romania",
+   "code": "RO",
+   "value": "2"
+  },
+  {
+   "rank": 27,
+   "name": "South Africa",
+   "code": "ZA",
+   "value": "2"
+  }
+ ]
+}

@@ -100,9 +100,9 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Countries with the longest railway networks (longest-railway-networks)
 - [~] Countries with the most airports (skipped: CIA Factbook retired, no citable table fetched)
 - [x] Busiest airports in the world (busiest-airports)
-- [ ] Countries with the most skyscrapers
-- [ ] Tallest buildings in the world
-- [ ] Countries with the most nuclear reactors
+- [~] Countries with the most skyscrapers (skipped: no per-country ranked table on Wikipedia, only cities)
+- [~] Tallest buildings in the world (skipped: source table gave incomplete heights for ranks 9, 22, 24)
+- [x] Countries with the most nuclear reactors (nuclear-reactors)
 - [ ] Countries with the biggest oil reserves
 - [ ] Countries that produce the most oil
 - [ ] Countries with the most gold reserves
