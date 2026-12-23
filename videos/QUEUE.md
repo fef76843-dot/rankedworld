@@ -24,7 +24,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261207-243 | Elimination (Portugal, Bangladesh, England, Vietnam, Germany…) / lava | Boom Clap - Charli xcx | RETIRED |  |
 | loop-20261207-242 | Rings 1000 / cyber | Boom Clap - Charli xcx | READY |  |
 | loop-20261207-241 | Rings 3000 / ocean | Boom Clap - Charli xcx | UPLOADED | 2026-12-13 01:13 |
-| loop-20261207-240 | Rings 3000 / rubis | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | READY |  |
+| loop-20261207-240 | Rings 3000 / rubis | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | UPLOADED | 2026-12-23 15:04 |
 | loop-20261207-239 | Rings 3000 / forest | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | UPLOADED | 2026-12-12 19:13 |
 | loop-20261207-238 | Thread Clash (Lithuania, France, Bangladesh, Senegal) / neon | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RETIRED |  |
 | loop-20261207-237 | Elimination (Indonesia, Lithuania, Armenia, Poland, Turkey…) / rubis | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RETIRED |  |
@@ -139,7 +139,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261204-128 | Thread Clash (Philippines, Congo, Italy, Mali) / aurore | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RETIRED |  |
 | loop-20261204-127 | Elimination (UK, Lithuania, Tunisia, Argentina, Gabon…) / holo | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RETIRED |  |
 | loop-20261204-126 | Rings 3000 / neon | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RETIRED |  |
-| loop-20261204-125 | Rings 3000 / arctique | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RETIRED |  |
+| loop-20261204-125 | Rings 3000 / arctique | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | UPLOADED | 2026-12-23 15:04 |
 | loop-20261204-124 | Thread Clash (Austria, Belgium, Ukraine, Indonesia) / aurore | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RETIRED |  |
 | loop-20261204-123 | Elimination (DR Congo, Senegal, Spain, Canada, Thailand…) / glace | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RETIRED |  |
 | loop-20261204-122 | Rings 3000 / amethyste | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RETIRED |  |

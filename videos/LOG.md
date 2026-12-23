@@ -225,3 +225,5 @@
 | 07:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty (0 sounds, 0 waiting_for_drop) |
 | 10:10 | - | fill | - | submitted 0; harvested 0; stopped_by none; sound vault empty |
 | 13:09 | - | fill | - | submitted 0; harvested 0; vault empty, nothing waiting |
+| 15:04 | loop-20261207-240 | Rings/rubis/♪ Dancin (Krono Remix) | v_inbox_file~v2.7722515357742729230 | draft ok; length 24.4s; harvested 0; waiting_for_drop 0 |
+| 15:04 | loop-20261204-125 | D/Rings/♪ Just the Two of Us | v_inbox_file~v2.7722515414147942413 | draft ok (account d) |
