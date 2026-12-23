@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🛢️ TOP 30 BIGGEST OIL PRODUCERS IN THE WORLD — 2026 🏭",
+  "mascot": "⛽"
+ },
+ "chart": {
+  "headline": "Top 30 [biggest oil producers] in the world",
+  "subtitle": "Crude oil + lease condensate, barrels per day (Jan 2026)",
+  "intro": "",
+  "note": "**Did you know?** The 10 largest producers pump about 73% of the world's oil, and OPEC+ members supply roughly 55%."
+ },
+ "badge": "flag",
+ "source": "U.S. EIA, Crude Oil incl. Lease Condensate Monthly (Jan 2026) via Wikipedia",
+ "caption": "Who pumps the most oil on Earth? 🛢️ Did you expect the USA at #1? 👇",
+ "extra_hashtags": [
+  "#oil",
+  "#energy",
+  "#petroleum",
+  "#economy",
+  "#countries"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "USA",
+   "code": "US",
+   "value": "13.2M"
+  },
+  {
+   "rank": 2,
+   "name": "Saudi Arabia",
+   "code": "SA",
+   "value": "10.1M"
+  },
+  {
+   "rank": 3,
+   "name": "Russia",
+   "code": "RU",
+   "value": "10.0M"
+  },
+  {
+   "rank": 4,
+   "name": "Canada",
+   "code": "CA",
+   "value": "5.06M"
+  },
+  {
+   "rank": 5,
+   "name": "Iraq",
+   "code": "IQ",
+   "value": "4.64M"
+  },
+  {
+   "rank": 6,
+   "name": "China",
+   "code": "CN",
+   "value": "4.42M"
+  },
+  {
+   "rank": 7,
+   "name": "Iran",
+   "code": "IR",
+   "value": "4.03M"
+  },
+  {
+   "rank": 8,
+   "name": "UAE",
+   "code": "AE",
+   "value": "4.01M"
+  },
+  {
+   "rank": 9,
+   "name": "Brazil",
+   "code": "BR",
+   "value": "3.95M"
+  },
+  {
+   "rank": 10,
+   "name": "Kuwait",
+   "code": "KW",
+   "value": "2.66M"
+  },
+  {
+   "rank": 11,
+   "name": "Norway",
+   "code": "NO",
+   "value": "1.99M"
+  },
+  {
+   "rank": 12,
+   "name": "Mexico",
+   "code": "MX",
+   "value": "1.75M"
+  },
+  {
+   "rank": 13,
+   "name": "Nigeria",
+   "code": "NG",
+   "value": "1.55M"
+  },
+  {
+   "rank": 14,
+   "name": "Libya",
+   "code": "LY",
+   "value": "1.40M"
+  },
+  {
+   "rank": 15,
+   "name": "Kazakhstan",
+   "code": "KZ",
+   "value": "1.28M"
+  },
+  {
+   "rank": 16,
+   "name": "Qatar",
+   "code": "QA",
+   "value": "1.28M"
+  },
+  {
+   "rank": 17,
+   "name": "Algeria",
+   "code": "DZ",
+   "value": "1.17M"
+  },
+  {
+   "rank": 18,
+   "name": "Oman",
+   "code": "OM",
+   "value": "1.02M"
+  },
+  {
+   "rank": 19,
+   "name": "Angola",
+   "code": "AO",
+   "value": "954K"
+  },
+  {
+   "rank": 20,
+   "name": "Guyana",
+   "code": "GY",
+   "value": "895K"
+  },
+  {
+   "rank": 21,
+   "name": "Argentina",
+   "code": "AR",
+   "value": "873K"
+  },
+  {
+   "rank": 22,
+   "name": "Venezuela",
+   "code": "VE",
+   "value": "805K"
+  },
+  {
+   "rank": 23,
+   "name": "Colombia",
+   "code": "CO",
+   "value": "746K"
+  },
+  {
+   "rank": 24,
+   "name": "UK",
+   "code": "GB",
+   "value": "565K"
+  },
+  {
+   "rank": 25,
+   "name": "India",
+   "code": "IN",
+   "value": "564K"
+  },
+  {
+   "rank": 26,
+   "name": "Azerbaijan",
+   "code": "AZ",
+   "value": "545K"
+  },
+  {
+   "rank": 27,
+   "name": "Malaysia",
+   "code": "MY",
+   "value": "533K"
+  },
+  {
+   "rank": 28,
+   "name": "Indonesia",
+   "code": "ID",
+   "value": "506K"
+  },
+  {
+   "rank": 29,
+   "name": "Egypt",
+   "code": "EG",
+   "value": "496K"
+  },
+  {
+   "rank": 30,
+   "name": "Ecuador",
+   "code": "EC",
+   "value": "456K"
+  }
+ ]
+}
