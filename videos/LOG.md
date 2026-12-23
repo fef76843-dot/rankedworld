@@ -230,3 +230,4 @@
 | 17:09 | - | fill | - | submitted 0; harvested 0; sounds_left_in_vault 0; notes: vault empty |
 | 2026-12-23 19:05 | loop-20261207-242 | Rings/cyber/♪ Boom Clap - Charli xcx | v_inbox_file~v2.7722577172120995853 | draft; LOGIN_FAILED (no link in email payload), pregen/harvest skipped; length_s 26.1 |
 | 2026-12-23 19:05 | loop-20261204-131 | D/Elimination/♪ All I Want for Christmas Is You - Mariah Carey | v_inbox_file~v2.7722577243150501901 | draft |
+| 22:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty, nothing waiting |
