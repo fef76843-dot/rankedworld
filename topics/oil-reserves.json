@@ -1,0 +1,192 @@
+{
+ "title_card": {
+  "text": "🛢️ TOP 28 BIGGEST OIL RESERVES IN THE WORLD — 2026 ⛽",
+  "mascot": "🛢️"
+ },
+ "chart": {
+  "headline": "Top 28 [biggest oil reserves] in the world",
+  "subtitle": "Proven crude oil reserves, billion barrels (U.S. EIA)",
+  "intro": "",
+  "note": "**Did you know?** Venezuela holds more proven oil than Saudi Arabia, but much of it is thick extra-heavy crude that is costly to extract."
+ },
+ "badge": "flag",
+ "source": "U.S. EIA proven crude oil reserves via Wikipedia (Dec 2026)",
+ "caption": "Who is sitting on the most oil? 🛢️ Did you guess Venezuela at #1? 👇",
+ "extra_hashtags": [
+  "#oil",
+  "#energy",
+  "#petroleum",
+  "#economy",
+  "#countries"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Venezuela",
+   "code": "VE",
+   "value": "304B"
+  },
+  {
+   "rank": 2,
+   "name": "Saudi Arabia",
+   "code": "SA",
+   "value": "267B"
+  },
+  {
+   "rank": 3,
+   "name": "Iran",
+   "code": "IR",
+   "value": "209B"
+  },
+  {
+   "rank": 4,
+   "name": "Canada",
+   "code": "CA",
+   "value": "170B"
+  },
+  {
+   "rank": 5,
+   "name": "Iraq",
+   "code": "IQ",
+   "value": "145B"
+  },
+  {
+   "rank": 6,
+   "name": "UAE",
+   "code": "AE",
+   "value": "113B"
+  },
+  {
+   "rank": 7,
+   "name": "Kuwait",
+   "code": "KW",
+   "value": "102B"
+  },
+  {
+   "rank": 8,
+   "name": "United States",
+   "code": "US",
+   "value": "74B"
+  },
+  {
+   "rank": 9,
+   "name": "Russia",
+   "code": "RU",
+   "value": "58B"
+  },
+  {
+   "rank": 10,
+   "name": "Libya",
+   "code": "LY",
+   "value": "50B"
+  },
+  {
+   "rank": 11,
+   "name": "Nigeria",
+   "code": "NG",
+   "value": "37B"
+  },
+  {
+   "rank": 12,
+   "name": "Kazakhstan",
+   "code": "KZ",
+   "value": "30B"
+  },
+  {
+   "rank": 13,
+   "name": "China",
+   "code": "CN",
+   "value": "26B"
+  },
+  {
+   "rank": 14,
+   "name": "Qatar",
+   "code": "QA",
+   "value": "25B"
+  },
+  {
+   "rank": 15,
+   "name": "Brazil",
+   "code": "BR",
+   "value": "13B"
+  },
+  {
+   "rank": 16,
+   "name": "Algeria",
+   "code": "DZ",
+   "value": "12B"
+  },
+  {
+   "rank": 17,
+   "name": "Guyana",
+   "code": "GY",
+   "value": "11B"
+  },
+  {
+   "rank": 18,
+   "name": "Ecuador",
+   "code": "EC",
+   "value": "8.3B"
+  },
+  {
+   "rank": 19,
+   "name": "Azerbaijan",
+   "code": "AZ",
+   "value": "7B"
+  },
+  {
+   "rank": 20,
+   "name": "Norway",
+   "code": "NO",
+   "value": "7B"
+  },
+  {
+   "rank": 21,
+   "name": "Mexico",
+   "code": "MX",
+   "value": "6B"
+  },
+  {
+   "rank": 22,
+   "name": "Oman",
+   "code": "OM",
+   "value": "5.4B"
+  },
+  {
+   "rank": 23,
+   "name": "India",
+   "code": "IN",
+   "value": "4.8B"
+  },
+  {
+   "rank": 24,
+   "name": "Vietnam",
+   "code": "VN",
+   "value": "4.4B"
+  },
+  {
+   "rank": 25,
+   "name": "South Sudan",
+   "code": "SS",
+   "value": "3.8B"
+  },
+  {
+   "rank": 26,
+   "name": "Egypt",
+   "code": "EG",
+   "value": "3.3B"
+  },
+  {
+   "rank": 27,
+   "name": "Yemen",
+   "code": "YE",
+   "value": "3B"
+  },
+  {
+   "rank": 28,
+   "name": "Argentina",
+   "code": "AR",
+   "value": "3B"
+  }
+ ]
+}

@@ -103,7 +103,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [~] Countries with the most skyscrapers (skipped: no per-country ranked table on Wikipedia, only cities)
 - [~] Tallest buildings in the world (skipped: source table gave incomplete heights for ranks 9, 22, 24)
 - [x] Countries with the most nuclear reactors (nuclear-reactors)
-- [ ] Countries with the biggest oil reserves
+- [x] Countries with the biggest oil reserves (oil-reserves)
 - [ ] Countries that produce the most oil
 - [ ] Countries with the most gold reserves
 - [ ] Countries with the biggest natural gas reserves
