@@ -4030,13 +4030,17 @@
    "extra": {
     "rings": 3000
    },
+   "pool": "old",
+   "posted_at": "2026-12-23 01:04",
+   "posted_day": "2026-12-22",
+   "publish_id": "v_inbox_file~v2.7722299083930634253",
    "raw_len": 43.52,
    "render_id": "89f2a5faeba2432ea437f07b4540bde5",
    "rings": 3000,
    "slug": "loop-20261204-121",
    "song": "All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey",
    "sound": "tiktok_mp3.mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "holo"
   },
@@ -7415,13 +7419,17 @@
     "rings": 3000
    },
    "music_start": 3.7,
+   "pool": "main",
+   "posted_at": "2026-12-23 01:04",
+   "posted_day": "2026-12-22",
+   "publish_id": "v_inbox_file~v2.7722298952523188255",
    "raw_len": 87.65,
    "render_id": "3c2f9f21ca43455a970e3abfed8be741",
    "rings": 3000,
    "slug": "loop-20261207-236",
    "song": "without me (slowed + reverb) - Tidiet & slowed + reverb songs",
    "sound": "lyricstiktok_mp3 (3).mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "candy"
   },

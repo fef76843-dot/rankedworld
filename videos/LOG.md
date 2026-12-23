@@ -219,3 +219,5 @@
 | 2026-12-22 19:05 | loop-20261207-232 | Rings/amethyste/♪ - | v_inbox_file~v2.7722206093593675806 | draft uploaded; harvested 0; length 85.2s; login re-done |
 | 2026-12-22 19:05 | loop-20261204-120 | D/Thread Clash/♪ - | v_inbox_file~v2.7722206214993692686 | draft uploaded (d) |
 | 22:09 UTC | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty (0 sounds, 0 waiting_for_drop) |
+| 2026-12-23 01:10 | loop-20261207-236 | Rings/candy/♪ without me (slowed + reverb) | v_inbox_file~v2.7722298952523188255 | draft uploaded; length 87.7s; harvested 0; no sounds in vault |
+| 2026-12-23 01:10 | loop-20261204-121 | D/Rings/♪ All I Want for Christmas Is You | v_inbox_file~v2.7722299083930634253 | draft uploaded |
