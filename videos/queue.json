@@ -4315,13 +4315,17 @@
    "extra": {
     "names": "Ireland, Indonesia, Austria, Germany, Italy, Peru, Spain, Turkey, Jamaica, Argentina, Brazil, Romania"
    },
+   "pool": "old",
+   "posted_at": "2026-12-23 19:04",
+   "posted_day": "2026-12-23",
+   "publish_id": "v_inbox_file~v2.7722577243150501901",
    "raw_len": 55.62,
    "render_id": "1b1b02d75a4a4fde88169a012fd877d5",
    "rings": null,
    "slug": "loop-20261204-131",
    "song": "All I Want for Christmas Is You - Mariah Carey",
    "sound": "your_personal_music_mp3.mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "elimination",
    "theme": "glace"
   },
@@ -7599,13 +7603,17 @@
     "rings": 1000
    },
    "music_start": 0.0,
+   "pool": "main",
+   "posted_at": "2026-12-23 19:04",
+   "posted_day": "2026-12-23",
+   "publish_id": "v_inbox_file~v2.7722577172120995853",
    "raw_len": 26.08,
    "render_id": "f692b2353c0b43669ed5babd58afd056",
    "rings": 1000,
    "slug": "loop-20261207-242",
    "song": "Boom Clap - Charli xcx",
    "sound": "shotpill_mp3.mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "cyber"
   },

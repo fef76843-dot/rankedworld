@@ -22,7 +22,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261207-245 | Rings 3000 / forest | Sarqso for the Diamond - Wizard of Loneliness | UPLOADED | 2026-12-13 15:18 |
 | loop-20261207-244 | Thread Clash (South Korea, Romania, Canada, Turkey) / candy | Boom Clap - Charli xcx | RETIRED |  |
 | loop-20261207-243 | Elimination (Portugal, Bangladesh, England, Vietnam, Germany…) / lava | Boom Clap - Charli xcx | RETIRED |  |
-| loop-20261207-242 | Rings 1000 / cyber | Boom Clap - Charli xcx | READY |  |
+| loop-20261207-242 | Rings 1000 / cyber | Boom Clap - Charli xcx | UPLOADED | 2026-12-23 19:04 |
 | loop-20261207-241 | Rings 3000 / ocean | Boom Clap - Charli xcx | UPLOADED | 2026-12-13 01:13 |
 | loop-20261207-240 | Rings 3000 / rubis | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | UPLOADED | 2026-12-23 15:04 |
 | loop-20261207-239 | Rings 3000 / forest | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | UPLOADED | 2026-12-12 19:13 |
@@ -133,7 +133,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261204-134 | Rings 3000 / cyber | Royalty (Slowed) - slowed songs & Lethargic Sounds | RETIRED |  |
 | loop-20261204-133 | Rings 3000 / holo | Royalty (Slowed) - slowed songs & Lethargic Sounds | RETIRED |  |
 | loop-20261204-132 | Thread Clash (Congo, Ghana, Belgium, Estonia) / aurore | All I Want for Christmas Is You - Mariah Carey | RETIRED |  |
-| loop-20261204-131 | Elimination (Ireland, Indonesia, Austria, Germany, Italy…) / glace | All I Want for Christmas Is You - Mariah Carey | RETIRED |  |
+| loop-20261204-131 | Elimination (Ireland, Indonesia, Austria, Germany, Italy…) / glace | All I Want for Christmas Is You - Mariah Carey | UPLOADED | 2026-12-23 19:04 |
 | loop-20261204-130 | Rings 3000 / ocean | All I Want for Christmas Is You - Mariah Carey | RETIRED |  |
 | loop-20261204-129 | Rings 3000 / rosegold | All I Want for Christmas Is You - Mariah Carey | RETIRED |  |
 | loop-20261204-128 | Thread Clash (Philippines, Congo, Italy, Mali) / aurore | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RETIRED |  |
