@@ -63,3 +63,4 @@
 | 2026-12-22 01:33 | most-vehicles-per-person | National statistics & Eurostat (2022–2026) via Wikipedia | p_inbox_url~v2.7721935108009101342 | SEND_TO_USER_INBOX (all road vehicles, not cars only) |
 | 2026-12-22 15:33 | longest-railway-networks | National rail data (2006–2026) via Wikipedia | p_inbox_url~v2.7722151741269198861 | SEND_TO_USER_INBOX |
 | 2026-12-22 19:41 | busiest-airports | ACI annual traffic (2025) via Wikipedia | p_inbox_url~v2.7722215405552502797 | SEND_TO_USER_INBOX (also skipped 'most airports': CIA Factbook retired) |
+| 2026-12-23 01:36 | nuclear-reactors | IAEA PRIS (2026) via Wikipedia | p_inbox_url~v2.7722306459827996686 | SEND_TO_USER_INBOX (also skipped 'most skyscrapers' [no country table] and 'tallest buildings' [missing heights]) |
