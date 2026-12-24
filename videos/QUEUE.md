@@ -14,7 +14,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261207-253 | Elimination (Lithuania, Cameroon, Poland, Greece, Pakistan…) / aurore | lyricstiktok_mp3 (16).mp3 | RETIRED |  |
 | loop-20261207-252 | Rings 3000 / glace | lyricstiktok_mp3 (16).mp3 | READY |  |
 | loop-20261207-251 | Rings 3000 / arctique | lyricstiktok_mp3 (16).mp3 | UPLOADED | 2026-12-14 01:14 |
-| loop-20261207-250 | Rings 3000 / cyber | Umbrella - Rihanna Feat. Jay-Z | READY |  |
+| loop-20261207-250 | Rings 3000 / cyber | Umbrella - Rihanna Feat. Jay-Z | UPLOADED | 2026-12-24 15:06 |
 | loop-20261207-249 | Rings 3000 / amethyste | Umbrella - Rihanna Feat. Jay-Z | UPLOADED | 2026-12-13 19:13 |
 | loop-20261207-248 | Thread Clash (Algeria, Indonesia, Tunisia, Guinea) / glace | Sarqso for the Diamond - Wizard of Loneliness | RETIRED |  |
 | loop-20261207-247 | Elimination (Argentina, Vietnam, Ireland, Austria, Spain…) / toxique | Sarqso for the Diamond - Wizard of Loneliness | RETIRED |  |
@@ -127,7 +127,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261204-140 | Thread Clash (Spain, Algeria, Ukraine, Philippines) / toxique | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RETIRED |  |
 | loop-20261204-139 | Elimination (Gabon, Portugal, Ireland, South Korea, Turkey…) / arctique | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RETIRED |  |
 | loop-20261204-138 | Rings 1000 / cyber | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RETIRED |  |
-| loop-20261204-137 | Rings 1000 / glace | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RETIRED |  |
+| loop-20261204-137 | Rings 1000 / glace | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | UPLOADED | 2026-12-24 15:06 |
 | loop-20261204-136 | Thread Clash (Japan, Ireland, Chile, Romania) / neon | Royalty (Slowed) - slowed songs & Lethargic Sounds | UPLOADED | 2026-12-24 01:04 |
 | loop-20261204-135 | Elimination (Bulgaria, China, Pakistan, France, Hungary…) / candy | Royalty (Slowed) - slowed songs & Lethargic Sounds | RETIRED |  |
 | loop-20261204-134 | Rings 3000 / cyber | Royalty (Slowed) - slowed songs & Lethargic Sounds | RETIRED |  |

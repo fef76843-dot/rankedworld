@@ -237,3 +237,5 @@
 | 2026-12-24 07:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty, nothing waiting |
 | 2026-12-24 10:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty, 0 waiting_for_drop |
 | 13:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty, 0 waiting_for_drop |
+| 15:06 | loop-20261207-250 | Rings/cyber/♪ Umbrella - Rihanna Feat. Jay-Z | v_inbox_file~v2.7722887034351896606 | draft ok; harvested 0; len 37.5s; LOGIN via email |
+| 15:06 | loop-20261204-137 | D/Rings/♪ Mayonaka No Door | v_inbox_file~v2.7722887078157174797 | draft ok |

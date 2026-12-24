@@ -4504,13 +4504,17 @@
    "extra": {
     "rings": 1000
    },
+   "pool": "old",
+   "posted_at": "2026-12-24 15:06",
+   "posted_day": "2026-12-24",
+   "publish_id": "v_inbox_file~v2.7722887078157174797",
    "raw_len": 33.85,
    "render_id": "3de9266ee7e440258f86c5c25ef771ce",
    "rings": 1000,
    "slug": "loop-20261204-137",
    "song": "Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara",
    "sound": "your_personal_music_mp3 (1).mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "glace"
   },
@@ -7863,13 +7867,17 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "pool": "main",
+   "posted_at": "2026-12-24 15:06",
+   "posted_day": "2026-12-24",
+   "publish_id": "v_inbox_file~v2.7722887034351896606",
    "raw_len": 37.47,
    "render_id": "0398d3d2fc7d431b90537c3bfbe80280",
    "rings": 3000,
    "slug": "loop-20261207-250",
    "song": "Umbrella - Rihanna Feat. Jay-Z",
    "sound": "lyricstiktok_mp3 (9).mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "cyber"
   },
