@@ -12,7 +12,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261207-255 | Rings 5000 / holo | Happier (Slowed + Reverb) - Marshmello & Bastille | UPLOADED | 2026-12-14 15:13 |
 | loop-20261207-254 | Thread Clash (Vietnam, Cameroon, Armenia, Philippines) / amethyste | lyricstiktok_mp3 (16).mp3 | RETIRED |  |
 | loop-20261207-253 | Elimination (Lithuania, Cameroon, Poland, Greece, Pakistan…) / aurore | lyricstiktok_mp3 (16).mp3 | RETIRED |  |
-| loop-20261207-252 | Rings 3000 / glace | lyricstiktok_mp3 (16).mp3 | READY |  |
+| loop-20261207-252 | Rings 3000 / glace | lyricstiktok_mp3 (16).mp3 | UPLOADED | 2026-12-24 19:04 |
 | loop-20261207-251 | Rings 3000 / arctique | lyricstiktok_mp3 (16).mp3 | UPLOADED | 2026-12-14 01:14 |
 | loop-20261207-250 | Rings 3000 / cyber | Umbrella - Rihanna Feat. Jay-Z | UPLOADED | 2026-12-24 15:06 |
 | loop-20261207-249 | Rings 3000 / amethyste | Umbrella - Rihanna Feat. Jay-Z | UPLOADED | 2026-12-13 19:13 |
@@ -122,7 +122,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261204-145 | Rings 3000 / pastel | Happier (Slowed + Reverb) - Marshmello & Bastille | RETIRED |  |
 | loop-20261204-144 | Thread Clash (Mexico, South Korea, Denmark, Portugal) / aurore | Sarqso for the Diamond - Wizard of Loneliness | RETIRED |  |
 | loop-20261204-143 | Elimination (Bulgaria, Canada, Cameroon, Congo, Ivory Coast…) / amethyste | Sarqso for the Diamond - Wizard of Loneliness | RETIRED |  |
-| loop-20261204-142 | Rings 1000 / lava | Sarqso for the Diamond - Wizard of Loneliness | RETIRED |  |
+| loop-20261204-142 | Rings 1000 / lava | Sarqso for the Diamond - Wizard of Loneliness | UPLOADED | 2026-12-24 19:04 |
 | loop-20261204-141 | Rings 3000 / pastel | Sarqso for the Diamond - Wizard of Loneliness | RETIRED |  |
 | loop-20261204-140 | Thread Clash (Spain, Algeria, Ukraine, Philippines) / toxique | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RETIRED |  |
 | loop-20261204-139 | Elimination (Gabon, Portugal, Ireland, South Korea, Turkey…) / arctique | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RETIRED |  |
