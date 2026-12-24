@@ -67,3 +67,4 @@
 | 2026-12-23 15:33 | oil-reserves | U.S. EIA proven reserves via Wikipedia | p_inbox_url~v2.7722522816536463373 | SEND_TO_USER_INBOX (excluded Somalia/Sierra Leone: unproven claims; ranked by EIA column, 28 entries) |
 | 2026-12-23 19:33 | oil-production | U.S. EIA crude + lease condensate (Jan 2026) via Wikipedia | p_inbox_url~v2.7722584568280418317 | SEND_TO_USER_INBOX (shortened USA/UAE/UK to fix clipped column) |
 | 2026-12-24 01:33 | gold-reserves | IMF IFS / World Gold Council (Q3 2026) via Wikipedia | p_inbox_url~v2.7722677295713912845 | SEND_TO_USER_INBOX (excluded IMF/ECB: not countries) |
+| 2026-12-24 15:33 | natural-gas-reserves | OPEC ASB (2018–2024) via Wikipedia | p_inbox_url~v2.7722893935521318926 | SEND_TO_USER_INBOX (ranked by OPEC column; excluded Mozambique/Turkey/Senegal: no OPEC value) |
