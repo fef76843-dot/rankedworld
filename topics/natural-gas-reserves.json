@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🔥 TOP 30 COUNTRIES WITH THE MOST NATURAL GAS IN THE WORLD ⛽",
+  "mascot": "🔥"
+ },
+ "chart": {
+  "headline": "Top 30 countries with the [most natural gas] in the world",
+  "subtitle": "Proven reserves, billion m³ (OPEC, 2018–2024)",
+  "intro": "",
+  "note": "**Did you know?** Russia, Iran and Qatar together hold more than half of the proven gas counted in this top 30. Mozambique and Turkey are left out (no OPEC value)."
+ },
+ "badge": "flag",
+ "source": "OPEC Annual Statistical Bulletin (2018–2024) via Wikipedia",
+ "caption": "Who sits on the most natural gas on Earth? 🔥 Did your country make the top 30? 👇",
+ "extra_hashtags": [
+  "#naturalgas",
+  "#energy",
+  "#geography",
+  "#countries",
+  "#facts"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Russia",
+   "code": "RU",
+   "value": "46,830"
+  },
+  {
+   "rank": 2,
+   "name": "Iran",
+   "code": "IR",
+   "value": "33,990"
+  },
+  {
+   "rank": 3,
+   "name": "Qatar",
+   "code": "QA",
+   "value": "23,861"
+  },
+  {
+   "rank": 4,
+   "name": "Turkmenistan",
+   "code": "TM",
+   "value": "9,838"
+  },
+  {
+   "rank": 5,
+   "name": "Saudi Arabia",
+   "code": "SA",
+   "value": "9,730"
+  },
+  {
+   "rank": 6,
+   "name": "USA",
+   "code": "US",
+   "value": "9,067"
+  },
+  {
+   "rank": 7,
+   "name": "UAE",
+   "code": "AE",
+   "value": "8,210"
+  },
+  {
+   "rank": 8,
+   "name": "Nigeria",
+   "code": "NG",
+   "value": "5,980"
+  },
+  {
+   "rank": 9,
+   "name": "Venezuela",
+   "code": "VE",
+   "value": "5,510"
+  },
+  {
+   "rank": 10,
+   "name": "Algeria",
+   "code": "DZ",
+   "value": "4,500"
+  },
+  {
+   "rank": 11,
+   "name": "Iraq",
+   "code": "IQ",
+   "value": "3,710"
+  },
+  {
+   "rank": 12,
+   "name": "Australia",
+   "code": "AU",
+   "value": "3,173"
+  },
+  {
+   "rank": 13,
+   "name": "Malaysia",
+   "code": "MY",
+   "value": "2,909"
+  },
+  {
+   "rank": 14,
+   "name": "China",
+   "code": "CN",
+   "value": "2,890"
+  },
+  {
+   "rank": 15,
+   "name": "Indonesia",
+   "code": "ID",
+   "value": "2,866"
+  },
+  {
+   "rank": 16,
+   "name": "Norway",
+   "code": "NO",
+   "value": "2,314"
+  },
+  {
+   "rank": 17,
+   "name": "Egypt",
+   "code": "EG",
+   "value": "2,221"
+  },
+  {
+   "rank": 18,
+   "name": "Canada",
+   "code": "CA",
+   "value": "2,059"
+  },
+  {
+   "rank": 19,
+   "name": "Kazakhstan",
+   "code": "KZ",
+   "value": "1,898"
+  },
+  {
+   "rank": 20,
+   "name": "Kuwait",
+   "code": "KW",
+   "value": "1,780"
+  },
+  {
+   "rank": 21,
+   "name": "Uzbekistan",
+   "code": "UZ",
+   "value": "1,564"
+  },
+  {
+   "rank": 22,
+   "name": "Azerbaijan",
+   "code": "AZ",
+   "value": "1,227"
+  },
+  {
+   "rank": 23,
+   "name": "India",
+   "code": "IN",
+   "value": "1,150"
+  },
+  {
+   "rank": 24,
+   "name": "Oman",
+   "code": "OM",
+   "value": "884"
+  },
+  {
+   "rank": 25,
+   "name": "Netherlands",
+   "code": "NL",
+   "value": "804"
+  },
+  {
+   "rank": 26,
+   "name": "Pakistan",
+   "code": "PK",
+   "value": "757"
+  },
+  {
+   "rank": 27,
+   "name": "Libya",
+   "code": "LY",
+   "value": "730"
+  },
+  {
+   "rank": 28,
+   "name": "Peru",
+   "code": "PE",
+   "value": "513"
+  },
+  {
+   "rank": 29,
+   "name": "Trinidad & Tobago",
+   "code": "TT",
+   "value": "433"
+  },
+  {
+   "rank": 30,
+   "name": "Angola",
+   "code": "AO",
+   "value": "422"
+  }
+ ]
+}
