@@ -231,3 +231,5 @@
 | 2026-12-23 19:05 | loop-20261207-242 | Rings/cyber/♪ Boom Clap - Charli xcx | v_inbox_file~v2.7722577172120995853 | draft; LOGIN_FAILED (no link in email payload), pregen/harvest skipped; length_s 26.1 |
 | 2026-12-23 19:05 | loop-20261204-131 | D/Elimination/♪ All I Want for Christmas Is You - Mariah Carey | v_inbox_file~v2.7722577243150501901 | draft |
 | 22:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty, nothing waiting |
+| 2026-12-24 01:10 | loop-20261207-246 | Rings/neon/♪ Sarqso for the Diamond - Wizard of Loneliness | v_inbox_file~v2.7722670011890042911 | draft uploaded; harvested 0; length_s 50.6; waiting_for_drop 0 |
+| 2026-12-24 01:10 | loop-20261204-136 | D/Thread Clash/♪ Royalty (Slowed) - slowed songs & Lethargic Sounds | v_inbox_file~v2.7722670083193047053 | draft uploaded (d) |

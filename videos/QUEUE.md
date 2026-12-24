@@ -18,7 +18,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261207-249 | Rings 3000 / amethyste | Umbrella - Rihanna Feat. Jay-Z | UPLOADED | 2026-12-13 19:13 |
 | loop-20261207-248 | Thread Clash (Algeria, Indonesia, Tunisia, Guinea) / glace | Sarqso for the Diamond - Wizard of Loneliness | RETIRED |  |
 | loop-20261207-247 | Elimination (Argentina, Vietnam, Ireland, Austria, Spain…) / toxique | Sarqso for the Diamond - Wizard of Loneliness | RETIRED |  |
-| loop-20261207-246 | Rings 1000 / neon | Sarqso for the Diamond - Wizard of Loneliness | READY |  |
+| loop-20261207-246 | Rings 1000 / neon | Sarqso for the Diamond - Wizard of Loneliness | UPLOADED | 2026-12-24 01:04 |
 | loop-20261207-245 | Rings 3000 / forest | Sarqso for the Diamond - Wizard of Loneliness | UPLOADED | 2026-12-13 15:18 |
 | loop-20261207-244 | Thread Clash (South Korea, Romania, Canada, Turkey) / candy | Boom Clap - Charli xcx | RETIRED |  |
 | loop-20261207-243 | Elimination (Portugal, Bangladesh, England, Vietnam, Germany…) / lava | Boom Clap - Charli xcx | RETIRED |  |
@@ -128,7 +128,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261204-139 | Elimination (Gabon, Portugal, Ireland, South Korea, Turkey…) / arctique | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RETIRED |  |
 | loop-20261204-138 | Rings 1000 / cyber | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RETIRED |  |
 | loop-20261204-137 | Rings 1000 / glace | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RETIRED |  |
-| loop-20261204-136 | Thread Clash (Japan, Ireland, Chile, Romania) / neon | Royalty (Slowed) - slowed songs & Lethargic Sounds | RETIRED |  |
+| loop-20261204-136 | Thread Clash (Japan, Ireland, Chile, Romania) / neon | Royalty (Slowed) - slowed songs & Lethargic Sounds | UPLOADED | 2026-12-24 01:04 |
 | loop-20261204-135 | Elimination (Bulgaria, China, Pakistan, France, Hungary…) / candy | Royalty (Slowed) - slowed songs & Lethargic Sounds | RETIRED |  |
 | loop-20261204-134 | Rings 3000 / cyber | Royalty (Slowed) - slowed songs & Lethargic Sounds | RETIRED |  |
 | loop-20261204-133 | Rings 3000 / holo | Royalty (Slowed) - slowed songs & Lethargic Sounds | RETIRED |  |
