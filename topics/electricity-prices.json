@@ -1,0 +1,204 @@
+{
+  "title_card": {
+    "text": "⚡ TOP 30 MOST EXPENSIVE ELECTRICITY IN THE WORLD — 2026 💸",
+    "mascot": "💡"
+  },
+  "chart": {
+    "headline": "Top 30 [most expensive] electricity in the world",
+    "subtitle": "Household price, USD per kWh, Q3 2026",
+    "intro": "",
+    "note": "**Did you know?** Bermuda tops the list at $0.464 per kWh, while Ireland, Italy, Germany and Belgium all sit above $0.40. Tied countries share a rank."
+  },
+  "badge": "flag",
+  "source": "GlobalPetrolPrices.com, household electricity prices (Q3 2026)",
+  "caption": "Where is power the most expensive? ⚡ Is your country in the top 30? 👇",
+  "extra_hashtags": [
+    "#electricity",
+    "#energy",
+    "#bills",
+    "#costofliving",
+    "#countries"
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "name": "Bermuda",
+      "code": "BM",
+      "value": "$.464"
+    },
+    {
+      "rank": 2,
+      "name": "Ireland",
+      "code": "IE",
+      "value": "$.453"
+    },
+    {
+      "rank": 3,
+      "name": "Cayman Islands",
+      "code": "KY",
+      "value": "$.416"
+    },
+    {
+      "rank": 4,
+      "name": "Italy",
+      "code": "IT",
+      "value": "$.415"
+    },
+    {
+      "rank": 5,
+      "name": "Germany",
+      "code": "DE",
+      "value": "$.409"
+    },
+    {
+      "rank": 5,
+      "name": "Belgium",
+      "code": "BE",
+      "value": "$.409"
+    },
+    {
+      "rank": 7,
+      "name": "UK",
+      "code": "GB",
+      "value": "$.405"
+    },
+    {
+      "rank": 8,
+      "name": "Liechtenstein",
+      "code": "LI",
+      "value": "$.397"
+    },
+    {
+      "rank": 9,
+      "name": "Switzerland",
+      "code": "CH",
+      "value": "$.367"
+    },
+    {
+      "rank": 10,
+      "name": "Austria",
+      "code": "AT",
+      "value": "$.356"
+    },
+    {
+      "rank": 11,
+      "name": "Denmark",
+      "code": "DK",
+      "value": "$.352"
+    },
+    {
+      "rank": 12,
+      "name": "Czechia",
+      "code": "CZ",
+      "value": "$.350"
+    },
+    {
+      "rank": 13,
+      "name": "Cyprus",
+      "code": "CY",
+      "value": "$.348"
+    },
+    {
+      "rank": 14,
+      "name": "Bahamas",
+      "code": "BS",
+      "value": "$.346"
+    },
+    {
+      "rank": 15,
+      "name": "Cape Verde",
+      "code": "CV",
+      "value": "$.330"
+    },
+    {
+      "rank": 16,
+      "name": "Barbados",
+      "code": "BB",
+      "value": "$.315"
+    },
+    {
+      "rank": 17,
+      "name": "Guatemala",
+      "code": "GT",
+      "value": "$.301"
+    },
+    {
+      "rank": 18,
+      "name": "Estonia",
+      "code": "EE",
+      "value": "$.294"
+    },
+    {
+      "rank": 19,
+      "name": "Jamaica",
+      "code": "JM",
+      "value": "$.290"
+    },
+    {
+      "rank": 20,
+      "name": "Lithuania",
+      "code": "LT",
+      "value": "$.288"
+    },
+    {
+      "rank": 21,
+      "name": "Netherlands",
+      "code": "NL",
+      "value": "$.287"
+    },
+    {
+      "rank": 22,
+      "name": "Latvia",
+      "code": "LV",
+      "value": "$.279"
+    },
+    {
+      "rank": 23,
+      "name": "France",
+      "code": "FR",
+      "value": "$.276"
+    },
+    {
+      "rank": 24,
+      "name": "Luxembourg",
+      "code": "LU",
+      "value": "$.260"
+    },
+    {
+      "rank": 25,
+      "name": "Australia",
+      "code": "AU",
+      "value": "$.259"
+    },
+    {
+      "rank": 25,
+      "name": "Spain",
+      "code": "ES",
+      "value": "$.259"
+    },
+    {
+      "rank": 27,
+      "name": "Greece",
+      "code": "GR",
+      "value": "$.257"
+    },
+    {
+      "rank": 28,
+      "name": "El Salvador",
+      "code": "SV",
+      "value": "$.255"
+    },
+    {
+      "rank": 28,
+      "name": "Uruguay",
+      "code": "UY",
+      "value": "$.255"
+    },
+    {
+      "rank": 30,
+      "name": "Sweden",
+      "code": "SE",
+      "value": "$.247"
+    }
+  ]
+}
