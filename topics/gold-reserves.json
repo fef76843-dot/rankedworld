@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🪙 TOP 30 COUNTRIES WITH THE MOST GOLD IN THE WORLD — 2026 🏆",
+  "mascot": "🥇"
+ },
+ "chart": {
+  "headline": "Top 30 countries with the [most gold] in the world",
+  "subtitle": "Official gold reserves, tonnes (Q3 2026)",
+  "intro": "",
+  "note": "**Did you know?** The IMF holds 2,814 tonnes and the ECB 507 tonnes, but they aren't countries so they're left out."
+ },
+ "badge": "flag",
+ "source": "IMF International Financial Statistics / World Gold Council (Q3 2026) via Wikipedia",
+ "caption": "Which country is sitting on the most gold? 🪙 Is yours in the top 30? 👇",
+ "extra_hashtags": [
+  "#gold",
+  "#money",
+  "#economy",
+  "#countries",
+  "#wealth"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "United States",
+   "code": "US",
+   "value": "8,133"
+  },
+  {
+   "rank": 2,
+   "name": "Germany",
+   "code": "DE",
+   "value": "3,349"
+  },
+  {
+   "rank": 3,
+   "name": "China",
+   "code": "CN",
+   "value": "2,455"
+  },
+  {
+   "rank": 4,
+   "name": "Italy",
+   "code": "IT",
+   "value": "2,452"
+  },
+  {
+   "rank": 5,
+   "name": "France",
+   "code": "FR",
+   "value": "2,437"
+  },
+  {
+   "rank": 6,
+   "name": "Russia",
+   "code": "RU",
+   "value": "2,264"
+  },
+  {
+   "rank": 7,
+   "name": "Switzerland",
+   "code": "CH",
+   "value": "1,040"
+  },
+  {
+   "rank": 8,
+   "name": "India",
+   "code": "IN",
+   "value": "881"
+  },
+  {
+   "rank": 9,
+   "name": "Japan",
+   "code": "JP",
+   "value": "846"
+  },
+  {
+   "rank": 10,
+   "name": "Poland",
+   "code": "PL",
+   "value": "700"
+  },
+  {
+   "rank": 11,
+   "name": "Netherlands",
+   "code": "NL",
+   "value": "612"
+  },
+  {
+   "rank": 12,
+   "name": "Turkey",
+   "code": "TR",
+   "value": "532"
+  },
+  {
+   "rank": 13,
+   "name": "Uzbekistan",
+   "code": "UZ",
+   "value": "432"
+  },
+  {
+   "rank": 14,
+   "name": "Taiwan",
+   "code": "TW",
+   "value": "424"
+  },
+  {
+   "rank": 15,
+   "name": "Portugal",
+   "code": "PT",
+   "value": "383"
+  },
+  {
+   "rank": 16,
+   "name": "Kazakhstan",
+   "code": "KZ",
+   "value": "382"
+  },
+  {
+   "rank": 17,
+   "name": "Saudi Arabia",
+   "code": "SA",
+   "value": "323"
+  },
+  {
+   "rank": 18,
+   "name": "UK",
+   "code": "GB",
+   "value": "310"
+  },
+  {
+   "rank": 19,
+   "name": "Lebanon",
+   "code": "LB",
+   "value": "287"
+  },
+  {
+   "rank": 20,
+   "name": "Spain",
+   "code": "ES",
+   "value": "282"
+  },
+  {
+   "rank": 21,
+   "name": "Austria",
+   "code": "AT",
+   "value": "280"
+  },
+  {
+   "rank": 22,
+   "name": "Thailand",
+   "code": "TH",
+   "value": "235"
+  },
+  {
+   "rank": 23,
+   "name": "Belgium",
+   "code": "BE",
+   "value": "227"
+  },
+  {
+   "rank": 24,
+   "name": "Singapore",
+   "code": "SG",
+   "value": "204"
+  },
+  {
+   "rank": 25,
+   "name": "Azerbaijan",
+   "code": "AZ",
+   "value": "178"
+  },
+  {
+   "rank": 26,
+   "name": "Iraq",
+   "code": "IQ",
+   "value": "176"
+  },
+  {
+   "rank": 27,
+   "name": "Algeria",
+   "code": "DZ",
+   "value": "174"
+  },
+  {
+   "rank": 28,
+   "name": "Brazil",
+   "code": "BR",
+   "value": "172"
+  },
+  {
+   "rank": 29,
+   "name": "Libya",
+   "code": "LY",
+   "value": "147"
+  },
+  {
+   "rank": 30,
+   "name": "Philippines",
+   "code": "PH",
+   "value": "134"
+  }
+ ]
+}
