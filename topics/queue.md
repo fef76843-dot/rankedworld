@@ -110,10 +110,10 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Countries with the most expensive electricity (electricity-prices)
 - [x] Countries with the cheapest gas (petrol) prices (cheapest-gas-prices)
 - [x] Countries with the most expensive gas (petrol) prices (most-expensive-gas-prices)
-- [ ] Countries with the highest minimum wage
-- [ ] Countries with the highest top income tax rates
-- [ ] Countries with zero income tax
-- [ ] Countries with the highest national debt (% of GDP)
+- [~] Countries with the highest minimum wage (skipped: source table mixes effective dates 2013-2026, truncated fetch)
+- [~] Countries with the highest top income tax rates (skipped: table mixes social security/local taxes, truncated fetch)
+- [~] Countries with zero income tax (skipped: not a ranked list)
+- [x] Countries with the highest national debt (% of GDP) (highest-national-debt)
 - [ ] Countries with the highest GDP per person
 - [ ] Countries with the most millionaires
 - [ ] Countries with the highest unemployment

@@ -1,0 +1,204 @@
+{
+  "title_card": {
+    "text": "💸 TOP 30 COUNTRIES WITH THE HIGHEST NATIONAL DEBT — 2026 📉",
+    "mascot": "💰"
+  },
+  "chart": {
+    "headline": "Top 30 [highest national debt] in the world",
+    "subtitle": "Gross government debt, % of GDP (IMF, 2026)",
+    "intro": "",
+    "note": "**Did you know?** Sudan's debt is estimated at over 3x its entire economy. Lebanon is left out: the IMF table has no gross figure for it."
+  },
+  "badge": "flag",
+  "source": "IMF World Economic Outlook (2026 projections) via Wikipedia",
+  "caption": "Which country owes the most compared to its economy? 💸 Is yours in the top 30? 👇",
+  "extra_hashtags": [
+    "#nationaldebt",
+    "#economy",
+    "#money",
+    "#countries",
+    "#finance"
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "name": "Sudan",
+      "code": "SD",
+      "value": "334.4%"
+    },
+    {
+      "rank": 2,
+      "name": "Japan",
+      "code": "JP",
+      "value": "199.4%"
+    },
+    {
+      "rank": 3,
+      "name": "Singapore",
+      "code": "SG",
+      "value": "166.4%"
+    },
+    {
+      "rank": 4,
+      "name": "Bahrain",
+      "code": "BH",
+      "value": "162.8%"
+    },
+    {
+      "rank": 5,
+      "name": "Italy",
+      "code": "IT",
+      "value": "137.9%"
+    },
+    {
+      "rank": 6,
+      "name": "Greece",
+      "code": "GR",
+      "value": "136.0%"
+    },
+    {
+      "rank": 7,
+      "name": "Maldives",
+      "code": "MV",
+      "value": "130.7%"
+    },
+    {
+      "rank": 8,
+      "name": "United States",
+      "code": "US",
+      "value": "126.8%"
+    },
+    {
+      "rank": 9,
+      "name": "Libya",
+      "code": "LY",
+      "value": "125.2%"
+    },
+    {
+      "rank": 10,
+      "name": "France",
+      "code": "FR",
+      "value": "118.5%"
+    },
+    {
+      "rank": 11,
+      "name": "Bhutan",
+      "code": "BT",
+      "value": "116.2%"
+    },
+    {
+      "rank": 12,
+      "name": "Canada",
+      "code": "CA",
+      "value": "115.6%"
+    },
+    {
+      "rank": 13,
+      "name": "Ukraine",
+      "code": "UA",
+      "value": "111.8%"
+    },
+    {
+      "rank": 14,
+      "name": "St. Vincent",
+      "code": "VC",
+      "value": "111.6%"
+    },
+    {
+      "rank": 15,
+      "name": "Cape Verde",
+      "code": "CV",
+      "value": "109.9%"
+    },
+    {
+      "rank": 16,
+      "name": "Belgium",
+      "code": "BE",
+      "value": "109.8%"
+    },
+    {
+      "rank": 17,
+      "name": "China",
+      "code": "CN",
+      "value": "104.4%"
+    },
+    {
+      "rank": 18,
+      "name": "United Kingdom",
+      "code": "GB",
+      "value": "102.0%"
+    },
+    {
+      "rank": 19,
+      "name": "Bolivia",
+      "code": "BO",
+      "value": "100.2%"
+    },
+    {
+      "rank": 20,
+      "name": "Dominica",
+      "code": "DM",
+      "value": "99.7%"
+    },
+    {
+      "rank": 21,
+      "name": "Spain",
+      "code": "ES",
+      "value": "97.6%"
+    },
+    {
+      "rank": 22,
+      "name": "Brazil",
+      "code": "BR",
+      "value": "97.0%"
+    },
+    {
+      "rank": 23,
+      "name": "Sri Lanka",
+      "code": "LK",
+      "value": "95.2%"
+    },
+    {
+      "rank": 24,
+      "name": "Barbados",
+      "code": "BB",
+      "value": "93.8%"
+    },
+    {
+      "rank": 25,
+      "name": "Mozambique",
+      "code": "MZ",
+      "value": "93.0%"
+    },
+    {
+      "rank": 26,
+      "name": "Finland",
+      "code": "FI",
+      "value": "90.6%"
+    },
+    {
+      "rank": 27,
+      "name": "Mauritius",
+      "code": "MU",
+      "value": "87.6%"
+    },
+    {
+      "rank": 28,
+      "name": "Tunisia",
+      "code": "TN",
+      "value": "86.1%"
+    },
+    {
+      "rank": 29,
+      "name": "Suriname",
+      "code": "SR",
+      "value": "85.1%"
+    },
+    {
+      "rank": 30,
+      "name": "Portugal",
+      "code": "PT",
+      "value": "85.1%"
+    }
+  ]
+}
