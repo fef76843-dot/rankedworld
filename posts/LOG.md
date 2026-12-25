@@ -71,3 +71,4 @@
 | 2026-12-24 19:32 | electricity-prices | GlobalPetrolPrices.com household (Q3 2026) | p_inbox_url~v2.7722955597687162894 | SEND_TO_USER_INBOX (Wikipedia had no table; source ranks incl. ties kept) |
 | 2026-12-25 01:33 | cheapest-gas-prices | GlobalPetrolPrices.com gasoline (21 Dec 2026) | p_inbox_url~v2.7723048325670324237 | SEND_TO_USER_INBOX (country/price matching was positional per fetch; values plausible) |
 | 2026-12-25 15:32 | most-expensive-gas-prices | GlobalPetrolPrices.com gasoline (21 Dec 2026) | p_inbox_url~v2.7723264841930934285 | SEND_TO_USER_INBOX (country/price matching was positional per fetch; values plausible) |
+| 2026-12-25 19:33 | highest-national-debt | IMF WEO (2026 projections) via Wikipedia | p_inbox_url~v2.7723326957571852302 | SEND_TO_USER_INBOX (skipped min-wage, top-tax, zero-tax: unreliable/unranked) |
