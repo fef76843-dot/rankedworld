@@ -68,7 +68,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261206-199 | Elimination (Indonesia, France, Cameroon, Tunisia, Canada…) / rubis | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RETIRED |  |
 | loop-20261206-198 | Rings 3000 / rosegold | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | UPLOADED | 2026-12-19 19:04 |
 | loop-20261206-197 | Rings 3000 / lava | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | UPLOADED | 2026-12-09 15:13 |
-| loop-20261206-196 | Rings 3000 / cyber | prom dress - mxmtoon | READY |  |
+| loop-20261206-196 | Rings 3000 / cyber | prom dress - mxmtoon | UPLOADED | 2026-12-25 19:04 |
 | loop-20261206-195 | Rings 3000 / holo | prom dress - mxmtoon | UPLOADED | 2026-12-15 01:15 |
 | loop-20261206-194 | Thread Clash (Sweden, Argentina, Pakistan, DR Congo) / neon | All I Want for Christmas Is You - Mariah Carey | RETIRED |  |
 | loop-20261206-193 | Elimination (Hungary, Romania, Sweden, Thailand, Greece…) / forest | All I Want for Christmas Is You - Mariah Carey | RETIRED |  |
@@ -108,7 +108,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261205-159 | Elimination (Romania, Brazil, Hungary, England, Italy…) / candy | Stolen From Each Other - Nova Charisma | RETIRED |  |
 | loop-20261205-158 | Rings 1000 / arctique | Stolen From Each Other - Nova Charisma | UPLOADED | 2026-12-16 01:04 |
 | loop-20261205-157 | Rings 3000 / synthwave | Stolen From Each Other - Nova Charisma | UPLOADED | 2026-12-05 19:14 |
-| loop-20261204-156 | Thread Clash (Germany, Italy, Greece, South Africa) / toxique | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RETIRED |  |
+| loop-20261204-156 | Thread Clash (Germany, Italy, Greece, South Africa) / toxique | without me (slowed + reverb) - Tidiet & slowed + reverb songs | UPLOADED | 2026-12-25 19:04 |
 | loop-20261204-155 | Elimination (Philippines, DR Congo, Norway, India, Vietnam…) / forest | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RETIRED |  |
 | loop-20261204-154 | Rings 1000 / holo | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RETIRED |  |
 | loop-20261204-153 | Rings 3000 / cyber | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RETIRED |  |

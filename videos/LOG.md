@@ -252,3 +252,5 @@
 | 15:04 | loop-20261207-260 | Rings/rosegold/♪ Mayonaka No Door | v_inbox_file~v2.7723257541156980749 | draft; length 61.5s; harvested 0; waiting_for_drop 0 |
 | 15:04 | loop-20261204-149 | D/Rings/♪ DJ HOTEL ROOM | v_inbox_file~v2.7723257633876068366 | draft; harvested 0 |
 | 17:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty (0 sounds), 5 ready |
+| 2026-12-25 19:06 | loop-20261206-196 | Rings/cyber/♪ prom dress - mxmtoon | v_inbox_file~v2.7723319340023564302 | draft ok; length 25.6s; harvested 0; vault empty |
+| 2026-12-25 19:06 | loop-20261204-156 | D/Thread Clash/♪ without me (slowed + reverb) | v_inbox_file~v2.7723319415445604366 | draft ok |
