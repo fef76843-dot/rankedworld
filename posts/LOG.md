@@ -70,3 +70,4 @@
 | 2026-12-24 15:33 | natural-gas-reserves | OPEC ASB (2018–2024) via Wikipedia | p_inbox_url~v2.7722893935521318926 | SEND_TO_USER_INBOX (ranked by OPEC column; excluded Mozambique/Turkey/Senegal: no OPEC value) |
 | 2026-12-24 19:32 | electricity-prices | GlobalPetrolPrices.com household (Q3 2026) | p_inbox_url~v2.7722955597687162894 | SEND_TO_USER_INBOX (Wikipedia had no table; source ranks incl. ties kept) |
 | 2026-12-25 01:33 | cheapest-gas-prices | GlobalPetrolPrices.com gasoline (21 Dec 2026) | p_inbox_url~v2.7723048325670324237 | SEND_TO_USER_INBOX (country/price matching was positional per fetch; values plausible) |
+| 2026-12-25 15:32 | most-expensive-gas-prices | GlobalPetrolPrices.com gasoline (21 Dec 2026) | p_inbox_url~v2.7723264841930934285 | SEND_TO_USER_INBOX (country/price matching was positional per fetch; values plausible) |
