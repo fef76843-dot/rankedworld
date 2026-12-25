@@ -4,7 +4,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261207-260 | Rings 1000 / rosegold | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | READY |  |
+| loop-20261207-260 | Rings 1000 / rosegold | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | UPLOADED | 2026-12-25 15:04 |
 | loop-20261207-259 | Rings 3000 / neon | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | UPLOADED | 2026-12-14 19:14 |
 | loop-20261207-258 | Thread Clash (Poland, South Africa, Germany, Netherlands) / glace | Happier (Slowed + Reverb) - Marshmello & Bastille | RETIRED |  |
 | loop-20261207-257 | Elimination (Ghana, Canada, Nigeria, Austria, Jamaica…) / synthwave | Happier (Slowed + Reverb) - Marshmello & Bastille | RETIRED |  |
@@ -115,7 +115,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261204-152 | Thread Clash (France, Austria, Tunisia, Lithuania) / ocean | DJ HOTEL ROOM - DJ Monte Gustavo | RETIRED |  |
 | loop-20261204-151 | Elimination (Denmark, Romania, Ireland, Jamaica, Peru…) / holo | DJ HOTEL ROOM - DJ Monte Gustavo | RETIRED |  |
 | loop-20261204-150 | Rings 3000 / neon | DJ HOTEL ROOM - DJ Monte Gustavo | RETIRED |  |
-| loop-20261204-149 | Rings 3000 / rosegold | DJ HOTEL ROOM - DJ Monte Gustavo | RETIRED |  |
+| loop-20261204-149 | Rings 3000 / rosegold | DJ HOTEL ROOM - DJ Monte Gustavo | UPLOADED | 2026-12-25 15:04 |
 | loop-20261204-148 | Thread Clash (UK, Bulgaria, Poland, Nigeria) / aurore | Happier (Slowed + Reverb) - Marshmello & Bastille | RETIRED |  |
 | loop-20261204-147 | Elimination (Peru, Morocco, Ghana, Vietnam, UK…) / cyber | Happier (Slowed + Reverb) - Marshmello & Bastille | UPLOADED | 2026-12-25 01:03 |
 | loop-20261204-146 | Rings 3000 / rubis | Happier (Slowed + Reverb) - Marshmello & Bastille | RETIRED |  |

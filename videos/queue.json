@@ -4858,13 +4858,17 @@
     "rings": 3000
    },
    "full_len": true,
+   "pool": "old",
+   "posted_at": "2026-12-25 15:04",
+   "posted_day": "2026-12-25",
+   "publish_id": "v_inbox_file~v2.7723257633876068366",
    "raw_len": 66.87,
    "render_id": "b9e079b3c7e3494e9cd489c3e9075ed3",
    "rings": 3000,
    "slug": "loop-20261204-149",
    "song": "DJ HOTEL ROOM - DJ Monte Gustavo",
    "sound": "lyricstiktok_mp3 (21).mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "rosegold"
   },
@@ -8175,13 +8179,17 @@
     "rings": 1000
    },
    "music_start": 0.0,
+   "pool": "main",
+   "posted_at": "2026-12-25 15:04",
+   "posted_day": "2026-12-25",
+   "publish_id": "v_inbox_file~v2.7723257541156980749",
    "raw_len": 61.53,
    "render_id": "2b89e45e95744114ae6183053d1235d2",
    "rings": 1000,
    "slug": "loop-20261207-260",
    "song": "Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara",
    "sound": "your_personal_music_mp3 (1).mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "rosegold"
   }

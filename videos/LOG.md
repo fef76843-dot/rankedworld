@@ -249,3 +249,5 @@
 | 07:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty |
 | 10:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; no sounds in vault, 0 waiting_for_drop |
 | 13:09 UTC | - | fill | - | submitted 0; harvested 0; stopped_by none; sound vault empty (0 sounds, 0 waiting_for_drop) |
+| 15:04 | loop-20261207-260 | Rings/rosegold/♪ Mayonaka No Door | v_inbox_file~v2.7723257541156980749 | draft; length 61.5s; harvested 0; waiting_for_drop 0 |
+| 15:04 | loop-20261204-149 | D/Rings/♪ DJ HOTEL ROOM | v_inbox_file~v2.7723257633876068366 | draft; harvested 0 |
