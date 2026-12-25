@@ -1,0 +1,204 @@
+{
+  "title_card": {
+    "text": "⛽ TOP 30 CHEAPEST GAS PRICES IN THE WORLD — 2026 🛢️",
+    "mascot": "⛽"
+  },
+  "chart": {
+    "headline": "Top 30 [cheapest] gas prices in the world",
+    "subtitle": "Gasoline, USD per liter, Dec 2026",
+    "intro": "",
+    "note": "**Did you know?** Libya has the cheapest petrol at just $0.023 per liter, while only 3 countries are below $0.10. The USA ranks 26th at $0.96."
+  },
+  "badge": "flag",
+  "source": "GlobalPetrolPrices.com, gasoline prices (21 Dec 2026)",
+  "caption": "Where is gas the cheapest? ⛽ Is your country in the top 30? 👇",
+  "extra_hashtags": [
+    "#gasprices",
+    "#petrol",
+    "#fuel",
+    "#costofliving",
+    "#countries"
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "name": "Libya",
+      "code": "LY",
+      "value": "$.023"
+    },
+    {
+      "rank": 2,
+      "name": "Iran",
+      "code": "IR",
+      "value": "$.029"
+    },
+    {
+      "rank": 3,
+      "name": "Venezuela",
+      "code": "VE",
+      "value": "$.035"
+    },
+    {
+      "rank": 4,
+      "name": "Angola",
+      "code": "AO",
+      "value": "$.327"
+    },
+    {
+      "rank": 5,
+      "name": "Algeria",
+      "code": "DZ",
+      "value": "$.335"
+    },
+    {
+      "rank": 6,
+      "name": "Kuwait",
+      "code": "KW",
+      "value": "$.340"
+    },
+    {
+      "rank": 7,
+      "name": "Turkmenistan",
+      "code": "TM",
+      "value": "$.428"
+    },
+    {
+      "rank": 8,
+      "name": "Egypt",
+      "code": "EG",
+      "value": "$.446"
+    },
+    {
+      "rank": 9,
+      "name": "Iraq",
+      "code": "IQ",
+      "value": "$.561"
+    },
+    {
+      "rank": 10,
+      "name": "Qatar",
+      "code": "QA",
+      "value": "$.575"
+    },
+    {
+      "rank": 11,
+      "name": "Bolivia",
+      "code": "BO",
+      "value": "$.592"
+    },
+    {
+      "rank": 12,
+      "name": "Saudi Arabia",
+      "code": "SA",
+      "value": "$.619"
+    },
+    {
+      "rank": 13,
+      "name": "Oman",
+      "code": "OM",
+      "value": "$.622"
+    },
+    {
+      "rank": 14,
+      "name": "Bahrain",
+      "code": "BH",
+      "value": "$.632"
+    },
+    {
+      "rank": 15,
+      "name": "Azerbaijan",
+      "code": "AZ",
+      "value": "$.676"
+    },
+    {
+      "rank": 16,
+      "name": "Kazakhstan",
+      "code": "KZ",
+      "value": "$.700"
+    },
+    {
+      "rank": 17,
+      "name": "Vietnam",
+      "code": "VN",
+      "value": "$.742"
+    },
+    {
+      "rank": 18,
+      "name": "Nigeria",
+      "code": "NG",
+      "value": "$.793"
+    },
+    {
+      "rank": 19,
+      "name": "Malaysia",
+      "code": "MY",
+      "value": "$.807"
+    },
+    {
+      "rank": 20,
+      "name": "Ecuador",
+      "code": "EC",
+      "value": "$.814"
+    },
+    {
+      "rank": 21,
+      "name": "Niger",
+      "code": "NE",
+      "value": "$.815"
+    },
+    {
+      "rank": 22,
+      "name": "Tunisia",
+      "code": "TN",
+      "value": "$.817"
+    },
+    {
+      "rank": 23,
+      "name": "UAE",
+      "code": "AE",
+      "value": "$.860"
+    },
+    {
+      "rank": 24,
+      "name": "Russia",
+      "code": "RU",
+      "value": "$.904"
+    },
+    {
+      "rank": 25,
+      "name": "Belarus",
+      "code": "BY",
+      "value": "$.909"
+    },
+    {
+      "rank": 26,
+      "name": "USA",
+      "code": "US",
+      "value": "$.960"
+    },
+    {
+      "rank": 27,
+      "name": "Taiwan",
+      "code": "TW",
+      "value": "$.988"
+    },
+    {
+      "rank": 28,
+      "name": "Ethiopia",
+      "code": "ET",
+      "value": "$1.02"
+    },
+    {
+      "rank": 29,
+      "name": "Guatemala",
+      "code": "GT",
+      "value": "$1.02"
+    },
+    {
+      "rank": 30,
+      "name": "Maldives",
+      "code": "MV",
+      "value": "$1.04"
+    }
+  ]
+}

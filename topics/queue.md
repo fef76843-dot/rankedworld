@@ -108,7 +108,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Countries with the most gold reserves (gold-reserves)
 - [x] Countries with the biggest natural gas reserves (natural-gas-reserves)
 - [x] Countries with the most expensive electricity (electricity-prices)
-- [ ] Countries with the cheapest gas (petrol) prices
+- [x] Countries with the cheapest gas (petrol) prices (cheapest-gas-prices)
 - [ ] Countries with the most expensive gas (petrol) prices
 - [ ] Countries with the highest minimum wage
 - [ ] Countries with the highest top income tax rates
