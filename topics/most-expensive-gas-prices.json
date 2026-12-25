@@ -1,0 +1,204 @@
+{
+  "title_card": {
+    "text": "⛽ TOP 30 MOST EXPENSIVE GAS PRICES IN THE WORLD — 2026 💸",
+    "mascot": "💸"
+  },
+  "chart": {
+    "headline": "Top 30 [most expensive] gas prices in the world",
+    "subtitle": "Gasoline, USD per liter, Dec 2026",
+    "intro": "",
+    "note": "**Did you know?** Hong Kong petrol costs $4.43 per liter, over 4x the USA's $0.96 (146th of 171 countries)."
+  },
+  "badge": "flag",
+  "source": "GlobalPetrolPrices.com, gasoline prices (21 Dec 2026)",
+  "caption": "Where is gas the most expensive? 💸 Is your country in the top 30? 👇",
+  "extra_hashtags": [
+    "#gasprices",
+    "#petrol",
+    "#fuel",
+    "#costofliving",
+    "#expensive"
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "name": "Hong Kong",
+      "code": "HK",
+      "value": "$4.432"
+    },
+    {
+      "rank": 2,
+      "name": "Malawi",
+      "code": "MW",
+      "value": "$3.241"
+    },
+    {
+      "rank": 3,
+      "name": "Norway",
+      "code": "NO",
+      "value": "$2.561"
+    },
+    {
+      "rank": 4,
+      "name": "Singapore",
+      "code": "SG",
+      "value": "$2.434"
+    },
+    {
+      "rank": 5,
+      "name": "Israel",
+      "code": "IL",
+      "value": "$2.358"
+    },
+    {
+      "rank": 6,
+      "name": "Netherlands",
+      "code": "NL",
+      "value": "$2.232"
+    },
+    {
+      "rank": 7,
+      "name": "Barbados",
+      "code": "BB",
+      "value": "$2.224"
+    },
+    {
+      "rank": 8,
+      "name": "Wallis & Futuna",
+      "code": "WF",
+      "value": "$2.197"
+    },
+    {
+      "rank": 9,
+      "name": "Mayotte",
+      "code": "YT",
+      "value": "$2.129"
+    },
+    {
+      "rank": 10,
+      "name": "Liechtenstein",
+      "code": "LI",
+      "value": "$2.126"
+    },
+    {
+      "rank": 11,
+      "name": "Finland",
+      "code": "FI",
+      "value": "$2.121"
+    },
+    {
+      "rank": 12,
+      "name": "Mongolia",
+      "code": "MN",
+      "value": "$2.105"
+    },
+    {
+      "rank": 13,
+      "name": "Uruguay",
+      "code": "UY",
+      "value": "$2.100"
+    },
+    {
+      "rank": 14,
+      "name": "Denmark",
+      "code": "DK",
+      "value": "$2.067"
+    },
+    {
+      "rank": 15,
+      "name": "Belize",
+      "code": "BZ",
+      "value": "$2.057"
+    },
+    {
+      "rank": 16,
+      "name": "Monaco",
+      "code": "MC",
+      "value": "$2.049"
+    },
+    {
+      "rank": 17,
+      "name": "Switzerland",
+      "code": "CH",
+      "value": "$2.047"
+    },
+    {
+      "rank": 18,
+      "name": "Sierra Leone",
+      "code": "SL",
+      "value": "$2.033"
+    },
+    {
+      "rank": 19,
+      "name": "Greece",
+      "code": "GR",
+      "value": "$2.014"
+    },
+    {
+      "rank": 20,
+      "name": "Albania",
+      "code": "AL",
+      "value": "$2.010"
+    },
+    {
+      "rank": 21,
+      "name": "Cuba",
+      "code": "CU",
+      "value": "$2.000"
+    },
+    {
+      "rank": 22,
+      "name": "Italy",
+      "code": "IT",
+      "value": "$2.000"
+    },
+    {
+      "rank": 23,
+      "name": "France",
+      "code": "FR",
+      "value": "$2.000"
+    },
+    {
+      "rank": 24,
+      "name": "Rwanda",
+      "code": "RW",
+      "value": "$1.989"
+    },
+    {
+      "rank": 25,
+      "name": "Iceland",
+      "code": "IS",
+      "value": "$1.983"
+    },
+    {
+      "rank": 26,
+      "name": "Zimbabwe",
+      "code": "ZW",
+      "value": "$1.980"
+    },
+    {
+      "rank": 27,
+      "name": "Germany",
+      "code": "DE",
+      "value": "$1.967"
+    },
+    {
+      "rank": 28,
+      "name": "Portugal",
+      "code": "PT",
+      "value": "$1.959"
+    },
+    {
+      "rank": 29,
+      "name": "UK",
+      "code": "GB",
+      "value": "$1.897"
+    },
+    {
+      "rank": 30,
+      "name": "C. African Rep.",
+      "code": "CF",
+      "value": "$1.878"
+    }
+  ]
+}
