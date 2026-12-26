@@ -1284,12 +1284,16 @@
    "extra": {
     "rings": 5000
    },
+   "pool": "old",
+   "posted_at": "2026-12-26 15:03",
+   "posted_day": "2026-12-26",
+   "publish_id": "v_inbox_file~v2.7723628489210906637",
    "render_id": "582547f7bd9f486ebd06b5b87e289c9a",
    "rings": 5000,
    "slug": "loop-20261203-026",
    "song": null,
    "sound": "lyricstiktok_mp3 (2).mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "amethyste"
   },
@@ -7294,13 +7298,17 @@
     "rings": 3000
    },
    "music_start": 14.3,
+   "pool": "main",
+   "posted_at": "2026-12-26 15:03",
+   "posted_day": "2026-12-26",
+   "publish_id": "v_inbox_file~v2.7723628424257996830",
    "raw_len": 36.35,
    "render_id": "dd0d1c63fef640ac94835245c77d2946",
    "rings": 3000,
    "slug": "loop-20261206-230",
    "song": "Rockabye - Slowed+Reverb - Kausak",
    "sound": "lyricstiktok_mp3.mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "neon"
   },

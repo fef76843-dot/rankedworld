@@ -34,7 +34,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261207-233 | Elimination (USA, Mexico, Greece, Indonesia, Philippines…) / synthwave | lyricstiktok_mp3 (4).mp3 | RETIRED |  |
 | loop-20261207-232 | Rings 1000 / amethyste | lyricstiktok_mp3 (4).mp3 | UPLOADED | 2026-12-22 19:04 |
 | loop-20261207-231 | Rings 3000 / cosmos | lyricstiktok_mp3 (4).mp3 | UPLOADED | 2026-12-12 01:13 |
-| loop-20261206-230 | Rings 3000 / neon | Rockabye - Slowed+Reverb - Kausak | READY |  |
+| loop-20261206-230 | Rings 3000 / neon | Rockabye - Slowed+Reverb - Kausak | UPLOADED | 2026-12-26 15:03 |
 | loop-20261206-229 | Rings 3000 / candy | Rockabye - Slowed+Reverb - Kausak | UPLOADED | 2026-12-15 19:18 |
 | loop-20261206-228 | Thread Clash (Colombia, Ireland, Madagascar, Finland) / arctique | 平日の喧騒 - Anna marie izquierdo | RETIRED |  |
 | loop-20261206-227 | Elimination (Czechia, Belgium, Ghana, Germany, China…) / toxique | 平日の喧騒 - Anna marie izquierdo | RETIRED |  |
@@ -238,7 +238,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-029 | Rings 3000 / glace | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | UPLOADED | 2026-12-15 01:15 |
 | loop-20261203-028 | Thread Clash (Ireland, Bulgaria, Indonesia, Bangladesh) / arctique | lyricstiktok_mp3 (2).mp3 | RETIRED |  |
 | loop-20261203-027 | Elimination (Bangladesh, Costa Rica, Italy, Denmark, Spain…) / glace | lyricstiktok_mp3 (2).mp3 | RETIRED |  |
-| loop-20261203-026 | Rings 5000 / amethyste | lyricstiktok_mp3 (2).mp3 | RETIRED |  |
+| loop-20261203-026 | Rings 5000 / amethyste | lyricstiktok_mp3 (2).mp3 | UPLOADED | 2026-12-26 15:03 |
 | loop-20261203-025 | Rings 1000 / aurore | lyricstiktok_mp3 (2).mp3 | UPLOADED | 2026-12-14 01:14 |
 | loop-20261203-024 | Thread Clash (South Korea, Pakistan, Turkey, Denmark) / glace | lyricstiktok_mp3 (7).mp3 | RETIRED |  |
 | loop-20261203-023 | Elimination (Costa Rica, Hungary, Bulgaria, Nigeria, Italy…) / pastel | lyricstiktok_mp3 (7).mp3 | RETIRED |  |
