@@ -1167,12 +1167,16 @@
    "extra": {
     "rings": 3000
    },
+   "pool": "old",
+   "posted_at": "2026-12-26 01:04",
+   "posted_day": "2026-12-25",
+   "publish_id": "v_inbox_file~v2.7723412234554361869",
    "render_id": "5ab9ece752604071964f48c9ce825f3b",
    "rings": 3000,
    "slug": "loop-20261203-022",
    "song": null,
    "sound": "lyricstiktok_mp3 (7).mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "toxique"
   },
@@ -7035,13 +7039,17 @@
     "rings": 5000
    },
    "music_start": 0.0,
+   "pool": "main",
+   "posted_at": "2026-12-26 01:04",
+   "posted_day": "2026-12-25",
+   "publish_id": "v_inbox_file~v2.7723412108947474463",
    "raw_len": 80.43,
    "render_id": "ef411e9a4599468ea5dcc28d8083c4c9",
    "rings": 5000,
    "slug": "loop-20261206-222",
    "song": null,
    "sound": "lyricstiktok_mp3 (15).mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "holo"
   },

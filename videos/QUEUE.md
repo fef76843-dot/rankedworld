@@ -42,7 +42,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261206-225 | Rings 3000 / lava | 平日の喧騒 - Anna marie izquierdo | UPLOADED | 2026-12-11 19:13 |
 | loop-20261206-224 | Thread Clash (Thailand, Hungary, Costa Rica, Estonia) / amethyste | lyricstiktok_mp3 (15).mp3 | RETIRED |  |
 | loop-20261206-223 | Elimination (Colombia, France, Ghana, Congo, Estonia…) / toxique | lyricstiktok_mp3 (15).mp3 | RETIRED |  |
-| loop-20261206-222 | Rings 5000 / holo | lyricstiktok_mp3 (15).mp3 | READY |  |
+| loop-20261206-222 | Rings 5000 / holo | lyricstiktok_mp3 (15).mp3 | UPLOADED | 2026-12-26 01:04 |
 | loop-20261206-221 | Rings 3000 / rosegold | lyricstiktok_mp3 (15).mp3 | UPLOADED | 2026-12-15 15:14 |
 | loop-20261206-220 | Rings 3000 / lava | Love Yourself (Slowed) [Remix] - Music Factory | UPLOADED | 2026-12-22 01:08 |
 | loop-20261206-219 | Rings 3000 / rubis | Love Yourself (Slowed) [Remix] - Music Factory | UPLOADED | 2026-12-11 15:14 |
@@ -242,7 +242,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-025 | Rings 1000 / aurore | lyricstiktok_mp3 (2).mp3 | UPLOADED | 2026-12-14 01:14 |
 | loop-20261203-024 | Thread Clash (South Korea, Pakistan, Turkey, Denmark) / glace | lyricstiktok_mp3 (7).mp3 | RETIRED |  |
 | loop-20261203-023 | Elimination (Costa Rica, Hungary, Bulgaria, Nigeria, Italy…) / pastel | lyricstiktok_mp3 (7).mp3 | RETIRED |  |
-| loop-20261203-022 | Rings 3000 / toxique | lyricstiktok_mp3 (7).mp3 | RETIRED |  |
+| loop-20261203-022 | Rings 3000 / toxique | lyricstiktok_mp3 (7).mp3 | UPLOADED | 2026-12-26 01:04 |
 | loop-20261203-021 | Rings 1000 / rubis | lyricstiktok_mp3 (7).mp3 | UPLOADED | 2026-12-13 19:13 |
 | loop-20261203-020 | Thread Clash (Benin, China, Greece, Japan) / sunset | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | RETIRED |  |
 | loop-20261203-019 | Elimination (Netherlands, Peru, Japan, South Korea, China…) / synthwave | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | RETIRED |  |
