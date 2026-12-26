@@ -102,10 +102,10 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261205-165 | Rings 3000 / candy | Another Love (slowed down) - Tom Odell | UPLOADED | 2026-12-06 18:00 |
 | loop-20261205-164 | Thread Clash (Thailand, England, Jamaica, Costa Rica) / sunset | lyricstiktok_mp3 (2).mp3 | RETIRED |  |
 | loop-20261205-163 | Elimination (England, Colombia, USA, Nigeria, Philippines…) / cyber | lyricstiktok_mp3 (2).mp3 | UPLOADED | 2026-12-06 01:14 |
-| loop-20261205-162 | Rings 1000 / synthwave | lyricstiktok_mp3 (2).mp3 | READY |  |
+| loop-20261205-162 | Rings 1000 / synthwave | lyricstiktok_mp3 (2).mp3 | UPLOADED | 2026-12-26 19:03 |
 | loop-20261205-161 | Rings 3000 / rubis | lyricstiktok_mp3 (2).mp3 | UPLOADED | 2026-12-16 15:03 |
 | loop-20261205-160 | Thread Clash (USA, Mali, Colombia, Iceland) / ocean | Stolen From Each Other - Nova Charisma | RETIRED |  |
-| loop-20261205-159 | Elimination (Romania, Brazil, Hungary, England, Italy…) / candy | Stolen From Each Other - Nova Charisma | RETIRED |  |
+| loop-20261205-159 | Elimination (Romania, Brazil, Hungary, England, Italy…) / candy | Stolen From Each Other - Nova Charisma | UPLOADED | 2026-12-26 19:03 |
 | loop-20261205-158 | Rings 1000 / arctique | Stolen From Each Other - Nova Charisma | UPLOADED | 2026-12-16 01:04 |
 | loop-20261205-157 | Rings 3000 / synthwave | Stolen From Each Other - Nova Charisma | UPLOADED | 2026-12-05 19:14 |
 | loop-20261204-156 | Thread Clash (Germany, Italy, Greece, South Africa) / toxique | without me (slowed + reverb) - Tidiet & slowed + reverb songs | UPLOADED | 2026-12-25 19:04 |
