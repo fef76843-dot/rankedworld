@@ -1,0 +1,150 @@
+{
+ "title_card": {
+  "text": "💰 TOP 21 RICHEST COUNTRIES PER PERSON — 2026 🏦",
+  "mascot": "🤑"
+ },
+ "chart": {
+  "headline": "Top 21 [richest countries] per person",
+  "subtitle": "GDP per capita (nominal, US$), IMF 2026 est.",
+  "intro": "",
+  "note": "**Did you know?** Tiny Liechtenstein tops the list at about $230K per person. Territories like Macau and Hong Kong and countries without IMF data (e.g. Monaco) are left out."
+ },
+ "badge": "flag",
+ "source": "IMF World Economic Outlook (2026 est.) via Wikipedia",
+ "caption": "Which countries make the most money per person? 💰 Is yours in the top 21? 👇",
+ "extra_hashtags": [
+  "#gdp",
+  "#money",
+  "#richestcountries",
+  "#economy",
+  "#countries"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Liechtenstein",
+   "code": "LI",
+   "value": "$230K"
+  },
+  {
+   "rank": 2,
+   "name": "Luxembourg",
+   "code": "LU",
+   "value": "$156K"
+  },
+  {
+   "rank": 3,
+   "name": "Ireland",
+   "code": "IE",
+   "value": "$128K"
+  },
+  {
+   "rank": 4,
+   "name": "Switzerland",
+   "code": "CH",
+   "value": "$124K"
+  },
+  {
+   "rank": 5,
+   "name": "Norway",
+   "code": "NO",
+   "value": "$115K"
+  },
+  {
+   "rank": 6,
+   "name": "Singapore",
+   "code": "SG",
+   "value": "$109K"
+  },
+  {
+   "rank": 7,
+   "name": "Iceland",
+   "code": "IS",
+   "value": "$107K"
+  },
+  {
+   "rank": 8,
+   "name": "United States",
+   "code": "US",
+   "value": "$95.2K"
+  },
+  {
+   "rank": 9,
+   "name": "Denmark",
+   "code": "DK",
+   "value": "$82.7K"
+  },
+  {
+   "rank": 10,
+   "name": "Netherlands",
+   "code": "NL",
+   "value": "$78.5K"
+  },
+  {
+   "rank": 11,
+   "name": "Australia",
+   "code": "AU",
+   "value": "$75.2K"
+  },
+  {
+   "rank": 12,
+   "name": "Israel",
+   "code": "IL",
+   "value": "$72.4K"
+  },
+  {
+   "rank": 13,
+   "name": "San Marino",
+   "code": "SM",
+   "value": "$70.7K"
+  },
+  {
+   "rank": 14,
+   "name": "Sweden",
+   "code": "SE",
+   "value": "$69.2K"
+  },
+  {
+   "rank": 15,
+   "name": "Austria",
+   "code": "AT",
+   "value": "$67.0K"
+  },
+  {
+   "rank": 16,
+   "name": "Germany",
+   "code": "DE",
+   "value": "$65.7K"
+  },
+  {
+   "rank": 17,
+   "name": "Belgium",
+   "code": "BE",
+   "value": "$64.8K"
+  },
+  {
+   "rank": 18,
+   "name": "Qatar",
+   "code": "QA",
+   "value": "$63.6K"
+  },
+  {
+   "rank": 19,
+   "name": "United Kingdom",
+   "code": "GB",
+   "value": "$61.1K"
+  },
+  {
+   "rank": 20,
+   "name": "Finland",
+   "code": "FI",
+   "value": "$60.2K"
+  },
+  {
+   "rank": 21,
+   "name": "Canada",
+   "code": "CA",
+   "value": "$60.1K"
+  }
+ ]
+}

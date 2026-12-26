@@ -114,7 +114,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [~] Countries with the highest top income tax rates (skipped: table mixes social security/local taxes, truncated fetch)
 - [~] Countries with zero income tax (skipped: not a ranked list)
 - [x] Countries with the highest national debt (% of GDP) (highest-national-debt)
-- [ ] Countries with the highest GDP per person
+- [x] Countries with the highest GDP per person (gdp-per-capita)
 - [ ] Countries with the most millionaires
 - [ ] Countries with the highest unemployment
 - [ ] Countries with the lowest unemployment
