@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "📉 TOP 30 COUNTRIES WITH THE HIGHEST UNEMPLOYMENT — 2026 😟",
+  "mascot": "💼"
+ },
+ "chart": {
+  "headline": "Top 30 [countries with the highest unemployment]",
+  "subtitle": "Unemployment rate (%), IMF 2026",
+  "intro": "",
+  "note": "**Did you know?** Sudan's rate is nearly double South Africa's, the 2nd highest. Only countries with an IMF figure are ranked."
+ },
+ "badge": "flag",
+ "source": "IMF unemployment rate (2026) via Wikipedia",
+ "caption": "Which countries have the highest unemployment? 📉 Is yours in the top 30? 👇",
+ "extra_hashtags": [
+  "#unemployment",
+  "#economy",
+  "#jobs",
+  "#imf",
+  "#countries"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Sudan",
+   "code": "SD",
+   "value": "61.3%"
+  },
+  {
+   "rank": 2,
+   "name": "South Africa",
+   "code": "ZA",
+   "value": "32.5%"
+  },
+  {
+   "rank": 3,
+   "name": "Jordan",
+   "code": "JO",
+   "value": "21.3%"
+  },
+  {
+   "rank": 4,
+   "name": "Georgia",
+   "code": "GE",
+   "value": "13.9%"
+  },
+  {
+   "rank": 5,
+   "name": "Armenia",
+   "code": "AM",
+   "value": "12.8%"
+  },
+  {
+   "rank": 6,
+   "name": "Bosnia & Herz.",
+   "code": "BA",
+   "value": "12.6%"
+  },
+  {
+   "rank": 7,
+   "name": "Morocco",
+   "code": "MA",
+   "value": "12.2%"
+  },
+  {
+   "rank": 8,
+   "name": "North Macedonia",
+   "code": "MK",
+   "value": "11.5%"
+  },
+  {
+   "rank": 9,
+   "name": "Panama",
+   "code": "PA",
+   "value": "10.4%"
+  },
+  {
+   "rank": 10,
+   "name": "Ukraine",
+   "code": "UA",
+   "value": "10.2%"
+  },
+  {
+   "rank": 11,
+   "name": "Spain",
+   "code": "ES",
+   "value": "9.8%"
+  },
+  {
+   "rank": 12,
+   "name": "Finland",
+   "code": "FI",
+   "value": "9.6%"
+  },
+  {
+   "rank": 13,
+   "name": "Bahamas",
+   "code": "BS",
+   "value": "9.4%"
+  },
+  {
+   "rank": 14,
+   "name": "Iran",
+   "code": "IR",
+   "value": "9.2%"
+  },
+  {
+   "rank": 15,
+   "name": "Colombia",
+   "code": "CO",
+   "value": "9.0%"
+  },
+  {
+   "rank": 16,
+   "name": "Suriname",
+   "code": "SR",
+   "value": "9.0%"
+  },
+  {
+   "rank": 17,
+   "name": "Serbia",
+   "code": "RS",
+   "value": "8.8%"
+  },
+  {
+   "rank": 18,
+   "name": "Albania",
+   "code": "AL",
+   "value": "8.7%"
+  },
+  {
+   "rank": 19,
+   "name": "Sweden",
+   "code": "SE",
+   "value": "8.6%"
+  },
+  {
+   "rank": 20,
+   "name": "Cape Verde",
+   "code": "CV",
+   "value": "8.5%"
+  },
+  {
+   "rank": 21,
+   "name": "Turkey",
+   "code": "TR",
+   "value": "8.3%"
+  },
+  {
+   "rank": 22,
+   "name": "Chile",
+   "code": "CL",
+   "value": "8.1%"
+  },
+  {
+   "rank": 23,
+   "name": "Uruguay",
+   "code": "UY",
+   "value": "8.0%"
+  },
+  {
+   "rank": 24,
+   "name": "France",
+   "code": "FR",
+   "value": "7.9%"
+  },
+  {
+   "rank": 25,
+   "name": "Egypt",
+   "code": "EG",
+   "value": "7.4%"
+  },
+  {
+   "rank": 26,
+   "name": "Greece",
+   "code": "GR",
+   "value": "7.4%"
+  },
+  {
+   "rank": 27,
+   "name": "Estonia",
+   "code": "EE",
+   "value": "7.3%"
+  },
+  {
+   "rank": 28,
+   "name": "Argentina",
+   "code": "AR",
+   "value": "7.2%"
+  },
+  {
+   "rank": 29,
+   "name": "Costa Rica",
+   "code": "CR",
+   "value": "7.0%"
+  },
+  {
+   "rank": 30,
+   "name": "Pakistan",
+   "code": "PK",
+   "value": "6.9%"
+  }
+ ]
+}

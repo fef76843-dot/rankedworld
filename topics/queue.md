@@ -116,7 +116,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Countries with the highest national debt (% of GDP) (highest-national-debt)
 - [x] Countries with the highest GDP per person (gdp-per-capita)
 - [x] Countries with the most millionaires (most-millionaires)
-- [ ] Countries with the highest unemployment
+- [x] Countries with the highest unemployment (highest-unemployment)
 - [ ] Countries with the lowest unemployment
 - [ ] Countries with the highest inflation
 - [ ] Most competitive economies in the world
