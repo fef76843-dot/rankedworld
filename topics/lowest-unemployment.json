@@ -1,0 +1,186 @@
+{
+ "title_card": {
+  "text": "💼 TOP 27 COUNTRIES WITH THE LOWEST UNEMPLOYMENT — 2026 😎",
+  "mascot": "🧑‍💼"
+ },
+ "chart": {
+  "headline": "Top 27 [countries with the lowest unemployment]",
+  "subtitle": "Unemployment rate (%), IMF 2026",
+  "intro": "",
+  "note": "**Did you know?** Thailand's 1.0% is the lowest of any country with an IMF figure. Ties keep the source's order; 4.2% ties are cut off."
+ },
+ "badge": "flag",
+ "source": "IMF unemployment rate (2026) via Wikipedia",
+ "caption": "Which countries have the lowest unemployment? 💼 Is yours in the top 27? 👇",
+ "extra_hashtags": [
+  "#unemployment",
+  "#economy",
+  "#jobs",
+  "#imf",
+  "#countries"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Thailand",
+   "code": "TH",
+   "value": "1.0%"
+  },
+  {
+   "rank": 2,
+   "name": "Andorra",
+   "code": "AD",
+   "value": "1.1%"
+  },
+  {
+   "rank": 3,
+   "name": "Singapore",
+   "code": "SG",
+   "value": "2.0%"
+  },
+  {
+   "rank": 4,
+   "name": "Vietnam",
+   "code": "VN",
+   "value": "2.1%"
+  },
+  {
+   "rank": 5,
+   "name": "Russia",
+   "code": "RU",
+   "value": "2.4%"
+  },
+  {
+   "rank": 6,
+   "name": "Japan",
+   "code": "JP",
+   "value": "2.5%"
+  },
+  {
+   "rank": 7,
+   "name": "Belize",
+   "code": "BZ",
+   "value": "2.6%"
+  },
+  {
+   "rank": 8,
+   "name": "Seychelles",
+   "code": "SC",
+   "value": "2.6%"
+  },
+  {
+   "rank": 9,
+   "name": "Mexico",
+   "code": "MX",
+   "value": "2.7%"
+  },
+  {
+   "rank": 10,
+   "name": "Nicaragua",
+   "code": "NI",
+   "value": "2.7%"
+  },
+  {
+   "rank": 11,
+   "name": "South Korea",
+   "code": "KR",
+   "value": "2.8%"
+  },
+  {
+   "rank": 12,
+   "name": "Belarus",
+   "code": "BY",
+   "value": "2.9%"
+  },
+  {
+   "rank": 13,
+   "name": "Denmark",
+   "code": "DK",
+   "value": "2.9%"
+  },
+  {
+   "rank": 14,
+   "name": "Czechia",
+   "code": "CZ",
+   "value": "3.0%"
+  },
+  {
+   "rank": 15,
+   "name": "Malta",
+   "code": "MT",
+   "value": "3.0%"
+  },
+  {
+   "rank": 16,
+   "name": "Switzerland",
+   "code": "CH",
+   "value": "3.0%"
+  },
+  {
+   "rank": 17,
+   "name": "Malaysia",
+   "code": "MY",
+   "value": "3.0%"
+  },
+  {
+   "rank": 18,
+   "name": "Ecuador",
+   "code": "EC",
+   "value": "3.1%"
+  },
+  {
+   "rank": 19,
+   "name": "Israel",
+   "code": "IL",
+   "value": "3.2%"
+  },
+  {
+   "rank": 20,
+   "name": "Poland",
+   "code": "PL",
+   "value": "3.4%"
+  },
+  {
+   "rank": 21,
+   "name": "Bulgaria",
+   "code": "BG",
+   "value": "3.4%"
+  },
+  {
+   "rank": 22,
+   "name": "Moldova",
+   "code": "MD",
+   "value": "3.8%"
+  },
+  {
+   "rank": 23,
+   "name": "Germany",
+   "code": "DE",
+   "value": "3.9%"
+  },
+  {
+   "rank": 24,
+   "name": "Slovenia",
+   "code": "SI",
+   "value": "3.9%"
+  },
+  {
+   "rank": 25,
+   "name": "Liechtenstein",
+   "code": "LI",
+   "value": "3.9%"
+  },
+  {
+   "rank": 26,
+   "name": "Kyrgyzstan",
+   "code": "KG",
+   "value": "4.0%"
+  },
+  {
+   "rank": 27,
+   "name": "Netherlands",
+   "code": "NL",
+   "value": "4.1%"
+  }
+ ]
+}
