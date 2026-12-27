@@ -76,3 +76,4 @@
 | 2026-12-26 15:32 | most-millionaires | UBS Global Wealth Report 2026 via Wikipedia | p_inbox_url~v2.7723635863720183822 | SEND_TO_USER_INBOX |
 | 2026-12-26 19:33 | highest-unemployment | IMF unemployment rate (2026) via Wikipedia | p_inbox_url~v2.7723697896826898445 | SEND_TO_USER_INBOX (only countries with an IMF value ranked; many blank) |
 | 2026-12-27 01:35 | lowest-unemployment | IMF unemployment rate (2026) via Wikipedia | p_inbox_url~v2.7723790540831246367 | SEND_TO_USER_INBOX (27 entries; 4.2% ties cut off; territories excluded) |
+| 2026-12-27 15:33 | highest-inflation | World Bank CPI inflation (2024) via Wikipedia | p_inbox_url~v2.7724006945996425229 | SEND_TO_USER_INBOX (Wikipedia page data is 2024; countries without value excluded) |
