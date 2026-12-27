@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "💸 TOP 30 HIGHEST INFLATION RATES IN THE WORLD — 2024 📈",
+  "mascot": "💸"
+ },
+ "chart": {
+  "headline": "Top 30 [highest inflation] rates in the world",
+  "subtitle": "Consumer price inflation, annual %, 2024",
+  "intro": "",
+  "note": "**Did you know?** Argentina's 219.9% means prices more than tripled in a single year. Countries without a 2024 value are not ranked."
+ },
+ "badge": "flag",
+ "source": "World Bank, Inflation, consumer prices (annual %), 2024 via Wikipedia",
+ "caption": "Where do prices rise the fastest? 💸 Is your country on the list? 👇",
+ "extra_hashtags": [
+  "#inflation",
+  "#economy",
+  "#money",
+  "#prices",
+  "#countries"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Argentina",
+   "code": "ar",
+   "value": "219.9%"
+  },
+  {
+   "rank": 2,
+   "name": "South Sudan",
+   "code": "ss",
+   "value": "91.4%"
+  },
+  {
+   "rank": 3,
+   "name": "Turkey",
+   "code": "tr",
+   "value": "58.5%"
+  },
+  {
+   "rank": 4,
+   "name": "Palestine",
+   "code": "ps",
+   "value": "53.7%"
+  },
+  {
+   "rank": 5,
+   "name": "Lebanon",
+   "code": "lb",
+   "value": "45.2%"
+  },
+  {
+   "rank": 6,
+   "name": "Nigeria",
+   "code": "ng",
+   "value": "33.2%"
+  },
+  {
+   "rank": 7,
+   "name": "Iran",
+   "code": "ir",
+   "value": "32.5%"
+  },
+  {
+   "rank": 8,
+   "name": "Malawi",
+   "code": "mw",
+   "value": "32.2%"
+  },
+  {
+   "rank": 9,
+   "name": "Sierra Leone",
+   "code": "sl",
+   "value": "28.6%"
+  },
+  {
+   "rank": 10,
+   "name": "Egypt",
+   "code": "eg",
+   "value": "28.3%"
+  },
+  {
+   "rank": 11,
+   "name": "Angola",
+   "code": "ao",
+   "value": "28.2%"
+  },
+  {
+   "rank": 12,
+   "name": "Haiti",
+   "code": "ht",
+   "value": "26.9%"
+  },
+  {
+   "rank": 13,
+   "name": "Laos",
+   "code": "la",
+   "value": "23.1%"
+  },
+  {
+   "rank": 14,
+   "name": "Ghana",
+   "code": "gh",
+   "value": "22.8%"
+  },
+  {
+   "rank": 15,
+   "name": "Ethiopia",
+   "code": "et",
+   "value": "21.0%"
+  },
+  {
+   "rank": 16,
+   "name": "Burundi",
+   "code": "bi",
+   "value": "20.2%"
+  },
+  {
+   "rank": 17,
+   "name": "Suriname",
+   "code": "sr",
+   "value": "16.2%"
+  },
+  {
+   "rank": 18,
+   "name": "Zambia",
+   "code": "zm",
+   "value": "15.0%"
+  },
+  {
+   "rank": 19,
+   "name": "São Tomé & Príncipe",
+   "code": "st",
+   "value": "14.4%"
+  },
+  {
+   "rank": 20,
+   "name": "Pakistan",
+   "code": "pk",
+   "value": "12.6%"
+  },
+  {
+   "rank": 21,
+   "name": "Gambia",
+   "code": "gm",
+   "value": "11.6%"
+  },
+  {
+   "rank": 22,
+   "name": "Bangladesh",
+   "code": "bd",
+   "value": "10.5%"
+  },
+  {
+   "rank": 23,
+   "name": "Uzbekistan",
+   "code": "uz",
+   "value": "9.6%"
+  },
+  {
+   "rank": 24,
+   "name": "Niger",
+   "code": "ne",
+   "value": "9.1%"
+  },
+  {
+   "rank": 25,
+   "name": "Chad",
+   "code": "td",
+   "value": "8.9%"
+  },
+  {
+   "rank": 26,
+   "name": "Kazakhstan",
+   "code": "kz",
+   "value": "8.8%"
+  },
+  {
+   "rank": 27,
+   "name": "Guinea",
+   "code": "gn",
+   "value": "8.1%"
+  },
+  {
+   "rank": 28,
+   "name": "Tunisia",
+   "code": "tn",
+   "value": "7.2%"
+  },
+  {
+   "rank": 29,
+   "name": "Mongolia",
+   "code": "mn",
+   "value": "6.8%"
+  },
+  {
+   "rank": 30,
+   "name": "Colombia",
+   "code": "co",
+   "value": "6.6%"
+  }
+ ]
+}
