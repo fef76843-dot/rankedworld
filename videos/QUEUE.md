@@ -96,7 +96,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261205-171 | Rings 3000 / synthwave | High Hopes - Panic! At the Disco | UPLOADED | 2026-12-07 01:14 |
 | loop-20261205-170 | Thread Clash (Brazil, Gabon, Senegal, Ivory Coast) / lava | Firstsight - RAWINTHEVOID | UPLOADED | 2026-12-06 15:14 |
 | loop-20261205-169 | Elimination (Cameroon, Sweden, Morocco, Belgium, Chile…) / sunset | Firstsight - RAWINTHEVOID | RETIRED |  |
-| loop-20261205-168 | Rings 1000 / ocean | Firstsight - RAWINTHEVOID | READY |  |
+| loop-20261205-168 | Rings 1000 / ocean | Firstsight - RAWINTHEVOID | UPLOADED | 2026-12-27 01:04 |
 | loop-20261205-167 | Rings 3000 / cosmos | Firstsight - RAWINTHEVOID | UPLOADED | 2026-12-16 19:05 |
 | loop-20261205-166 | Rings 3000 / holo | Another Love (slowed down) - Tom Odell | UPLOADED | 2026-12-17 01:04 |
 | loop-20261205-165 | Rings 3000 / candy | Another Love (slowed down) - Tom Odell | UPLOADED | 2026-12-06 18:00 |
@@ -244,7 +244,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-023 | Elimination (Costa Rica, Hungary, Bulgaria, Nigeria, Italy…) / pastel | lyricstiktok_mp3 (7).mp3 | RETIRED |  |
 | loop-20261203-022 | Rings 3000 / toxique | lyricstiktok_mp3 (7).mp3 | UPLOADED | 2026-12-26 01:04 |
 | loop-20261203-021 | Rings 1000 / rubis | lyricstiktok_mp3 (7).mp3 | UPLOADED | 2026-12-13 19:13 |
-| loop-20261203-020 | Thread Clash (Benin, China, Greece, Japan) / sunset | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | RETIRED |  |
+| loop-20261203-020 | Thread Clash (Benin, China, Greece, Japan) / sunset | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | UPLOADED | 2026-12-27 01:04 |
 | loop-20261203-019 | Elimination (Netherlands, Peru, Japan, South Korea, China…) / synthwave | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | RETIRED |  |
 | loop-20261203-018 | Rings 3000 / toxique | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | UPLOADED | 2026-12-13 01:13 |
 | loop-20261203-017 | Rings 3000 / pastel | DJ ROCKABYE JEDAG JEDUG MENGKANE STYLE 5EMBE TIKTOK VIRAL - DJ SOSOITO | UPLOADED | 2026-12-05 05:29 |
