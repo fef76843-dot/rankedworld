@@ -119,9 +119,9 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Countries with the highest unemployment (highest-unemployment)
 - [x] Countries with the lowest unemployment (lowest-unemployment)
 - [x] Countries with the highest inflation (highest-inflation)
-- [ ] Most competitive economies in the world
-- [ ] Countries with the most paid vacation days
-- [ ] Countries with the most public holidays
+- [~] Most competitive economies in the world (skipped: all Wikipedia IMD page URLs 404; imd.org not tried)
+- [~] Countries with the most paid vacation days (skipped: ranges/ties, page truncated, no clean ranking)
+- [~] Countries with the most public holidays (skipped: ranges, mixed years, no ranking in source)
 - [ ] Countries with the most doctors per person
 - [ ] Countries with the highest obesity rates
 - [ ] Countries with the lowest obesity rates
