@@ -75,3 +75,4 @@
 | 2026-12-26 01:32 | gdp-per-capita | IMF WEO (2026 est.) via Wikipedia | p_inbox_url~v2.7723419419556448269 | SEND_TO_USER_INBOX (21 sovereign states with IMF values; territories/N/a excluded) |
 | 2026-12-26 15:32 | most-millionaires | UBS Global Wealth Report 2026 via Wikipedia | p_inbox_url~v2.7723635863720183822 | SEND_TO_USER_INBOX |
 | 2026-12-26 19:33 | highest-unemployment | IMF unemployment rate (2026) via Wikipedia | p_inbox_url~v2.7723697896826898445 | SEND_TO_USER_INBOX (only countries with an IMF value ranked; many blank) |
+| 2026-12-27 01:35 | lowest-unemployment | IMF unemployment rate (2026) via Wikipedia | p_inbox_url~v2.7723790540831246367 | SEND_TO_USER_INBOX (27 entries; 4.2% ties cut off; territories excluded) |
