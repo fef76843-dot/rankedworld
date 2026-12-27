@@ -1522,12 +1522,16 @@
    "extra": {
     "rings": 3000
    },
+   "pool": "old",
+   "posted_at": "2026-12-27 19:08",
+   "posted_day": "2026-12-27",
+   "publish_id": "v_inbox_file~v2.7724062579064162317",
    "render_id": "02734d5387e54336a5ba01bc3a85238e",
    "rings": 3000,
    "slug": "loop-20261203-034",
    "song": null,
    "sound": "lyricstiktok_mp3 (17).mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "toxique"
   },

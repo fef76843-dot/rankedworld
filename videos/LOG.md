@@ -275,3 +275,5 @@
 | 13:09 | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty |
 | 2026-12-27 15:04 | loop-20261203-030 | D/Rings/sunset/♪ Gangster Paradise | v_inbox_file~v2.7723999809278887950 | draft ok (account d, 75.4s); main NO_VIDEO (nothing ready); harvested 0; waiting_for_drop 0 |
 | 17:09 UTC | - | fill | - | submitted 0; harvested 0; stopped_by none; sound vault empty |
+| 19:10 | - | main | - | NO_VIDEO (nothing ready in vault); length_s n/a |
+| 19:10 | loop-20261203-034 | D/Rings/toxique/♪ - | v_inbox_file~v2.7724062579064162317 | draft uploaded, 79.5s |
