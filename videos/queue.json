@@ -1405,12 +1405,16 @@
    "extra": {
     "rings": 3000
    },
+   "pool": "old",
+   "posted_at": "2026-12-27 15:04",
+   "posted_day": "2026-12-27",
+   "publish_id": "v_inbox_file~v2.7723999809278887950",
    "render_id": "4c188b88946b42d9b2a28035aab526ab",
    "rings": 3000,
    "slug": "loop-20261203-030",
    "song": "Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory",
    "sound": "lyricstiktok_mp3 (18).mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "sunset"
   },
