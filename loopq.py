@@ -22,6 +22,7 @@ State: videos/queue.json (+ readable videos/QUEUE.md) in this repo.
 import asyncio
 import datetime
 import glob
+import hashlib
 import json
 import os
 import random
@@ -169,6 +170,23 @@ def video_len(path):
 
 
 # ---------------------------------------------------------------- pregen
+def this_round(q, key):
+    """Videos of a song's current round (owner 2026-12-28: old songs are rendered again; see q["again"])."""
+    first = (q["sounds"].get(key) or {}).get("round_from", 0)
+    return [v for v in q["videos"][first:] if v["sound"] == key]
+
+
+def unique_files(files):
+    """Drop exact copies (same bytes, e.g. "x (1).mp3"); keeps the shortest name."""
+    best = {}
+    for p in files:
+        with open(p, "rb") as f:
+            h = hashlib.md5(f.read()).hexdigest()
+        if h not in best or len(p) < len(best[h]):
+            best[h] = p
+    return sorted(best.values())
+
+
 def cmd_pregen(_):
     q = qload()
     m = hypno.me()
@@ -177,10 +195,14 @@ def cmd_pregen(_):
     vdir = vault()
     files = sorted(p for p in glob.glob(os.path.join(vdir, "*")) if p.lower().endswith(EXTS)) if vdir else []
     tags = drops()
+    files = unique_files(files)
+    again = [p for p in files if os.path.basename(p) in q.get("again", []) and os.path.basename(p) in tags]
     fresh = [p for p in files if os.path.basename(p) not in q["sounds"]]
     waiting = [os.path.basename(p) for p in fresh if os.path.basename(p) not in tags]
     fresh = [p for p in fresh if os.path.basename(p) in tags]    # untagged songs wait for the owner's drop
     random.shuffle(fresh)
+    random.shuffle(again)
+    fresh += again                               # new songs first, then old songs' next round
     # sounds stored before Shazam worked: look the song up again while the file is still in the vault
     for p in files:
         s = q["sounds"].get(os.path.basename(p))
@@ -193,9 +215,11 @@ def cmd_pregen(_):
     # sounds whose 4 videos were not all accepted last time come first
     todo = []
     for key in q["sounds"]:
+        if key in q.get("again", []):            # gets a fresh upload and a whole new round below
+            continue
         missing = list(PER_SOUND)
-        for v in q["videos"]:
-            if v["sound"] == key and v["template"] in missing:
+        for v in this_round(q, key):
+            if v["template"] in missing:
                 missing.remove(v["template"])
         if missing:
             todo.append((key, None, missing))
@@ -217,9 +241,11 @@ def cmd_pregen(_):
             if err:
                 notes.append(f"shazam {os.path.splitext(key)[0]}: {err}")
             q["sounds"][key] = {"upload_id": up["id"], "duration": up["duration"], "song": song,
-                                "drop": (tags.get(key) or {}).get("drop")}
+                                "drop": (tags.get(key) or {}).get("drop"), "round_from": len(q["videos"])}
+            if key in q.get("again", []):
+                q["again"].remove(key)
         s0 = q["sounds"][key]
-        picked = [v["theme"] for v in q["videos"] if v["sound"] == key]
+        picked = [v["theme"] for v in q["videos"] if v["sound"] == key][-8:]
         for tpl in missing:
             prev = q["videos"][-1]["theme"] if q["videos"] else None
             theme = random.choice([t for t in themes if t != prev and t not in picked])   # 2 rings: 2 designs
@@ -231,7 +257,7 @@ def cmd_pregen(_):
                     if d > DROP_WINDOW[1]:                    # too late: skip the song's start instead
                         start = round(d - DROP_LAND, 1)
                     extra["drop_at"] = d                      # song time; it lands (d - start) s into the video
-                    n_rings = sum(v["sound"] == key and v["template"] == RINGS for v in q["videos"])
+                    n_rings = sum(v["template"] == RINGS for v in this_round(q, key))
                     if (s0.get("duration") or 99) < FLOW_UNDER_S or n_rings % 2 == 0:   # short songs: always;
                         # longer (~1 min) songs: 1 of their 2 Rings videos (50%), so both looks get posted
                         extra["flow_after_drop"] = True
