@@ -11,7 +11,6 @@
   "lyricstiktok_mp3 (12).mp3",
   "lyricstiktok_mp3 (13).mp3",
   "lyricstiktok_mp3 (14).mp3",
-  "lyricstiktok_mp3 (15).mp3",
   "lyricstiktok_mp3 (16).mp3",
   "lyricstiktok_mp3 (17).mp3",
   "lyricstiktok_mp3 (18).mp3",
@@ -19,7 +18,6 @@
   "lyricstiktok_mp3 (2).mp3",
   "lyricstiktok_mp3 (20).mp3",
   "lyricstiktok_mp3 (21).mp3",
-  "lyricstiktok_mp3 (22).mp3",
   "lyricstiktok_mp3 (23).mp3",
   "lyricstiktok_mp3 (3).mp3",
   "lyricstiktok_mp3 (4).mp3",
@@ -89,7 +87,19 @@
   "jp",
   "ie",
   "sn",
-  "bd"
+  "bd",
+  "gb",
+  "mx",
+  "pl",
+  "ga",
+  "us",
+  "cz",
+  "fr",
+  "in",
+  "am",
+  "kr",
+  "ro",
+  "de"
  ],
  "rings_only": "2026-12-06 17:55",
  "sounds": {
@@ -171,9 +181,10 @@
   "lyricstiktok_mp3 (15).mp3": {
    "drop": 23.8,
    "duration": 60.55,
+   "round_from": 336,
    "shazam_retried": true,
    "song": null,
-   "upload_id": "922674678feb4d66bd91f246cdbaecba"
+   "upload_id": "faec3d413343414ca11bbb758bdecb64"
   },
   "lyricstiktok_mp3 (16).mp3": {
    "drop": 16.3,
@@ -223,8 +234,9 @@
   "lyricstiktok_mp3 (22).mp3": {
    "drop": 24.1,
    "duration": 60.84,
+   "round_from": 332,
    "song": "Demons (Slow + Reverb) - Ashton Wolf",
-   "upload_id": "b7cc50828a1b4a96b87cffd1e8512e34"
+   "upload_id": "5f13060a7e2f43c4afeda411cc58bd0a"
   },
   "lyricstiktok_mp3 (23).mp3": {
    "drop": 1.6,
@@ -10213,12 +10225,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 42.92,
    "render_id": "bea737e8ad18447cbbadc0b418ae2363",
    "rings": 3000,
    "slug": "loop-20261228-321",
    "song": "Happier (Slowed + Reverb) - Marshmello & Bastille",
    "sound": "tiktok_mp3 (2).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "amethyste"
   },
@@ -10230,12 +10243,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 56.57,
    "render_id": "4e7fddecfab34e04ac82564f853f16f9",
    "rings": 3000,
    "slug": "loop-20261228-322",
    "song": "Happier (Slowed + Reverb) - Marshmello & Bastille",
    "sound": "tiktok_mp3 (2).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "forest"
   },
@@ -10260,12 +10274,13 @@
     "names": "Madagascar, Tunisia, Italy, Belgium, Algeria, DR Congo, Czechia, India, Peru, Ukraine, Spain, Mexico"
    },
    "music_start": 0.0,
+   "raw_len": 31.13,
    "render_id": "cd9fea67fd8d4956a2a9f880ff3b33e9",
    "rings": null,
    "slug": "loop-20261228-323",
    "song": "Happier (Slowed + Reverb) - Marshmello & Bastille",
    "sound": "tiktok_mp3 (2).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "lava"
   },
@@ -10309,12 +10324,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 31.53,
    "render_id": "c07dde6f53534a19986252a0fc77b6e6",
    "rings": null,
    "slug": "loop-20261228-324",
    "song": "Happier (Slowed + Reverb) - Marshmello & Bastille",
    "sound": "tiktok_mp3 (2).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "rosegold"
   },
@@ -10328,12 +10344,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 42.53,
    "render_id": "8b53cff961d7485f82e0e90cc5a944a2",
    "rings": 3000,
    "slug": "loop-20261228-325",
    "song": "Firstsight - RAWINTHEVOID",
    "sound": "lyricstiktok_mp3 (11).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "amethyste"
   },
@@ -10346,12 +10363,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 68.63,
    "render_id": "c8d389957238415cb25abfc97cc17501",
    "rings": 3000,
    "slug": "loop-20261228-326",
    "song": "Firstsight - RAWINTHEVOID",
    "sound": "lyricstiktok_mp3 (11).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "rosegold"
   },
@@ -10376,12 +10394,13 @@
     "names": "Czechia, Netherlands, DR Congo, South Africa, Denmark, Switzerland, Algeria, Spain, India, Gabon, Cameroon, Japan"
    },
    "music_start": 0.0,
+   "raw_len": 47.67,
    "render_id": "39b71e393c7343ab94b1e890f02fbdc0",
    "rings": null,
    "slug": "loop-20261228-327",
    "song": "Firstsight - RAWINTHEVOID",
    "sound": "lyricstiktok_mp3 (11).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "glace"
   },
@@ -10425,12 +10444,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 65.33,
    "render_id": "f9c8ce336c084c09b0f9ac9cf50e092a",
    "rings": null,
    "slug": "loop-20261228-328",
    "song": "Firstsight - RAWINTHEVOID",
    "sound": "lyricstiktok_mp3 (11).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "candy"
   },
@@ -10444,12 +10464,13 @@
     "rings": 1000
    },
    "music_start": 0.0,
+   "raw_len": 33.43,
    "render_id": "970dc61898ac456596d2f3a4abc7fcfc",
    "rings": 1000,
    "slug": "loop-20261228-329",
    "song": "Love Yourself (Slowed) [Remix] - Music Factory",
    "sound": "lyricstiktok_mp3 (5).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "glace"
   },
@@ -10462,14 +10483,326 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 67.67,
    "render_id": "8da3a7e9702048d18d7e99e29be9885f",
    "rings": 3000,
    "slug": "loop-20261228-330",
    "song": "Love Yourself (Slowed) [Remix] - Music Factory",
    "sound": "lyricstiktok_mp3 (5).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "aurore"
+  },
+  {
+   "countries": [
+    "Spain",
+    "Poland",
+    "Romania",
+    "Netherlands",
+    "Denmark",
+    "Finland",
+    "Madagascar",
+    "France",
+    "Vietnam",
+    "Colombia",
+    "UK",
+    "Ukraine"
+   ],
+   "created": "2026-12-28 22:10",
+   "duration": 61,
+   "extra": {
+    "names": "Spain, Poland, Romania, Netherlands, Denmark, Finland, Madagascar, France, Vietnam, Colombia, UK, Ukraine"
+   },
+   "music_start": 0.0,
+   "render_id": "7b8c64512a3f481c9efec7cd156cce61",
+   "rings": null,
+   "slug": "loop-20261228-331",
+   "song": "Love Yourself (Slowed) [Remix] - Music Factory",
+   "sound": "lyricstiktok_mp3 (5).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "synthwave"
+  },
+  {
+   "countries": [
+    "UK",
+    "Mexico",
+    "Poland",
+    "Gabon"
+   ],
+   "created": "2026-12-28 22:10",
+   "duration": 61,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "gb"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "mx"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "pl"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ga"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "9ce73e91bb0b49f3aa2f304f82175ff7",
+   "rings": null,
+   "slug": "loop-20261228-332",
+   "song": "Love Yourself (Slowed) [Remix] - Music Factory",
+   "sound": "lyricstiktok_mp3 (5).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "arctique"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 22:10",
+   "duration": 61,
+   "extra": {
+    "drop_at": 24.1,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "85e78d26480f4a1f89ed373911ad682c",
+   "rings": 3000,
+   "slug": "loop-20261228-333",
+   "song": "Demons (Slow + Reverb) - Ashton Wolf",
+   "sound": "lyricstiktok_mp3 (22).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "amethyste"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 22:10",
+   "duration": 61,
+   "extra": {
+    "drop_at": 24.1,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "45aa78faf8a1439a90470e54fd183d79",
+   "rings": 3000,
+   "slug": "loop-20261228-334",
+   "song": "Demons (Slow + Reverb) - Ashton Wolf",
+   "sound": "lyricstiktok_mp3 (22).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "forest"
+  },
+  {
+   "countries": [
+    "Netherlands",
+    "Brazil",
+    "Philippines",
+    "Germany",
+    "Guinea",
+    "Jamaica",
+    "Poland",
+    "England",
+    "Sweden",
+    "Bulgaria",
+    "South Korea",
+    "Colombia"
+   ],
+   "created": "2026-12-28 22:10",
+   "duration": 61,
+   "extra": {
+    "names": "Netherlands, Brazil, Philippines, Germany, Guinea, Jamaica, Poland, England, Sweden, Bulgaria, South Korea, Colombia"
+   },
+   "music_start": 0.0,
+   "render_id": "9685d9604bd74d7a8e37c8db61ffffb8",
+   "rings": null,
+   "slug": "loop-20261228-335",
+   "song": "Demons (Slow + Reverb) - Ashton Wolf",
+   "sound": "lyricstiktok_mp3 (22).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "lava"
+  },
+  {
+   "countries": [
+    "USA",
+    "Czechia",
+    "France",
+    "India"
+   ],
+   "created": "2026-12-28 22:10",
+   "duration": 61,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "us"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cz"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "fr"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "in"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "60ded43faee546fe84dbbdd5359fe344",
+   "rings": null,
+   "slug": "loop-20261228-336",
+   "song": "Demons (Slow + Reverb) - Ashton Wolf",
+   "sound": "lyricstiktok_mp3 (22).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "candy"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 22:10",
+   "duration": 61,
+   "extra": {
+    "drop_at": 23.8,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "d13a484672b1498092ba66369fe63e6d",
+   "rings": 3000,
+   "slug": "loop-20261228-337",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (15).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "ocean"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 22:10",
+   "duration": 61,
+   "extra": {
+    "drop_at": 23.8,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "e9e6335dec6d40b7bfe5d67d2c612c0a",
+   "rings": 3000,
+   "slug": "loop-20261228-338",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (15).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "neon"
+  },
+  {
+   "countries": [
+    "Netherlands",
+    "Ireland",
+    "Cameroon",
+    "Greece",
+    "France",
+    "Germany",
+    "Indonesia",
+    "Estonia",
+    "Ghana",
+    "Bangladesh",
+    "Ukraine",
+    "Austria"
+   ],
+   "created": "2026-12-28 22:10",
+   "duration": 61,
+   "extra": {
+    "names": "Netherlands, Ireland, Cameroon, Greece, France, Germany, Indonesia, Estonia, Ghana, Bangladesh, Ukraine, Austria"
+   },
+   "music_start": 0.0,
+   "render_id": "5410fa680cd6478d9111ad6d69e1a7d8",
+   "rings": null,
+   "slug": "loop-20261228-339",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (15).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "cyber"
+  },
+  {
+   "countries": [
+    "Armenia",
+    "South Korea",
+    "Romania",
+    "Germany"
+   ],
+   "created": "2026-12-28 22:10",
+   "duration": 61,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "am"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "kr"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ro"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "de"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "91fb23037b5e4f3abc9fd182cf196ecc",
+   "rings": null,
+   "slug": "loop-20261228-340",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (15).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "lava"
   }
  ]
 }

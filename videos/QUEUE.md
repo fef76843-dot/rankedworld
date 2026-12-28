@@ -4,16 +4,26 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261228-330 | Rings 3000 / aurore | Love Yourself (Slowed) [Remix] - Music Factory | RENDERING |  |
-| loop-20261228-329 | Rings 1000 / glace | Love Yourself (Slowed) [Remix] - Music Factory | RENDERING |  |
-| loop-20261228-328 | Thread Clash (Japan, Ireland, Senegal, Bangladesh) / candy | Firstsight - RAWINTHEVOID | RENDERING |  |
-| loop-20261228-327 | Elimination (Czechia, Netherlands, DR Congo, South Africa, Denmark…) / glace | Firstsight - RAWINTHEVOID | RENDERING |  |
-| loop-20261228-326 | Rings 3000 / rosegold | Firstsight - RAWINTHEVOID | RENDERING |  |
-| loop-20261228-325 | Rings 3000 / amethyste | Firstsight - RAWINTHEVOID | RENDERING |  |
-| loop-20261228-324 | Thread Clash (Jamaica, Nigeria, Estonia, Switzerland) / rosegold | Happier (Slowed + Reverb) - Marshmello & Bastille | RENDERING |  |
-| loop-20261228-323 | Elimination (Madagascar, Tunisia, Italy, Belgium, Algeria…) / lava | Happier (Slowed + Reverb) - Marshmello & Bastille | RENDERING |  |
-| loop-20261228-322 | Rings 3000 / forest | Happier (Slowed + Reverb) - Marshmello & Bastille | RENDERING |  |
-| loop-20261228-321 | Rings 3000 / amethyste | Happier (Slowed + Reverb) - Marshmello & Bastille | RENDERING |  |
+| loop-20261228-340 | Thread Clash (Armenia, South Korea, Romania, Germany) / lava | lyricstiktok_mp3 (15).mp3 | RENDERING |  |
+| loop-20261228-339 | Elimination (Netherlands, Ireland, Cameroon, Greece, France…) / cyber | lyricstiktok_mp3 (15).mp3 | RENDERING |  |
+| loop-20261228-338 | Rings 3000 / neon | lyricstiktok_mp3 (15).mp3 | RENDERING |  |
+| loop-20261228-337 | Rings 3000 / ocean | lyricstiktok_mp3 (15).mp3 | RENDERING |  |
+| loop-20261228-336 | Thread Clash (USA, Czechia, France, India) / candy | Demons (Slow + Reverb) - Ashton Wolf | RENDERING |  |
+| loop-20261228-335 | Elimination (Netherlands, Brazil, Philippines, Germany, Guinea…) / lava | Demons (Slow + Reverb) - Ashton Wolf | RENDERING |  |
+| loop-20261228-334 | Rings 3000 / forest | Demons (Slow + Reverb) - Ashton Wolf | RENDERING |  |
+| loop-20261228-333 | Rings 3000 / amethyste | Demons (Slow + Reverb) - Ashton Wolf | RENDERING |  |
+| loop-20261228-332 | Thread Clash (UK, Mexico, Poland, Gabon) / arctique | Love Yourself (Slowed) [Remix] - Music Factory | RENDERING |  |
+| loop-20261228-331 | Elimination (Spain, Poland, Romania, Netherlands, Denmark…) / synthwave | Love Yourself (Slowed) [Remix] - Music Factory | RENDERING |  |
+| loop-20261228-330 | Rings 3000 / aurore | Love Yourself (Slowed) [Remix] - Music Factory | READY |  |
+| loop-20261228-329 | Rings 1000 / glace | Love Yourself (Slowed) [Remix] - Music Factory | READY |  |
+| loop-20261228-328 | Thread Clash (Japan, Ireland, Senegal, Bangladesh) / candy | Firstsight - RAWINTHEVOID | RETIRED |  |
+| loop-20261228-327 | Elimination (Czechia, Netherlands, DR Congo, South Africa, Denmark…) / glace | Firstsight - RAWINTHEVOID | RETIRED |  |
+| loop-20261228-326 | Rings 3000 / rosegold | Firstsight - RAWINTHEVOID | READY |  |
+| loop-20261228-325 | Rings 3000 / amethyste | Firstsight - RAWINTHEVOID | READY |  |
+| loop-20261228-324 | Thread Clash (Jamaica, Nigeria, Estonia, Switzerland) / rosegold | Happier (Slowed + Reverb) - Marshmello & Bastille | RETIRED |  |
+| loop-20261228-323 | Elimination (Madagascar, Tunisia, Italy, Belgium, Algeria…) / lava | Happier (Slowed + Reverb) - Marshmello & Bastille | RETIRED |  |
+| loop-20261228-322 | Rings 3000 / forest | Happier (Slowed + Reverb) - Marshmello & Bastille | READY |  |
+| loop-20261228-321 | Rings 3000 / amethyste | Happier (Slowed + Reverb) - Marshmello & Bastille | READY |  |
 | loop-20261228-320 | Thread Clash (Argentina, Hungary, Congo, DR Congo) / aurore | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RETIRED |  |
 | loop-20261228-319 | Elimination (Sweden, USA, China, Lithuania, Ghana…) / rubis | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RETIRED |  |
 | loop-20261228-318 | Rings 5000 / sunset | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | READY |  |

@@ -290,3 +290,4 @@
 | 17:15 UTC | - | fill | - | submitted 10; harvested 10; stopped_by 429 (10 in progress); waiting_for_drop 2 |
 | 19:10 | loop-20261228-265 | Rings/holo/♪ NO - Meghan Trainor | v_inbox_file~v2.7724432877953468447 | draft satisfy; harvested 10; len 38.0s |
 | 19:10 | loop-20261228-264 | D/Thread Clash/♪ - | v_inbox_file~v2.7724433011609225229 | draft d |
+| 22:15 | - | fill | - | submitted 0; harvested 10; stopped_by HypnoClip 20-stored-files limit; waiting_for_drop 2 |
