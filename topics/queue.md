@@ -123,9 +123,9 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [~] Countries with the most paid vacation days (skipped: ranges/ties, page truncated, no clean ranking)
 - [~] Countries with the most public holidays (skipped: ranges, mixed years, no ranking in source)
 - [x] Countries with the most doctors per person (most-doctors)
-- [ ] Countries with the highest obesity rates
-- [ ] Countries with the lowest obesity rates
-- [ ] Countries with the most smokers
+- [~] Countries with the highest obesity rates (skipped: Wikipedia table flagged dubious, mixes territories)
+- [~] Countries with the lowest obesity rates (skipped: same dubious WHO table)
+- [x] Countries with the most smokers (most-smokers)
 - [ ] Countries with the most Winter Olympic medals
 - [ ] Countries with the most Paralympic medals
 - [ ] Countries with the most golf courses

@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🚬 TOP 30 COUNTRIES WITH THE MOST SMOKERS — 2020 😮‍💨",
+  "mascot": "🚬"
+ },
+ "chart": {
+  "headline": "Top 30 [countries with the most tobacco users]",
+  "subtitle": "% of people 15+ using tobacco (age-standardized), 2020",
+  "intro": "",
+  "note": "**Did you know?** Nauru tops the list with 48.5% of people using tobacco. Figures are WHO modelled estimates and include smokeless tobacco."
+ },
+ "badge": "flag",
+ "source": "WHO, current tobacco use prevalence, age-standardized (2020) via Wikipedia",
+ "caption": "Which country smokes the most? 🚬 Is yours in the top 30? 👇",
+ "extra_hashtags": [
+  "#smoking",
+  "#tobacco",
+  "#health",
+  "#countries",
+  "#facts"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Nauru",
+   "code": "NR",
+   "value": "48.5"
+  },
+  {
+   "rank": 2,
+   "name": "Myanmar",
+   "code": "MM",
+   "value": "44.1"
+  },
+  {
+   "rank": 3,
+   "name": "Kiribati",
+   "code": "KI",
+   "value": "40.6"
+  },
+  {
+   "rank": 4,
+   "name": "Serbia",
+   "code": "RS",
+   "value": "39.8"
+  },
+  {
+   "rank": 5,
+   "name": "Papua New Guinea",
+   "code": "PG",
+   "value": "39.3"
+  },
+  {
+   "rank": 6,
+   "name": "Timor-Leste",
+   "code": "TL",
+   "value": "39.2"
+  },
+  {
+   "rank": 7,
+   "name": "Bulgaria",
+   "code": "BG",
+   "value": "39.0"
+  },
+  {
+   "rank": 8,
+   "name": "Lebanon",
+   "code": "LB",
+   "value": "38.2"
+  },
+  {
+   "rank": 9,
+   "name": "Indonesia",
+   "code": "ID",
+   "value": "37.6"
+  },
+  {
+   "rank": 10,
+   "name": "Latvia",
+   "code": "LV",
+   "value": "37.0"
+  },
+  {
+   "rank": 11,
+   "name": "Croatia",
+   "code": "HR",
+   "value": "36.9"
+  },
+  {
+   "rank": 12,
+   "name": "Solomon Islands",
+   "code": "SB",
+   "value": "36.5"
+  },
+  {
+   "rank": 13,
+   "name": "Tuvalu",
+   "code": "TV",
+   "value": "35.6"
+  },
+  {
+   "rank": 14,
+   "name": "Cyprus",
+   "code": "CY",
+   "value": "35.1"
+  },
+  {
+   "rank": 15,
+   "name": "Bosnia & Herz.",
+   "code": "BA",
+   "value": "35.0"
+  },
+  {
+   "rank": 16,
+   "name": "Jordan",
+   "code": "JO",
+   "value": "34.8"
+  },
+  {
+   "rank": 17,
+   "name": "Greece",
+   "code": "GR",
+   "value": "33.5"
+  },
+  {
+   "rank": 18,
+   "name": "France",
+   "code": "FR",
+   "value": "33.4"
+  },
+  {
+   "rank": 19,
+   "name": "Lithuania",
+   "code": "LT",
+   "value": "32.0"
+  },
+  {
+   "rank": 20,
+   "name": "Hungary",
+   "code": "HU",
+   "value": "31.8"
+  },
+  {
+   "rank": 21,
+   "name": "Laos",
+   "code": "LA",
+   "value": "31.8"
+  },
+  {
+   "rank": 22,
+   "name": "Georgia",
+   "code": "GE",
+   "value": "31.7"
+  },
+  {
+   "rank": 23,
+   "name": "Slovakia",
+   "code": "SK",
+   "value": "31.5"
+  },
+  {
+   "rank": 24,
+   "name": "Montenegro",
+   "code": "ME",
+   "value": "31.4"
+  },
+  {
+   "rank": 25,
+   "name": "Tonga",
+   "code": "TO",
+   "value": "31.0"
+  },
+  {
+   "rank": 26,
+   "name": "Czechia",
+   "code": "CZ",
+   "value": "30.7"
+  },
+  {
+   "rank": 27,
+   "name": "Turkey",
+   "code": "TR",
+   "value": "30.7"
+  },
+  {
+   "rank": 28,
+   "name": "Belarus",
+   "code": "BY",
+   "value": "30.5"
+  },
+  {
+   "rank": 29,
+   "name": "Nepal",
+   "code": "NP",
+   "value": "30.4"
+  },
+  {
+   "rank": 30,
+   "name": "Estonia",
+   "code": "EE",
+   "value": "29.7"
+  }
+ ]
+}
