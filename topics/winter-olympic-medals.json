@@ -1,0 +1,156 @@
+{
+ "title_card": {
+  "text": "❄️ TOP 22 COUNTRIES WITH THE MOST WINTER OLYMPIC MEDALS 🏅",
+  "mascot": "⛷️"
+ },
+ "chart": {
+  "headline": "Top 22 [countries] with the most Winter Olympic medals",
+  "subtitle": "All-time total medals, through 2026",
+  "intro": "",
+  "note": "**Did you know?** Norway has won 447 Winter Olympic medals, 84 more than the USA. Defunct teams (USSR, East Germany…) are left out."
+ },
+ "badge": "flag",
+ "source": "IOC all-time Winter Olympic medal table (through 2026) via Wikipedia",
+ "caption": "Winter Olympic medal kings ❄️🏅 Is your country in the top 22? 👇",
+ "extra_hashtags": [
+  "#olympics",
+  "#winterolympics",
+  "#medals",
+  "#sports",
+  "#countries"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Norway",
+   "code": "NO",
+   "value": "447"
+  },
+  {
+   "rank": 2,
+   "name": "United States",
+   "code": "US",
+   "value": "363"
+  },
+  {
+   "rank": 3,
+   "name": "Germany",
+   "code": "DE",
+   "value": "293"
+  },
+  {
+   "rank": 4,
+   "name": "Austria",
+   "code": "AT",
+   "value": "269"
+  },
+  {
+   "rank": 5,
+   "name": "Canada",
+   "code": "CA",
+   "value": "246"
+  },
+  {
+   "rank": 6,
+   "name": "Sweden",
+   "code": "SE",
+   "value": "195"
+  },
+  {
+   "rank": 7,
+   "name": "Switzerland",
+   "code": "CH",
+   "value": "191"
+  },
+  {
+   "rank": 8,
+   "name": "Finland",
+   "code": "FI",
+   "value": "181"
+  },
+  {
+   "rank": 9,
+   "name": "Italy",
+   "code": "IT",
+   "value": "171"
+  },
+  {
+   "rank": 10,
+   "name": "Netherlands",
+   "code": "NL",
+   "value": "167"
+  },
+  {
+   "rank": 11,
+   "name": "France",
+   "code": "FR",
+   "value": "161"
+  },
+  {
+   "rank": 12,
+   "name": "Russia",
+   "code": "RU",
+   "value": "118"
+  },
+  {
+   "rank": 13,
+   "name": "Japan",
+   "code": "JP",
+   "value": "100"
+  },
+  {
+   "rank": 14,
+   "name": "China",
+   "code": "CN",
+   "value": "92"
+  },
+  {
+   "rank": 15,
+   "name": "South Korea",
+   "code": "KR",
+   "value": "89"
+  },
+  {
+   "rank": 16,
+   "name": "Great Britain",
+   "code": "GB",
+   "value": "39"
+  },
+  {
+   "rank": 17,
+   "name": "Czech Republic",
+   "code": "CZ",
+   "value": "39"
+  },
+  {
+   "rank": 18,
+   "name": "Slovenia",
+   "code": "SI",
+   "value": "28"
+  },
+  {
+   "rank": 19,
+   "name": "Poland",
+   "code": "PL",
+   "value": "27"
+  },
+  {
+   "rank": 20,
+   "name": "Australia",
+   "code": "AU",
+   "value": "25"
+  },
+  {
+   "rank": 21,
+   "name": "Belarus",
+   "code": "BY",
+   "value": "20"
+  },
+  {
+   "rank": 22,
+   "name": "Latvia",
+   "code": "LV",
+   "value": "12"
+  }
+ ]
+}
