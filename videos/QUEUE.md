@@ -257,7 +257,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-010 | Rings 3000 / rubis | lyricstiktok_mp3 (15).mp3 | UPLOADED | 2026-12-04 19:15 |
 | loop-20261203-009 | Rings 5000 / cosmos | lyricstiktok_mp3 (15).mp3 | UPLOADED | 2026-12-04 01:15 |
 | loop-20261203-008 | Thread Clash (Iceland, Estonia, Germany, Costa Rica) / rubis | lyrics_4_u_mp3.mp3 | UPLOADED | 2026-12-13 15:18 |
-| loop-20261203-007 | Elimination (Bulgaria, Hungary, Mali, Philippines, Costa Rica…) / rosegold | lyrics_4_u_mp3.mp3 | RETIRED |  |
+| loop-20261203-007 | Elimination (Bulgaria, Hungary, Mali, Philippines, Costa Rica…) / rosegold | lyrics_4_u_mp3.mp3 | UPLOADED | 2026-12-28 01:04 |
 | loop-20261203-006 | Rings 3000 / lava | lyrics_4_u_mp3.mp3 | UPLOADED | 2026-12-04 15:15 |
 | loop-20261203-005 | Rings 3000 / sunset | lyrics_4_u_mp3.mp3 | UPLOADED | 2026-12-03 19:15 |
 | loop-20261203-004 | Thread Clash (Italy, Gabon, Philippines, Chile) / glace | axhvsx_mp3.mp3 | RETIRED |  |

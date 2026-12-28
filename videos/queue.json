@@ -85,6 +85,7 @@
   "lyrics_4_u_mp3.mp3": {
    "drop": 17.2,
    "duration": 33.52,
+   "hc_deleted": 404,
    "song": "prom dress - mxmtoon",
    "upload_id": "7eacbe75cf064610bffc1a820aaf2748"
   },
@@ -722,12 +723,16 @@
    "extra": {
     "names": "Bulgaria, Hungary, Mali, Philippines, Costa Rica, Argentina, Congo, Switzerland, China, Algeria, Armenia, France"
    },
+   "pool": "old",
+   "posted_at": "2026-12-28 01:04",
+   "posted_day": "2026-12-27",
+   "publish_id": "v_inbox_file~v2.7724154360003610637",
    "render_id": "f9b51f69eea54b0eb2986d2fd0779c66",
    "rings": null,
    "slug": "loop-20261203-007",
    "song": null,
    "sound": "lyrics_4_u_mp3.mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "elimination",
    "theme": "rosegold"
   },
