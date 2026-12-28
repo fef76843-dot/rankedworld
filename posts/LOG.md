@@ -80,3 +80,4 @@
 | 2026-12-27 19:31 | - | - | - | NO DRAFT: 3 topics skipped (competitive economies: Wikipedia IMD URLs 404, wanted imd.org; paid vacation days; public holidays: no clean ranked data) |
 | 2026-12-28 01:33 | most-doctors | WHO GHO physicians per 10,000 (2014-2022) via Wikipedia | p_inbox_url~v2.7724161810395351053 | SEND_TO_USER_INBOX (years vary by country) |
 | 2026-12-28 15:33 | most-smokers | WHO tobacco use prevalence age-std (2020) via Wikipedia | p_inbox_url~v2.7724378282564847630 | SEND_TO_USER_INBOX (2 obesity topics skipped: dubious table; ranked from alphabetical WHO table) |
+| 2026-12-28 19:33 | winter-olympic-medals | IOC all-time Winter Olympic medal table (through 2026) via Wikipedia | p_inbox_url~v2.7724440033096304654 | SEND_TO_USER_INBOX (defunct teams excluded, 22 entries) |
