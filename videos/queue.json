@@ -45,7 +45,15 @@
   "es",
   "cr",
   "cl",
-  "mg"
+  "mg",
+  "gr",
+  "lt",
+  "dk",
+  "ca",
+  "pt",
+  "cm",
+  "gh",
+  "co"
  ],
  "rings_only": "2026-12-06 17:55",
  "sounds": {
@@ -252,6 +260,13 @@
    "song": "Crave You (feat. Giselle) - Flight Facilities",
    "upload_id": "f67f2f53a8a345e6b734c385337c02a3"
   },
+  "ssstik.io_1798435614737.mp3": {
+   "drop": 12,
+   "duration": 29.99,
+   "round_from": 288,
+   "song": "My Ordinary Life - CursedSanity & GOJO",
+   "upload_id": "a70e84d1125540b99f9f8506ee7fdba2"
+  },
   "ssstik.io_1798435642157.mp3": {
    "drop": 16.4,
    "duration": 35.6,
@@ -287,6 +302,13 @@
    "round_from": 268,
    "song": "Cheap Thrills (feat. Sean Paul) - Sia",
    "upload_id": "5ae4e98b8c0b4d01ba40c8be5844c063"
+  },
+  "ssstik.io_1798435923325.mp3": {
+   "drop": 23.1,
+   "duration": 27.45,
+   "round_from": 284,
+   "song": null,
+   "upload_id": "64d736c283ab488c934390440a812c10"
   },
   "tiktok_mp3 (1).mp3": {
    "drop": 7.2,
@@ -8583,12 +8605,13 @@
     "names": "Costa Rica, Mali, DR Congo, Gabon, Canada, Senegal, Italy, Germany, UK, Bangladesh, Mexico, China"
    },
    "music_start": 0.0,
+   "raw_len": 64.68,
    "render_id": "ee7ab178b8e547e18872ffee161eb4f2",
    "rings": null,
    "slug": "loop-20261228-271",
    "song": "Cheap Thrills (feat. Sean Paul) - Sia",
    "sound": "ssstik.io_1798435878378.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "aurore"
   },
@@ -8632,12 +8655,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 69.48,
    "render_id": "abd0814e16ca4876abb34a7c1559da51",
    "rings": null,
    "slug": "loop-20261228-272",
    "song": "Cheap Thrills (feat. Sean Paul) - Sia",
    "sound": "ssstik.io_1798435878378.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "rosegold"
   },
@@ -8651,12 +8675,13 @@
     "rings": 3000
    },
    "music_start": 12.7,
+   "raw_len": 47.0,
    "render_id": "9cc0ebe044f24eec873c3108464ef908",
    "rings": 3000,
    "slug": "loop-20261228-273",
    "song": "Crave You (feat. Giselle) - Flight Facilities",
    "sound": "ssstik.io_1798435598433.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "lava"
   },
@@ -8669,12 +8694,13 @@
     "rings": 3000
    },
    "music_start": 12.7,
+   "raw_len": 50.15,
    "render_id": "f53329d5c7ec4b09b2472ab481ec002c",
    "rings": 3000,
    "slug": "loop-20261228-274",
    "song": "Crave You (feat. Giselle) - Flight Facilities",
    "sound": "ssstik.io_1798435598433.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "neon"
   },
@@ -8699,12 +8725,13 @@
     "names": "Ireland, Bangladesh, Ukraine, England, Finland, Chile, Peru, Germany, DR Congo, China, Cameroon, Hungary"
    },
    "music_start": 0.0,
+   "raw_len": 57.6,
    "render_id": "c2513e0982fe48b780306df66bc73c25",
    "rings": null,
    "slug": "loop-20261228-275",
    "song": "Crave You (feat. Giselle) - Flight Facilities",
    "sound": "ssstik.io_1798435598433.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "sunset"
   },
@@ -8748,12 +8775,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 63.57,
    "render_id": "dcc7c06784b142ba80ed938663113d9f",
    "rings": null,
    "slug": "loop-20261228-276",
    "song": "Crave You (feat. Giselle) - Flight Facilities",
    "sound": "ssstik.io_1798435598433.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "rosegold"
   },
@@ -8767,12 +8795,13 @@
     "rings": 1000
    },
    "music_start": 0.0,
+   "raw_len": 26.6,
    "render_id": "529dadaba8924058afde43433b0de377",
    "rings": 1000,
    "slug": "loop-20261228-277",
    "song": "Like That (feat. Gucci Mane) - Doja Cat",
    "sound": "ssstik.io_1798435642157.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "amethyste"
   },
@@ -8785,12 +8814,13 @@
     "rings": 1000
    },
    "music_start": 0.0,
+   "raw_len": 36.77,
    "render_id": "151ed1e7a3de41cebc873df7b9d01373",
    "rings": 1000,
    "slug": "loop-20261228-278",
    "song": "Like That (feat. Gucci Mane) - Doja Cat",
    "sound": "ssstik.io_1798435642157.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "cosmos"
   },
@@ -8815,12 +8845,13 @@
     "names": "Estonia, Congo, Ivory Coast, Romania, Pakistan, Finland, Greece, Belgium, Gabon, Costa Rica, Madagascar, Denmark"
    },
    "music_start": 0.0,
+   "raw_len": 49.65,
    "render_id": "b5802dc09e0e4513909e52a84c2c721f",
    "rings": null,
    "slug": "loop-20261228-279",
    "song": "Like That (feat. Gucci Mane) - Doja Cat",
    "sound": "ssstik.io_1798435642157.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "sunset"
   },
@@ -8864,14 +8895,286 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 42.43,
    "render_id": "da3a40e762b0445c89b9e4ebd13b67af",
    "rings": null,
    "slug": "loop-20261228-280",
    "song": "Like That (feat. Gucci Mane) - Doja Cat",
    "sound": "ssstik.io_1798435642157.mp3",
+   "status": "retired",
+   "template": "threadclash",
+   "theme": "synthwave"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 10:10",
+   "duration": 45,
+   "extra": {
+    "drop_at": 24.3,
+    "flow_after_drop": true,
+    "rings": 5000
+   },
+   "music_start": 0.0,
+   "render_id": "611151793bc249c88043059d47dddbb2",
+   "rings": 5000,
+   "slug": "loop-20261228-281",
+   "song": "Duvet - Iman",
+   "sound": "ssstik.io_1798435782059.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "toxique"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 10:10",
+   "duration": 45,
+   "extra": {
+    "drop_at": 24.3,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "39d5c6e1357349428ddd2a0e423c2613",
+   "rings": 3000,
+   "slug": "loop-20261228-282",
+   "song": "Duvet - Iman",
+   "sound": "ssstik.io_1798435782059.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "cosmos"
+  },
+  {
+   "countries": [
+    "Indonesia",
+    "Mexico",
+    "Senegal",
+    "Sweden",
+    "USA",
+    "Guinea",
+    "Philippines",
+    "Iceland",
+    "Portugal",
+    "Madagascar",
+    "England",
+    "Morocco"
+   ],
+   "created": "2026-12-28 10:10",
+   "duration": 45,
+   "extra": {
+    "names": "Indonesia, Mexico, Senegal, Sweden, USA, Guinea, Philippines, Iceland, Portugal, Madagascar, England, Morocco"
+   },
+   "music_start": 0.0,
+   "render_id": "fba95faaa32f4fcdb02d33eecd259145",
+   "rings": null,
+   "slug": "loop-20261228-283",
+   "song": "Duvet - Iman",
+   "sound": "ssstik.io_1798435782059.mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "glace"
+  },
+  {
+   "countries": [
+    "Greece",
+    "Lithuania",
+    "Denmark",
+    "Canada"
+   ],
+   "created": "2026-12-28 10:10",
+   "duration": 45,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "gr"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "lt"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "dk"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ca"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "b8b6404fdddd494aa06a185bf7b212dd",
+   "rings": null,
+   "slug": "loop-20261228-284",
+   "song": "Duvet - Iman",
+   "sound": "ssstik.io_1798435782059.mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "ocean"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 10:10",
+   "duration": 27,
+   "extra": {
+    "drop_at": 23.1,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "516782aabf8d4e0295bbb369bef8ef1f",
+   "rings": 3000,
+   "slug": "loop-20261228-285",
+   "song": null,
+   "sound": "ssstik.io_1798435923325.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "candy"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 10:10",
+   "duration": 27,
+   "extra": {
+    "drop_at": 23.1,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "79014516ea074a80ae1614f4f20fa8eb",
+   "rings": 3000,
+   "slug": "loop-20261228-286",
+   "song": null,
+   "sound": "ssstik.io_1798435923325.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "holo"
+  },
+  {
+   "countries": [
+    "Spain",
+    "Portugal",
+    "Morocco",
+    "Mali",
+    "Ukraine",
+    "Canada",
+    "France",
+    "Czechia",
+    "DR Congo",
+    "Italy",
+    "Denmark",
+    "Mexico"
+   ],
+   "created": "2026-12-28 10:10",
+   "duration": 27,
+   "extra": {
+    "names": "Spain, Portugal, Morocco, Mali, Ukraine, Canada, France, Czechia, DR Congo, Italy, Denmark, Mexico"
+   },
+   "music_start": 0.0,
+   "render_id": "1f417e702b8c422f8d046aa89184bfc4",
+   "rings": null,
+   "slug": "loop-20261228-287",
+   "song": null,
+   "sound": "ssstik.io_1798435923325.mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "sunset"
+  },
+  {
+   "countries": [
+    "Portugal",
+    "Cameroon",
+    "Ghana",
+    "Colombia"
+   ],
+   "created": "2026-12-28 10:10",
+   "duration": 27,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "pt"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cm"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "gh"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "co"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "4bcfa7f34bee442f9dadacc00b101fba",
+   "rings": null,
+   "slug": "loop-20261228-288",
+   "song": null,
+   "sound": "ssstik.io_1798435923325.mp3",
    "status": "rendering",
    "template": "threadclash",
    "theme": "synthwave"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 10:10",
+   "duration": 30,
+   "extra": {
+    "drop_at": 12,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "3cda3dae54a14eb0a258b5995bd710cd",
+   "rings": 3000,
+   "slug": "loop-20261228-289",
+   "song": "My Ordinary Life - CursedSanity & GOJO",
+   "sound": "ssstik.io_1798435614737.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "rubis"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 10:10",
+   "duration": 30,
+   "extra": {
+    "drop_at": 12,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "91201b58a30847f19b81e82da34c4fce",
+   "rings": 3000,
+   "slug": "loop-20261228-290",
+   "song": "My Ordinary Life - CursedSanity & GOJO",
+   "sound": "ssstik.io_1798435614737.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "rosegold"
   }
  ]
 }
