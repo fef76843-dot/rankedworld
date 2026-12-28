@@ -4,16 +4,26 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261228-290 | Rings 3000 / rosegold | My Ordinary Life - CursedSanity & GOJO | RENDERING |  |
-| loop-20261228-289 | Rings 3000 / rubis | My Ordinary Life - CursedSanity & GOJO | RENDERING |  |
-| loop-20261228-288 | Thread Clash (Portugal, Cameroon, Ghana, Colombia) / synthwave | ssstik.io_1798435923325.mp3 | RENDERING |  |
-| loop-20261228-287 | Elimination (Spain, Portugal, Morocco, Mali, Ukraine…) / sunset | ssstik.io_1798435923325.mp3 | RENDERING |  |
-| loop-20261228-286 | Rings 3000 / holo | ssstik.io_1798435923325.mp3 | RENDERING |  |
-| loop-20261228-285 | Rings 3000 / candy | ssstik.io_1798435923325.mp3 | RENDERING |  |
-| loop-20261228-284 | Thread Clash (Greece, Lithuania, Denmark, Canada) / ocean | Duvet - Iman | RENDERING |  |
-| loop-20261228-283 | Elimination (Indonesia, Mexico, Senegal, Sweden, USA…) / glace | Duvet - Iman | RENDERING |  |
-| loop-20261228-282 | Rings 3000 / cosmos | Duvet - Iman | RENDERING |  |
-| loop-20261228-281 | Rings 5000 / toxique | Duvet - Iman | RENDERING |  |
+| loop-20261228-300 | Thread Clash (Sweden, Indonesia, Turkey, Philippines) / ocean | Fancy (feat. Charli XCX) - Iggy Azalea | RENDERING |  |
+| loop-20261228-299 | Elimination (Jamaica, Denmark, Philippines, Poland, Guinea…) / synthwave | Fancy (feat. Charli XCX) - Iggy Azalea | RENDERING |  |
+| loop-20261228-298 | Rings 1000 / neon | Fancy (feat. Charli XCX) - Iggy Azalea | RENDERING |  |
+| loop-20261228-297 | Rings 3000 / forest | Fancy (feat. Charli XCX) - Iggy Azalea | RENDERING |  |
+| loop-20261228-296 | Thread Clash (Norway, Mali, Morocco, Algeria) / aurore | Lucky - Lucky Twice | RENDERING |  |
+| loop-20261228-295 | Elimination (Belgium, Switzerland, Benin, South Africa, Pakistan…) / amethyste | Lucky - Lucky Twice | RENDERING |  |
+| loop-20261228-294 | Rings 3000 / rosegold | Lucky - Lucky Twice | RENDERING |  |
+| loop-20261228-293 | Rings 1000 / cyber | Lucky - Lucky Twice | RENDERING |  |
+| loop-20261228-292 | Thread Clash (Bulgaria, Thailand, Guinea, Austria) / arctique | My Ordinary Life - CursedSanity & GOJO | RENDERING |  |
+| loop-20261228-291 | Elimination (Canada, Congo, Romania, Algeria, Norway…) / cyber | My Ordinary Life - CursedSanity & GOJO | RENDERING |  |
+| loop-20261228-290 | Rings 3000 / rosegold | My Ordinary Life - CursedSanity & GOJO | READY |  |
+| loop-20261228-289 | Rings 3000 / rubis | My Ordinary Life - CursedSanity & GOJO | READY |  |
+| loop-20261228-288 | Thread Clash (Portugal, Cameroon, Ghana, Colombia) / synthwave | ssstik.io_1798435923325.mp3 | RETIRED |  |
+| loop-20261228-287 | Elimination (Spain, Portugal, Morocco, Mali, Ukraine…) / sunset | ssstik.io_1798435923325.mp3 | RETIRED |  |
+| loop-20261228-286 | Rings 3000 / holo | ssstik.io_1798435923325.mp3 | READY |  |
+| loop-20261228-285 | Rings 3000 / candy | ssstik.io_1798435923325.mp3 | READY |  |
+| loop-20261228-284 | Thread Clash (Greece, Lithuania, Denmark, Canada) / ocean | Duvet - Iman | RETIRED |  |
+| loop-20261228-283 | Elimination (Indonesia, Mexico, Senegal, Sweden, USA…) / glace | Duvet - Iman | RETIRED |  |
+| loop-20261228-282 | Rings 3000 / cosmos | Duvet - Iman | READY |  |
+| loop-20261228-281 | Rings 5000 / toxique | Duvet - Iman | READY |  |
 | loop-20261228-280 | Thread Clash (Spain, Costa Rica, Chile, Madagascar) / synthwave | Like That (feat. Gucci Mane) - Doja Cat | RETIRED |  |
 | loop-20261228-279 | Elimination (Estonia, Congo, Ivory Coast, Romania, Pakistan…) / sunset | Like That (feat. Gucci Mane) - Doja Cat | RETIRED |  |
 | loop-20261228-278 | Rings 1000 / cosmos | Like That (feat. Gucci Mane) - Doja Cat | READY |  |

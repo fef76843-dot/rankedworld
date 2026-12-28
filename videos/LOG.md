@@ -284,3 +284,4 @@
 | 06:03 | - | fill | - | submitted 0; harvested 0; stopped_by 10 in progress (429); waiting_for_drop 2 |
 | 07:14 UTC | - | fill | - | submitted 0; harvested 10; stopped_by 429 10 in progress; waiting_for_drop 2 |
 | 10:14 | - | fill | - | submitted 0 (pregen); harvested 10; stopped_by none; ready 10, rendering 10 |
+| 13:14 | - | fill | - | submitted 10 (in progress cap); harvested 10; stopped_by 429 10 in progress; waiting_for_drop 2 |

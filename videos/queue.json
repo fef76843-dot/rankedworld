@@ -53,7 +53,19 @@
   "pt",
   "cm",
   "gh",
-  "co"
+  "co",
+  "bg",
+  "th",
+  "gn",
+  "at",
+  "no",
+  "ml",
+  "ma",
+  "dz",
+  "se",
+  "id",
+  "tr",
+  "ph"
  ],
  "rings_only": "2026-12-06 17:55",
  "sounds": {
@@ -253,6 +265,13 @@
    "song": "Boom Clap - Charli xcx",
    "upload_id": "5af1163000564c8cbeebb646c44f49d8"
   },
+  "ssstik.io_1798435541601.mp3": {
+   "drop": 7.9,
+   "duration": 17.5,
+   "round_from": 296,
+   "song": "Fancy (feat. Charli XCX) - Iggy Azalea",
+   "upload_id": "ddd6e490f88e4830ad7aa8c826f7470f"
+  },
   "ssstik.io_1798435598433.mp3": {
    "drop": 40.7,
    "duration": 60.0,
@@ -307,8 +326,23 @@
    "drop": 23.1,
    "duration": 27.45,
    "round_from": 284,
+   "shazam_retried": true,
    "song": null,
    "upload_id": "64d736c283ab488c934390440a812c10"
+  },
+  "ssstik.io_1798436113419.mp3": {
+   "drop": 7.1,
+   "duration": 14.97,
+   "round_from": 292,
+   "song": "Lucky - Lucky Twice",
+   "upload_id": "dc443279a3e24fb6994a451fdb330c03"
+  },
+  "ssstik.io_1798436287807.mp3": {
+   "drop": null,
+   "duration": 49.32,
+   "round_from": 300,
+   "song": "Summer Bummer (Lights On) - RhyRhy",
+   "upload_id": "75d633a0ff9a49d19aeef57544f66e31"
   },
   "tiktok_mp3 (1).mp3": {
    "drop": 7.2,
@@ -8915,12 +8949,13 @@
     "rings": 5000
    },
    "music_start": 0.0,
+   "raw_len": 45.0,
    "render_id": "611151793bc249c88043059d47dddbb2",
    "rings": 5000,
    "slug": "loop-20261228-281",
    "song": "Duvet - Iman",
    "sound": "ssstik.io_1798435782059.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "toxique"
   },
@@ -8933,12 +8968,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 47.18,
    "render_id": "39d5c6e1357349428ddd2a0e423c2613",
    "rings": 3000,
    "slug": "loop-20261228-282",
    "song": "Duvet - Iman",
    "sound": "ssstik.io_1798435782059.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "cosmos"
   },
@@ -8963,12 +8999,13 @@
     "names": "Indonesia, Mexico, Senegal, Sweden, USA, Guinea, Philippines, Iceland, Portugal, Madagascar, England, Morocco"
    },
    "music_start": 0.0,
+   "raw_len": 56.15,
    "render_id": "fba95faaa32f4fcdb02d33eecd259145",
    "rings": null,
    "slug": "loop-20261228-283",
    "song": "Duvet - Iman",
    "sound": "ssstik.io_1798435782059.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "glace"
   },
@@ -9012,12 +9049,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 48.88,
    "render_id": "b8b6404fdddd494aa06a185bf7b212dd",
    "rings": null,
    "slug": "loop-20261228-284",
    "song": "Duvet - Iman",
    "sound": "ssstik.io_1798435782059.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "ocean"
   },
@@ -9031,12 +9069,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 30.58,
    "render_id": "516782aabf8d4e0295bbb369bef8ef1f",
    "rings": 3000,
    "slug": "loop-20261228-285",
    "song": null,
    "sound": "ssstik.io_1798435923325.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "candy"
   },
@@ -9050,12 +9089,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 30.55,
    "render_id": "79014516ea074a80ae1614f4f20fa8eb",
    "rings": 3000,
    "slug": "loop-20261228-286",
    "song": null,
    "sound": "ssstik.io_1798435923325.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "holo"
   },
@@ -9080,12 +9120,13 @@
     "names": "Spain, Portugal, Morocco, Mali, Ukraine, Canada, France, Czechia, DR Congo, Italy, Denmark, Mexico"
    },
    "music_start": 0.0,
+   "raw_len": 32.22,
    "render_id": "1f417e702b8c422f8d046aa89184bfc4",
    "rings": null,
    "slug": "loop-20261228-287",
    "song": null,
    "sound": "ssstik.io_1798435923325.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "sunset"
   },
@@ -9129,12 +9170,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 34.2,
    "render_id": "4bcfa7f34bee442f9dadacc00b101fba",
    "rings": null,
    "slug": "loop-20261228-288",
    "song": null,
    "sound": "ssstik.io_1798435923325.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "synthwave"
   },
@@ -9148,12 +9190,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 30.0,
    "render_id": "3cda3dae54a14eb0a258b5995bd710cd",
    "rings": 3000,
    "slug": "loop-20261228-289",
    "song": "My Ordinary Life - CursedSanity & GOJO",
    "sound": "ssstik.io_1798435614737.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "rubis"
   },
@@ -9167,14 +9210,328 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 30.0,
    "render_id": "91201b58a30847f19b81e82da34c4fce",
    "rings": 3000,
    "slug": "loop-20261228-290",
    "song": "My Ordinary Life - CursedSanity & GOJO",
    "sound": "ssstik.io_1798435614737.mp3",
+   "status": "ready",
+   "template": "anneaux3000",
+   "theme": "rosegold"
+  },
+  {
+   "countries": [
+    "Canada",
+    "Congo",
+    "Romania",
+    "Algeria",
+    "Norway",
+    "Czechia",
+    "Thailand",
+    "Philippines",
+    "Colombia",
+    "USA",
+    "Greece",
+    "Argentina"
+   ],
+   "created": "2026-12-28 13:10",
+   "duration": 30,
+   "extra": {
+    "names": "Canada, Congo, Romania, Algeria, Norway, Czechia, Thailand, Philippines, Colombia, USA, Greece, Argentina"
+   },
+   "music_start": 0.0,
+   "render_id": "146468674af74fa79fc0cf85d636d5f3",
+   "rings": null,
+   "slug": "loop-20261228-291",
+   "song": "My Ordinary Life - CursedSanity & GOJO",
+   "sound": "ssstik.io_1798435614737.mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "cyber"
+  },
+  {
+   "countries": [
+    "Bulgaria",
+    "Thailand",
+    "Guinea",
+    "Austria"
+   ],
+   "created": "2026-12-28 13:10",
+   "duration": 30,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "bg"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "th"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "gn"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "at"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "6d14742f201246c3bd79abe6a4d19345",
+   "rings": null,
+   "slug": "loop-20261228-292",
+   "song": "My Ordinary Life - CursedSanity & GOJO",
+   "sound": "ssstik.io_1798435614737.mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "arctique"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 13:10",
+   "duration": 15,
+   "extra": {
+    "drop_at": 7.1,
+    "flow_after_drop": true,
+    "rings": 1000
+   },
+   "music_start": 0.0,
+   "render_id": "79e817c149fd4c1ea450564a6e6878f0",
+   "rings": 1000,
+   "slug": "loop-20261228-293",
+   "song": "Lucky - Lucky Twice",
+   "sound": "ssstik.io_1798436113419.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "cyber"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 13:10",
+   "duration": 15,
+   "extra": {
+    "drop_at": 7.1,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "e9edbfae513c403eb8ee2ae87d7d37f3",
+   "rings": 3000,
+   "slug": "loop-20261228-294",
+   "song": "Lucky - Lucky Twice",
+   "sound": "ssstik.io_1798436113419.mp3",
    "status": "rendering",
    "template": "anneaux3000",
    "theme": "rosegold"
+  },
+  {
+   "countries": [
+    "Belgium",
+    "Switzerland",
+    "Benin",
+    "South Africa",
+    "Pakistan",
+    "Colombia",
+    "Tunisia",
+    "Turkey",
+    "Bulgaria",
+    "Austria",
+    "Senegal",
+    "USA"
+   ],
+   "created": "2026-12-28 13:10",
+   "duration": 15,
+   "extra": {
+    "names": "Belgium, Switzerland, Benin, South Africa, Pakistan, Colombia, Tunisia, Turkey, Bulgaria, Austria, Senegal, USA"
+   },
+   "music_start": 0.0,
+   "render_id": "e959723448d143849ce9a14cb20d9122",
+   "rings": null,
+   "slug": "loop-20261228-295",
+   "song": "Lucky - Lucky Twice",
+   "sound": "ssstik.io_1798436113419.mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "amethyste"
+  },
+  {
+   "countries": [
+    "Norway",
+    "Mali",
+    "Morocco",
+    "Algeria"
+   ],
+   "created": "2026-12-28 13:10",
+   "duration": 15,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "no"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ml"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ma"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "dz"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "979b8030f9764cd0a26d2f041d6d4759",
+   "rings": null,
+   "slug": "loop-20261228-296",
+   "song": "Lucky - Lucky Twice",
+   "sound": "ssstik.io_1798436113419.mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "aurore"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 13:10",
+   "duration": 18,
+   "extra": {
+    "drop_at": 7.9,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "867c0887ffd44070b804a1bde9b35747",
+   "rings": 3000,
+   "slug": "loop-20261228-297",
+   "song": "Fancy (feat. Charli XCX) - Iggy Azalea",
+   "sound": "ssstik.io_1798435541601.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "forest"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 13:10",
+   "duration": 18,
+   "extra": {
+    "drop_at": 7.9,
+    "flow_after_drop": true,
+    "rings": 1000
+   },
+   "music_start": 0.0,
+   "render_id": "91a195a804a340519b22efdbb5de0bdc",
+   "rings": 1000,
+   "slug": "loop-20261228-298",
+   "song": "Fancy (feat. Charli XCX) - Iggy Azalea",
+   "sound": "ssstik.io_1798435541601.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "neon"
+  },
+  {
+   "countries": [
+    "Jamaica",
+    "Denmark",
+    "Philippines",
+    "Poland",
+    "Guinea",
+    "South Africa",
+    "Switzerland",
+    "Romania",
+    "Turkey",
+    "Brazil",
+    "Chile",
+    "Mali"
+   ],
+   "created": "2026-12-28 13:10",
+   "duration": 18,
+   "extra": {
+    "names": "Jamaica, Denmark, Philippines, Poland, Guinea, South Africa, Switzerland, Romania, Turkey, Brazil, Chile, Mali"
+   },
+   "music_start": 0.0,
+   "render_id": "797f39077ed445c79e984aea0815428a",
+   "rings": null,
+   "slug": "loop-20261228-299",
+   "song": "Fancy (feat. Charli XCX) - Iggy Azalea",
+   "sound": "ssstik.io_1798435541601.mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "synthwave"
+  },
+  {
+   "countries": [
+    "Sweden",
+    "Indonesia",
+    "Turkey",
+    "Philippines"
+   ],
+   "created": "2026-12-28 13:10",
+   "duration": 18,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "se"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "id"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "tr"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ph"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "1e393fec21364b6086aa636156c1eedb",
+   "rings": null,
+   "slug": "loop-20261228-300",
+   "song": "Fancy (feat. Charli XCX) - Iggy Azalea",
+   "sound": "ssstik.io_1798435541601.mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "ocean"
   }
  ]
 }
