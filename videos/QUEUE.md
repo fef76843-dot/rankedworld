@@ -4,16 +4,26 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261228-310 | Rings 3000 / synthwave | I Don't Know - Erika | RENDERING |  |
-| loop-20261228-309 | Rings 3000 / sunset | I Don't Know - Erika | RENDERING |  |
-| loop-20261228-308 | Thread Clash (Ivory Coast, Pakistan, Iceland, Italy) / aurore | Do I Wanna Know? - Arctic Monkeys | RENDERING |  |
-| loop-20261228-307 | Elimination (Canada, South Africa, Finland, Spain, Portugal…) / holo | Do I Wanna Know? - Arctic Monkeys | RENDERING |  |
-| loop-20261228-306 | Rings 1000 / cyber | Do I Wanna Know? - Arctic Monkeys | RENDERING |  |
-| loop-20261228-305 | Rings 3000 / rubis | Do I Wanna Know? - Arctic Monkeys | RENDERING |  |
-| loop-20261228-304 | Thread Clash (Ukraine, Brazil, Tunisia, Finland) / cyber | Summer Bummer (Lights On) - RhyRhy | RENDERING |  |
-| loop-20261228-303 | Elimination (South Korea, France, Portugal, Jamaica, Thailand…) / glace | Summer Bummer (Lights On) - RhyRhy | RENDERING |  |
-| loop-20261228-302 | Rings 3000 / forest | Summer Bummer (Lights On) - RhyRhy | RENDERING |  |
-| loop-20261228-301 | Rings 1000 / cosmos | Summer Bummer (Lights On) - RhyRhy | RENDERING |  |
+| loop-20261228-320 | Thread Clash (Argentina, Hungary, Congo, DR Congo) / aurore | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RENDERING |  |
+| loop-20261228-319 | Elimination (Sweden, USA, China, Lithuania, Ghana…) / rubis | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RENDERING |  |
+| loop-20261228-318 | Rings 5000 / sunset | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RENDERING |  |
+| loop-20261228-317 | Rings 3000 / holo | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RENDERING |  |
+| loop-20261228-316 | Thread Clash (Vietnam, Netherlands, South Africa, Benin) / rubis | No Lie (feat. Dua Lipa) - Sean Paul | RENDERING |  |
+| loop-20261228-315 | Elimination (Benin, Madagascar, Senegal, Romania, Nigeria…) / candy | No Lie (feat. Dua Lipa) - Sean Paul | RENDERING |  |
+| loop-20261228-314 | Rings 3000 / glace | No Lie (feat. Dua Lipa) - Sean Paul | RENDERING |  |
+| loop-20261228-313 | Rings 3000 / arctique | No Lie (feat. Dua Lipa) - Sean Paul | RENDERING |  |
+| loop-20261228-312 | Thread Clash (Belgium, Peru, China, England) / cyber | I Don't Know - Erika | RENDERING |  |
+| loop-20261228-311 | Elimination (Colombia, Madagascar, Spain, France, Mali…) / cosmos | I Don't Know - Erika | RENDERING |  |
+| loop-20261228-310 | Rings 3000 / synthwave | I Don't Know - Erika | READY |  |
+| loop-20261228-309 | Rings 3000 / sunset | I Don't Know - Erika | READY |  |
+| loop-20261228-308 | Thread Clash (Ivory Coast, Pakistan, Iceland, Italy) / aurore | Do I Wanna Know? - Arctic Monkeys | RETIRED |  |
+| loop-20261228-307 | Elimination (Canada, South Africa, Finland, Spain, Portugal…) / holo | Do I Wanna Know? - Arctic Monkeys | RETIRED |  |
+| loop-20261228-306 | Rings 1000 / cyber | Do I Wanna Know? - Arctic Monkeys | READY |  |
+| loop-20261228-305 | Rings 3000 / rubis | Do I Wanna Know? - Arctic Monkeys | READY |  |
+| loop-20261228-304 | Thread Clash (Ukraine, Brazil, Tunisia, Finland) / cyber | Summer Bummer (Lights On) - RhyRhy | RETIRED |  |
+| loop-20261228-303 | Elimination (South Korea, France, Portugal, Jamaica, Thailand…) / glace | Summer Bummer (Lights On) - RhyRhy | RETIRED |  |
+| loop-20261228-302 | Rings 3000 / forest | Summer Bummer (Lights On) - RhyRhy | READY |  |
+| loop-20261228-301 | Rings 1000 / cosmos | Summer Bummer (Lights On) - RhyRhy | READY |  |
 | loop-20261228-300 | Thread Clash (Sweden, Indonesia, Turkey, Philippines) / ocean | Fancy (feat. Charli XCX) - Iggy Azalea | RETIRED |  |
 | loop-20261228-299 | Elimination (Jamaica, Denmark, Philippines, Poland, Guinea…) / synthwave | Fancy (feat. Charli XCX) - Iggy Azalea | RETIRED |  |
 | loop-20261228-298 | Rings 1000 / neon | Fancy (feat. Charli XCX) - Iggy Azalea | READY |  |

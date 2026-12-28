@@ -32,9 +32,7 @@
   "lyricstiktok_mp3.mp3",
   "shotpill_mp3.mp3",
   "tiktok_mp3 (1).mp3",
-  "tiktok_mp3 (2).mp3",
   "tiktok_mp3.mp3",
-  "your_personal_music_mp3 (1).mp3",
   "your_personal_music_mp3 (2).mp3",
   "your_personal_music_mp3 (3).mp3",
   "your_personal_music_mp3 (4).mp3",
@@ -73,7 +71,19 @@
   "ci",
   "pk",
   "is",
-  "it"
+  "it",
+  "be",
+  "pe",
+  "cn",
+  "eng",
+  "vn",
+  "nl",
+  "za",
+  "bj",
+  "ar",
+  "hu",
+  "cg",
+  "cd"
  ],
  "rings_only": "2026-12-06 17:55",
  "sounds": {
@@ -359,6 +369,13 @@
    "song": "Lucky - Lucky Twice",
    "upload_id": "dc443279a3e24fb6994a451fdb330c03"
   },
+  "ssstik.io_1798436213561.mp3": {
+   "drop": 2.4,
+   "duration": 60.0,
+   "round_from": 312,
+   "song": "No Lie (feat. Dua Lipa) - Sean Paul",
+   "upload_id": "5e99e981a5ac41569716aff1a13df11d"
+  },
   "ssstik.io_1798436287807.mp3": {
    "drop": null,
    "duration": 49.32,
@@ -375,8 +392,9 @@
   "tiktok_mp3 (2).mp3": {
    "drop": null,
    "duration": 26.23,
+   "round_from": 320,
    "song": "Happier (Slowed + Reverb) - Marshmello & Bastille",
-   "upload_id": "afe51e3ad824472588052433fb8b1d83"
+   "upload_id": "f3063ea2a1b74192989291e8dc73e6ae"
   },
   "tiktok_mp3.mp3": {
    "drop": 26,
@@ -387,8 +405,9 @@
   "your_personal_music_mp3 (1).mp3": {
    "drop": 5.5,
    "duration": 36.55,
+   "round_from": 316,
    "song": "Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara",
-   "upload_id": "c35b8fa03ab84277a9e4ba14010ab8ef"
+   "upload_id": "6840ecaf8c934fba8b6e5deca69139bf"
   },
   "your_personal_music_mp3 (2).mp3": {
    "drop": 16.1,
@@ -9581,12 +9600,13 @@
     "rings": 1000
    },
    "music_start": 0.0,
+   "raw_len": 50.35,
    "render_id": "af29625c92d149269f01fe166b41074c",
    "rings": 1000,
    "slug": "loop-20261228-301",
    "song": "Summer Bummer (Lights On) - RhyRhy",
    "sound": "ssstik.io_1798436287807.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "cosmos"
   },
@@ -9598,12 +9618,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 64.55,
    "render_id": "5211c79280c143e19b728388067d7778",
    "rings": 3000,
    "slug": "loop-20261228-302",
    "song": "Summer Bummer (Lights On) - RhyRhy",
    "sound": "ssstik.io_1798436287807.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "forest"
   },
@@ -9628,12 +9649,13 @@
     "names": "South Korea, France, Portugal, Jamaica, Thailand, Colombia, Nigeria, Morocco, Romania, Austria, Japan, Benin"
    },
    "music_start": 0.0,
+   "raw_len": 36.23,
    "render_id": "0af3282d4a514396abe450437a33ff18",
    "rings": null,
    "slug": "loop-20261228-303",
    "song": "Summer Bummer (Lights On) - RhyRhy",
    "sound": "ssstik.io_1798436287807.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "glace"
   },
@@ -9677,12 +9699,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 57.6,
    "render_id": "be2649ea567c43c48687fca8ab668c67",
    "rings": null,
    "slug": "loop-20261228-304",
    "song": "Summer Bummer (Lights On) - RhyRhy",
    "sound": "ssstik.io_1798436287807.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "cyber"
   },
@@ -9696,12 +9719,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 45.0,
    "render_id": "82a020543fb4493f888818c0bedc3b12",
    "rings": 3000,
    "slug": "loop-20261228-305",
    "song": "Do I Wanna Know? - Arctic Monkeys",
    "sound": "ssstik.io_1798435499846.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "rubis"
   },
@@ -9714,12 +9738,13 @@
     "rings": 1000
    },
    "music_start": 0.0,
+   "raw_len": 49.27,
    "render_id": "d22857603cd1469ea2f2e3ac6b881cc2",
    "rings": 1000,
    "slug": "loop-20261228-306",
    "song": "Do I Wanna Know? - Arctic Monkeys",
    "sound": "ssstik.io_1798435499846.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "cyber"
   },
@@ -9744,12 +9769,13 @@
     "names": "Canada, South Africa, Finland, Spain, Portugal, Poland, Ivory Coast, Greece, Costa Rica, Pakistan, Argentina, Austria"
    },
    "music_start": 0.0,
+   "raw_len": 49.22,
    "render_id": "7bb716fa23594bf084b5469176bbe407",
    "rings": null,
    "slug": "loop-20261228-307",
    "song": "Do I Wanna Know? - Arctic Monkeys",
    "sound": "ssstik.io_1798435499846.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "holo"
   },
@@ -9793,12 +9819,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 54.12,
    "render_id": "b776b3ea83cd4e108b4fc9c284c532ff",
    "rings": null,
    "slug": "loop-20261228-308",
    "song": "Do I Wanna Know? - Arctic Monkeys",
    "sound": "ssstik.io_1798435499846.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "aurore"
   },
@@ -9812,12 +9839,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 52.02,
    "render_id": "fcc0de23f7b54bd9b5c58f9744757b92",
    "rings": 3000,
    "slug": "loop-20261228-309",
    "song": "I Don't Know - Erika",
    "sound": "ssstik.io_1798436099568.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "sunset"
   },
@@ -9830,14 +9858,326 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 60.63,
    "render_id": "23cc288d9c2f4736863e1727529e3167",
    "rings": 3000,
    "slug": "loop-20261228-310",
    "song": "I Don't Know - Erika",
    "sound": "ssstik.io_1798436099568.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "synthwave"
+  },
+  {
+   "countries": [
+    "Colombia",
+    "Madagascar",
+    "Spain",
+    "France",
+    "Mali",
+    "Costa Rica",
+    "Morocco",
+    "Greece",
+    "Chile",
+    "Czechia",
+    "Poland",
+    "Finland"
+   ],
+   "created": "2026-12-28 17:10",
+   "duration": 60,
+   "extra": {
+    "names": "Colombia, Madagascar, Spain, France, Mali, Costa Rica, Morocco, Greece, Chile, Czechia, Poland, Finland"
+   },
+   "music_start": 0.0,
+   "render_id": "380c853d952f43ea834d8b45b6357dfb",
+   "rings": null,
+   "slug": "loop-20261228-311",
+   "song": "I Don't Know - Erika",
+   "sound": "ssstik.io_1798436099568.mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "cosmos"
+  },
+  {
+   "countries": [
+    "Belgium",
+    "Peru",
+    "China",
+    "England"
+   ],
+   "created": "2026-12-28 17:10",
+   "duration": 60,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "be"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "pe"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cn"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "eng"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "30793a6c625641a78b8cec498406b357",
+   "rings": null,
+   "slug": "loop-20261228-312",
+   "song": "I Don't Know - Erika",
+   "sound": "ssstik.io_1798436099568.mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "cyber"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 17:10",
+   "duration": 60,
+   "extra": {
+    "drop_at": 2.4,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "9798708550a84b829c988d063d2b142b",
+   "rings": 3000,
+   "slug": "loop-20261228-313",
+   "song": "No Lie (feat. Dua Lipa) - Sean Paul",
+   "sound": "ssstik.io_1798436213561.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "arctique"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 17:10",
+   "duration": 60,
+   "extra": {
+    "drop_at": 2.4,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "0d85d7727c114361babc22404524f140",
+   "rings": 3000,
+   "slug": "loop-20261228-314",
+   "song": "No Lie (feat. Dua Lipa) - Sean Paul",
+   "sound": "ssstik.io_1798436213561.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "glace"
+  },
+  {
+   "countries": [
+    "Benin",
+    "Madagascar",
+    "Senegal",
+    "Romania",
+    "Nigeria",
+    "Greece",
+    "Tunisia",
+    "Congo",
+    "Philippines",
+    "Brazil",
+    "Italy",
+    "Belgium"
+   ],
+   "created": "2026-12-28 17:10",
+   "duration": 60,
+   "extra": {
+    "names": "Benin, Madagascar, Senegal, Romania, Nigeria, Greece, Tunisia, Congo, Philippines, Brazil, Italy, Belgium"
+   },
+   "music_start": 0.0,
+   "render_id": "86264e2755444a9faa740f45bc4ffbd7",
+   "rings": null,
+   "slug": "loop-20261228-315",
+   "song": "No Lie (feat. Dua Lipa) - Sean Paul",
+   "sound": "ssstik.io_1798436213561.mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "candy"
+  },
+  {
+   "countries": [
+    "Vietnam",
+    "Netherlands",
+    "South Africa",
+    "Benin"
+   ],
+   "created": "2026-12-28 17:10",
+   "duration": 60,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "vn"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "nl"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "za"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "bj"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "e88029dcffad4097bc12982ebaa91f35",
+   "rings": null,
+   "slug": "loop-20261228-316",
+   "song": "No Lie (feat. Dua Lipa) - Sean Paul",
+   "sound": "ssstik.io_1798436213561.mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "rubis"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 17:10",
+   "duration": 37,
+   "extra": {
+    "drop_at": 5.5,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "d547484866ff4b70ba007815c6f7da57",
+   "rings": 3000,
+   "slug": "loop-20261228-317",
+   "song": "Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara",
+   "sound": "your_personal_music_mp3 (1).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "holo"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 17:10",
+   "duration": 37,
+   "extra": {
+    "drop_at": 5.5,
+    "rings": 5000
+   },
+   "music_start": 0.0,
+   "render_id": "5929469b516546f080b50090a186fba4",
+   "rings": 5000,
+   "slug": "loop-20261228-318",
+   "song": "Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara",
+   "sound": "your_personal_music_mp3 (1).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "sunset"
+  },
+  {
+   "countries": [
+    "Sweden",
+    "USA",
+    "China",
+    "Lithuania",
+    "Ghana",
+    "Algeria",
+    "Hungary",
+    "Czechia",
+    "Finland",
+    "Ireland",
+    "Chile",
+    "Peru"
+   ],
+   "created": "2026-12-28 17:10",
+   "duration": 37,
+   "extra": {
+    "names": "Sweden, USA, China, Lithuania, Ghana, Algeria, Hungary, Czechia, Finland, Ireland, Chile, Peru"
+   },
+   "music_start": 0.0,
+   "render_id": "0e707aac732f44e287d4340805a52d03",
+   "rings": null,
+   "slug": "loop-20261228-319",
+   "song": "Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara",
+   "sound": "your_personal_music_mp3 (1).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "rubis"
+  },
+  {
+   "countries": [
+    "Argentina",
+    "Hungary",
+    "Congo",
+    "DR Congo"
+   ],
+   "created": "2026-12-28 17:10",
+   "duration": 37,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ar"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "hu"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cg"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cd"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "3785861b0bea4438b8e5622215fce50a",
+   "rings": null,
+   "slug": "loop-20261228-320",
+   "song": "Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara",
+   "sound": "your_personal_music_mp3 (1).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "aurore"
   }
  ]
 }
