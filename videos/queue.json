@@ -89,7 +89,15 @@
   "pl",
   "za",
   "de",
-  "nl"
+  "nl",
+  "gh",
+  "eng",
+  "ga",
+  "ua",
+  "ci",
+  "ml",
+  "gb",
+  "at"
  ],
  "rings_only": "2026-12-06 17:55",
  "sounds": {
@@ -288,6 +296,28 @@
    "duration": 24.63,
    "song": "Boom Clap - Charli xcx",
    "upload_id": "5af1163000564c8cbeebb646c44f49d8"
+  },
+  "ssstik.io_1798435668598.mp3": {
+   "drop": null,
+   "duration": 25.0,
+   "round_from": 260,
+   "shazam_retried": true,
+   "song": null,
+   "upload_id": "fdb8b152678a410daf227ea746d4b159"
+  },
+  "ssstik.io_1798435846582.mp3": {
+   "drop": 50.1,
+   "duration": 60.0,
+   "round_from": 264,
+   "song": "NO - Meghan Trainor",
+   "upload_id": "56d8c6e328084a6580b93f42728f45cf"
+  },
+  "ssstik.io_1798435878378.mp3": {
+   "drop": 37.6,
+   "duration": 60.0,
+   "round_from": 268,
+   "song": "Cheap Thrills (feat. Sean Paul) - Sia",
+   "upload_id": "5ae4e98b8c0b4d01ba40c8be5844c063"
   },
   "tiktok_mp3 (1).mp3": {
    "drop": 7.2,
@@ -8286,6 +8316,272 @@
    "status": "uploaded",
    "template": "anneaux3000",
    "theme": "rosegold"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 06:02",
+   "duration": 25,
+   "extra": {
+    "rings": 5000
+   },
+   "music_start": 0.0,
+   "render_id": "7c7c6bbdde8d4aa3af98568e448c9e57",
+   "rings": 5000,
+   "slug": "loop-20261228-261",
+   "song": null,
+   "sound": "ssstik.io_1798435668598.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "cyber"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 06:02",
+   "duration": 25,
+   "extra": {
+    "rings": 5000
+   },
+   "music_start": 0.0,
+   "render_id": "db046ff12d33470cb474727263bfd192",
+   "rings": 5000,
+   "slug": "loop-20261228-262",
+   "song": null,
+   "sound": "ssstik.io_1798435668598.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "sunset"
+  },
+  {
+   "countries": [
+    "Ivory Coast",
+    "Madagascar",
+    "Benin",
+    "France",
+    "Switzerland",
+    "Norway",
+    "Colombia",
+    "Sweden",
+    "Bulgaria",
+    "Mexico",
+    "Romania",
+    "Congo"
+   ],
+   "created": "2026-12-28 06:02",
+   "duration": 25,
+   "extra": {
+    "names": "Ivory Coast, Madagascar, Benin, France, Switzerland, Norway, Colombia, Sweden, Bulgaria, Mexico, Romania, Congo"
+   },
+   "music_start": 0.0,
+   "render_id": "009f7896527e492ba50ba11747dffe34",
+   "rings": null,
+   "slug": "loop-20261228-263",
+   "song": null,
+   "sound": "ssstik.io_1798435668598.mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "toxique"
+  },
+  {
+   "countries": [
+    "Ghana",
+    "England",
+    "Gabon",
+    "Ukraine"
+   ],
+   "created": "2026-12-28 06:02",
+   "duration": 25,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "gh"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "eng"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ga"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ua"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "34884c8430c1436087975da123808fa9",
+   "rings": null,
+   "slug": "loop-20261228-264",
+   "song": null,
+   "sound": "ssstik.io_1798435668598.mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "amethyste"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 06:02",
+   "duration": 38,
+   "extra": {
+    "drop_at": 50.1,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 22.1,
+   "render_id": "4df839d476274f8d821810a6403a53de",
+   "rings": 3000,
+   "slug": "loop-20261228-265",
+   "song": "NO - Meghan Trainor",
+   "sound": "ssstik.io_1798435846582.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "holo"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 06:02",
+   "duration": 38,
+   "extra": {
+    "drop_at": 50.1,
+    "rings": 3000
+   },
+   "music_start": 22.1,
+   "render_id": "85d8fd927e314048baf73a9b4f115eec",
+   "rings": 3000,
+   "slug": "loop-20261228-266",
+   "song": "NO - Meghan Trainor",
+   "sound": "ssstik.io_1798435846582.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "lava"
+  },
+  {
+   "countries": [
+    "Thailand",
+    "France",
+    "Benin",
+    "Sweden",
+    "Estonia",
+    "Nigeria",
+    "Guinea",
+    "Cameroon",
+    "Spain",
+    "Belgium",
+    "Czechia",
+    "Portugal"
+   ],
+   "created": "2026-12-28 06:02",
+   "duration": 60,
+   "extra": {
+    "names": "Thailand, France, Benin, Sweden, Estonia, Nigeria, Guinea, Cameroon, Spain, Belgium, Czechia, Portugal"
+   },
+   "music_start": 0.0,
+   "render_id": "3ea42ce7379e4d94b1415d3ea868ce8c",
+   "rings": null,
+   "slug": "loop-20261228-267",
+   "song": "NO - Meghan Trainor",
+   "sound": "ssstik.io_1798435846582.mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "amethyste"
+  },
+  {
+   "countries": [
+    "Ivory Coast",
+    "Mali",
+    "UK",
+    "Austria"
+   ],
+   "created": "2026-12-28 06:02",
+   "duration": 60,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ci"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ml"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "gb"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "at"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "77576f0ae6f5489c8f74c036e390f5c1",
+   "rings": null,
+   "slug": "loop-20261228-268",
+   "song": "NO - Meghan Trainor",
+   "sound": "ssstik.io_1798435846582.mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "candy"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 06:02",
+   "duration": 50,
+   "extra": {
+    "drop_at": 37.6,
+    "flow_after_drop": true,
+    "rings": 1000
+   },
+   "music_start": 9.6,
+   "render_id": "5c245e32c3d04333b3dec26a32a74377",
+   "rings": 1000,
+   "slug": "loop-20261228-269",
+   "song": "Cheap Thrills (feat. Sean Paul) - Sia",
+   "sound": "ssstik.io_1798435878378.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "sunset"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 06:02",
+   "duration": 50,
+   "extra": {
+    "drop_at": 37.6,
+    "rings": 3000
+   },
+   "music_start": 9.6,
+   "render_id": "e01ff4cb87a646c680e5822a9e77b1e6",
+   "rings": 3000,
+   "slug": "loop-20261228-270",
+   "song": "Cheap Thrills (feat. Sean Paul) - Sia",
+   "sound": "ssstik.io_1798435878378.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "glace"
   }
  ]
 }

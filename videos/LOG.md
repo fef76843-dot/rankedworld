@@ -281,3 +281,4 @@
 | 01:04 UTC | - | main | - | NO_VIDEO (nothing ready; no tagged sounds); harvested 0 |
 | 01:04 UTC | loop-20261203-007 | D/Elimination/♪ - | v_inbox_file~v2.7724154360003610637 | draft uploaded |
 | 04:10 | - | fill | - | submitted 0; harvested 0; stopped_by none; vault empty (0 sounds, 0 waiting_for_drop) |
+| 06:03 | - | fill | - | submitted 0; harvested 0; stopped_by 10 in progress (429); waiting_for_drop 2 |
