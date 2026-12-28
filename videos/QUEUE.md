@@ -4,16 +4,26 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261228-320 | Thread Clash (Argentina, Hungary, Congo, DR Congo) / aurore | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RENDERING |  |
-| loop-20261228-319 | Elimination (Sweden, USA, China, Lithuania, Ghana…) / rubis | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RENDERING |  |
-| loop-20261228-318 | Rings 5000 / sunset | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RENDERING |  |
-| loop-20261228-317 | Rings 3000 / holo | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RENDERING |  |
-| loop-20261228-316 | Thread Clash (Vietnam, Netherlands, South Africa, Benin) / rubis | No Lie (feat. Dua Lipa) - Sean Paul | RENDERING |  |
-| loop-20261228-315 | Elimination (Benin, Madagascar, Senegal, Romania, Nigeria…) / candy | No Lie (feat. Dua Lipa) - Sean Paul | RENDERING |  |
-| loop-20261228-314 | Rings 3000 / glace | No Lie (feat. Dua Lipa) - Sean Paul | RENDERING |  |
-| loop-20261228-313 | Rings 3000 / arctique | No Lie (feat. Dua Lipa) - Sean Paul | RENDERING |  |
-| loop-20261228-312 | Thread Clash (Belgium, Peru, China, England) / cyber | I Don't Know - Erika | RENDERING |  |
-| loop-20261228-311 | Elimination (Colombia, Madagascar, Spain, France, Mali…) / cosmos | I Don't Know - Erika | RENDERING |  |
+| loop-20261228-330 | Rings 3000 / aurore | Love Yourself (Slowed) [Remix] - Music Factory | RENDERING |  |
+| loop-20261228-329 | Rings 1000 / glace | Love Yourself (Slowed) [Remix] - Music Factory | RENDERING |  |
+| loop-20261228-328 | Thread Clash (Japan, Ireland, Senegal, Bangladesh) / candy | Firstsight - RAWINTHEVOID | RENDERING |  |
+| loop-20261228-327 | Elimination (Czechia, Netherlands, DR Congo, South Africa, Denmark…) / glace | Firstsight - RAWINTHEVOID | RENDERING |  |
+| loop-20261228-326 | Rings 3000 / rosegold | Firstsight - RAWINTHEVOID | RENDERING |  |
+| loop-20261228-325 | Rings 3000 / amethyste | Firstsight - RAWINTHEVOID | RENDERING |  |
+| loop-20261228-324 | Thread Clash (Jamaica, Nigeria, Estonia, Switzerland) / rosegold | Happier (Slowed + Reverb) - Marshmello & Bastille | RENDERING |  |
+| loop-20261228-323 | Elimination (Madagascar, Tunisia, Italy, Belgium, Algeria…) / lava | Happier (Slowed + Reverb) - Marshmello & Bastille | RENDERING |  |
+| loop-20261228-322 | Rings 3000 / forest | Happier (Slowed + Reverb) - Marshmello & Bastille | RENDERING |  |
+| loop-20261228-321 | Rings 3000 / amethyste | Happier (Slowed + Reverb) - Marshmello & Bastille | RENDERING |  |
+| loop-20261228-320 | Thread Clash (Argentina, Hungary, Congo, DR Congo) / aurore | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RETIRED |  |
+| loop-20261228-319 | Elimination (Sweden, USA, China, Lithuania, Ghana…) / rubis | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | RETIRED |  |
+| loop-20261228-318 | Rings 5000 / sunset | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | READY |  |
+| loop-20261228-317 | Rings 3000 / holo | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | READY |  |
+| loop-20261228-316 | Thread Clash (Vietnam, Netherlands, South Africa, Benin) / rubis | No Lie (feat. Dua Lipa) - Sean Paul | RETIRED |  |
+| loop-20261228-315 | Elimination (Benin, Madagascar, Senegal, Romania, Nigeria…) / candy | No Lie (feat. Dua Lipa) - Sean Paul | RETIRED |  |
+| loop-20261228-314 | Rings 3000 / glace | No Lie (feat. Dua Lipa) - Sean Paul | READY |  |
+| loop-20261228-313 | Rings 3000 / arctique | No Lie (feat. Dua Lipa) - Sean Paul | READY |  |
+| loop-20261228-312 | Thread Clash (Belgium, Peru, China, England) / cyber | I Don't Know - Erika | RETIRED |  |
+| loop-20261228-311 | Elimination (Colombia, Madagascar, Spain, France, Mali…) / cosmos | I Don't Know - Erika | RETIRED |  |
 | loop-20261228-310 | Rings 3000 / synthwave | I Don't Know - Erika | READY |  |
 | loop-20261228-309 | Rings 3000 / sunset | I Don't Know - Erika | READY |  |
 | loop-20261228-308 | Thread Clash (Ivory Coast, Pakistan, Iceland, Italy) / aurore | Do I Wanna Know? - Arctic Monkeys | RETIRED |  |
@@ -59,8 +69,8 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261228-268 | Thread Clash (Ivory Coast, Mali, UK, Austria) / candy | NO - Meghan Trainor | RETIRED |  |
 | loop-20261228-267 | Elimination (Thailand, France, Benin, Sweden, Estonia…) / amethyste | NO - Meghan Trainor | RETIRED |  |
 | loop-20261228-266 | Rings 3000 / lava | NO - Meghan Trainor | READY |  |
-| loop-20261228-265 | Rings 3000 / holo | NO - Meghan Trainor | READY |  |
-| loop-20261228-264 | Thread Clash (Ghana, England, Gabon, Ukraine) / amethyste | ssstik.io_1798435668598.mp3 | RETIRED |  |
+| loop-20261228-265 | Rings 3000 / holo | NO - Meghan Trainor | UPLOADED | 2026-12-28 19:05 |
+| loop-20261228-264 | Thread Clash (Ghana, England, Gabon, Ukraine) / amethyste | ssstik.io_1798435668598.mp3 | UPLOADED | 2026-12-28 19:05 |
 | loop-20261228-263 | Elimination (Ivory Coast, Madagascar, Benin, France, Switzerland…) / toxique | ssstik.io_1798435668598.mp3 | RETIRED |  |
 | loop-20261228-262 | Rings 5000 / sunset | ssstik.io_1798435668598.mp3 | READY |  |
 | loop-20261228-261 | Rings 5000 / cyber | ssstik.io_1798435668598.mp3 | UPLOADED | 2026-12-28 15:05 |

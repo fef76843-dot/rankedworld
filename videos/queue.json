@@ -8,7 +8,6 @@
   "lyrics_4_u_mp3.mp3",
   "lyricstiktok_mp3 (1).mp3",
   "lyricstiktok_mp3 (10).mp3",
-  "lyricstiktok_mp3 (11).mp3",
   "lyricstiktok_mp3 (12).mp3",
   "lyricstiktok_mp3 (13).mp3",
   "lyricstiktok_mp3 (14).mp3",
@@ -24,7 +23,6 @@
   "lyricstiktok_mp3 (23).mp3",
   "lyricstiktok_mp3 (3).mp3",
   "lyricstiktok_mp3 (4).mp3",
-  "lyricstiktok_mp3 (5).mp3",
   "lyricstiktok_mp3 (6).mp3",
   "lyricstiktok_mp3 (7).mp3",
   "lyricstiktok_mp3 (8).mp3",
@@ -83,7 +81,15 @@
   "ar",
   "hu",
   "cg",
-  "cd"
+  "cd",
+  "jm",
+  "ng",
+  "ee",
+  "ch",
+  "jp",
+  "ie",
+  "sn",
+  "bd"
  ],
  "rings_only": "2026-12-06 17:55",
  "sounds": {
@@ -140,8 +146,9 @@
   "lyricstiktok_mp3 (11).mp3": {
    "drop": 16.8,
    "duration": 60.55,
+   "round_from": 324,
    "song": "Firstsight - RAWINTHEVOID",
-   "upload_id": "aa13347d60644edba500a8fa6bc59591"
+   "upload_id": "d97064db7d58492bb15e94f908cde7cb"
   },
   "lyricstiktok_mp3 (12).mp3": {
    "drop": 36.3,
@@ -242,8 +249,9 @@
   "lyricstiktok_mp3 (5).mp3": {
    "drop": 22.3,
    "duration": 60.55,
+   "round_from": 328,
    "song": "Love Yourself (Slowed) [Remix] - Music Factory",
-   "upload_id": "5fa995302301459293c4fb7ab41ef286"
+   "upload_id": "197a85d36f4249c0b6a9cdedd91ba208"
   },
   "lyricstiktok_mp3 (6).mp3": {
    "drop": 19,
@@ -8498,13 +8506,17 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "pool": "old",
+   "posted_at": "2026-12-28 19:05",
+   "posted_day": "2026-12-28",
+   "publish_id": "v_inbox_file~v2.7724433011609225229",
    "raw_len": 33.17,
    "render_id": "34884c8430c1436087975da123808fa9",
    "rings": null,
    "slug": "loop-20261228-264",
    "song": null,
    "sound": "ssstik.io_1798435668598.mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "threadclash",
    "theme": "amethyste"
   },
@@ -8518,13 +8530,17 @@
     "rings": 3000
    },
    "music_start": 22.1,
+   "pool": "main",
+   "posted_at": "2026-12-28 19:05",
+   "posted_day": "2026-12-28",
+   "publish_id": "v_inbox_file~v2.7724432877953468447",
    "raw_len": 38.0,
    "render_id": "4df839d476274f8d821810a6403a53de",
    "rings": 3000,
    "slug": "loop-20261228-265",
    "song": "NO - Meghan Trainor",
    "sound": "ssstik.io_1798435846582.mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "holo"
   },
@@ -9889,12 +9905,13 @@
     "names": "Colombia, Madagascar, Spain, France, Mali, Costa Rica, Morocco, Greece, Chile, Czechia, Poland, Finland"
    },
    "music_start": 0.0,
+   "raw_len": 50.22,
    "render_id": "380c853d952f43ea834d8b45b6357dfb",
    "rings": null,
    "slug": "loop-20261228-311",
    "song": "I Don't Know - Erika",
    "sound": "ssstik.io_1798436099568.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "cosmos"
   },
@@ -9938,12 +9955,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 64.83,
    "render_id": "30793a6c625641a78b8cec498406b357",
    "rings": null,
    "slug": "loop-20261228-312",
    "song": "I Don't Know - Erika",
    "sound": "ssstik.io_1798436099568.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "cyber"
   },
@@ -9957,12 +9975,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 29.88,
    "render_id": "9798708550a84b829c988d063d2b142b",
    "rings": 3000,
    "slug": "loop-20261228-313",
    "song": "No Lie (feat. Dua Lipa) - Sean Paul",
    "sound": "ssstik.io_1798436213561.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "arctique"
   },
@@ -9975,12 +9994,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 66.53,
    "render_id": "0d85d7727c114361babc22404524f140",
    "rings": 3000,
    "slug": "loop-20261228-314",
    "song": "No Lie (feat. Dua Lipa) - Sean Paul",
    "sound": "ssstik.io_1798436213561.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "glace"
   },
@@ -10005,12 +10025,13 @@
     "names": "Benin, Madagascar, Senegal, Romania, Nigeria, Greece, Tunisia, Congo, Philippines, Brazil, Italy, Belgium"
    },
    "music_start": 0.0,
+   "raw_len": 59.42,
    "render_id": "86264e2755444a9faa740f45bc4ffbd7",
    "rings": null,
    "slug": "loop-20261228-315",
    "song": "No Lie (feat. Dua Lipa) - Sean Paul",
    "sound": "ssstik.io_1798436213561.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "candy"
   },
@@ -10054,12 +10075,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 67.63,
    "render_id": "e88029dcffad4097bc12982ebaa91f35",
    "rings": null,
    "slug": "loop-20261228-316",
    "song": "No Lie (feat. Dua Lipa) - Sean Paul",
    "sound": "ssstik.io_1798436213561.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "rubis"
   },
@@ -10073,12 +10095,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 32.78,
    "render_id": "d547484866ff4b70ba007815c6f7da57",
    "rings": 3000,
    "slug": "loop-20261228-317",
    "song": "Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara",
    "sound": "your_personal_music_mp3 (1).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "holo"
   },
@@ -10091,12 +10114,13 @@
     "rings": 5000
    },
    "music_start": 0.0,
+   "raw_len": 37.95,
    "render_id": "5929469b516546f080b50090a186fba4",
    "rings": 5000,
    "slug": "loop-20261228-318",
    "song": "Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara",
    "sound": "your_personal_music_mp3 (1).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "sunset"
   },
@@ -10121,12 +10145,13 @@
     "names": "Sweden, USA, China, Lithuania, Ghana, Algeria, Hungary, Czechia, Finland, Ireland, Chile, Peru"
    },
    "music_start": 0.0,
+   "raw_len": 57.83,
    "render_id": "0e707aac732f44e287d4340805a52d03",
    "rings": null,
    "slug": "loop-20261228-319",
    "song": "Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara",
    "sound": "your_personal_music_mp3 (1).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "rubis"
   },
@@ -10170,13 +10195,280 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 50.53,
    "render_id": "3785861b0bea4438b8e5622215fce50a",
    "rings": null,
    "slug": "loop-20261228-320",
    "song": "Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara",
    "sound": "your_personal_music_mp3 (1).mp3",
+   "status": "retired",
+   "template": "threadclash",
+   "theme": "aurore"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 19:04",
+   "duration": 26,
+   "extra": {
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "bea737e8ad18447cbbadc0b418ae2363",
+   "rings": 3000,
+   "slug": "loop-20261228-321",
+   "song": "Happier (Slowed + Reverb) - Marshmello & Bastille",
+   "sound": "tiktok_mp3 (2).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "amethyste"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 19:04",
+   "duration": 26,
+   "extra": {
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "4e7fddecfab34e04ac82564f853f16f9",
+   "rings": 3000,
+   "slug": "loop-20261228-322",
+   "song": "Happier (Slowed + Reverb) - Marshmello & Bastille",
+   "sound": "tiktok_mp3 (2).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "forest"
+  },
+  {
+   "countries": [
+    "Madagascar",
+    "Tunisia",
+    "Italy",
+    "Belgium",
+    "Algeria",
+    "DR Congo",
+    "Czechia",
+    "India",
+    "Peru",
+    "Ukraine",
+    "Spain",
+    "Mexico"
+   ],
+   "created": "2026-12-28 19:04",
+   "duration": 26,
+   "extra": {
+    "names": "Madagascar, Tunisia, Italy, Belgium, Algeria, DR Congo, Czechia, India, Peru, Ukraine, Spain, Mexico"
+   },
+   "music_start": 0.0,
+   "render_id": "cd9fea67fd8d4956a2a9f880ff3b33e9",
+   "rings": null,
+   "slug": "loop-20261228-323",
+   "song": "Happier (Slowed + Reverb) - Marshmello & Bastille",
+   "sound": "tiktok_mp3 (2).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "lava"
+  },
+  {
+   "countries": [
+    "Jamaica",
+    "Nigeria",
+    "Estonia",
+    "Switzerland"
+   ],
+   "created": "2026-12-28 19:04",
+   "duration": 26,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "jm"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ng"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ee"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ch"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "c07dde6f53534a19986252a0fc77b6e6",
+   "rings": null,
+   "slug": "loop-20261228-324",
+   "song": "Happier (Slowed + Reverb) - Marshmello & Bastille",
+   "sound": "tiktok_mp3 (2).mp3",
    "status": "rendering",
    "template": "threadclash",
+   "theme": "rosegold"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 19:04",
+   "duration": 61,
+   "extra": {
+    "drop_at": 16.8,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "8b53cff961d7485f82e0e90cc5a944a2",
+   "rings": 3000,
+   "slug": "loop-20261228-325",
+   "song": "Firstsight - RAWINTHEVOID",
+   "sound": "lyricstiktok_mp3 (11).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "amethyste"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 19:04",
+   "duration": 61,
+   "extra": {
+    "drop_at": 16.8,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "c8d389957238415cb25abfc97cc17501",
+   "rings": 3000,
+   "slug": "loop-20261228-326",
+   "song": "Firstsight - RAWINTHEVOID",
+   "sound": "lyricstiktok_mp3 (11).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "rosegold"
+  },
+  {
+   "countries": [
+    "Czechia",
+    "Netherlands",
+    "DR Congo",
+    "South Africa",
+    "Denmark",
+    "Switzerland",
+    "Algeria",
+    "Spain",
+    "India",
+    "Gabon",
+    "Cameroon",
+    "Japan"
+   ],
+   "created": "2026-12-28 19:04",
+   "duration": 61,
+   "extra": {
+    "names": "Czechia, Netherlands, DR Congo, South Africa, Denmark, Switzerland, Algeria, Spain, India, Gabon, Cameroon, Japan"
+   },
+   "music_start": 0.0,
+   "render_id": "39b71e393c7343ab94b1e890f02fbdc0",
+   "rings": null,
+   "slug": "loop-20261228-327",
+   "song": "Firstsight - RAWINTHEVOID",
+   "sound": "lyricstiktok_mp3 (11).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "glace"
+  },
+  {
+   "countries": [
+    "Japan",
+    "Ireland",
+    "Senegal",
+    "Bangladesh"
+   ],
+   "created": "2026-12-28 19:04",
+   "duration": 61,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "jp"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ie"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "sn"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "bd"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "f9c8ce336c084c09b0f9ac9cf50e092a",
+   "rings": null,
+   "slug": "loop-20261228-328",
+   "song": "Firstsight - RAWINTHEVOID",
+   "sound": "lyricstiktok_mp3 (11).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "candy"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 19:04",
+   "duration": 61,
+   "extra": {
+    "drop_at": 22.3,
+    "flow_after_drop": true,
+    "rings": 1000
+   },
+   "music_start": 0.0,
+   "render_id": "970dc61898ac456596d2f3a4abc7fcfc",
+   "rings": 1000,
+   "slug": "loop-20261228-329",
+   "song": "Love Yourself (Slowed) [Remix] - Music Factory",
+   "sound": "lyricstiktok_mp3 (5).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "glace"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 19:04",
+   "duration": 61,
+   "extra": {
+    "drop_at": 22.3,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "8da3a7e9702048d18d7e99e29be9885f",
+   "rings": 3000,
+   "slug": "loop-20261228-330",
+   "song": "Love Yourself (Slowed) [Remix] - Music Factory",
+   "sound": "lyricstiktok_mp3 (5).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
    "theme": "aurore"
   }
  ]
