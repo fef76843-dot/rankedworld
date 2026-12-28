@@ -122,7 +122,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [~] Most competitive economies in the world (skipped: all Wikipedia IMD page URLs 404; imd.org not tried)
 - [~] Countries with the most paid vacation days (skipped: ranges/ties, page truncated, no clean ranking)
 - [~] Countries with the most public holidays (skipped: ranges, mixed years, no ranking in source)
-- [ ] Countries with the most doctors per person
+- [x] Countries with the most doctors per person (most-doctors)
 - [ ] Countries with the highest obesity rates
 - [ ] Countries with the lowest obesity rates
 - [ ] Countries with the most smokers

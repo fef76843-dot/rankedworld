@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🩺 TOP 30 COUNTRIES WITH THE MOST DOCTORS PER PERSON 👨‍⚕️",
+  "mascot": "🩺"
+ },
+ "chart": {
+  "headline": "Top 30 [countries with the most doctors] per person",
+  "subtitle": "Physicians per 1,000 people, latest WHO data (2014–2022)",
+  "intro": "",
+  "note": "**Did you know?** Cuba has about 9.4 doctors per 1,000 people, more than any other country in the list. Years vary by country (mostly 2020–2022)."
+ },
+ "badge": "flag",
+ "source": "WHO Global Health Observatory, Medical doctors per 10,000 (latest year) via Wikipedia",
+ "caption": "Which country has the most doctors per person? 🩺 Is yours in the top 30? 👇",
+ "extra_hashtags": [
+  "#doctors",
+  "#healthcare",
+  "#medicine",
+  "#health",
+  "#countries"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Cuba",
+   "code": "CU",
+   "value": "9.43"
+  },
+  {
+   "rank": 2,
+   "name": "Monaco",
+   "code": "MC",
+   "value": "8.89"
+  },
+  {
+   "rank": 3,
+   "name": "Sweden",
+   "code": "SE",
+   "value": "7.15"
+  },
+  {
+   "rank": 4,
+   "name": "Belgium",
+   "code": "BE",
+   "value": "6.39"
+  },
+  {
+   "rank": 5,
+   "name": "Greece",
+   "code": "GR",
+   "value": "6.37"
+  },
+  {
+   "rank": 6,
+   "name": "San Marino",
+   "code": "SM",
+   "value": "6.02"
+  },
+  {
+   "rank": 7,
+   "name": "Portugal",
+   "code": "PT",
+   "value": "5.77"
+  },
+  {
+   "rank": 8,
+   "name": "Georgia",
+   "code": "GE",
+   "value": "5.61"
+  },
+  {
+   "rank": 9,
+   "name": "Austria",
+   "code": "AT",
+   "value": "5.51"
+  },
+  {
+   "rank": 10,
+   "name": "Norway",
+   "code": "NO",
+   "value": "5.17"
+  },
+  {
+   "rank": 11,
+   "name": "Lithuania",
+   "code": "LT",
+   "value": "5.13"
+  },
+  {
+   "rank": 12,
+   "name": "Bulgaria",
+   "code": "BG",
+   "value": "4.90"
+  },
+  {
+   "rank": 13,
+   "name": "Uruguay",
+   "code": "UY",
+   "value": "4.63"
+  },
+  {
+   "rank": 14,
+   "name": "Iceland",
+   "code": "IS",
+   "value": "4.52"
+  },
+  {
+   "rank": 15,
+   "name": "Germany",
+   "code": "DE",
+   "value": "4.52"
+  },
+  {
+   "rank": 16,
+   "name": "Spain",
+   "code": "ES",
+   "value": "4.48"
+  },
+  {
+   "rank": 17,
+   "name": "Belarus",
+   "code": "BY",
+   "value": "4.47"
+  },
+  {
+   "rank": 18,
+   "name": "Cape Verde",
+   "code": "CV",
+   "value": "4.46"
+  },
+  {
+   "rank": 19,
+   "name": "Switzerland",
+   "code": "CH",
+   "value": "4.44"
+  },
+  {
+   "rank": 20,
+   "name": "Denmark",
+   "code": "DK",
+   "value": "4.38"
+  },
+  {
+   "rank": 21,
+   "name": "Finland",
+   "code": "FI",
+   "value": "4.38"
+  },
+  {
+   "rank": 22,
+   "name": "Malta",
+   "code": "MT",
+   "value": "4.28"
+  },
+  {
+   "rank": 23,
+   "name": "Czechia",
+   "code": "CZ",
+   "value": "4.25"
+  },
+  {
+   "rank": 24,
+   "name": "Italy",
+   "code": "IT",
+   "value": "4.25"
+  },
+  {
+   "rank": 25,
+   "name": "Trinidad & Tobago",
+   "code": "TT",
+   "value": "4.19"
+  },
+  {
+   "rank": 26,
+   "name": "Argentina",
+   "code": "AR",
+   "value": "4.08"
+  },
+  {
+   "rank": 27,
+   "name": "Ireland",
+   "code": "IE",
+   "value": "4.06"
+  },
+  {
+   "rank": 28,
+   "name": "Kazakhstan",
+   "code": "KZ",
+   "value": "4.03"
+  },
+  {
+   "rank": 29,
+   "name": "Australia",
+   "code": "AU",
+   "value": "3.98"
+  },
+  {
+   "rank": 30,
+   "name": "Netherlands",
+   "code": "NL",
+   "value": "3.91"
+  }
+ ]
+}
