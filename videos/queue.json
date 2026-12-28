@@ -65,7 +65,15 @@
   "se",
   "id",
   "tr",
-  "ph"
+  "ph",
+  "ua",
+  "br",
+  "tn",
+  "fi",
+  "ci",
+  "pk",
+  "is",
+  "it"
  ],
  "rings_only": "2026-12-06 17:55",
  "sounds": {
@@ -265,6 +273,13 @@
    "song": "Boom Clap - Charli xcx",
    "upload_id": "5af1163000564c8cbeebb646c44f49d8"
   },
+  "ssstik.io_1798435499846.mp3": {
+   "drop": 22.3,
+   "duration": 45.01,
+   "round_from": 304,
+   "song": "Do I Wanna Know? - Arctic Monkeys",
+   "upload_id": "055b94818a754479a460e4f51fbc6618"
+  },
   "ssstik.io_1798435541601.mp3": {
    "drop": 7.9,
    "duration": 17.5,
@@ -329,6 +344,13 @@
    "shazam_retried": true,
    "song": null,
    "upload_id": "64d736c283ab488c934390440a812c10"
+  },
+  "ssstik.io_1798436099568.mp3": {
+   "drop": 28.2,
+   "duration": 60.0,
+   "round_from": 308,
+   "song": "I Don't Know - Erika",
+   "upload_id": "69dfd61476c24d138a6292ae0c2224ba"
   },
   "ssstik.io_1798436113419.mp3": {
    "drop": 7.1,
@@ -1720,12 +1742,16 @@
    "extra": {
     "rings": 3000
    },
+   "pool": "old",
+   "posted_at": "2026-12-28 15:05",
+   "posted_day": "2026-12-28",
+   "publish_id": "v_inbox_file~v2.7724371242115139597",
    "render_id": "14b270d0d93a45fda5daf79cd6864630",
    "rings": 3000,
    "slug": "loop-20261203-037",
    "song": null,
    "sound": "lyricstiktok_mp3 (4).mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "rosegold"
   },
@@ -8350,13 +8376,17 @@
     "rings": 5000
    },
    "music_start": 0.0,
+   "pool": "main",
+   "posted_at": "2026-12-28 15:05",
+   "posted_day": "2026-12-28",
+   "publish_id": "v_inbox_file~v2.7724371177254258718",
    "raw_len": 14.72,
    "render_id": "7c7c6bbdde8d4aa3af98568e448c9e57",
    "rings": 5000,
    "slug": "loop-20261228-261",
    "song": null,
    "sound": "ssstik.io_1798435668598.mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "cyber"
   },
@@ -9241,12 +9271,13 @@
     "names": "Canada, Congo, Romania, Algeria, Norway, Czechia, Thailand, Philippines, Colombia, USA, Greece, Argentina"
    },
    "music_start": 0.0,
+   "raw_len": 36.87,
    "render_id": "146468674af74fa79fc0cf85d636d5f3",
    "rings": null,
    "slug": "loop-20261228-291",
    "song": "My Ordinary Life - CursedSanity & GOJO",
    "sound": "ssstik.io_1798435614737.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "cyber"
   },
@@ -9290,12 +9321,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 35.62,
    "render_id": "6d14742f201246c3bd79abe6a4d19345",
    "rings": null,
    "slug": "loop-20261228-292",
    "song": "My Ordinary Life - CursedSanity & GOJO",
    "sound": "ssstik.io_1798435614737.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "arctique"
   },
@@ -9309,12 +9341,13 @@
     "rings": 1000
    },
    "music_start": 0.0,
+   "raw_len": 15.0,
    "render_id": "79e817c149fd4c1ea450564a6e6878f0",
    "rings": 1000,
    "slug": "loop-20261228-293",
    "song": "Lucky - Lucky Twice",
    "sound": "ssstik.io_1798436113419.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "cyber"
   },
@@ -9328,12 +9361,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 15.05,
    "render_id": "e9edbfae513c403eb8ee2ae87d7d37f3",
    "rings": 3000,
    "slug": "loop-20261228-294",
    "song": "Lucky - Lucky Twice",
    "sound": "ssstik.io_1798436113419.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "rosegold"
   },
@@ -9358,12 +9392,13 @@
     "names": "Belgium, Switzerland, Benin, South Africa, Pakistan, Colombia, Tunisia, Turkey, Bulgaria, Austria, Senegal, USA"
    },
    "music_start": 0.0,
+   "raw_len": 28.22,
    "render_id": "e959723448d143849ce9a14cb20d9122",
    "rings": null,
    "slug": "loop-20261228-295",
    "song": "Lucky - Lucky Twice",
    "sound": "ssstik.io_1798436113419.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "amethyste"
   },
@@ -9407,12 +9442,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 24.8,
    "render_id": "979b8030f9764cd0a26d2f041d6d4759",
    "rings": null,
    "slug": "loop-20261228-296",
    "song": "Lucky - Lucky Twice",
    "sound": "ssstik.io_1798436113419.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "aurore"
   },
@@ -9426,12 +9462,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 18.02,
    "render_id": "867c0887ffd44070b804a1bde9b35747",
    "rings": 3000,
    "slug": "loop-20261228-297",
    "song": "Fancy (feat. Charli XCX) - Iggy Azalea",
    "sound": "ssstik.io_1798435541601.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "forest"
   },
@@ -9445,12 +9482,13 @@
     "rings": 1000
    },
    "music_start": 0.0,
+   "raw_len": 18.0,
    "render_id": "91a195a804a340519b22efdbb5de0bdc",
    "rings": 1000,
    "slug": "loop-20261228-298",
    "song": "Fancy (feat. Charli XCX) - Iggy Azalea",
    "sound": "ssstik.io_1798435541601.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "neon"
   },
@@ -9475,12 +9513,13 @@
     "names": "Jamaica, Denmark, Philippines, Poland, Guinea, South Africa, Switzerland, Romania, Turkey, Brazil, Chile, Mali"
    },
    "music_start": 0.0,
+   "raw_len": 23.12,
    "render_id": "797f39077ed445c79e984aea0815428a",
    "rings": null,
    "slug": "loop-20261228-299",
    "song": "Fancy (feat. Charli XCX) - Iggy Azalea",
    "sound": "ssstik.io_1798435541601.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "synthwave"
   },
@@ -9524,14 +9563,281 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 24.83,
    "render_id": "1e393fec21364b6086aa636156c1eedb",
    "rings": null,
    "slug": "loop-20261228-300",
    "song": "Fancy (feat. Charli XCX) - Iggy Azalea",
    "sound": "ssstik.io_1798435541601.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "ocean"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 15:04",
+   "duration": 49,
+   "extra": {
+    "rings": 1000
+   },
+   "music_start": 0.0,
+   "render_id": "af29625c92d149269f01fe166b41074c",
+   "rings": 1000,
+   "slug": "loop-20261228-301",
+   "song": "Summer Bummer (Lights On) - RhyRhy",
+   "sound": "ssstik.io_1798436287807.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "cosmos"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 15:04",
+   "duration": 49,
+   "extra": {
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "5211c79280c143e19b728388067d7778",
+   "rings": 3000,
+   "slug": "loop-20261228-302",
+   "song": "Summer Bummer (Lights On) - RhyRhy",
+   "sound": "ssstik.io_1798436287807.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "forest"
+  },
+  {
+   "countries": [
+    "South Korea",
+    "France",
+    "Portugal",
+    "Jamaica",
+    "Thailand",
+    "Colombia",
+    "Nigeria",
+    "Morocco",
+    "Romania",
+    "Austria",
+    "Japan",
+    "Benin"
+   ],
+   "created": "2026-12-28 15:04",
+   "duration": 49,
+   "extra": {
+    "names": "South Korea, France, Portugal, Jamaica, Thailand, Colombia, Nigeria, Morocco, Romania, Austria, Japan, Benin"
+   },
+   "music_start": 0.0,
+   "render_id": "0af3282d4a514396abe450437a33ff18",
+   "rings": null,
+   "slug": "loop-20261228-303",
+   "song": "Summer Bummer (Lights On) - RhyRhy",
+   "sound": "ssstik.io_1798436287807.mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "glace"
+  },
+  {
+   "countries": [
+    "Ukraine",
+    "Brazil",
+    "Tunisia",
+    "Finland"
+   ],
+   "created": "2026-12-28 15:04",
+   "duration": 49,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ua"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "br"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "tn"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "fi"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "be2649ea567c43c48687fca8ab668c67",
+   "rings": null,
+   "slug": "loop-20261228-304",
+   "song": "Summer Bummer (Lights On) - RhyRhy",
+   "sound": "ssstik.io_1798436287807.mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "cyber"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 15:04",
+   "duration": 45,
+   "extra": {
+    "drop_at": 22.3,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "82a020543fb4493f888818c0bedc3b12",
+   "rings": 3000,
+   "slug": "loop-20261228-305",
+   "song": "Do I Wanna Know? - Arctic Monkeys",
+   "sound": "ssstik.io_1798435499846.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "rubis"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 15:04",
+   "duration": 45,
+   "extra": {
+    "drop_at": 22.3,
+    "rings": 1000
+   },
+   "music_start": 0.0,
+   "render_id": "d22857603cd1469ea2f2e3ac6b881cc2",
+   "rings": 1000,
+   "slug": "loop-20261228-306",
+   "song": "Do I Wanna Know? - Arctic Monkeys",
+   "sound": "ssstik.io_1798435499846.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "cyber"
+  },
+  {
+   "countries": [
+    "Canada",
+    "South Africa",
+    "Finland",
+    "Spain",
+    "Portugal",
+    "Poland",
+    "Ivory Coast",
+    "Greece",
+    "Costa Rica",
+    "Pakistan",
+    "Argentina",
+    "Austria"
+   ],
+   "created": "2026-12-28 15:04",
+   "duration": 45,
+   "extra": {
+    "names": "Canada, South Africa, Finland, Spain, Portugal, Poland, Ivory Coast, Greece, Costa Rica, Pakistan, Argentina, Austria"
+   },
+   "music_start": 0.0,
+   "render_id": "7bb716fa23594bf084b5469176bbe407",
+   "rings": null,
+   "slug": "loop-20261228-307",
+   "song": "Do I Wanna Know? - Arctic Monkeys",
+   "sound": "ssstik.io_1798435499846.mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "holo"
+  },
+  {
+   "countries": [
+    "Ivory Coast",
+    "Pakistan",
+    "Iceland",
+    "Italy"
+   ],
+   "created": "2026-12-28 15:04",
+   "duration": 45,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ci"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "pk"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "is"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "it"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "b776b3ea83cd4e108b4fc9c284c532ff",
+   "rings": null,
+   "slug": "loop-20261228-308",
+   "song": "Do I Wanna Know? - Arctic Monkeys",
+   "sound": "ssstik.io_1798435499846.mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "aurore"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 15:04",
+   "duration": 60,
+   "extra": {
+    "drop_at": 28.2,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "fcc0de23f7b54bd9b5c58f9744757b92",
+   "rings": 3000,
+   "slug": "loop-20261228-309",
+   "song": "I Don't Know - Erika",
+   "sound": "ssstik.io_1798436099568.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "sunset"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 15:05",
+   "duration": 60,
+   "extra": {
+    "drop_at": 28.2,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "23cc288d9c2f4736863e1727529e3167",
+   "rings": 3000,
+   "slug": "loop-20261228-310",
+   "song": "I Don't Know - Erika",
+   "sound": "ssstik.io_1798436099568.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "synthwave"
   }
  ]
 }

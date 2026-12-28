@@ -4,16 +4,26 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261228-300 | Thread Clash (Sweden, Indonesia, Turkey, Philippines) / ocean | Fancy (feat. Charli XCX) - Iggy Azalea | RENDERING |  |
-| loop-20261228-299 | Elimination (Jamaica, Denmark, Philippines, Poland, Guinea…) / synthwave | Fancy (feat. Charli XCX) - Iggy Azalea | RENDERING |  |
-| loop-20261228-298 | Rings 1000 / neon | Fancy (feat. Charli XCX) - Iggy Azalea | RENDERING |  |
-| loop-20261228-297 | Rings 3000 / forest | Fancy (feat. Charli XCX) - Iggy Azalea | RENDERING |  |
-| loop-20261228-296 | Thread Clash (Norway, Mali, Morocco, Algeria) / aurore | Lucky - Lucky Twice | RENDERING |  |
-| loop-20261228-295 | Elimination (Belgium, Switzerland, Benin, South Africa, Pakistan…) / amethyste | Lucky - Lucky Twice | RENDERING |  |
-| loop-20261228-294 | Rings 3000 / rosegold | Lucky - Lucky Twice | RENDERING |  |
-| loop-20261228-293 | Rings 1000 / cyber | Lucky - Lucky Twice | RENDERING |  |
-| loop-20261228-292 | Thread Clash (Bulgaria, Thailand, Guinea, Austria) / arctique | My Ordinary Life - CursedSanity & GOJO | RENDERING |  |
-| loop-20261228-291 | Elimination (Canada, Congo, Romania, Algeria, Norway…) / cyber | My Ordinary Life - CursedSanity & GOJO | RENDERING |  |
+| loop-20261228-310 | Rings 3000 / synthwave | I Don't Know - Erika | RENDERING |  |
+| loop-20261228-309 | Rings 3000 / sunset | I Don't Know - Erika | RENDERING |  |
+| loop-20261228-308 | Thread Clash (Ivory Coast, Pakistan, Iceland, Italy) / aurore | Do I Wanna Know? - Arctic Monkeys | RENDERING |  |
+| loop-20261228-307 | Elimination (Canada, South Africa, Finland, Spain, Portugal…) / holo | Do I Wanna Know? - Arctic Monkeys | RENDERING |  |
+| loop-20261228-306 | Rings 1000 / cyber | Do I Wanna Know? - Arctic Monkeys | RENDERING |  |
+| loop-20261228-305 | Rings 3000 / rubis | Do I Wanna Know? - Arctic Monkeys | RENDERING |  |
+| loop-20261228-304 | Thread Clash (Ukraine, Brazil, Tunisia, Finland) / cyber | Summer Bummer (Lights On) - RhyRhy | RENDERING |  |
+| loop-20261228-303 | Elimination (South Korea, France, Portugal, Jamaica, Thailand…) / glace | Summer Bummer (Lights On) - RhyRhy | RENDERING |  |
+| loop-20261228-302 | Rings 3000 / forest | Summer Bummer (Lights On) - RhyRhy | RENDERING |  |
+| loop-20261228-301 | Rings 1000 / cosmos | Summer Bummer (Lights On) - RhyRhy | RENDERING |  |
+| loop-20261228-300 | Thread Clash (Sweden, Indonesia, Turkey, Philippines) / ocean | Fancy (feat. Charli XCX) - Iggy Azalea | RETIRED |  |
+| loop-20261228-299 | Elimination (Jamaica, Denmark, Philippines, Poland, Guinea…) / synthwave | Fancy (feat. Charli XCX) - Iggy Azalea | RETIRED |  |
+| loop-20261228-298 | Rings 1000 / neon | Fancy (feat. Charli XCX) - Iggy Azalea | READY |  |
+| loop-20261228-297 | Rings 3000 / forest | Fancy (feat. Charli XCX) - Iggy Azalea | READY |  |
+| loop-20261228-296 | Thread Clash (Norway, Mali, Morocco, Algeria) / aurore | Lucky - Lucky Twice | RETIRED |  |
+| loop-20261228-295 | Elimination (Belgium, Switzerland, Benin, South Africa, Pakistan…) / amethyste | Lucky - Lucky Twice | RETIRED |  |
+| loop-20261228-294 | Rings 3000 / rosegold | Lucky - Lucky Twice | READY |  |
+| loop-20261228-293 | Rings 1000 / cyber | Lucky - Lucky Twice | READY |  |
+| loop-20261228-292 | Thread Clash (Bulgaria, Thailand, Guinea, Austria) / arctique | My Ordinary Life - CursedSanity & GOJO | RETIRED |  |
+| loop-20261228-291 | Elimination (Canada, Congo, Romania, Algeria, Norway…) / cyber | My Ordinary Life - CursedSanity & GOJO | RETIRED |  |
 | loop-20261228-290 | Rings 3000 / rosegold | My Ordinary Life - CursedSanity & GOJO | READY |  |
 | loop-20261228-289 | Rings 3000 / rubis | My Ordinary Life - CursedSanity & GOJO | READY |  |
 | loop-20261228-288 | Thread Clash (Portugal, Cameroon, Ghana, Colombia) / synthwave | ssstik.io_1798435923325.mp3 | RETIRED |  |
@@ -43,7 +53,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261228-264 | Thread Clash (Ghana, England, Gabon, Ukraine) / amethyste | ssstik.io_1798435668598.mp3 | RETIRED |  |
 | loop-20261228-263 | Elimination (Ivory Coast, Madagascar, Benin, France, Switzerland…) / toxique | ssstik.io_1798435668598.mp3 | RETIRED |  |
 | loop-20261228-262 | Rings 5000 / sunset | ssstik.io_1798435668598.mp3 | READY |  |
-| loop-20261228-261 | Rings 5000 / cyber | ssstik.io_1798435668598.mp3 | READY |  |
+| loop-20261228-261 | Rings 5000 / cyber | ssstik.io_1798435668598.mp3 | UPLOADED | 2026-12-28 15:05 |
 | loop-20261207-260 | Rings 1000 / rosegold | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | UPLOADED | 2026-12-25 15:04 |
 | loop-20261207-259 | Rings 3000 / neon | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | UPLOADED | 2026-12-14 19:14 |
 | loop-20261207-258 | Thread Clash (Poland, South Africa, Germany, Netherlands) / glace | Happier (Slowed + Reverb) - Marshmello & Bastille | RETIRED |  |
@@ -267,7 +277,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-040 | Thread Clash (Mexico, Czechia, Armenia, Algeria) / toxique | lyricstiktok_mp3 (4).mp3 | RETIRED |  |
 | loop-20261203-039 | Elimination (Estonia, Romania, Costa Rica, England, Thailand…) / rubis | lyricstiktok_mp3 (4).mp3 | UPLOADED | 2026-12-15 19:19 |
 | loop-20261203-038 | Rings 3000 / glace | lyricstiktok_mp3 (4).mp3 | RETIRED |  |
-| loop-20261203-037 | Rings 3000 / rosegold | lyricstiktok_mp3 (4).mp3 | RETIRED |  |
+| loop-20261203-037 | Rings 3000 / rosegold | lyricstiktok_mp3 (4).mp3 | UPLOADED | 2026-12-28 15:05 |
 | loop-20261203-036 | Thread Clash (Belgium, Romania, Peru, Morocco) / cosmos | lyricstiktok_mp3 (17).mp3 | RETIRED |  |
 | loop-20261203-035 | Elimination (USA, Turkey, India, Belgium, Congo…) / pastel | lyricstiktok_mp3 (17).mp3 | RETIRED |  |
 | loop-20261203-034 | Rings 3000 / toxique | lyricstiktok_mp3 (17).mp3 | UPLOADED | 2026-12-27 19:08 |
