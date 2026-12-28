@@ -4,16 +4,26 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261228-270 | Rings 3000 / glace | Cheap Thrills (feat. Sean Paul) - Sia | RENDERING |  |
-| loop-20261228-269 | Rings 1000 / sunset | Cheap Thrills (feat. Sean Paul) - Sia | RENDERING |  |
-| loop-20261228-268 | Thread Clash (Ivory Coast, Mali, UK, Austria) / candy | NO - Meghan Trainor | RENDERING |  |
-| loop-20261228-267 | Elimination (Thailand, France, Benin, Sweden, Estonia…) / amethyste | NO - Meghan Trainor | RENDERING |  |
-| loop-20261228-266 | Rings 3000 / lava | NO - Meghan Trainor | RENDERING |  |
-| loop-20261228-265 | Rings 3000 / holo | NO - Meghan Trainor | RENDERING |  |
-| loop-20261228-264 | Thread Clash (Ghana, England, Gabon, Ukraine) / amethyste | ssstik.io_1798435668598.mp3 | RENDERING |  |
-| loop-20261228-263 | Elimination (Ivory Coast, Madagascar, Benin, France, Switzerland…) / toxique | ssstik.io_1798435668598.mp3 | RENDERING |  |
-| loop-20261228-262 | Rings 5000 / sunset | ssstik.io_1798435668598.mp3 | RENDERING |  |
-| loop-20261228-261 | Rings 5000 / cyber | ssstik.io_1798435668598.mp3 | RENDERING |  |
+| loop-20261228-280 | Thread Clash (Spain, Costa Rica, Chile, Madagascar) / synthwave | Like That (feat. Gucci Mane) - Doja Cat | RENDERING |  |
+| loop-20261228-279 | Elimination (Estonia, Congo, Ivory Coast, Romania, Pakistan…) / sunset | Like That (feat. Gucci Mane) - Doja Cat | RENDERING |  |
+| loop-20261228-278 | Rings 1000 / cosmos | Like That (feat. Gucci Mane) - Doja Cat | RENDERING |  |
+| loop-20261228-277 | Rings 1000 / amethyste | Like That (feat. Gucci Mane) - Doja Cat | RENDERING |  |
+| loop-20261228-276 | Thread Clash (Chile, Czechia, Argentina, Mexico) / rosegold | Crave You (feat. Giselle) - Flight Facilities | RENDERING |  |
+| loop-20261228-275 | Elimination (Ireland, Bangladesh, Ukraine, England, Finland…) / sunset | Crave You (feat. Giselle) - Flight Facilities | RENDERING |  |
+| loop-20261228-274 | Rings 3000 / neon | Crave You (feat. Giselle) - Flight Facilities | RENDERING |  |
+| loop-20261228-273 | Rings 3000 / lava | Crave You (feat. Giselle) - Flight Facilities | RENDERING |  |
+| loop-20261228-272 | Thread Clash (Morocco, Greece, Italy, India) / rosegold | Cheap Thrills (feat. Sean Paul) - Sia | RENDERING |  |
+| loop-20261228-271 | Elimination (Costa Rica, Mali, DR Congo, Gabon, Canada…) / aurore | Cheap Thrills (feat. Sean Paul) - Sia | RENDERING |  |
+| loop-20261228-270 | Rings 3000 / glace | Cheap Thrills (feat. Sean Paul) - Sia | READY |  |
+| loop-20261228-269 | Rings 1000 / sunset | Cheap Thrills (feat. Sean Paul) - Sia | READY |  |
+| loop-20261228-268 | Thread Clash (Ivory Coast, Mali, UK, Austria) / candy | NO - Meghan Trainor | RETIRED |  |
+| loop-20261228-267 | Elimination (Thailand, France, Benin, Sweden, Estonia…) / amethyste | NO - Meghan Trainor | RETIRED |  |
+| loop-20261228-266 | Rings 3000 / lava | NO - Meghan Trainor | READY |  |
+| loop-20261228-265 | Rings 3000 / holo | NO - Meghan Trainor | READY |  |
+| loop-20261228-264 | Thread Clash (Ghana, England, Gabon, Ukraine) / amethyste | ssstik.io_1798435668598.mp3 | RETIRED |  |
+| loop-20261228-263 | Elimination (Ivory Coast, Madagascar, Benin, France, Switzerland…) / toxique | ssstik.io_1798435668598.mp3 | RETIRED |  |
+| loop-20261228-262 | Rings 5000 / sunset | ssstik.io_1798435668598.mp3 | READY |  |
+| loop-20261228-261 | Rings 5000 / cyber | ssstik.io_1798435668598.mp3 | READY |  |
 | loop-20261207-260 | Rings 1000 / rosegold | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | UPLOADED | 2026-12-25 15:04 |
 | loop-20261207-259 | Rings 3000 / neon | Mayonaka No Door ~Stay with Me (2008 Remastered) - Miki Matsubara | UPLOADED | 2026-12-14 19:14 |
 | loop-20261207-258 | Thread Clash (Poland, South Africa, Germany, Netherlands) / glace | Happier (Slowed + Reverb) - Marshmello & Bastille | RETIRED |  |

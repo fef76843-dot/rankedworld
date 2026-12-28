@@ -42,62 +42,10 @@
  ],
  "drops_v2": "2026-12-05 18:06",
  "flags_used": [
-  "dk",
-  "is",
-  "jm",
-  "cn",
-  "us",
-  "bj",
-  "ch",
-  "bg",
   "es",
-  "be",
-  "jp",
-  "pk",
-  "no",
-  "ng",
-  "cd",
-  "br",
-  "th",
-  "hu",
   "cr",
-  "ee",
-  "co",
-  "ie",
-  "mg",
-  "fi",
-  "pt",
-  "se",
-  "cg",
-  "pe",
-  "lt",
-  "fr",
-  "bd",
-  "sn",
-  "kr",
-  "ro",
-  "ca",
-  "tr",
-  "dz",
-  "id",
-  "tn",
-  "gn",
-  "vn",
-  "cm",
-  "am",
-  "ph",
-  "pl",
-  "za",
-  "de",
-  "nl",
-  "gh",
-  "eng",
-  "ga",
-  "ua",
-  "ci",
-  "ml",
-  "gb",
-  "at"
+  "cl",
+  "mg"
  ],
  "rings_only": "2026-12-06 17:55",
  "sounds": {
@@ -297,6 +245,20 @@
    "song": "Boom Clap - Charli xcx",
    "upload_id": "5af1163000564c8cbeebb646c44f49d8"
   },
+  "ssstik.io_1798435598433.mp3": {
+   "drop": 40.7,
+   "duration": 60.0,
+   "round_from": 272,
+   "song": "Crave You (feat. Giselle) - Flight Facilities",
+   "upload_id": "f67f2f53a8a345e6b734c385337c02a3"
+  },
+  "ssstik.io_1798435642157.mp3": {
+   "drop": 16.4,
+   "duration": 35.6,
+   "round_from": 276,
+   "song": "Like That (feat. Gucci Mane) - Doja Cat",
+   "upload_id": "91852646ac314f96ad068e66010800f6"
+  },
   "ssstik.io_1798435668598.mp3": {
    "drop": null,
    "duration": 25.0,
@@ -304,6 +266,13 @@
    "shazam_retried": true,
    "song": null,
    "upload_id": "fdb8b152678a410daf227ea746d4b159"
+  },
+  "ssstik.io_1798435782059.mp3": {
+   "drop": 24.3,
+   "duration": 45.04,
+   "round_from": 280,
+   "song": "Duvet - Iman",
+   "upload_id": "149318d1c25749f2bc9571640124e05e"
   },
   "ssstik.io_1798435846582.mp3": {
    "drop": 50.1,
@@ -8325,12 +8294,13 @@
     "rings": 5000
    },
    "music_start": 0.0,
+   "raw_len": 14.72,
    "render_id": "7c7c6bbdde8d4aa3af98568e448c9e57",
    "rings": 5000,
    "slug": "loop-20261228-261",
    "song": null,
    "sound": "ssstik.io_1798435668598.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "cyber"
   },
@@ -8342,12 +8312,13 @@
     "rings": 5000
    },
    "music_start": 0.0,
+   "raw_len": 60.95,
    "render_id": "db046ff12d33470cb474727263bfd192",
    "rings": 5000,
    "slug": "loop-20261228-262",
    "song": null,
    "sound": "ssstik.io_1798435668598.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "sunset"
   },
@@ -8372,12 +8343,13 @@
     "names": "Ivory Coast, Madagascar, Benin, France, Switzerland, Norway, Colombia, Sweden, Bulgaria, Mexico, Romania, Congo"
    },
    "music_start": 0.0,
+   "raw_len": 38.72,
    "render_id": "009f7896527e492ba50ba11747dffe34",
    "rings": null,
    "slug": "loop-20261228-263",
    "song": null,
    "sound": "ssstik.io_1798435668598.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "toxique"
   },
@@ -8421,12 +8393,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 33.17,
    "render_id": "34884c8430c1436087975da123808fa9",
    "rings": null,
    "slug": "loop-20261228-264",
    "song": null,
    "sound": "ssstik.io_1798435668598.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "amethyste"
   },
@@ -8440,12 +8413,13 @@
     "rings": 3000
    },
    "music_start": 22.1,
+   "raw_len": 38.0,
    "render_id": "4df839d476274f8d821810a6403a53de",
    "rings": 3000,
    "slug": "loop-20261228-265",
    "song": "NO - Meghan Trainor",
    "sound": "ssstik.io_1798435846582.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "holo"
   },
@@ -8458,12 +8432,13 @@
     "rings": 3000
    },
    "music_start": 22.1,
+   "raw_len": 38.65,
    "render_id": "85d8fd927e314048baf73a9b4f115eec",
    "rings": 3000,
    "slug": "loop-20261228-266",
    "song": "NO - Meghan Trainor",
    "sound": "ssstik.io_1798435846582.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "lava"
   },
@@ -8488,12 +8463,13 @@
     "names": "Thailand, France, Benin, Sweden, Estonia, Nigeria, Guinea, Cameroon, Spain, Belgium, Czechia, Portugal"
    },
    "music_start": 0.0,
+   "raw_len": 49.2,
    "render_id": "3ea42ce7379e4d94b1415d3ea868ce8c",
    "rings": null,
    "slug": "loop-20261228-267",
    "song": "NO - Meghan Trainor",
    "sound": "ssstik.io_1798435846582.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "amethyste"
   },
@@ -8537,12 +8513,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 64.58,
    "render_id": "77576f0ae6f5489c8f74c036e390f5c1",
    "rings": null,
    "slug": "loop-20261228-268",
    "song": "NO - Meghan Trainor",
    "sound": "ssstik.io_1798435846582.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "candy"
   },
@@ -8556,12 +8533,13 @@
     "rings": 1000
    },
    "music_start": 9.6,
+   "raw_len": 38.73,
    "render_id": "5c245e32c3d04333b3dec26a32a74377",
    "rings": 1000,
    "slug": "loop-20261228-269",
    "song": "Cheap Thrills (feat. Sean Paul) - Sia",
    "sound": "ssstik.io_1798435878378.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "sunset"
   },
@@ -8574,14 +8552,326 @@
     "rings": 3000
    },
    "music_start": 9.6,
+   "raw_len": 57.48,
    "render_id": "e01ff4cb87a646c680e5822a9e77b1e6",
    "rings": 3000,
    "slug": "loop-20261228-270",
    "song": "Cheap Thrills (feat. Sean Paul) - Sia",
    "sound": "ssstik.io_1798435878378.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "glace"
+  },
+  {
+   "countries": [
+    "Costa Rica",
+    "Mali",
+    "DR Congo",
+    "Gabon",
+    "Canada",
+    "Senegal",
+    "Italy",
+    "Germany",
+    "UK",
+    "Bangladesh",
+    "Mexico",
+    "China"
+   ],
+   "created": "2026-12-28 07:10",
+   "duration": 60,
+   "extra": {
+    "names": "Costa Rica, Mali, DR Congo, Gabon, Canada, Senegal, Italy, Germany, UK, Bangladesh, Mexico, China"
+   },
+   "music_start": 0.0,
+   "render_id": "ee7ab178b8e547e18872ffee161eb4f2",
+   "rings": null,
+   "slug": "loop-20261228-271",
+   "song": "Cheap Thrills (feat. Sean Paul) - Sia",
+   "sound": "ssstik.io_1798435878378.mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "aurore"
+  },
+  {
+   "countries": [
+    "Morocco",
+    "Greece",
+    "Italy",
+    "India"
+   ],
+   "created": "2026-12-28 07:10",
+   "duration": 60,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ma"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "gr"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "it"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "in"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "abd0814e16ca4876abb34a7c1559da51",
+   "rings": null,
+   "slug": "loop-20261228-272",
+   "song": "Cheap Thrills (feat. Sean Paul) - Sia",
+   "sound": "ssstik.io_1798435878378.mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "rosegold"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 07:10",
+   "duration": 47,
+   "extra": {
+    "drop_at": 40.7,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 12.7,
+   "render_id": "9cc0ebe044f24eec873c3108464ef908",
+   "rings": 3000,
+   "slug": "loop-20261228-273",
+   "song": "Crave You (feat. Giselle) - Flight Facilities",
+   "sound": "ssstik.io_1798435598433.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "lava"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 07:10",
+   "duration": 47,
+   "extra": {
+    "drop_at": 40.7,
+    "rings": 3000
+   },
+   "music_start": 12.7,
+   "render_id": "f53329d5c7ec4b09b2472ab481ec002c",
+   "rings": 3000,
+   "slug": "loop-20261228-274",
+   "song": "Crave You (feat. Giselle) - Flight Facilities",
+   "sound": "ssstik.io_1798435598433.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "neon"
+  },
+  {
+   "countries": [
+    "Ireland",
+    "Bangladesh",
+    "Ukraine",
+    "England",
+    "Finland",
+    "Chile",
+    "Peru",
+    "Germany",
+    "DR Congo",
+    "China",
+    "Cameroon",
+    "Hungary"
+   ],
+   "created": "2026-12-28 07:10",
+   "duration": 60,
+   "extra": {
+    "names": "Ireland, Bangladesh, Ukraine, England, Finland, Chile, Peru, Germany, DR Congo, China, Cameroon, Hungary"
+   },
+   "music_start": 0.0,
+   "render_id": "c2513e0982fe48b780306df66bc73c25",
+   "rings": null,
+   "slug": "loop-20261228-275",
+   "song": "Crave You (feat. Giselle) - Flight Facilities",
+   "sound": "ssstik.io_1798435598433.mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "sunset"
+  },
+  {
+   "countries": [
+    "Chile",
+    "Czechia",
+    "Argentina",
+    "Mexico"
+   ],
+   "created": "2026-12-28 07:10",
+   "duration": 60,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cl"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cz"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ar"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "mx"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "dcc7c06784b142ba80ed938663113d9f",
+   "rings": null,
+   "slug": "loop-20261228-276",
+   "song": "Crave You (feat. Giselle) - Flight Facilities",
+   "sound": "ssstik.io_1798435598433.mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "rosegold"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 07:10",
+   "duration": 36,
+   "extra": {
+    "drop_at": 16.4,
+    "flow_after_drop": true,
+    "rings": 1000
+   },
+   "music_start": 0.0,
+   "render_id": "529dadaba8924058afde43433b0de377",
+   "rings": 1000,
+   "slug": "loop-20261228-277",
+   "song": "Like That (feat. Gucci Mane) - Doja Cat",
+   "sound": "ssstik.io_1798435642157.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "amethyste"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-28 07:10",
+   "duration": 36,
+   "extra": {
+    "drop_at": 16.4,
+    "rings": 1000
+   },
+   "music_start": 0.0,
+   "render_id": "151ed1e7a3de41cebc873df7b9d01373",
+   "rings": 1000,
+   "slug": "loop-20261228-278",
+   "song": "Like That (feat. Gucci Mane) - Doja Cat",
+   "sound": "ssstik.io_1798435642157.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "cosmos"
+  },
+  {
+   "countries": [
+    "Estonia",
+    "Congo",
+    "Ivory Coast",
+    "Romania",
+    "Pakistan",
+    "Finland",
+    "Greece",
+    "Belgium",
+    "Gabon",
+    "Costa Rica",
+    "Madagascar",
+    "Denmark"
+   ],
+   "created": "2026-12-28 07:10",
+   "duration": 36,
+   "extra": {
+    "names": "Estonia, Congo, Ivory Coast, Romania, Pakistan, Finland, Greece, Belgium, Gabon, Costa Rica, Madagascar, Denmark"
+   },
+   "music_start": 0.0,
+   "render_id": "b5802dc09e0e4513909e52a84c2c721f",
+   "rings": null,
+   "slug": "loop-20261228-279",
+   "song": "Like That (feat. Gucci Mane) - Doja Cat",
+   "sound": "ssstik.io_1798435642157.mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "sunset"
+  },
+  {
+   "countries": [
+    "Spain",
+    "Costa Rica",
+    "Chile",
+    "Madagascar"
+   ],
+   "created": "2026-12-28 07:10",
+   "duration": 36,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "es"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cr"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cl"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "mg"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "da3a40e762b0445c89b9e4ebd13b67af",
+   "rings": null,
+   "slug": "loop-20261228-280",
+   "song": "Like That (feat. Gucci Mane) - Doja Cat",
+   "sound": "ssstik.io_1798435642157.mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "synthwave"
   }
  ]
 }
