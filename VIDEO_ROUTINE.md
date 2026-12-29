@@ -44,14 +44,17 @@ Final reply: 3 short lines.
      **all** of `videos/config.json` → `hashtags` (never drop #fyp #viral #foryou #foryoupage #xyzbca).
    - Put the caption at the **top** of `videos/CAPTIONS.md`: `## <PT date time> — <label>` then a ```text block.
    - **Email the caption** with Composio `GMAIL_SEND_EMAIL`, `recipient_email` = the caption address from the
-     run prompt ONLY (never anyone else), subject `Loopify caption – <label> (<PT time>)`, plain-text body =
+     run prompt ONLY (never anyone else), subject
+     `@satisfy.loopz – <song title, or label if no song>, <length_s rounded> sec, <PT send time>` (e.g. `@satisfy.loopz – Like That, 27 sec, 11 AM`;
+     the owner matches email to draft by length, so use the `length_s` that `next` printed for THIS video), plain-text body =
      exactly the caption. Only after the upload succeeded. Confirm the send returned an id.
    - Then `python3 loopq.py done <slug> <publish_id>`.
 5b. **D account (@loopifyyz, owner 2026-12-12): one old video per posting run.** `python3 loopq.py next --pool old`
    picks a `retired` video (old renders, Elimination, Thread clash; own song/template history). If `file` is null,
    log `NO_OLD_VIDEO` and skip. Otherwise do steps 4–5 again for it, with these differences: Composio TikTok
-   **account `d` only** (never `satisfy` or `rankedworld`); caption rules as in step 5 by its `label`; in CAPTIONS.md
-   and the email subject write `D – <label>`; finish with `python3 loopq.py done <slug> <publish_id> --pool old`.
+   **account `d` only** (never `satisfy` or `rankedworld`); caption rules as in step 5 by its `label`; in CAPTIONS.md write
+   `D – <label>`; the email subject starts with `@loopifyyz – ` instead (e.g. `@loopifyyz – Elimination, NO, 49 sec, 11 AM`)
+   with this video's own `length_s`; send one separate email per account and never mix the two captions; finish with `python3 loopq.py done <slug> <publish_id> --pool old`.
    A failure here must not undo the @satisfy.loopz post; log it and go on.
 6. **Fill the vault.** `python3 loopq.py harvest 8` (Bash timeout 600000). Repeat while
    `finished_renders_still_waiting` > 0, at most 3 calls in total.
