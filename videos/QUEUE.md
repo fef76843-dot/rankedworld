@@ -4,16 +4,26 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261229-370 | Rings 3000 / rubis | lyricstiktok_mp3 (6).mp3 | RENDERING |  |
-| loop-20261229-369 | Rings 1000 / candy | lyricstiktok_mp3 (6).mp3 | RENDERING |  |
-| loop-20261229-368 | Thread Clash (Guinea, Belgium, Ghana, Finland) / arctique | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RENDERING |  |
-| loop-20261229-367 | Elimination (Finland, South Korea, Greece, Denmark, Lithuania…) / rosegold | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RENDERING |  |
-| loop-20261229-366 | Rings 1000 / lava | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RENDERING |  |
-| loop-20261229-365 | Rings 3000 / cosmos | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RENDERING |  |
-| loop-20261229-364 | Thread Clash (Chile, Italy, Turkey, Nigeria) / lava | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RENDERING |  |
-| loop-20261229-363 | Elimination (Philippines, Turkey, DR Congo, Lithuania, Switzerland…) / candy | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RENDERING |  |
-| loop-20261229-362 | Rings 3000 / sunset | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RENDERING |  |
-| loop-20261229-361 | Rings 5000 / forest | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RENDERING |  |
+| loop-20261229-380 | Thread Clash (Canada, Tunisia, Morocco, India) / arctique | Rockabye - Slowed+Reverb - Kausak | RENDERING |  |
+| loop-20261229-379 | Elimination (Nigeria, Philippines, Sweden, India, Jamaica…) / lava | Rockabye - Slowed+Reverb - Kausak | RENDERING |  |
+| loop-20261229-378 | Rings 3000 / holo | Rockabye - Slowed+Reverb - Kausak | RENDERING |  |
+| loop-20261229-377 | Rings 3000 / aurore | Rockabye - Slowed+Reverb - Kausak | RENDERING |  |
+| loop-20261229-376 | Thread Clash (Germany, France, Cameroon, Indonesia) / forest | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RENDERING |  |
+| loop-20261229-375 | Elimination (Sweden, Cameroon, Belgium, Argentina, South Africa…) / cosmos | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RENDERING |  |
+| loop-20261229-374 | Rings 3000 / candy | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RENDERING |  |
+| loop-20261229-373 | Rings 3000 / glace | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RENDERING |  |
+| loop-20261229-372 | Thread Clash (Austria, Sweden, DR Congo, Senegal) / forest | lyricstiktok_mp3 (6).mp3 | RENDERING |  |
+| loop-20261229-371 | Elimination (Peru, Congo, Mexico, Brazil, India…) / cosmos | lyricstiktok_mp3 (6).mp3 | RENDERING |  |
+| loop-20261229-370 | Rings 3000 / rubis | lyricstiktok_mp3 (6).mp3 | READY |  |
+| loop-20261229-369 | Rings 1000 / candy | lyricstiktok_mp3 (6).mp3 | READY |  |
+| loop-20261229-368 | Thread Clash (Guinea, Belgium, Ghana, Finland) / arctique | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RETIRED |  |
+| loop-20261229-367 | Elimination (Finland, South Korea, Greece, Denmark, Lithuania…) / rosegold | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RETIRED |  |
+| loop-20261229-366 | Rings 1000 / lava | without me (slowed + reverb) - Tidiet & slowed + reverb songs | READY |  |
+| loop-20261229-365 | Rings 3000 / cosmos | without me (slowed + reverb) - Tidiet & slowed + reverb songs | READY |  |
+| loop-20261229-364 | Thread Clash (Chile, Italy, Turkey, Nigeria) / lava | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RETIRED |  |
+| loop-20261229-363 | Elimination (Philippines, Turkey, DR Congo, Lithuania, Switzerland…) / candy | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RETIRED |  |
+| loop-20261229-362 | Rings 3000 / sunset | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | READY |  |
+| loop-20261229-361 | Rings 5000 / forest | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | READY |  |
 | loop-20261229-360 | Thread Clash (Algeria, Congo, Portugal, Thailand) / toxique | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RETIRED |  |
 | loop-20261229-359 | Elimination (Mexico, USA, Guinea, Indonesia, Vietnam…) / cosmos | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RETIRED |  |
 | loop-20261229-358 | Rings 3000 / holo | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | READY |  |
@@ -101,7 +111,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261228-276 | Thread Clash (Chile, Czechia, Argentina, Mexico) / rosegold | Crave You (feat. Giselle) - Flight Facilities | RETIRED |  |
 | loop-20261228-275 | Elimination (Ireland, Bangladesh, Ukraine, England, Finland…) / sunset | Crave You (feat. Giselle) - Flight Facilities | RETIRED |  |
 | loop-20261228-274 | Rings 3000 / neon | Crave You (feat. Giselle) - Flight Facilities | READY |  |
-| loop-20261228-273 | Rings 3000 / lava | Crave You (feat. Giselle) - Flight Facilities | READY |  |
+| loop-20261228-273 | Rings 3000 / lava | Crave You (feat. Giselle) - Flight Facilities | UPLOADED | 2026-12-29 15:06 |
 | loop-20261228-272 | Thread Clash (Morocco, Greece, Italy, India) / rosegold | Cheap Thrills (feat. Sean Paul) - Sia | RETIRED |  |
 | loop-20261228-271 | Elimination (Costa Rica, Mali, DR Congo, Gabon, Canada…) / aurore | Cheap Thrills (feat. Sean Paul) - Sia | RETIRED |  |
 | loop-20261228-270 | Rings 3000 / glace | Cheap Thrills (feat. Sean Paul) - Sia | READY |  |
@@ -329,7 +339,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-048 | Thread Clash (Argentina, Netherlands, Sweden, Tunisia) / aurore | Just Give Me a Reason (feat. Nate Ruess) - P!nk | UPLOADED | 2026-12-16 15:03 |
 | loop-20261203-047 | Elimination (Germany, South Korea, India, Iceland, Brazil…) / neon | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RETIRED |  |
 | loop-20261203-046 | Rings 3000 / toxique | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RETIRED |  |
-| loop-20261203-045 | Rings 1000 / glace | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RETIRED |  |
+| loop-20261203-045 | Rings 1000 / glace | Just Give Me a Reason (feat. Nate Ruess) - P!nk | UPLOADED | 2026-12-29 15:06 |
 | loop-20261203-044 | Thread Clash (Nigeria, UK, England, Portugal) / cosmos | Prom Queen - Beach Bunny | RETIRED |  |
 | loop-20261203-043 | Elimination (Thailand, Hungary, Greece, Algeria, Romania…) / arctique | Prom Queen - Beach Bunny | RETIRED |  |
 | loop-20261203-042 | Rings 3000 / candy | Prom Queen - Beach Bunny | UPLOADED | 2026-12-29 01:05 |

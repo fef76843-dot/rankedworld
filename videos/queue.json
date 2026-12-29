@@ -9,7 +9,6 @@
   "lyricstiktok_mp3 (10).mp3",
   "lyricstiktok_mp3 (12).mp3",
   "lyricstiktok_mp3 (13).mp3",
-  "lyricstiktok_mp3 (16).mp3",
   "lyricstiktok_mp3 (17).mp3",
   "lyricstiktok_mp3 (18).mp3",
   "lyricstiktok_mp3 (2).mp3",
@@ -19,10 +18,8 @@
   "lyricstiktok_mp3 (7).mp3",
   "lyricstiktok_mp3 (8).mp3",
   "lyricstiktok_mp3 (9).mp3",
-  "lyricstiktok_mp3.mp3",
   "shotpill_mp3.mp3",
   "tiktok_mp3 (1).mp3",
-  "your_personal_music_mp3 (3).mp3",
   "your_personal_music_mp3 (4).mp3",
   "your_personal_music_mp3.mp3"
  ],
@@ -55,7 +52,19 @@
   "gn",
   "be",
   "gh",
-  "fi"
+  "fi",
+  "at",
+  "se",
+  "cd",
+  "sn",
+  "de",
+  "fr",
+  "cm",
+  "id",
+  "ca",
+  "tn",
+  "ma",
+  "in"
  ],
  "rings_only": "2026-12-06 17:55",
  "sounds": {
@@ -147,9 +156,9 @@
   "lyricstiktok_mp3 (16).mp3": {
    "drop": 16.3,
    "duration": 60.55,
-   "shazam_retried": true,
+   "round_from": 380,
    "song": null,
-   "upload_id": "0082da1fc1df449db68d2204495ccfb4"
+   "upload_id": "4bd0026d366b494b9a4a3e3f2448b4f7"
   },
   "lyricstiktok_mp3 (17).mp3": {
    "drop": 15.2,
@@ -230,6 +239,7 @@
    "drop": 19,
    "duration": 60.58,
    "round_from": 368,
+   "shazam_retried": true,
    "song": null,
    "upload_id": "536a6cf73be445aa831180bdf43afa88"
   },
@@ -255,8 +265,9 @@
   "lyricstiktok_mp3.mp3": {
    "drop": 42.3,
    "duration": 61.13,
+   "round_from": 376,
    "song": "Rockabye - Slowed+Reverb - Kausak",
-   "upload_id": "bd0984b2bc2843059fe9df85ba3937b8"
+   "upload_id": "80f7ca98f6184923905b4962ddaea3ce"
   },
   "shotpill_mp3.mp3": {
    "drop": 20.6,
@@ -401,8 +412,9 @@
   "your_personal_music_mp3 (3).mp3": {
    "drop": null,
    "duration": 21.19,
+   "round_from": 372,
    "song": "Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr.",
-   "upload_id": "bcfeeadb0b784959aae1cb9565bf18a5"
+   "upload_id": "d2ea9b49d60143e9ac675c6e02bcf32e"
   },
   "your_personal_music_mp3 (4).mp3": {
    "drop": null,
@@ -1978,12 +1990,16 @@
    "extra": {
     "rings": 1000
    },
+   "pool": "old",
+   "posted_at": "2026-12-29 15:06",
+   "posted_day": "2026-12-29",
+   "publish_id": "v_inbox_file~v2.7724742566314313758",
    "render_id": "190702b9f2ea46d69cd5815578237f5e",
    "rings": 1000,
    "slug": "loop-20261203-045",
    "song": "Just Give Me a Reason (feat. Nate Ruess) - P!nk",
    "sound": "Lirik_Soul_mp3.mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "glace"
   },
@@ -8757,13 +8773,17 @@
     "rings": 3000
    },
    "music_start": 12.7,
+   "pool": "main",
+   "posted_at": "2026-12-29 15:06",
+   "posted_day": "2026-12-29",
+   "publish_id": "v_inbox_file~v2.7724741898681976862",
    "raw_len": 47.0,
    "render_id": "9cc0ebe044f24eec873c3108464ef908",
    "rings": 3000,
    "slug": "loop-20261228-273",
    "song": "Crave You (feat. Giselle) - Flight Facilities",
    "sound": "ssstik.io_1798435598433.mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "lava"
   },
@@ -11394,12 +11414,13 @@
     "rings": 5000
    },
    "music_start": 0.0,
+   "raw_len": 45.0,
    "render_id": "783edef08f674123a9111aa6687a4af3",
    "rings": 5000,
    "slug": "loop-20261229-361",
    "song": "All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey",
    "sound": "tiktok_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "forest"
   },
@@ -11412,12 +11433,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 48.47,
    "render_id": "3fa400a440ef404b85f373434e17a169",
    "rings": 3000,
    "slug": "loop-20261229-362",
    "song": "All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey",
    "sound": "tiktok_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "sunset"
   },
@@ -11442,12 +11464,13 @@
     "names": "Philippines, Turkey, DR Congo, Lithuania, Switzerland, Armenia, Hungary, Ireland, Congo, Nigeria, Czechia, Argentina"
    },
    "music_start": 0.0,
+   "raw_len": 46.1,
    "render_id": "2638e6e285bf4c028fa3cae6a845f3e0",
    "rings": null,
    "slug": "loop-20261229-363",
    "song": "All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey",
    "sound": "tiktok_mp3.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "candy"
   },
@@ -11491,12 +11514,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 50.28,
    "render_id": "f34c3f741cdc4a9686a76b20719d73a8",
    "rings": null,
    "slug": "loop-20261229-364",
    "song": "All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey",
    "sound": "tiktok_mp3.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "lava"
   },
@@ -11510,12 +11534,13 @@
     "rings": 3000
    },
    "music_start": 3.7,
+   "raw_len": 52.53,
    "render_id": "f1b6f90d67e94feb9f278956e8b6b82e",
    "rings": 3000,
    "slug": "loop-20261229-365",
    "song": "without me (slowed + reverb) - Tidiet & slowed + reverb songs",
    "sound": "lyricstiktok_mp3 (3).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "cosmos"
   },
@@ -11528,12 +11553,13 @@
     "rings": 1000
    },
    "music_start": 3.7,
+   "raw_len": 61.03,
    "render_id": "c1753be879c742b19ac785fb91777d8a",
    "rings": 1000,
    "slug": "loop-20261229-366",
    "song": "without me (slowed + reverb) - Tidiet & slowed + reverb songs",
    "sound": "lyricstiktok_mp3 (3).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "lava"
   },
@@ -11558,12 +11584,13 @@
     "names": "Finland, South Korea, Greece, Denmark, Lithuania, Mexico, Bangladesh, Indonesia, Tunisia, Germany, England, Belgium"
    },
    "music_start": 0.0,
+   "raw_len": 56.4,
    "render_id": "0e43a0d1969a4a92b3d8ee86411a01c7",
    "rings": null,
    "slug": "loop-20261229-367",
    "song": "without me (slowed + reverb) - Tidiet & slowed + reverb songs",
    "sound": "lyricstiktok_mp3 (3).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "rosegold"
   },
@@ -11607,12 +11634,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 64.87,
    "render_id": "1ecd30807ab14176ac45653f217a8218",
    "rings": null,
    "slug": "loop-20261229-368",
    "song": "without me (slowed + reverb) - Tidiet & slowed + reverb songs",
    "sound": "lyricstiktok_mp3 (3).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "arctique"
   },
@@ -11626,12 +11654,13 @@
     "rings": 1000
    },
    "music_start": 0.0,
+   "raw_len": 29.43,
    "render_id": "06ddad14e84f4a508e7a86a1afaafb2f",
    "rings": 1000,
    "slug": "loop-20261229-369",
    "song": null,
    "sound": "lyricstiktok_mp3 (6).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "candy"
   },
@@ -11644,14 +11673,323 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 63.9,
    "render_id": "5404146f126d4780b5e6d5a8fe3939cd",
    "rings": 3000,
    "slug": "loop-20261229-370",
    "song": null,
    "sound": "lyricstiktok_mp3 (6).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "rubis"
+  },
+  {
+   "countries": [
+    "Peru",
+    "Congo",
+    "Mexico",
+    "Brazil",
+    "India",
+    "Bulgaria",
+    "Belgium",
+    "Argentina",
+    "Switzerland",
+    "Italy",
+    "Spain",
+    "Guinea"
+   ],
+   "created": "2026-12-29 15:05",
+   "duration": 61,
+   "extra": {
+    "names": "Peru, Congo, Mexico, Brazil, India, Bulgaria, Belgium, Argentina, Switzerland, Italy, Spain, Guinea"
+   },
+   "music_start": 0.0,
+   "render_id": "8d7ef0ff64494718b877b41e847fe6d8",
+   "rings": null,
+   "slug": "loop-20261229-371",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (6).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "cosmos"
+  },
+  {
+   "countries": [
+    "Austria",
+    "Sweden",
+    "DR Congo",
+    "Senegal"
+   ],
+   "created": "2026-12-29 15:05",
+   "duration": 61,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "at"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "se"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cd"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "sn"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "46658e5336a24644ba1e700967bc3154",
+   "rings": null,
+   "slug": "loop-20261229-372",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (6).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "forest"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-29 15:05",
+   "duration": 21,
+   "extra": {
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "63956ab929c045cfbdbecfea0924d29d",
+   "rings": 3000,
+   "slug": "loop-20261229-373",
+   "song": "Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr.",
+   "sound": "your_personal_music_mp3 (3).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "glace"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-29 15:05",
+   "duration": 21,
+   "extra": {
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "c94e30818252448091a48e3102cfc77e",
+   "rings": 3000,
+   "slug": "loop-20261229-374",
+   "song": "Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr.",
+   "sound": "your_personal_music_mp3 (3).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "candy"
+  },
+  {
+   "countries": [
+    "Sweden",
+    "Cameroon",
+    "Belgium",
+    "Argentina",
+    "South Africa",
+    "England",
+    "Poland",
+    "Lithuania",
+    "Ireland",
+    "Canada",
+    "Estonia",
+    "Vietnam"
+   ],
+   "created": "2026-12-29 15:05",
+   "duration": 21,
+   "extra": {
+    "names": "Sweden, Cameroon, Belgium, Argentina, South Africa, England, Poland, Lithuania, Ireland, Canada, Estonia, Vietnam"
+   },
+   "music_start": 0.0,
+   "render_id": "3f69d098c4204528a172f496e4f13b49",
+   "rings": null,
+   "slug": "loop-20261229-375",
+   "song": "Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr.",
+   "sound": "your_personal_music_mp3 (3).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "cosmos"
+  },
+  {
+   "countries": [
+    "Germany",
+    "France",
+    "Cameroon",
+    "Indonesia"
+   ],
+   "created": "2026-12-29 15:05",
+   "duration": 21,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "de"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "fr"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cm"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "id"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "42152ab1d8df4226b65650d25d0bd292",
+   "rings": null,
+   "slug": "loop-20261229-376",
+   "song": "Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr.",
+   "sound": "your_personal_music_mp3 (3).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "forest"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-29 15:05",
+   "duration": 47,
+   "extra": {
+    "drop_at": 42.3,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 14.3,
+   "render_id": "02c0a5ede53646ccb24f8ba2b0b97b0d",
+   "rings": 3000,
+   "slug": "loop-20261229-377",
+   "song": "Rockabye - Slowed+Reverb - Kausak",
+   "sound": "lyricstiktok_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "aurore"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-29 15:05",
+   "duration": 47,
+   "extra": {
+    "drop_at": 42.3,
+    "rings": 3000
+   },
+   "music_start": 14.3,
+   "render_id": "510ac07e8ad64648be1b6a361d007fef",
+   "rings": 3000,
+   "slug": "loop-20261229-378",
+   "song": "Rockabye - Slowed+Reverb - Kausak",
+   "sound": "lyricstiktok_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "holo"
+  },
+  {
+   "countries": [
+    "Nigeria",
+    "Philippines",
+    "Sweden",
+    "India",
+    "Jamaica",
+    "Thailand",
+    "Ivory Coast",
+    "Gabon",
+    "Canada",
+    "Italy",
+    "Indonesia",
+    "Belgium"
+   ],
+   "created": "2026-12-29 15:05",
+   "duration": 61,
+   "extra": {
+    "names": "Nigeria, Philippines, Sweden, India, Jamaica, Thailand, Ivory Coast, Gabon, Canada, Italy, Indonesia, Belgium"
+   },
+   "music_start": 0.0,
+   "render_id": "e22c3a2fcc294df4be7761f83e701047",
+   "rings": null,
+   "slug": "loop-20261229-379",
+   "song": "Rockabye - Slowed+Reverb - Kausak",
+   "sound": "lyricstiktok_mp3.mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "lava"
+  },
+  {
+   "countries": [
+    "Canada",
+    "Tunisia",
+    "Morocco",
+    "India"
+   ],
+   "created": "2026-12-29 15:05",
+   "duration": 61,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ca"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "tn"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ma"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "in"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "209fb6419f4c411cb2f61e3ac6516b96",
+   "rings": null,
+   "slug": "loop-20261229-380",
+   "song": "Rockabye - Slowed+Reverb - Kausak",
+   "sound": "lyricstiktok_mp3.mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "arctique"
   }
  ]
 }
