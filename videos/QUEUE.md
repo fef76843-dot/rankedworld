@@ -4,16 +4,16 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261228-340 | Thread Clash (Armenia, South Korea, Romania, Germany) / lava | lyricstiktok_mp3 (15).mp3 | RENDERING |  |
-| loop-20261228-339 | Elimination (Netherlands, Ireland, Cameroon, Greece, France…) / cyber | lyricstiktok_mp3 (15).mp3 | RENDERING |  |
-| loop-20261228-338 | Rings 3000 / neon | lyricstiktok_mp3 (15).mp3 | RENDERING |  |
-| loop-20261228-337 | Rings 3000 / ocean | lyricstiktok_mp3 (15).mp3 | RENDERING |  |
-| loop-20261228-336 | Thread Clash (USA, Czechia, France, India) / candy | Demons (Slow + Reverb) - Ashton Wolf | RENDERING |  |
-| loop-20261228-335 | Elimination (Netherlands, Brazil, Philippines, Germany, Guinea…) / lava | Demons (Slow + Reverb) - Ashton Wolf | RENDERING |  |
-| loop-20261228-334 | Rings 3000 / forest | Demons (Slow + Reverb) - Ashton Wolf | RENDERING |  |
-| loop-20261228-333 | Rings 3000 / amethyste | Demons (Slow + Reverb) - Ashton Wolf | RENDERING |  |
-| loop-20261228-332 | Thread Clash (UK, Mexico, Poland, Gabon) / arctique | Love Yourself (Slowed) [Remix] - Music Factory | RENDERING |  |
-| loop-20261228-331 | Elimination (Spain, Poland, Romania, Netherlands, Denmark…) / synthwave | Love Yourself (Slowed) [Remix] - Music Factory | RENDERING |  |
+| loop-20261228-340 | Thread Clash (Armenia, South Korea, Romania, Germany) / lava | lyricstiktok_mp3 (15).mp3 | RETIRED |  |
+| loop-20261228-339 | Elimination (Netherlands, Ireland, Cameroon, Greece, France…) / cyber | lyricstiktok_mp3 (15).mp3 | RETIRED |  |
+| loop-20261228-338 | Rings 3000 / neon | lyricstiktok_mp3 (15).mp3 | READY |  |
+| loop-20261228-337 | Rings 3000 / ocean | lyricstiktok_mp3 (15).mp3 | READY |  |
+| loop-20261228-336 | Thread Clash (USA, Czechia, France, India) / candy | Demons (Slow + Reverb) - Ashton Wolf | RETIRED |  |
+| loop-20261228-335 | Elimination (Netherlands, Brazil, Philippines, Germany, Guinea…) / lava | Demons (Slow + Reverb) - Ashton Wolf | RETIRED |  |
+| loop-20261228-334 | Rings 3000 / forest | Demons (Slow + Reverb) - Ashton Wolf | READY |  |
+| loop-20261228-333 | Rings 3000 / amethyste | Demons (Slow + Reverb) - Ashton Wolf | READY |  |
+| loop-20261228-332 | Thread Clash (UK, Mexico, Poland, Gabon) / arctique | Love Yourself (Slowed) [Remix] - Music Factory | RETIRED |  |
+| loop-20261228-331 | Elimination (Spain, Poland, Romania, Netherlands, Denmark…) / synthwave | Love Yourself (Slowed) [Remix] - Music Factory | RETIRED |  |
 | loop-20261228-330 | Rings 3000 / aurore | Love Yourself (Slowed) [Remix] - Music Factory | READY |  |
 | loop-20261228-329 | Rings 1000 / glace | Love Yourself (Slowed) [Remix] - Music Factory | READY |  |
 | loop-20261228-328 | Thread Clash (Japan, Ireland, Senegal, Bangladesh) / candy | Firstsight - RAWINTHEVOID | RETIRED |  |
@@ -75,7 +75,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261228-272 | Thread Clash (Morocco, Greece, Italy, India) / rosegold | Cheap Thrills (feat. Sean Paul) - Sia | RETIRED |  |
 | loop-20261228-271 | Elimination (Costa Rica, Mali, DR Congo, Gabon, Canada…) / aurore | Cheap Thrills (feat. Sean Paul) - Sia | RETIRED |  |
 | loop-20261228-270 | Rings 3000 / glace | Cheap Thrills (feat. Sean Paul) - Sia | READY |  |
-| loop-20261228-269 | Rings 1000 / sunset | Cheap Thrills (feat. Sean Paul) - Sia | READY |  |
+| loop-20261228-269 | Rings 1000 / sunset | Cheap Thrills (feat. Sean Paul) - Sia | UPLOADED | 2026-12-29 01:05 |
 | loop-20261228-268 | Thread Clash (Ivory Coast, Mali, UK, Austria) / candy | NO - Meghan Trainor | RETIRED |  |
 | loop-20261228-267 | Elimination (Thailand, France, Benin, Sweden, Estonia…) / amethyste | NO - Meghan Trainor | RETIRED |  |
 | loop-20261228-266 | Rings 3000 / lava | NO - Meghan Trainor | READY |  |
@@ -302,7 +302,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-045 | Rings 1000 / glace | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RETIRED |  |
 | loop-20261203-044 | Thread Clash (Nigeria, UK, England, Portugal) / cosmos | Prom Queen - Beach Bunny | RETIRED |  |
 | loop-20261203-043 | Elimination (Thailand, Hungary, Greece, Algeria, Romania…) / arctique | Prom Queen - Beach Bunny | RETIRED |  |
-| loop-20261203-042 | Rings 3000 / candy | Prom Queen - Beach Bunny | RETIRED |  |
+| loop-20261203-042 | Rings 3000 / candy | Prom Queen - Beach Bunny | UPLOADED | 2026-12-29 01:05 |
 | loop-20261203-041 | Rings 3000 / holo | Prom Queen - Beach Bunny | UPLOADED | 2026-12-16 01:04 |
 | loop-20261203-040 | Thread Clash (Mexico, Czechia, Armenia, Algeria) / toxique | lyricstiktok_mp3 (4).mp3 | RETIRED |  |
 | loop-20261203-039 | Elimination (Estonia, Romania, Costa Rica, England, Thailand…) / rubis | lyricstiktok_mp3 (4).mp3 | UPLOADED | 2026-12-15 19:19 |

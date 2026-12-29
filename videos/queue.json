@@ -1918,12 +1918,16 @@
    "extra": {
     "rings": 3000
    },
+   "pool": "old",
+   "posted_at": "2026-12-29 01:05",
+   "posted_day": "2026-12-28",
+   "publish_id": "v_inbox_file~v2.7724525824581634062",
    "render_id": "f3dc7b28f5024b4a99367572b8e1a872",
    "rings": 3000,
    "slug": "loop-20261203-042",
    "song": "Prom Queen - Beach Bunny",
    "sound": "tiktok_mp3 (1).mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "candy"
   },
@@ -8666,13 +8670,17 @@
     "rings": 1000
    },
    "music_start": 9.6,
+   "pool": "main",
+   "posted_at": "2026-12-29 01:05",
+   "posted_day": "2026-12-28",
+   "publish_id": "v_inbox_file~v2.7724525714170710030",
    "raw_len": 38.73,
    "render_id": "5c245e32c3d04333b3dec26a32a74377",
    "rings": 1000,
    "slug": "loop-20261228-269",
    "song": "Cheap Thrills (feat. Sean Paul) - Sia",
    "sound": "ssstik.io_1798435878378.mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "sunset"
   },
@@ -10514,12 +10522,13 @@
     "names": "Spain, Poland, Romania, Netherlands, Denmark, Finland, Madagascar, France, Vietnam, Colombia, UK, Ukraine"
    },
    "music_start": 0.0,
+   "raw_len": 45.03,
    "render_id": "7b8c64512a3f481c9efec7cd156cce61",
    "rings": null,
    "slug": "loop-20261228-331",
    "song": "Love Yourself (Slowed) [Remix] - Music Factory",
    "sound": "lyricstiktok_mp3 (5).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "synthwave"
   },
@@ -10563,12 +10572,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 67.07,
    "render_id": "9ce73e91bb0b49f3aa2f304f82175ff7",
    "rings": null,
    "slug": "loop-20261228-332",
    "song": "Love Yourself (Slowed) [Remix] - Music Factory",
    "sound": "lyricstiktok_mp3 (5).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "arctique"
   },
@@ -10582,12 +10592,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 50.7,
    "render_id": "85e78d26480f4a1f89ed373911ad682c",
    "rings": 3000,
    "slug": "loop-20261228-333",
    "song": "Demons (Slow + Reverb) - Ashton Wolf",
    "sound": "lyricstiktok_mp3 (22).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "amethyste"
   },
@@ -10600,12 +10611,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 66.67,
    "render_id": "45aa78faf8a1439a90470e54fd183d79",
    "rings": 3000,
    "slug": "loop-20261228-334",
    "song": "Demons (Slow + Reverb) - Ashton Wolf",
    "sound": "lyricstiktok_mp3 (22).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "forest"
   },
@@ -10630,12 +10642,13 @@
     "names": "Netherlands, Brazil, Philippines, Germany, Guinea, Jamaica, Poland, England, Sweden, Bulgaria, South Korea, Colombia"
    },
    "music_start": 0.0,
+   "raw_len": 51.67,
    "render_id": "9685d9604bd74d7a8e37c8db61ffffb8",
    "rings": null,
    "slug": "loop-20261228-335",
    "song": "Demons (Slow + Reverb) - Ashton Wolf",
    "sound": "lyricstiktok_mp3 (22).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "lava"
   },
@@ -10679,12 +10692,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 64.2,
    "render_id": "60ded43faee546fe84dbbdd5359fe344",
    "rings": null,
    "slug": "loop-20261228-336",
    "song": "Demons (Slow + Reverb) - Ashton Wolf",
    "sound": "lyricstiktok_mp3 (22).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "candy"
   },
@@ -10698,12 +10712,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 50.43,
    "render_id": "d13a484672b1498092ba66369fe63e6d",
    "rings": 3000,
    "slug": "loop-20261228-337",
    "song": null,
    "sound": "lyricstiktok_mp3 (15).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "ocean"
   },
@@ -10716,12 +10731,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 68.43,
    "render_id": "e9e6335dec6d40b7bfe5d67d2c612c0a",
    "rings": 3000,
    "slug": "loop-20261228-338",
    "song": null,
    "sound": "lyricstiktok_mp3 (15).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "neon"
   },
@@ -10746,12 +10762,13 @@
     "names": "Netherlands, Ireland, Cameroon, Greece, France, Germany, Indonesia, Estonia, Ghana, Bangladesh, Ukraine, Austria"
    },
    "music_start": 0.0,
+   "raw_len": 55.63,
    "render_id": "5410fa680cd6478d9111ad6d69e1a7d8",
    "rings": null,
    "slug": "loop-20261228-339",
    "song": null,
    "sound": "lyricstiktok_mp3 (15).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "cyber"
   },
@@ -10795,12 +10812,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 64.7,
    "render_id": "91fb23037b5e4f3abc9fd182cf196ecc",
    "rings": null,
    "slug": "loop-20261228-340",
    "song": null,
    "sound": "lyricstiktok_mp3 (15).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "lava"
   }
