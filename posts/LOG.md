@@ -81,3 +81,4 @@
 | 2026-12-28 01:33 | most-doctors | WHO GHO physicians per 10,000 (2014-2022) via Wikipedia | p_inbox_url~v2.7724161810395351053 | SEND_TO_USER_INBOX (years vary by country) |
 | 2026-12-28 15:33 | most-smokers | WHO tobacco use prevalence age-std (2020) via Wikipedia | p_inbox_url~v2.7724378282564847630 | SEND_TO_USER_INBOX (2 obesity topics skipped: dubious table; ranked from alphabetical WHO table) |
 | 2026-12-28 19:33 | winter-olympic-medals | IOC all-time Winter Olympic medal table (through 2026) via Wikipedia | p_inbox_url~v2.7724440033096304654 | SEND_TO_USER_INBOX (defunct teams excluded, 22 entries) |
+| 2026-12-29 01:34 | paralympic-gold-medals | IPC all-time Paralympic medal table (1960–2026, combined) via Wikipedia | p_inbox_url~v2.7724532967980156941 | SEND_TO_USER_INBOX (ranked by gold as source does; West Germany excluded, 29 entries) |
