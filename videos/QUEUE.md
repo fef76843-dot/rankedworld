@@ -4,16 +4,26 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261229-360 | Thread Clash (Algeria, Congo, Portugal, Thailand) / toxique | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RENDERING |  |
-| loop-20261229-359 | Elimination (Mexico, USA, Guinea, Indonesia, Vietnam…) / cosmos | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RENDERING |  |
-| loop-20261229-358 | Rings 3000 / holo | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RENDERING |  |
-| loop-20261229-357 | Rings 1000 / lava | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RENDERING |  |
-| loop-20261229-356 | Thread Clash (Ireland, Brazil, Netherlands, Spain) / candy | Way down We Go (Slowed Down Version) - KALEO | RENDERING |  |
-| loop-20261229-355 | Elimination (Brazil, Congo, Madagascar, Mexico, Switzerland…) / synthwave | Way down We Go (Slowed Down Version) - KALEO | RENDERING |  |
-| loop-20261229-354 | Rings 1000 / arctique | Way down We Go (Slowed Down Version) - KALEO | RENDERING |  |
-| loop-20261229-353 | Rings 3000 / rosegold | Way down We Go (Slowed Down Version) - KALEO | RENDERING |  |
-| loop-20261229-352 | Thread Clash (Ukraine, Costa Rica, Madagascar, Vietnam) / forest | Stolen From Each Other - Nova Charisma | RENDERING |  |
-| loop-20261229-351 | Elimination (South Korea, Nigeria, Belgium, Romania, Norway…) / sunset | Stolen From Each Other - Nova Charisma | RENDERING |  |
+| loop-20261229-370 | Rings 3000 / rubis | lyricstiktok_mp3 (6).mp3 | RENDERING |  |
+| loop-20261229-369 | Rings 1000 / candy | lyricstiktok_mp3 (6).mp3 | RENDERING |  |
+| loop-20261229-368 | Thread Clash (Guinea, Belgium, Ghana, Finland) / arctique | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RENDERING |  |
+| loop-20261229-367 | Elimination (Finland, South Korea, Greece, Denmark, Lithuania…) / rosegold | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RENDERING |  |
+| loop-20261229-366 | Rings 1000 / lava | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RENDERING |  |
+| loop-20261229-365 | Rings 3000 / cosmos | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RENDERING |  |
+| loop-20261229-364 | Thread Clash (Chile, Italy, Turkey, Nigeria) / lava | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RENDERING |  |
+| loop-20261229-363 | Elimination (Philippines, Turkey, DR Congo, Lithuania, Switzerland…) / candy | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RENDERING |  |
+| loop-20261229-362 | Rings 3000 / sunset | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RENDERING |  |
+| loop-20261229-361 | Rings 5000 / forest | All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey | RENDERING |  |
+| loop-20261229-360 | Thread Clash (Algeria, Congo, Portugal, Thailand) / toxique | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RETIRED |  |
+| loop-20261229-359 | Elimination (Mexico, USA, Guinea, Indonesia, Vietnam…) / cosmos | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RETIRED |  |
+| loop-20261229-358 | Rings 3000 / holo | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | READY |  |
+| loop-20261229-357 | Rings 1000 / lava | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | READY |  |
+| loop-20261229-356 | Thread Clash (Ireland, Brazil, Netherlands, Spain) / candy | Way down We Go (Slowed Down Version) - KALEO | RETIRED |  |
+| loop-20261229-355 | Elimination (Brazil, Congo, Madagascar, Mexico, Switzerland…) / synthwave | Way down We Go (Slowed Down Version) - KALEO | RETIRED |  |
+| loop-20261229-354 | Rings 1000 / arctique | Way down We Go (Slowed Down Version) - KALEO | READY |  |
+| loop-20261229-353 | Rings 3000 / rosegold | Way down We Go (Slowed Down Version) - KALEO | READY |  |
+| loop-20261229-352 | Thread Clash (Ukraine, Costa Rica, Madagascar, Vietnam) / forest | Stolen From Each Other - Nova Charisma | RETIRED |  |
+| loop-20261229-351 | Elimination (South Korea, Nigeria, Belgium, Romania, Norway…) / sunset | Stolen From Each Other - Nova Charisma | RETIRED |  |
 | loop-20261229-350 | Rings 5000 / neon | Stolen From Each Other - Nova Charisma | READY |  |
 | loop-20261229-349 | Rings 5000 / cyber | Stolen From Each Other - Nova Charisma | READY |  |
 | loop-20261229-348 | Thread Clash (Czechia, Argentina, South Korea, Colombia) / lava | Unstoppable (Slowed & Reverb) - Sia & Slater | RETIRED |  |

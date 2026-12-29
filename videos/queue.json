@@ -15,9 +15,7 @@
   "lyricstiktok_mp3 (2).mp3",
   "lyricstiktok_mp3 (20).mp3",
   "lyricstiktok_mp3 (21).mp3",
-  "lyricstiktok_mp3 (3).mp3",
   "lyricstiktok_mp3 (4).mp3",
-  "lyricstiktok_mp3 (6).mp3",
   "lyricstiktok_mp3 (7).mp3",
   "lyricstiktok_mp3 (8).mp3",
   "lyricstiktok_mp3 (9).mp3",
@@ -49,7 +47,15 @@
   "dz",
   "cg",
   "pt",
-  "th"
+  "th",
+  "cl",
+  "it",
+  "tr",
+  "ng",
+  "gn",
+  "be",
+  "gh",
+  "fi"
  ],
  "rings_only": "2026-12-06 17:55",
  "sounds": {
@@ -202,8 +208,9 @@
   "lyricstiktok_mp3 (3).mp3": {
    "drop": 31.7,
    "duration": 60.53,
+   "round_from": 364,
    "song": "without me (slowed + reverb) - Tidiet & slowed + reverb songs",
-   "upload_id": "2041662a46614501933e77b4c474ba07"
+   "upload_id": "7e958b1faa404850bc5723d88aa0122f"
   },
   "lyricstiktok_mp3 (4).mp3": {
    "drop": 16.4,
@@ -222,9 +229,9 @@
   "lyricstiktok_mp3 (6).mp3": {
    "drop": 19,
    "duration": 60.58,
-   "shazam_retried": true,
+   "round_from": 368,
    "song": null,
-   "upload_id": "56da2cc6031f4ab5b6de5955b049828c"
+   "upload_id": "536a6cf73be445aa831180bdf43afa88"
   },
   "lyricstiktok_mp3 (7).mp3": {
    "drop": 29.3,
@@ -11076,12 +11083,13 @@
     "names": "South Korea, Nigeria, Belgium, Romania, Norway, Hungary, France, Costa Rica, DR Congo, Sweden, Canada, Colombia"
    },
    "music_start": 0.0,
+   "raw_len": 29.52,
    "render_id": "0593700c2752457ebfa56d14d40e1981",
    "rings": null,
    "slug": "loop-20261229-351",
    "song": "Stolen From Each Other - Nova Charisma",
    "sound": "axhvsx_mp3.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "sunset"
   },
@@ -11125,12 +11133,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 30.18,
    "render_id": "41f8e599eed64c68ba6429905ae9940b",
    "rings": null,
    "slug": "loop-20261229-352",
    "song": "Stolen From Each Other - Nova Charisma",
    "sound": "axhvsx_mp3.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "forest"
   },
@@ -11144,12 +11153,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 55.37,
    "render_id": "314fc89786ad4b79b058d8edc6448d0a",
    "rings": 3000,
    "slug": "loop-20261229-353",
    "song": "Way down We Go (Slowed Down Version) - KALEO",
    "sound": "lyricstiktok_mp3 (19).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "rosegold"
   },
@@ -11162,12 +11172,13 @@
     "rings": 1000
    },
    "music_start": 0.0,
+   "raw_len": 62.27,
    "render_id": "8abea91883b34600a42be9a83f3ce4ce",
    "rings": 1000,
    "slug": "loop-20261229-354",
    "song": "Way down We Go (Slowed Down Version) - KALEO",
    "sound": "lyricstiktok_mp3 (19).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "arctique"
   },
@@ -11192,12 +11203,13 @@
     "names": "Brazil, Congo, Madagascar, Mexico, Switzerland, Armenia, Benin, Iceland, Germany, South Korea, Estonia, South Africa"
    },
    "music_start": 0.0,
+   "raw_len": 65.5,
    "render_id": "8e34b896faea452fa22a65616bd5f646",
    "rings": null,
    "slug": "loop-20261229-355",
    "song": "Way down We Go (Slowed Down Version) - KALEO",
    "sound": "lyricstiktok_mp3 (19).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "synthwave"
   },
@@ -11241,12 +11253,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 64.8,
    "render_id": "d2a91221e3694285be6e813a7dc05654",
    "rings": null,
    "slug": "loop-20261229-356",
    "song": "Way down We Go (Slowed Down Version) - KALEO",
    "sound": "lyricstiktok_mp3 (19).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "candy"
   },
@@ -11260,12 +11273,13 @@
     "rings": 1000
    },
    "music_start": 0.0,
+   "raw_len": 26.88,
    "render_id": "e71f8552dd5643058ce7495ffc2c4ac0",
    "rings": 1000,
    "slug": "loop-20261229-357",
    "song": "Dancin (feat. Luvli) [Krono Remix] - Aaron Smith",
    "sound": "your_personal_music_mp3 (2).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "lava"
   },
@@ -11279,12 +11293,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 33.0,
    "render_id": "521523cfbd28487b85192f79d47d5105",
    "rings": 3000,
    "slug": "loop-20261229-358",
    "song": "Dancin (feat. Luvli) [Krono Remix] - Aaron Smith",
    "sound": "your_personal_music_mp3 (2).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "holo"
   },
@@ -11309,12 +11324,13 @@
     "names": "Mexico, USA, Guinea, Indonesia, Vietnam, England, Poland, UK, Madagascar, Czechia, Switzerland, Japan"
    },
    "music_start": 0.0,
+   "raw_len": 41.22,
    "render_id": "5b59dc7f949c4df8bfcd42673054a287",
    "rings": null,
    "slug": "loop-20261229-359",
    "song": "Dancin (feat. Luvli) [Krono Remix] - Aaron Smith",
    "sound": "your_personal_music_mp3 (2).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "cosmos"
   },
@@ -11358,14 +11374,284 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 41.32,
    "render_id": "6d1231f971564cbe8671c0119735d250",
    "rings": null,
    "slug": "loop-20261229-360",
    "song": "Dancin (feat. Luvli) [Krono Remix] - Aaron Smith",
    "sound": "your_personal_music_mp3 (2).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "toxique"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-29 13:09",
+   "duration": 45,
+   "extra": {
+    "drop_at": 26,
+    "flow_after_drop": true,
+    "rings": 5000
+   },
+   "music_start": 0.0,
+   "render_id": "783edef08f674123a9111aa6687a4af3",
+   "rings": 5000,
+   "slug": "loop-20261229-361",
+   "song": "All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey",
+   "sound": "tiktok_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "forest"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-29 13:09",
+   "duration": 45,
+   "extra": {
+    "drop_at": 26,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "3fa400a440ef404b85f373434e17a169",
+   "rings": 3000,
+   "slug": "loop-20261229-362",
+   "song": "All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey",
+   "sound": "tiktok_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "sunset"
+  },
+  {
+   "countries": [
+    "Philippines",
+    "Turkey",
+    "DR Congo",
+    "Lithuania",
+    "Switzerland",
+    "Armenia",
+    "Hungary",
+    "Ireland",
+    "Congo",
+    "Nigeria",
+    "Czechia",
+    "Argentina"
+   ],
+   "created": "2026-12-29 13:10",
+   "duration": 45,
+   "extra": {
+    "names": "Philippines, Turkey, DR Congo, Lithuania, Switzerland, Armenia, Hungary, Ireland, Congo, Nigeria, Czechia, Argentina"
+   },
+   "music_start": 0.0,
+   "render_id": "2638e6e285bf4c028fa3cae6a845f3e0",
+   "rings": null,
+   "slug": "loop-20261229-363",
+   "song": "All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey",
+   "sound": "tiktok_mp3.mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "candy"
+  },
+  {
+   "countries": [
+    "Chile",
+    "Italy",
+    "Turkey",
+    "Nigeria"
+   ],
+   "created": "2026-12-29 13:10",
+   "duration": 45,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cl"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "it"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "tr"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ng"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "f34c3f741cdc4a9686a76b20719d73a8",
+   "rings": null,
+   "slug": "loop-20261229-364",
+   "song": "All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey",
+   "sound": "tiktok_mp3.mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "lava"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-29 13:10",
+   "duration": 57,
+   "extra": {
+    "drop_at": 31.7,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 3.7,
+   "render_id": "f1b6f90d67e94feb9f278956e8b6b82e",
+   "rings": 3000,
+   "slug": "loop-20261229-365",
+   "song": "without me (slowed + reverb) - Tidiet & slowed + reverb songs",
+   "sound": "lyricstiktok_mp3 (3).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "cosmos"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-29 13:10",
+   "duration": 57,
+   "extra": {
+    "drop_at": 31.7,
+    "rings": 1000
+   },
+   "music_start": 3.7,
+   "render_id": "c1753be879c742b19ac785fb91777d8a",
+   "rings": 1000,
+   "slug": "loop-20261229-366",
+   "song": "without me (slowed + reverb) - Tidiet & slowed + reverb songs",
+   "sound": "lyricstiktok_mp3 (3).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "lava"
+  },
+  {
+   "countries": [
+    "Finland",
+    "South Korea",
+    "Greece",
+    "Denmark",
+    "Lithuania",
+    "Mexico",
+    "Bangladesh",
+    "Indonesia",
+    "Tunisia",
+    "Germany",
+    "England",
+    "Belgium"
+   ],
+   "created": "2026-12-29 13:10",
+   "duration": 61,
+   "extra": {
+    "names": "Finland, South Korea, Greece, Denmark, Lithuania, Mexico, Bangladesh, Indonesia, Tunisia, Germany, England, Belgium"
+   },
+   "music_start": 0.0,
+   "render_id": "0e43a0d1969a4a92b3d8ee86411a01c7",
+   "rings": null,
+   "slug": "loop-20261229-367",
+   "song": "without me (slowed + reverb) - Tidiet & slowed + reverb songs",
+   "sound": "lyricstiktok_mp3 (3).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "rosegold"
+  },
+  {
+   "countries": [
+    "Guinea",
+    "Belgium",
+    "Ghana",
+    "Finland"
+   ],
+   "created": "2026-12-29 13:10",
+   "duration": 61,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "gn"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "be"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "gh"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "fi"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "1ecd30807ab14176ac45653f217a8218",
+   "rings": null,
+   "slug": "loop-20261229-368",
+   "song": "without me (slowed + reverb) - Tidiet & slowed + reverb songs",
+   "sound": "lyricstiktok_mp3 (3).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "arctique"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-29 13:10",
+   "duration": 61,
+   "extra": {
+    "drop_at": 19,
+    "flow_after_drop": true,
+    "rings": 1000
+   },
+   "music_start": 0.0,
+   "render_id": "06ddad14e84f4a508e7a86a1afaafb2f",
+   "rings": 1000,
+   "slug": "loop-20261229-369",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (6).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "candy"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-29 13:10",
+   "duration": 61,
+   "extra": {
+    "drop_at": 19,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "5404146f126d4780b5e6d5a8fe3939cd",
+   "rings": 3000,
+   "slug": "loop-20261229-370",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (6).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "rubis"
   }
  ]
 }
