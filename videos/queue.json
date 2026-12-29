@@ -12,7 +12,6 @@
   "lyricstiktok_mp3 (16).mp3",
   "lyricstiktok_mp3 (17).mp3",
   "lyricstiktok_mp3 (18).mp3",
-  "lyricstiktok_mp3 (19).mp3",
   "lyricstiktok_mp3 (2).mp3",
   "lyricstiktok_mp3 (20).mp3",
   "lyricstiktok_mp3 (21).mp3",
@@ -25,8 +24,6 @@
   "lyricstiktok_mp3.mp3",
   "shotpill_mp3.mp3",
   "tiktok_mp3 (1).mp3",
-  "tiktok_mp3.mp3",
-  "your_personal_music_mp3 (2).mp3",
   "your_personal_music_mp3 (3).mp3",
   "your_personal_music_mp3 (4).mp3",
   "your_personal_music_mp3.mp3"
@@ -40,7 +37,19 @@
   "cz",
   "ar",
   "kr",
-  "co"
+  "co",
+  "ua",
+  "cr",
+  "mg",
+  "vn",
+  "ie",
+  "br",
+  "nl",
+  "es",
+  "dz",
+  "cg",
+  "pt",
+  "th"
  ],
  "rings_only": "2026-12-06 17:55",
  "sounds": {
@@ -152,8 +161,9 @@
   "lyricstiktok_mp3 (19).mp3": {
    "drop": 29.9,
    "duration": 60.55,
+   "round_from": 352,
    "song": "Way down We Go (Slowed Down Version) - KALEO",
-   "upload_id": "6869d7f286cc42da9ae3608ecbef05b3"
+   "upload_id": "236dacba767f456a8ce3dccfd65a3162"
   },
   "lyricstiktok_mp3 (2).mp3": {
    "drop": 44.5,
@@ -363,8 +373,9 @@
   "tiktok_mp3.mp3": {
    "drop": 26,
    "duration": 45.09,
+   "round_from": 360,
    "song": "All I Want for Christmas Is You (SuperFestive!) [Duet with Mariah Carey] - Justin Bieber & Mariah Carey",
-   "upload_id": "1dcbe80a3e1a44a3880c4e93fc6af802"
+   "upload_id": "71fa33c162a14d33a6a2c83355bcab01"
   },
   "your_personal_music_mp3 (1).mp3": {
    "drop": 5.5,
@@ -376,8 +387,9 @@
   "your_personal_music_mp3 (2).mp3": {
    "drop": 16.1,
    "duration": 32.86,
+   "round_from": 356,
    "song": "Dancin (feat. Luvli) [Krono Remix] - Aaron Smith",
-   "upload_id": "16bd735d4a75493fbd9c3d5dba08f018"
+   "upload_id": "04d3475dfd994972a3cf0dc3b43fd3c3"
   },
   "your_personal_music_mp3 (3).mp3": {
    "drop": null,
@@ -10774,12 +10786,13 @@
     "rings": 5000
    },
    "music_start": 0.0,
+   "raw_len": 73.63,
    "render_id": "27c575ffaaf542ab97fb00f6f375e454",
    "rings": 5000,
    "slug": "loop-20261229-341",
    "song": null,
    "sound": "lyricstiktok_mp3 (23).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "aurore"
   },
@@ -10791,12 +10804,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 70.3,
    "render_id": "34c08104f64447b0a5101c95758f85f3",
    "rings": 3000,
    "slug": "loop-20261229-342",
    "song": null,
    "sound": "lyricstiktok_mp3 (23).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "forest"
   },
@@ -10821,12 +10835,13 @@
     "names": "Canada, Greece, Argentina, France, Morocco, Jamaica, Belgium, Ghana, Indonesia, Mexico, DR Congo, Costa Rica"
    },
    "music_start": 0.0,
+   "raw_len": 51.23,
    "render_id": "844e0b3aea2a46fc92df2befeccd3f8d",
    "rings": null,
    "slug": "loop-20261229-343",
    "song": null,
    "sound": "lyricstiktok_mp3 (23).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "lava"
   },
@@ -10870,12 +10885,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 65.9,
    "render_id": "94e1c16e438e436fb2e3dd8adb117075",
    "rings": null,
    "slug": "loop-20261229-344",
    "song": null,
    "sound": "lyricstiktok_mp3 (23).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "rubis"
   },
@@ -10889,12 +10905,13 @@
     "rings": 1000
    },
    "music_start": 0.0,
+   "raw_len": 23.6,
    "render_id": "10ed2165509c410087f6de3587ac15d7",
    "rings": 1000,
    "slug": "loop-20261229-345",
    "song": "Unstoppable (Slowed & Reverb) - Sia & Slater",
    "sound": "lyricstiktok_mp3 (14).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "candy"
   },
@@ -10907,12 +10924,13 @@
     "rings": 5000
    },
    "music_start": 0.0,
+   "raw_len": 61.4,
    "render_id": "bb7a621cecf349038dff295ef48b1799",
    "rings": 5000,
    "slug": "loop-20261229-346",
    "song": "Unstoppable (Slowed & Reverb) - Sia & Slater",
    "sound": "lyricstiktok_mp3 (14).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "aurore"
   },
@@ -10937,12 +10955,13 @@
     "names": "Romania, Austria, Algeria, Jamaica, Italy, Canada, Brazil, Colombia, Czechia, Turkey, Norway, Japan"
    },
    "music_start": 0.0,
+   "raw_len": 65.9,
    "render_id": "ec155a7d49464f648def19256d245b99",
    "rings": null,
    "slug": "loop-20261229-347",
    "song": "Unstoppable (Slowed & Reverb) - Sia & Slater",
    "sound": "lyricstiktok_mp3 (14).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "rosegold"
   },
@@ -10986,12 +11005,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 64.03,
    "render_id": "76ca0a310dd74277bcf5ee86f149772a",
    "rings": null,
    "slug": "loop-20261229-348",
    "song": "Unstoppable (Slowed & Reverb) - Sia & Slater",
    "sound": "lyricstiktok_mp3 (14).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "lava"
   },
@@ -11005,12 +11025,13 @@
     "rings": 5000
    },
    "music_start": 0.0,
+   "raw_len": 22.02,
    "render_id": "4e1b8c15cd654c26a489a7349f06c06d",
    "rings": 5000,
    "slug": "loop-20261229-349",
    "song": "Stolen From Each Other - Nova Charisma",
    "sound": "axhvsx_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "cyber"
   },
@@ -11024,14 +11045,327 @@
     "rings": 5000
    },
    "music_start": 0.0,
+   "raw_len": 22.02,
    "render_id": "fa635a8798d347349d3e79b79a94e023",
    "rings": 5000,
    "slug": "loop-20261229-350",
    "song": "Stolen From Each Other - Nova Charisma",
    "sound": "axhvsx_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "neon"
+  },
+  {
+   "countries": [
+    "South Korea",
+    "Nigeria",
+    "Belgium",
+    "Romania",
+    "Norway",
+    "Hungary",
+    "France",
+    "Costa Rica",
+    "DR Congo",
+    "Sweden",
+    "Canada",
+    "Colombia"
+   ],
+   "created": "2026-12-29 10:09",
+   "duration": 22,
+   "extra": {
+    "names": "South Korea, Nigeria, Belgium, Romania, Norway, Hungary, France, Costa Rica, DR Congo, Sweden, Canada, Colombia"
+   },
+   "music_start": 0.0,
+   "render_id": "0593700c2752457ebfa56d14d40e1981",
+   "rings": null,
+   "slug": "loop-20261229-351",
+   "song": "Stolen From Each Other - Nova Charisma",
+   "sound": "axhvsx_mp3.mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "sunset"
+  },
+  {
+   "countries": [
+    "Ukraine",
+    "Costa Rica",
+    "Madagascar",
+    "Vietnam"
+   ],
+   "created": "2026-12-29 10:09",
+   "duration": 22,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ua"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cr"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "mg"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "vn"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "41f8e599eed64c68ba6429905ae9940b",
+   "rings": null,
+   "slug": "loop-20261229-352",
+   "song": "Stolen From Each Other - Nova Charisma",
+   "sound": "axhvsx_mp3.mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "forest"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-29 10:09",
+   "duration": 61,
+   "extra": {
+    "drop_at": 29.9,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "314fc89786ad4b79b058d8edc6448d0a",
+   "rings": 3000,
+   "slug": "loop-20261229-353",
+   "song": "Way down We Go (Slowed Down Version) - KALEO",
+   "sound": "lyricstiktok_mp3 (19).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "rosegold"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-29 10:09",
+   "duration": 61,
+   "extra": {
+    "drop_at": 29.9,
+    "rings": 1000
+   },
+   "music_start": 0.0,
+   "render_id": "8abea91883b34600a42be9a83f3ce4ce",
+   "rings": 1000,
+   "slug": "loop-20261229-354",
+   "song": "Way down We Go (Slowed Down Version) - KALEO",
+   "sound": "lyricstiktok_mp3 (19).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "arctique"
+  },
+  {
+   "countries": [
+    "Brazil",
+    "Congo",
+    "Madagascar",
+    "Mexico",
+    "Switzerland",
+    "Armenia",
+    "Benin",
+    "Iceland",
+    "Germany",
+    "South Korea",
+    "Estonia",
+    "South Africa"
+   ],
+   "created": "2026-12-29 10:09",
+   "duration": 61,
+   "extra": {
+    "names": "Brazil, Congo, Madagascar, Mexico, Switzerland, Armenia, Benin, Iceland, Germany, South Korea, Estonia, South Africa"
+   },
+   "music_start": 0.0,
+   "render_id": "8e34b896faea452fa22a65616bd5f646",
+   "rings": null,
+   "slug": "loop-20261229-355",
+   "song": "Way down We Go (Slowed Down Version) - KALEO",
+   "sound": "lyricstiktok_mp3 (19).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "synthwave"
+  },
+  {
+   "countries": [
+    "Ireland",
+    "Brazil",
+    "Netherlands",
+    "Spain"
+   ],
+   "created": "2026-12-29 10:09",
+   "duration": 61,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ie"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "br"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "nl"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "es"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "d2a91221e3694285be6e813a7dc05654",
+   "rings": null,
+   "slug": "loop-20261229-356",
+   "song": "Way down We Go (Slowed Down Version) - KALEO",
+   "sound": "lyricstiktok_mp3 (19).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "candy"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-29 10:09",
+   "duration": 33,
+   "extra": {
+    "drop_at": 16.1,
+    "flow_after_drop": true,
+    "rings": 1000
+   },
+   "music_start": 0.0,
+   "render_id": "e71f8552dd5643058ce7495ffc2c4ac0",
+   "rings": 1000,
+   "slug": "loop-20261229-357",
+   "song": "Dancin (feat. Luvli) [Krono Remix] - Aaron Smith",
+   "sound": "your_personal_music_mp3 (2).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "lava"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-29 10:09",
+   "duration": 33,
+   "extra": {
+    "drop_at": 16.1,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "521523cfbd28487b85192f79d47d5105",
+   "rings": 3000,
+   "slug": "loop-20261229-358",
+   "song": "Dancin (feat. Luvli) [Krono Remix] - Aaron Smith",
+   "sound": "your_personal_music_mp3 (2).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "holo"
+  },
+  {
+   "countries": [
+    "Mexico",
+    "USA",
+    "Guinea",
+    "Indonesia",
+    "Vietnam",
+    "England",
+    "Poland",
+    "UK",
+    "Madagascar",
+    "Czechia",
+    "Switzerland",
+    "Japan"
+   ],
+   "created": "2026-12-29 10:09",
+   "duration": 33,
+   "extra": {
+    "names": "Mexico, USA, Guinea, Indonesia, Vietnam, England, Poland, UK, Madagascar, Czechia, Switzerland, Japan"
+   },
+   "music_start": 0.0,
+   "render_id": "5b59dc7f949c4df8bfcd42673054a287",
+   "rings": null,
+   "slug": "loop-20261229-359",
+   "song": "Dancin (feat. Luvli) [Krono Remix] - Aaron Smith",
+   "sound": "your_personal_music_mp3 (2).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "cosmos"
+  },
+  {
+   "countries": [
+    "Algeria",
+    "Congo",
+    "Portugal",
+    "Thailand"
+   ],
+   "created": "2026-12-29 10:09",
+   "duration": 33,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "dz"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cg"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "pt"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "th"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "6d1231f971564cbe8671c0119735d250",
+   "rings": null,
+   "slug": "loop-20261229-360",
+   "song": "Dancin (feat. Luvli) [Krono Remix] - Aaron Smith",
+   "sound": "your_personal_music_mp3 (2).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "toxique"
   }
  ]
 }

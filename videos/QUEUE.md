@@ -4,16 +4,26 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261229-350 | Rings 5000 / neon | Stolen From Each Other - Nova Charisma | RENDERING |  |
-| loop-20261229-349 | Rings 5000 / cyber | Stolen From Each Other - Nova Charisma | RENDERING |  |
-| loop-20261229-348 | Thread Clash (Czechia, Argentina, South Korea, Colombia) / lava | Unstoppable (Slowed & Reverb) - Sia & Slater | RENDERING |  |
-| loop-20261229-347 | Elimination (Romania, Austria, Algeria, Jamaica, Italy…) / rosegold | Unstoppable (Slowed & Reverb) - Sia & Slater | RENDERING |  |
-| loop-20261229-346 | Rings 5000 / aurore | Unstoppable (Slowed & Reverb) - Sia & Slater | RENDERING |  |
-| loop-20261229-345 | Rings 1000 / candy | Unstoppable (Slowed & Reverb) - Sia & Slater | RENDERING |  |
-| loop-20261229-344 | Thread Clash (Gabon, Peru, Jamaica, Mexico) / rubis | lyricstiktok_mp3 (23).mp3 | RENDERING |  |
-| loop-20261229-343 | Elimination (Canada, Greece, Argentina, France, Morocco…) / lava | lyricstiktok_mp3 (23).mp3 | RENDERING |  |
-| loop-20261229-342 | Rings 3000 / forest | lyricstiktok_mp3 (23).mp3 | RENDERING |  |
-| loop-20261229-341 | Rings 5000 / aurore | lyricstiktok_mp3 (23).mp3 | RENDERING |  |
+| loop-20261229-360 | Thread Clash (Algeria, Congo, Portugal, Thailand) / toxique | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RENDERING |  |
+| loop-20261229-359 | Elimination (Mexico, USA, Guinea, Indonesia, Vietnam…) / cosmos | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RENDERING |  |
+| loop-20261229-358 | Rings 3000 / holo | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RENDERING |  |
+| loop-20261229-357 | Rings 1000 / lava | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RENDERING |  |
+| loop-20261229-356 | Thread Clash (Ireland, Brazil, Netherlands, Spain) / candy | Way down We Go (Slowed Down Version) - KALEO | RENDERING |  |
+| loop-20261229-355 | Elimination (Brazil, Congo, Madagascar, Mexico, Switzerland…) / synthwave | Way down We Go (Slowed Down Version) - KALEO | RENDERING |  |
+| loop-20261229-354 | Rings 1000 / arctique | Way down We Go (Slowed Down Version) - KALEO | RENDERING |  |
+| loop-20261229-353 | Rings 3000 / rosegold | Way down We Go (Slowed Down Version) - KALEO | RENDERING |  |
+| loop-20261229-352 | Thread Clash (Ukraine, Costa Rica, Madagascar, Vietnam) / forest | Stolen From Each Other - Nova Charisma | RENDERING |  |
+| loop-20261229-351 | Elimination (South Korea, Nigeria, Belgium, Romania, Norway…) / sunset | Stolen From Each Other - Nova Charisma | RENDERING |  |
+| loop-20261229-350 | Rings 5000 / neon | Stolen From Each Other - Nova Charisma | READY |  |
+| loop-20261229-349 | Rings 5000 / cyber | Stolen From Each Other - Nova Charisma | READY |  |
+| loop-20261229-348 | Thread Clash (Czechia, Argentina, South Korea, Colombia) / lava | Unstoppable (Slowed & Reverb) - Sia & Slater | RETIRED |  |
+| loop-20261229-347 | Elimination (Romania, Austria, Algeria, Jamaica, Italy…) / rosegold | Unstoppable (Slowed & Reverb) - Sia & Slater | RETIRED |  |
+| loop-20261229-346 | Rings 5000 / aurore | Unstoppable (Slowed & Reverb) - Sia & Slater | READY |  |
+| loop-20261229-345 | Rings 1000 / candy | Unstoppable (Slowed & Reverb) - Sia & Slater | READY |  |
+| loop-20261229-344 | Thread Clash (Gabon, Peru, Jamaica, Mexico) / rubis | lyricstiktok_mp3 (23).mp3 | RETIRED |  |
+| loop-20261229-343 | Elimination (Canada, Greece, Argentina, France, Morocco…) / lava | lyricstiktok_mp3 (23).mp3 | RETIRED |  |
+| loop-20261229-342 | Rings 3000 / forest | lyricstiktok_mp3 (23).mp3 | READY |  |
+| loop-20261229-341 | Rings 5000 / aurore | lyricstiktok_mp3 (23).mp3 | READY |  |
 | loop-20261228-340 | Thread Clash (Armenia, South Korea, Romania, Germany) / lava | lyricstiktok_mp3 (15).mp3 | RETIRED |  |
 | loop-20261228-339 | Elimination (Netherlands, Ireland, Cameroon, Greece, France…) / cyber | lyricstiktok_mp3 (15).mp3 | RETIRED |  |
 | loop-20261228-338 | Rings 3000 / neon | lyricstiktok_mp3 (15).mp3 | READY |  |
