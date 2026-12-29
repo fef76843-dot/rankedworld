@@ -128,9 +128,9 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Countries with the most smokers (most-smokers)
 - [x] Countries with the most Winter Olympic medals (winter-olympic-medals)
 - [x] Countries with the most Paralympic gold medals (paralympic-gold-medals)
-- [ ] Countries with the most golf courses
-- [ ] Countries with the most Starbucks stores
-- [ ] Countries with the most IKEA stores
+- [~] Countries with the most golf courses (skipped: no clean ranked table; wanted ngf.org)
+- [~] Countries with the most Starbucks stores (skipped: Wikipedia counts undated and conflicting)
+- [~] Countries with the most IKEA stores (skipped: Wikipedia list URL 404)
 - [ ] Countries with the most YouTube users
 - [ ] Countries with the most smartphone users
 - [ ] Countries with the most internet users
