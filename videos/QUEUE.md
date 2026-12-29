@@ -4,16 +4,26 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261229-380 | Thread Clash (Canada, Tunisia, Morocco, India) / arctique | Rockabye - Slowed+Reverb - Kausak | RENDERING |  |
-| loop-20261229-379 | Elimination (Nigeria, Philippines, Sweden, India, Jamaica…) / lava | Rockabye - Slowed+Reverb - Kausak | RENDERING |  |
-| loop-20261229-378 | Rings 3000 / holo | Rockabye - Slowed+Reverb - Kausak | RENDERING |  |
-| loop-20261229-377 | Rings 3000 / aurore | Rockabye - Slowed+Reverb - Kausak | RENDERING |  |
-| loop-20261229-376 | Thread Clash (Germany, France, Cameroon, Indonesia) / forest | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RENDERING |  |
-| loop-20261229-375 | Elimination (Sweden, Cameroon, Belgium, Argentina, South Africa…) / cosmos | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RENDERING |  |
-| loop-20261229-374 | Rings 3000 / candy | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RENDERING |  |
-| loop-20261229-373 | Rings 3000 / glace | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RENDERING |  |
-| loop-20261229-372 | Thread Clash (Austria, Sweden, DR Congo, Senegal) / forest | lyricstiktok_mp3 (6).mp3 | RENDERING |  |
-| loop-20261229-371 | Elimination (Peru, Congo, Mexico, Brazil, India…) / cosmos | lyricstiktok_mp3 (6).mp3 | RENDERING |  |
+| loop-20261229-390 | Rings 1000 / synthwave | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RENDERING |  |
+| loop-20261229-389 | Rings 3000 / cyber | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RENDERING |  |
+| loop-20261229-388 | Thread Clash (Iceland, Denmark, Philippines, Estonia) / holo | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | RENDERING |  |
+| loop-20261229-387 | Elimination (Colombia, USA, Brazil, Argentina, DR Congo…) / rosegold | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | RENDERING |  |
+| loop-20261229-386 | Rings 3000 / lava | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | RENDERING |  |
+| loop-20261229-385 | Rings 5000 / toxique | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | RENDERING |  |
+| loop-20261229-384 | Thread Clash (Pakistan, South Africa, USA, England) / rubis | lyricstiktok_mp3 (16).mp3 | RENDERING |  |
+| loop-20261229-383 | Elimination (England, Bulgaria, Chile, Mexico, Iceland…) / forest | lyricstiktok_mp3 (16).mp3 | RENDERING |  |
+| loop-20261229-382 | Rings 3000 / holo | lyricstiktok_mp3 (16).mp3 | RENDERING |  |
+| loop-20261229-381 | Rings 3000 / sunset | lyricstiktok_mp3 (16).mp3 | RENDERING |  |
+| loop-20261229-380 | Thread Clash (Canada, Tunisia, Morocco, India) / arctique | Rockabye - Slowed+Reverb - Kausak | RETIRED |  |
+| loop-20261229-379 | Elimination (Nigeria, Philippines, Sweden, India, Jamaica…) / lava | Rockabye - Slowed+Reverb - Kausak | RETIRED |  |
+| loop-20261229-378 | Rings 3000 / holo | Rockabye - Slowed+Reverb - Kausak | READY |  |
+| loop-20261229-377 | Rings 3000 / aurore | Rockabye - Slowed+Reverb - Kausak | READY |  |
+| loop-20261229-376 | Thread Clash (Germany, France, Cameroon, Indonesia) / forest | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RETIRED |  |
+| loop-20261229-375 | Elimination (Sweden, Cameroon, Belgium, Argentina, South Africa…) / cosmos | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | RETIRED |  |
+| loop-20261229-374 | Rings 3000 / candy | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | READY |  |
+| loop-20261229-373 | Rings 3000 / glace | Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr. | READY |  |
+| loop-20261229-372 | Thread Clash (Austria, Sweden, DR Congo, Senegal) / forest | lyricstiktok_mp3 (6).mp3 | RETIRED |  |
+| loop-20261229-371 | Elimination (Peru, Congo, Mexico, Brazil, India…) / cosmos | lyricstiktok_mp3 (6).mp3 | RETIRED |  |
 | loop-20261229-370 | Rings 3000 / rubis | lyricstiktok_mp3 (6).mp3 | READY |  |
 | loop-20261229-369 | Rings 1000 / candy | lyricstiktok_mp3 (6).mp3 | READY |  |
 | loop-20261229-368 | Thread Clash (Guinea, Belgium, Ghana, Finland) / arctique | without me (slowed + reverb) - Tidiet & slowed + reverb songs | RETIRED |  |

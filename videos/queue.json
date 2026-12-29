@@ -1,7 +1,6 @@
 {
  "again": [
   "D_mp3.mp3",
-  "Lirik_Soul_mp3.mp3",
   "Music_World_mp3.mp3",
   "Song_Lyrics_mp3.mp3",
   "lyrics_4_u_mp3.mp3",
@@ -10,7 +9,6 @@
   "lyricstiktok_mp3 (12).mp3",
   "lyricstiktok_mp3 (13).mp3",
   "lyricstiktok_mp3 (17).mp3",
-  "lyricstiktok_mp3 (18).mp3",
   "lyricstiktok_mp3 (2).mp3",
   "lyricstiktok_mp3 (20).mp3",
   "lyricstiktok_mp3 (21).mp3",
@@ -64,7 +62,15 @@
   "ca",
   "tn",
   "ma",
-  "in"
+  "in",
+  "pk",
+  "za",
+  "us",
+  "eng",
+  "is",
+  "dk",
+  "ph",
+  "ee"
  ],
  "rings_only": "2026-12-06 17:55",
  "sounds": {
@@ -77,8 +83,9 @@
   "Lirik_Soul_mp3.mp3": {
    "drop": 2.9,
    "duration": 60.03,
+   "round_from": 388,
    "song": "Just Give Me a Reason (feat. Nate Ruess) - P!nk",
-   "upload_id": "51a05e3670fb4b68abc51fa64ede1392"
+   "upload_id": "97e6aa75f0cf4a92af4e027a8e5e76c1"
   },
   "Music_World_mp3.mp3": {
    "drop": 69.7,
@@ -157,6 +164,7 @@
    "drop": 16.3,
    "duration": 60.55,
    "round_from": 380,
+   "shazam_retried": true,
    "song": null,
    "upload_id": "4bd0026d366b494b9a4a3e3f2448b4f7"
   },
@@ -170,8 +178,9 @@
   "lyricstiktok_mp3 (18).mp3": {
    "drop": 13.4,
    "duration": 60.55,
+   "round_from": 384,
    "song": "Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory",
-   "upload_id": "890c973c62df4f5fbab51fc5b2b2ad3e"
+   "upload_id": "bd7b8153e6ed4825922f225a22791bbe"
   },
   "lyricstiktok_mp3 (19).mp3": {
    "drop": 29.9,
@@ -11704,12 +11713,13 @@
     "names": "Peru, Congo, Mexico, Brazil, India, Bulgaria, Belgium, Argentina, Switzerland, Italy, Spain, Guinea"
    },
    "music_start": 0.0,
+   "raw_len": 52.9,
    "render_id": "8d7ef0ff64494718b877b41e847fe6d8",
    "rings": null,
    "slug": "loop-20261229-371",
    "song": null,
    "sound": "lyricstiktok_mp3 (6).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "cosmos"
   },
@@ -11753,12 +11763,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 64.33,
    "render_id": "46658e5336a24644ba1e700967bc3154",
    "rings": null,
    "slug": "loop-20261229-372",
    "song": null,
    "sound": "lyricstiktok_mp3 (6).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "forest"
   },
@@ -11770,12 +11781,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 24.7,
    "render_id": "63956ab929c045cfbdbecfea0924d29d",
    "rings": 3000,
    "slug": "loop-20261229-373",
    "song": "Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr.",
    "sound": "your_personal_music_mp3 (3).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "glace"
   },
@@ -11787,12 +11799,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 25.57,
    "render_id": "c94e30818252448091a48e3102cfc77e",
    "rings": 3000,
    "slug": "loop-20261229-374",
    "song": "Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr.",
    "sound": "your_personal_music_mp3 (3).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "candy"
   },
@@ -11817,12 +11830,13 @@
     "names": "Sweden, Cameroon, Belgium, Argentina, South Africa, England, Poland, Lithuania, Ireland, Canada, Estonia, Vietnam"
    },
    "music_start": 0.0,
+   "raw_len": 32.75,
    "render_id": "3f69d098c4204528a172f496e4f13b49",
    "rings": null,
    "slug": "loop-20261229-375",
    "song": "Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr.",
    "sound": "your_personal_music_mp3 (3).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "cosmos"
   },
@@ -11866,12 +11880,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 27.83,
    "render_id": "42152ab1d8df4226b65650d25d0bd292",
    "rings": null,
    "slug": "loop-20261229-376",
    "song": "Just the Two of Us (feat. Bill Withers) - Grover Washington, Jr.",
    "sound": "your_personal_music_mp3 (3).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "forest"
   },
@@ -11885,12 +11900,13 @@
     "rings": 3000
    },
    "music_start": 14.3,
+   "raw_len": 47.0,
    "render_id": "02c0a5ede53646ccb24f8ba2b0b97b0d",
    "rings": 3000,
    "slug": "loop-20261229-377",
    "song": "Rockabye - Slowed+Reverb - Kausak",
    "sound": "lyricstiktok_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "aurore"
   },
@@ -11903,12 +11919,13 @@
     "rings": 3000
    },
    "music_start": 14.3,
+   "raw_len": 48.48,
    "render_id": "510ac07e8ad64648be1b6a361d007fef",
    "rings": 3000,
    "slug": "loop-20261229-378",
    "song": "Rockabye - Slowed+Reverb - Kausak",
    "sound": "lyricstiktok_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "holo"
   },
@@ -11933,12 +11950,13 @@
     "names": "Nigeria, Philippines, Sweden, India, Jamaica, Thailand, Ivory Coast, Gabon, Canada, Italy, Indonesia, Belgium"
    },
    "music_start": 0.0,
+   "raw_len": 65.37,
    "render_id": "e22c3a2fcc294df4be7761f83e701047",
    "rings": null,
    "slug": "loop-20261229-379",
    "song": "Rockabye - Slowed+Reverb - Kausak",
    "sound": "lyricstiktok_mp3.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "lava"
   },
@@ -11982,14 +12000,284 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 66.33,
    "render_id": "209fb6419f4c411cb2f61e3ac6516b96",
    "rings": null,
    "slug": "loop-20261229-380",
    "song": "Rockabye - Slowed+Reverb - Kausak",
    "sound": "lyricstiktok_mp3.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "arctique"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-29 17:10",
+   "duration": 61,
+   "extra": {
+    "drop_at": 16.3,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "905a460c6a6b4b4ca9c171542d7b1b94",
+   "rings": 3000,
+   "slug": "loop-20261229-381",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (16).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "sunset"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-29 17:10",
+   "duration": 61,
+   "extra": {
+    "drop_at": 16.3,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "b4da31fb21484958af4bdc659d497c0e",
+   "rings": 3000,
+   "slug": "loop-20261229-382",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (16).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "holo"
+  },
+  {
+   "countries": [
+    "England",
+    "Bulgaria",
+    "Chile",
+    "Mexico",
+    "Iceland",
+    "Austria",
+    "Philippines",
+    "Mali",
+    "Italy",
+    "Lithuania",
+    "Vietnam",
+    "Romania"
+   ],
+   "created": "2026-12-29 17:10",
+   "duration": 61,
+   "extra": {
+    "names": "England, Bulgaria, Chile, Mexico, Iceland, Austria, Philippines, Mali, Italy, Lithuania, Vietnam, Romania"
+   },
+   "music_start": 0.0,
+   "render_id": "271e198e410647338dfda51f6c956df8",
+   "rings": null,
+   "slug": "loop-20261229-383",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (16).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "forest"
+  },
+  {
+   "countries": [
+    "Pakistan",
+    "South Africa",
+    "USA",
+    "England"
+   ],
+   "created": "2026-12-29 17:10",
+   "duration": 61,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "pk"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "za"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "us"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "eng"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "28085012142249409e47231a29d15e35",
+   "rings": null,
+   "slug": "loop-20261229-384",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (16).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "rubis"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-29 17:10",
+   "duration": 61,
+   "extra": {
+    "drop_at": 13.4,
+    "flow_after_drop": true,
+    "rings": 5000
+   },
+   "music_start": 0.0,
+   "render_id": "67f653f2aedb4a49ad6e767020140d42",
+   "rings": 5000,
+   "slug": "loop-20261229-385",
+   "song": "Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory",
+   "sound": "lyricstiktok_mp3 (18).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "toxique"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-29 17:10",
+   "duration": 61,
+   "extra": {
+    "drop_at": 13.4,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "4a24144cc6604567ac7a0841162b2750",
+   "rings": 3000,
+   "slug": "loop-20261229-386",
+   "song": "Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory",
+   "sound": "lyricstiktok_mp3 (18).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "lava"
+  },
+  {
+   "countries": [
+    "Colombia",
+    "USA",
+    "Brazil",
+    "Argentina",
+    "DR Congo",
+    "Costa Rica",
+    "Norway",
+    "Ghana",
+    "South Korea",
+    "Algeria",
+    "UK",
+    "Guinea"
+   ],
+   "created": "2026-12-29 17:10",
+   "duration": 61,
+   "extra": {
+    "names": "Colombia, USA, Brazil, Argentina, DR Congo, Costa Rica, Norway, Ghana, South Korea, Algeria, UK, Guinea"
+   },
+   "music_start": 0.0,
+   "render_id": "b792c71f6f264581b724340863fdc4de",
+   "rings": null,
+   "slug": "loop-20261229-387",
+   "song": "Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory",
+   "sound": "lyricstiktok_mp3 (18).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "rosegold"
+  },
+  {
+   "countries": [
+    "Iceland",
+    "Denmark",
+    "Philippines",
+    "Estonia"
+   ],
+   "created": "2026-12-29 17:10",
+   "duration": 61,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "is"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "dk"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ph"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ee"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "d000923496ee47deb3fac8eac2e38313",
+   "rings": null,
+   "slug": "loop-20261229-388",
+   "song": "Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory",
+   "sound": "lyricstiktok_mp3 (18).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "holo"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-29 17:10",
+   "duration": 60,
+   "extra": {
+    "drop_at": 2.9,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "7038064e9e454c9ea91208b8541459bc",
+   "rings": 3000,
+   "slug": "loop-20261229-389",
+   "song": "Just Give Me a Reason (feat. Nate Ruess) - P!nk",
+   "sound": "Lirik_Soul_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "cyber"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-29 17:10",
+   "duration": 60,
+   "extra": {
+    "drop_at": 2.9,
+    "rings": 1000
+   },
+   "music_start": 0.0,
+   "render_id": "74c2b748ca894d92a912fc83713ac7cd",
+   "rings": 1000,
+   "slug": "loop-20261229-390",
+   "song": "Just Give Me a Reason (feat. Nate Ruess) - P!nk",
+   "sound": "Lirik_Soul_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "synthwave"
   }
  ]
 }

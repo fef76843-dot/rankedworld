@@ -299,3 +299,4 @@
 | 2026-12-29 13:14 | - | fill | - | submitted 10; harvested 10; stopped_by 429 (10 in progress); waiting_for_drop 2 |
 | 2026-12-29 15:10 | loop-20261228-273 | Rings/lava/♪ Crave You - Flight Facilities | v_inbox_file~v2.7724741898681976862 | draft ok; length 47.0s; harvested 10 |
 | 2026-12-29 15:12 | loop-20261203-045 | D/Rings/♪ Just Give Me a Reason - P!nk | v_inbox_file~v2.7724742566314313758 | draft ok |
+| 17:16 | - | fill | - | submitted 0 (10 in progress cap); harvested 10; stopped_by 429 in-progress cap; waiting_for_drop 2 |
