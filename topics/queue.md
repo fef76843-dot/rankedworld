@@ -127,7 +127,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [~] Countries with the lowest obesity rates (skipped: same dubious WHO table)
 - [x] Countries with the most smokers (most-smokers)
 - [x] Countries with the most Winter Olympic medals (winter-olympic-medals)
-- [ ] Countries with the most Paralympic medals
+- [x] Countries with the most Paralympic gold medals (paralympic-gold-medals)
 - [ ] Countries with the most golf courses
 - [ ] Countries with the most Starbucks stores
 - [ ] Countries with the most IKEA stores

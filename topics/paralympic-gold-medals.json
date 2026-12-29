@@ -1,0 +1,198 @@
+{
+ "title_card": {
+  "text": "🏅 TOP 29 COUNTRIES WITH THE MOST PARALYMPIC GOLD MEDALS 🥇",
+  "mascot": "♿"
+ },
+ "chart": {
+  "headline": "Top 29 [countries] with the most Paralympic gold medals",
+  "subtitle": "All-time gold medals, Summer + Winter, 1960–2026",
+  "intro": "",
+  "note": "**Did you know?** The USA has won 2,745 Paralympic medals in total, the most of any country. Defunct West Germany (354 golds) is left out."
+ },
+ "badge": "flag",
+ "source": "Wikipedia, All-time Paralympic Games medal table (combined, 1960–2026; IPC data)",
+ "caption": "The countries that dominate the Paralympics 🏅 Is yours on the list? 👇",
+ "extra_hashtags": [
+  "#paralympics",
+  "#paralympic",
+  "#sports",
+  "#gold",
+  "#olympics"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "United States",
+   "code": "US",
+   "value": "974"
+  },
+  {
+   "rank": 2,
+   "name": "Great Britain",
+   "code": "GB",
+   "value": "721"
+  },
+  {
+   "rank": 3,
+   "name": "China",
+   "code": "CN",
+   "value": "663"
+  },
+  {
+   "rank": 4,
+   "name": "Canada",
+   "code": "CA",
+   "value": "472"
+  },
+  {
+   "rank": 5,
+   "name": "France",
+   "code": "FR",
+   "value": "450"
+  },
+  {
+   "rank": 6,
+   "name": "Australia",
+   "code": "AU",
+   "value": "419"
+  },
+  {
+   "rank": 7,
+   "name": "Netherlands",
+   "code": "NL",
+   "value": "337"
+  },
+  {
+   "rank": 8,
+   "name": "Germany",
+   "code": "DE",
+   "value": "320"
+  },
+  {
+   "rank": 9,
+   "name": "Poland",
+   "code": "PL",
+   "value": "288"
+  },
+  {
+   "rank": 10,
+   "name": "Sweden",
+   "code": "SE",
+   "value": "266"
+  },
+  {
+   "rank": 11,
+   "name": "Norway",
+   "code": "NO",
+   "value": "259"
+  },
+  {
+   "rank": 12,
+   "name": "Spain",
+   "code": "ES",
+   "value": "241"
+  },
+  {
+   "rank": 13,
+   "name": "Austria",
+   "code": "AT",
+   "value": "229"
+  },
+  {
+   "rank": 14,
+   "name": "Italy",
+   "code": "IT",
+   "value": "214"
+  },
+  {
+   "rank": 15,
+   "name": "Ukraine",
+   "code": "UA",
+   "value": "212"
+  },
+  {
+   "rank": 16,
+   "name": "Russia",
+   "code": "RU",
+   "value": "183"
+  },
+  {
+   "rank": 17,
+   "name": "Japan",
+   "code": "JP",
+   "value": "168"
+  },
+  {
+   "rank": 18,
+   "name": "Switzerland",
+   "code": "CH",
+   "value": "156"
+  },
+  {
+   "rank": 19,
+   "name": "Finland",
+   "code": "FI",
+   "value": "155"
+  },
+  {
+   "rank": 20,
+   "name": "South Korea",
+   "code": "KR",
+   "value": "137"
+  },
+  {
+   "rank": 21,
+   "name": "Brazil",
+   "code": "BR",
+   "value": "135"
+  },
+  {
+   "rank": 22,
+   "name": "Israel",
+   "code": "IL",
+   "value": "133"
+  },
+  {
+   "rank": 23,
+   "name": "South Africa",
+   "code": "ZA",
+   "value": "123"
+  },
+  {
+   "rank": 24,
+   "name": "Mexico",
+   "code": "MX",
+   "value": "107"
+  },
+  {
+   "rank": 25,
+   "name": "Denmark",
+   "code": "DK",
+   "value": "106"
+  },
+  {
+   "rank": 26,
+   "name": "New Zealand",
+   "code": "NZ",
+   "value": "98"
+  },
+  {
+   "rank": 27,
+   "name": "Belgium",
+   "code": "BE",
+   "value": "95"
+  },
+  {
+   "rank": 28,
+   "name": "Iran",
+   "code": "IR",
+   "value": "75"
+  },
+  {
+   "rank": 29,
+   "name": "Ireland",
+   "code": "IE",
+   "value": "71"
+  }
+ ]
+}
