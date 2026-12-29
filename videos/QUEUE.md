@@ -4,16 +4,16 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261229-400 | Thread Clash (Romania, Armenia, Bulgaria, Greece) / cosmos | All I Want for Christmas Is You - Mariah Carey | RENDERING |  |
-| loop-20261229-399 | Elimination (Sweden, Argentina, Senegal, DR Congo, Gabon…) / cyber | All I Want for Christmas Is You - Mariah Carey | RENDERING |  |
-| loop-20261229-398 | Rings 3000 / arctique | All I Want for Christmas Is You - Mariah Carey | RENDERING |  |
-| loop-20261229-397 | Rings 1000 / toxique | All I Want for Christmas Is You - Mariah Carey | RENDERING |  |
-| loop-20261229-396 | Thread Clash (China, Norway, Japan, Switzerland) / aurore | Snowman - Sia | RENDERING |  |
-| loop-20261229-395 | Elimination (USA, Ivory Coast, Pakistan, Iceland, Senegal…) / synthwave | Snowman - Sia | RENDERING |  |
-| loop-20261229-394 | Rings 3000 / sunset | Snowman - Sia | RENDERING |  |
-| loop-20261229-393 | Rings 3000 / candy | Snowman - Sia | RENDERING |  |
-| loop-20261229-392 | Thread Clash (Benin, Bangladesh, Lithuania, Ivory Coast) / sunset | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RENDERING |  |
-| loop-20261229-391 | Elimination (Tunisia, Iceland, Finland, Hungary, Jamaica…) / amethyste | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RENDERING |  |
+| loop-20261229-400 | Thread Clash (Romania, Armenia, Bulgaria, Greece) / cosmos | All I Want for Christmas Is You - Mariah Carey | RETIRED |  |
+| loop-20261229-399 | Elimination (Sweden, Argentina, Senegal, DR Congo, Gabon…) / cyber | All I Want for Christmas Is You - Mariah Carey | RETIRED |  |
+| loop-20261229-398 | Rings 3000 / arctique | All I Want for Christmas Is You - Mariah Carey | READY |  |
+| loop-20261229-397 | Rings 1000 / toxique | All I Want for Christmas Is You - Mariah Carey | READY |  |
+| loop-20261229-396 | Thread Clash (China, Norway, Japan, Switzerland) / aurore | Snowman - Sia | RETIRED |  |
+| loop-20261229-395 | Elimination (USA, Ivory Coast, Pakistan, Iceland, Senegal…) / synthwave | Snowman - Sia | RETIRED |  |
+| loop-20261229-394 | Rings 3000 / sunset | Snowman - Sia | READY |  |
+| loop-20261229-393 | Rings 3000 / candy | Snowman - Sia | READY |  |
+| loop-20261229-392 | Thread Clash (Benin, Bangladesh, Lithuania, Ivory Coast) / sunset | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RETIRED |  |
+| loop-20261229-391 | Elimination (Tunisia, Iceland, Finland, Hungary, Jamaica…) / amethyste | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RETIRED |  |
 | loop-20261229-390 | Rings 1000 / synthwave | Just Give Me a Reason (feat. Nate Ruess) - P!nk | READY |  |
 | loop-20261229-389 | Rings 3000 / cyber | Just Give Me a Reason (feat. Nate Ruess) - P!nk | READY |  |
 | loop-20261229-388 | Thread Clash (Iceland, Denmark, Philippines, Estonia) / holo | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | RETIRED |  |

@@ -12330,12 +12330,13 @@
     "names": "Tunisia, Iceland, Finland, Hungary, Jamaica, Ireland, India, Benin, Algeria, Senegal, Costa Rica, Estonia"
    },
    "music_start": 0.0,
+   "raw_len": 55.85,
    "render_id": "8cdb6951b222464c9dc0e6ce1aee0421",
    "rings": null,
    "slug": "loop-20261229-391",
    "song": "Just Give Me a Reason (feat. Nate Ruess) - P!nk",
    "sound": "Lirik_Soul_mp3.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "amethyste"
   },
@@ -12379,12 +12380,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 64.52,
    "render_id": "0c931d700b2a492882249a319dad2e11",
    "rings": null,
    "slug": "loop-20261229-392",
    "song": "Just Give Me a Reason (feat. Nate Ruess) - P!nk",
    "sound": "Lirik_Soul_mp3.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "sunset"
   },
@@ -12398,12 +12400,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 39.8,
    "render_id": "f925d6c1a0f445b697335c5ffd7e6095",
    "rings": 3000,
    "slug": "loop-20261229-393",
    "song": "Snowman - Sia",
    "sound": "D_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "candy"
   },
@@ -12416,12 +12419,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 65.78,
    "render_id": "cad6d4fb87184e9190c159b85fbe26bf",
    "rings": 3000,
    "slug": "loop-20261229-394",
    "song": "Snowman - Sia",
    "sound": "D_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "sunset"
   },
@@ -12446,12 +12450,13 @@
     "names": "USA, Ivory Coast, Pakistan, Iceland, Senegal, Guinea, South Korea, UK, Jamaica, China, Romania, Philippines"
    },
    "music_start": 0.0,
+   "raw_len": 47.35,
    "render_id": "97fb3538665f41778afce7a94c4537c9",
    "rings": null,
    "slug": "loop-20261229-395",
    "song": "Snowman - Sia",
    "sound": "D_mp3.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "synthwave"
   },
@@ -12495,12 +12500,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 67.53,
    "render_id": "8b43c6fce46b4efea4653a5b687cfa45",
    "rings": null,
    "slug": "loop-20261229-396",
    "song": "Snowman - Sia",
    "sound": "D_mp3.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "aurore"
   },
@@ -12514,12 +12520,13 @@
     "rings": 1000
    },
    "music_start": 0.0,
+   "raw_len": 37.12,
    "render_id": "ed0b1c904286494683996c78bcac57de",
    "rings": 1000,
    "slug": "loop-20261229-397",
    "song": "All I Want for Christmas Is You - Mariah Carey",
    "sound": "your_personal_music_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "toxique"
   },
@@ -12532,12 +12539,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 53.63,
    "render_id": "231e7141d90d42bf92163fb834fa3576",
    "rings": 3000,
    "slug": "loop-20261229-398",
    "song": "All I Want for Christmas Is You - Mariah Carey",
    "sound": "your_personal_music_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "arctique"
   },
@@ -12562,12 +12570,13 @@
     "names": "Sweden, Argentina, Senegal, DR Congo, Gabon, Costa Rica, Germany, Iceland, Denmark, Portugal, Belgium, Norway"
    },
    "music_start": 0.0,
+   "raw_len": 43.5,
    "render_id": "3b15f2c0526d4a1b867e240ffe4a65fa",
    "rings": null,
    "slug": "loop-20261229-399",
    "song": "All I Want for Christmas Is You - Mariah Carey",
    "sound": "your_personal_music_mp3.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "cyber"
   },
@@ -12611,12 +12620,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 46.67,
    "render_id": "3c4acafc93cb4ba3a29945c083f83b50",
    "rings": null,
    "slug": "loop-20261229-400",
    "song": "All I Want for Christmas Is You - Mariah Carey",
    "sound": "your_personal_music_mp3.mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "cosmos"
   }
