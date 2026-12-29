@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "▶️ TOP 30 COUNTRIES WITH THE MOST YOUTUBE USERS 📱",
+  "mascot": "▶️"
+ },
+ "chart": {
+  "headline": "Top 30 [countries with the most YouTube users]",
+  "subtitle": "YouTube ad-reach audience, 2025",
+  "intro": "",
+  "note": "**Did you know?** India has about 491 million YouTube users, nearly twice as many as the United States (253M). Figures are ad-reach estimates."
+ },
+ "badge": "flag",
+ "source": "DataReportal / Google ad reach (2025) via World Population Review",
+ "caption": "Which country watches the most YouTube? ▶️ Is yours in the top 30? 👇",
+ "extra_hashtags": [
+  "#youtube",
+  "#youtubers",
+  "#socialmedia",
+  "#technology",
+  "#countries"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "India",
+   "code": "IN",
+   "value": "491M"
+  },
+  {
+   "rank": 2,
+   "name": "United States",
+   "code": "US",
+   "value": "253M"
+  },
+  {
+   "rank": 3,
+   "name": "Brazil",
+   "code": "BR",
+   "value": "144M"
+  },
+  {
+   "rank": 4,
+   "name": "Indonesia",
+   "code": "ID",
+   "value": "143M"
+  },
+  {
+   "rank": 5,
+   "name": "Mexico",
+   "code": "MX",
+   "value": "83.6M"
+  },
+  {
+   "rank": 6,
+   "name": "Japan",
+   "code": "JP",
+   "value": "78.7M"
+  },
+  {
+   "rank": 7,
+   "name": "Germany",
+   "code": "DE",
+   "value": "65.5M"
+  },
+  {
+   "rank": 8,
+   "name": "Vietnam",
+   "code": "VN",
+   "value": "62.3M"
+  },
+  {
+   "rank": 9,
+   "name": "Philippines",
+   "code": "PH",
+   "value": "57.7M"
+  },
+  {
+   "rank": 10,
+   "name": "Turkey",
+   "code": "TR",
+   "value": "57.5M"
+  },
+  {
+   "rank": 11,
+   "name": "Pakistan",
+   "code": "PK",
+   "value": "55.9M"
+  },
+  {
+   "rank": 12,
+   "name": "United Kingdom",
+   "code": "GB",
+   "value": "54.8M"
+  },
+  {
+   "rank": 13,
+   "name": "Egypt",
+   "code": "EG",
+   "value": "50.7M"
+  },
+  {
+   "rank": 14,
+   "name": "France",
+   "code": "FR",
+   "value": "50.4M"
+  },
+  {
+   "rank": 15,
+   "name": "Thailand",
+   "code": "TH",
+   "value": "47.6M"
+  },
+  {
+   "rank": 16,
+   "name": "Bangladesh",
+   "code": "BD",
+   "value": "44.6M"
+  },
+  {
+   "rank": 17,
+   "name": "South Korea",
+   "code": "KR",
+   "value": "43.4M"
+  },
+  {
+   "rank": 18,
+   "name": "Italy",
+   "code": "IT",
+   "value": "42.2M"
+  },
+  {
+   "rank": 19,
+   "name": "Spain",
+   "code": "ES",
+   "value": "39.7M"
+  },
+  {
+   "rank": 20,
+   "name": "Argentina",
+   "code": "AR",
+   "value": "32.2M"
+  },
+  {
+   "rank": 21,
+   "name": "Canada",
+   "code": "CA",
+   "value": "31.7M"
+  },
+  {
+   "rank": 22,
+   "name": "Colombia",
+   "code": "CO",
+   "value": "30.6M"
+  },
+  {
+   "rank": 23,
+   "name": "Poland",
+   "code": "PL",
+   "value": "29M"
+  },
+  {
+   "rank": 24,
+   "name": "Saudi Arabia",
+   "code": "SA",
+   "value": "27.2M"
+  },
+  {
+   "rank": 25,
+   "name": "Nigeria",
+   "code": "NG",
+   "value": "27M"
+  },
+  {
+   "rank": 26,
+   "name": "South Africa",
+   "code": "ZA",
+   "value": "25.3M"
+  },
+  {
+   "rank": 27,
+   "name": "Malaysia",
+   "code": "MY",
+   "value": "25.1M"
+  },
+  {
+   "rank": 28,
+   "name": "Iraq",
+   "code": "IQ",
+   "value": "22.3M"
+  },
+  {
+   "rank": 29,
+   "name": "Ukraine",
+   "code": "UA",
+   "value": "21.6M"
+  },
+  {
+   "rank": 30,
+   "name": "Algeria",
+   "code": "DZ",
+   "value": "21.1M"
+  }
+ ]
+}

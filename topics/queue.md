@@ -131,7 +131,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [~] Countries with the most golf courses (skipped: no clean ranked table; wanted ngf.org)
 - [~] Countries with the most Starbucks stores (skipped: Wikipedia counts undated and conflicting)
 - [~] Countries with the most IKEA stores (skipped: Wikipedia list URL 404)
-- [ ] Countries with the most YouTube users
+- [x] Countries with the most YouTube users (youtube-users)
 - [ ] Countries with the most smartphone users
 - [ ] Countries with the most internet users
 - [ ] Countries with the slowest internet
