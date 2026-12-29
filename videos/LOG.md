@@ -300,3 +300,5 @@
 | 2026-12-29 15:10 | loop-20261228-273 | Rings/lava/♪ Crave You - Flight Facilities | v_inbox_file~v2.7724741898681976862 | draft ok; length 47.0s; harvested 10 |
 | 2026-12-29 15:12 | loop-20261203-045 | D/Rings/♪ Just Give Me a Reason - P!nk | v_inbox_file~v2.7724742566314313758 | draft ok |
 | 17:16 | - | fill | - | submitted 0 (10 in progress cap); harvested 10; stopped_by 429 in-progress cap; waiting_for_drop 2 |
+| 2026-12-29 19:09 | loop-20261228-277 | Rings/amethyste/♪ Like That - Doja Cat | v_inbox_file~v2.7724803935730436126 | draft ok; length 26.6s; harvested 10; re-login done; waiting_for_drop 2 |
+| 2026-12-29 19:09 | loop-20261228-267 | D/Elimination/♪ NO - Meghan Trainor | v_inbox_file~v2.7724803960212850702 | draft ok |

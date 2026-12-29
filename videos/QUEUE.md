@@ -4,16 +4,26 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
-| loop-20261229-390 | Rings 1000 / synthwave | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RENDERING |  |
-| loop-20261229-389 | Rings 3000 / cyber | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RENDERING |  |
-| loop-20261229-388 | Thread Clash (Iceland, Denmark, Philippines, Estonia) / holo | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | RENDERING |  |
-| loop-20261229-387 | Elimination (Colombia, USA, Brazil, Argentina, DR Congo…) / rosegold | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | RENDERING |  |
-| loop-20261229-386 | Rings 3000 / lava | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | RENDERING |  |
-| loop-20261229-385 | Rings 5000 / toxique | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | RENDERING |  |
-| loop-20261229-384 | Thread Clash (Pakistan, South Africa, USA, England) / rubis | lyricstiktok_mp3 (16).mp3 | RENDERING |  |
-| loop-20261229-383 | Elimination (England, Bulgaria, Chile, Mexico, Iceland…) / forest | lyricstiktok_mp3 (16).mp3 | RENDERING |  |
-| loop-20261229-382 | Rings 3000 / holo | lyricstiktok_mp3 (16).mp3 | RENDERING |  |
-| loop-20261229-381 | Rings 3000 / sunset | lyricstiktok_mp3 (16).mp3 | RENDERING |  |
+| loop-20261229-400 | Thread Clash (Romania, Armenia, Bulgaria, Greece) / cosmos | All I Want for Christmas Is You - Mariah Carey | RENDERING |  |
+| loop-20261229-399 | Elimination (Sweden, Argentina, Senegal, DR Congo, Gabon…) / cyber | All I Want for Christmas Is You - Mariah Carey | RENDERING |  |
+| loop-20261229-398 | Rings 3000 / arctique | All I Want for Christmas Is You - Mariah Carey | RENDERING |  |
+| loop-20261229-397 | Rings 1000 / toxique | All I Want for Christmas Is You - Mariah Carey | RENDERING |  |
+| loop-20261229-396 | Thread Clash (China, Norway, Japan, Switzerland) / aurore | Snowman - Sia | RENDERING |  |
+| loop-20261229-395 | Elimination (USA, Ivory Coast, Pakistan, Iceland, Senegal…) / synthwave | Snowman - Sia | RENDERING |  |
+| loop-20261229-394 | Rings 3000 / sunset | Snowman - Sia | RENDERING |  |
+| loop-20261229-393 | Rings 3000 / candy | Snowman - Sia | RENDERING |  |
+| loop-20261229-392 | Thread Clash (Benin, Bangladesh, Lithuania, Ivory Coast) / sunset | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RENDERING |  |
+| loop-20261229-391 | Elimination (Tunisia, Iceland, Finland, Hungary, Jamaica…) / amethyste | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RENDERING |  |
+| loop-20261229-390 | Rings 1000 / synthwave | Just Give Me a Reason (feat. Nate Ruess) - P!nk | READY |  |
+| loop-20261229-389 | Rings 3000 / cyber | Just Give Me a Reason (feat. Nate Ruess) - P!nk | READY |  |
+| loop-20261229-388 | Thread Clash (Iceland, Denmark, Philippines, Estonia) / holo | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | RETIRED |  |
+| loop-20261229-387 | Elimination (Colombia, USA, Brazil, Argentina, DR Congo…) / rosegold | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | RETIRED |  |
+| loop-20261229-386 | Rings 3000 / lava | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | READY |  |
+| loop-20261229-385 | Rings 5000 / toxique | Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory | READY |  |
+| loop-20261229-384 | Thread Clash (Pakistan, South Africa, USA, England) / rubis | lyricstiktok_mp3 (16).mp3 | RETIRED |  |
+| loop-20261229-383 | Elimination (England, Bulgaria, Chile, Mexico, Iceland…) / forest | lyricstiktok_mp3 (16).mp3 | RETIRED |  |
+| loop-20261229-382 | Rings 3000 / holo | lyricstiktok_mp3 (16).mp3 | READY |  |
+| loop-20261229-381 | Rings 3000 / sunset | lyricstiktok_mp3 (16).mp3 | READY |  |
 | loop-20261229-380 | Thread Clash (Canada, Tunisia, Morocco, India) / arctique | Rockabye - Slowed+Reverb - Kausak | RETIRED |  |
 | loop-20261229-379 | Elimination (Nigeria, Philippines, Sweden, India, Jamaica…) / lava | Rockabye - Slowed+Reverb - Kausak | RETIRED |  |
 | loop-20261229-378 | Rings 3000 / holo | Rockabye - Slowed+Reverb - Kausak | READY |  |
@@ -117,7 +127,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261228-280 | Thread Clash (Spain, Costa Rica, Chile, Madagascar) / synthwave | Like That (feat. Gucci Mane) - Doja Cat | RETIRED |  |
 | loop-20261228-279 | Elimination (Estonia, Congo, Ivory Coast, Romania, Pakistan…) / sunset | Like That (feat. Gucci Mane) - Doja Cat | RETIRED |  |
 | loop-20261228-278 | Rings 1000 / cosmos | Like That (feat. Gucci Mane) - Doja Cat | READY |  |
-| loop-20261228-277 | Rings 1000 / amethyste | Like That (feat. Gucci Mane) - Doja Cat | READY |  |
+| loop-20261228-277 | Rings 1000 / amethyste | Like That (feat. Gucci Mane) - Doja Cat | UPLOADED | 2026-12-29 19:04 |
 | loop-20261228-276 | Thread Clash (Chile, Czechia, Argentina, Mexico) / rosegold | Crave You (feat. Giselle) - Flight Facilities | RETIRED |  |
 | loop-20261228-275 | Elimination (Ireland, Bangladesh, Ukraine, England, Finland…) / sunset | Crave You (feat. Giselle) - Flight Facilities | RETIRED |  |
 | loop-20261228-274 | Rings 3000 / neon | Crave You (feat. Giselle) - Flight Facilities | READY |  |
@@ -127,7 +137,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261228-270 | Rings 3000 / glace | Cheap Thrills (feat. Sean Paul) - Sia | READY |  |
 | loop-20261228-269 | Rings 1000 / sunset | Cheap Thrills (feat. Sean Paul) - Sia | UPLOADED | 2026-12-29 01:05 |
 | loop-20261228-268 | Thread Clash (Ivory Coast, Mali, UK, Austria) / candy | NO - Meghan Trainor | RETIRED |  |
-| loop-20261228-267 | Elimination (Thailand, France, Benin, Sweden, Estonia…) / amethyste | NO - Meghan Trainor | RETIRED |  |
+| loop-20261228-267 | Elimination (Thailand, France, Benin, Sweden, Estonia…) / amethyste | NO - Meghan Trainor | UPLOADED | 2026-12-29 19:04 |
 | loop-20261228-266 | Rings 3000 / lava | NO - Meghan Trainor | READY |  |
 | loop-20261228-265 | Rings 3000 / holo | NO - Meghan Trainor | UPLOADED | 2026-12-28 19:05 |
 | loop-20261228-264 | Thread Clash (Ghana, England, Gabon, Ukraine) / amethyste | ssstik.io_1798435668598.mp3 | UPLOADED | 2026-12-28 19:05 |

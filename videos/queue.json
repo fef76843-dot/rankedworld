@@ -1,9 +1,7 @@
 {
  "again": [
-  "D_mp3.mp3",
   "Music_World_mp3.mp3",
   "Song_Lyrics_mp3.mp3",
-  "lyrics_4_u_mp3.mp3",
   "lyricstiktok_mp3 (1).mp3",
   "lyricstiktok_mp3 (10).mp3",
   "lyricstiktok_mp3 (12).mp3",
@@ -18,8 +16,7 @@
   "lyricstiktok_mp3 (9).mp3",
   "shotpill_mp3.mp3",
   "tiktok_mp3 (1).mp3",
-  "your_personal_music_mp3 (4).mp3",
-  "your_personal_music_mp3.mp3"
+  "your_personal_music_mp3 (4).mp3"
  ],
  "drops_v2": "2026-12-05 18:06",
  "flags_used": [
@@ -70,15 +67,28 @@
   "is",
   "dk",
   "ph",
-  "ee"
+  "ee",
+  "bj",
+  "bd",
+  "lt",
+  "ci",
+  "cn",
+  "no",
+  "jp",
+  "ch",
+  "ro",
+  "am",
+  "bg",
+  "gr"
  ],
  "rings_only": "2026-12-06 17:55",
  "sounds": {
   "D_mp3.mp3": {
    "drop": 13.9,
    "duration": 60.03,
-   "song": "平日の喧騒 - Anna marie izquierdo",
-   "upload_id": "a0ffda13d2994363b25214f461f661cf"
+   "round_from": 392,
+   "song": "Snowman - Sia",
+   "upload_id": "e444eb3893174539beff8d6be17db902"
   },
   "Lirik_Soul_mp3.mp3": {
    "drop": 2.9,
@@ -109,9 +119,10 @@
   "lyrics_4_u_mp3.mp3": {
    "drop": 17.2,
    "duration": 33.52,
-   "hc_deleted": 404,
+   "hc_deleted": 200,
+   "round_from": 400,
    "song": "prom dress - mxmtoon",
-   "upload_id": "7eacbe75cf064610bffc1a820aaf2748"
+   "upload_id": "69015a2ab59c4e84bb38f67e9b00cefa"
   },
   "lyricstiktok_mp3 (1).mp3": {
    "drop": 25.7,
@@ -434,8 +445,9 @@
   "your_personal_music_mp3.mp3": {
    "drop": 26.7,
    "duration": 42.5,
+   "round_from": 396,
    "song": "All I Want for Christmas Is You - Mariah Carey",
-   "upload_id": "3c2da3f5bb6f48f9a3bf4dff7d35e335"
+   "upload_id": "bcc04336a00c4ac5817b18602e09bc62"
   }
  },
  "sounds_v1": {
@@ -8588,13 +8600,17 @@
     "names": "Thailand, France, Benin, Sweden, Estonia, Nigeria, Guinea, Cameroon, Spain, Belgium, Czechia, Portugal"
    },
    "music_start": 0.0,
+   "pool": "old",
+   "posted_at": "2026-12-29 19:04",
+   "posted_day": "2026-12-29",
+   "publish_id": "v_inbox_file~v2.7724803960212850702",
    "raw_len": 49.2,
    "render_id": "3ea42ce7379e4d94b1415d3ea868ce8c",
    "rings": null,
    "slug": "loop-20261228-267",
    "song": "NO - Meghan Trainor",
    "sound": "ssstik.io_1798435846582.mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "elimination",
    "theme": "amethyste"
   },
@@ -8906,13 +8922,17 @@
     "rings": 1000
    },
    "music_start": 0.0,
+   "pool": "main",
+   "posted_at": "2026-12-29 19:04",
+   "posted_day": "2026-12-29",
+   "publish_id": "v_inbox_file~v2.7724803935730436126",
    "raw_len": 26.6,
    "render_id": "529dadaba8924058afde43433b0de377",
    "rings": 1000,
    "slug": "loop-20261228-277",
    "song": "Like That (feat. Gucci Mane) - Doja Cat",
    "sound": "ssstik.io_1798435642157.mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "amethyste"
   },
@@ -12020,12 +12040,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 43.4,
    "render_id": "905a460c6a6b4b4ca9c171542d7b1b94",
    "rings": 3000,
    "slug": "loop-20261229-381",
    "song": null,
    "sound": "lyricstiktok_mp3 (16).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "sunset"
   },
@@ -12038,12 +12059,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 68.13,
    "render_id": "b4da31fb21484958af4bdc659d497c0e",
    "rings": 3000,
    "slug": "loop-20261229-382",
    "song": null,
    "sound": "lyricstiktok_mp3 (16).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "holo"
   },
@@ -12068,12 +12090,13 @@
     "names": "England, Bulgaria, Chile, Mexico, Iceland, Austria, Philippines, Mali, Italy, Lithuania, Vietnam, Romania"
    },
    "music_start": 0.0,
+   "raw_len": 52.37,
    "render_id": "271e198e410647338dfda51f6c956df8",
    "rings": null,
    "slug": "loop-20261229-383",
    "song": null,
    "sound": "lyricstiktok_mp3 (16).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "forest"
   },
@@ -12117,12 +12140,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 66.03,
    "render_id": "28085012142249409e47231a29d15e35",
    "rings": null,
    "slug": "loop-20261229-384",
    "song": null,
    "sound": "lyricstiktok_mp3 (16).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "rubis"
   },
@@ -12136,12 +12160,13 @@
     "rings": 5000
    },
    "music_start": 0.0,
+   "raw_len": 56.5,
    "render_id": "67f653f2aedb4a49ad6e767020140d42",
    "rings": 5000,
    "slug": "loop-20261229-385",
    "song": "Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory",
    "sound": "lyricstiktok_mp3 (18).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "toxique"
   },
@@ -12154,12 +12179,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 73.87,
    "render_id": "4a24144cc6604567ac7a0841162b2750",
    "rings": 3000,
    "slug": "loop-20261229-386",
    "song": "Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory",
    "sound": "lyricstiktok_mp3 (18).mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "lava"
   },
@@ -12184,12 +12210,13 @@
     "names": "Colombia, USA, Brazil, Argentina, DR Congo, Costa Rica, Norway, Ghana, South Korea, Algeria, UK, Guinea"
    },
    "music_start": 0.0,
+   "raw_len": 43.3,
    "render_id": "b792c71f6f264581b724340863fdc4de",
    "rings": null,
    "slug": "loop-20261229-387",
    "song": "Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory",
    "sound": "lyricstiktok_mp3 (18).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "elimination",
    "theme": "rosegold"
   },
@@ -12233,12 +12260,13 @@
     "slow_motion": "strong"
    },
    "music_start": 0.0,
+   "raw_len": 66.07,
    "render_id": "d000923496ee47deb3fac8eac2e38313",
    "rings": null,
    "slug": "loop-20261229-388",
    "song": "Gangster Paradise (Slowed+Reverb) [Remix] - Music Factory",
    "sound": "lyricstiktok_mp3 (18).mp3",
-   "status": "rendering",
+   "status": "retired",
    "template": "threadclash",
    "theme": "holo"
   },
@@ -12252,12 +12280,13 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "raw_len": 30.48,
    "render_id": "7038064e9e454c9ea91208b8541459bc",
    "rings": 3000,
    "slug": "loop-20261229-389",
    "song": "Just Give Me a Reason (feat. Nate Ruess) - P!nk",
    "sound": "Lirik_Soul_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "cyber"
   },
@@ -12270,14 +12299,326 @@
     "rings": 1000
    },
    "music_start": 0.0,
+   "raw_len": 69.1,
    "render_id": "74c2b748ca894d92a912fc83713ac7cd",
    "rings": 1000,
    "slug": "loop-20261229-390",
    "song": "Just Give Me a Reason (feat. Nate Ruess) - P!nk",
    "sound": "Lirik_Soul_mp3.mp3",
-   "status": "rendering",
+   "status": "ready",
    "template": "anneaux3000",
    "theme": "synthwave"
+  },
+  {
+   "countries": [
+    "Tunisia",
+    "Iceland",
+    "Finland",
+    "Hungary",
+    "Jamaica",
+    "Ireland",
+    "India",
+    "Benin",
+    "Algeria",
+    "Senegal",
+    "Costa Rica",
+    "Estonia"
+   ],
+   "created": "2026-12-29 19:03",
+   "duration": 60,
+   "extra": {
+    "names": "Tunisia, Iceland, Finland, Hungary, Jamaica, Ireland, India, Benin, Algeria, Senegal, Costa Rica, Estonia"
+   },
+   "music_start": 0.0,
+   "render_id": "8cdb6951b222464c9dc0e6ce1aee0421",
+   "rings": null,
+   "slug": "loop-20261229-391",
+   "song": "Just Give Me a Reason (feat. Nate Ruess) - P!nk",
+   "sound": "Lirik_Soul_mp3.mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "amethyste"
+  },
+  {
+   "countries": [
+    "Benin",
+    "Bangladesh",
+    "Lithuania",
+    "Ivory Coast"
+   ],
+   "created": "2026-12-29 19:03",
+   "duration": 60,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "bj"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "bd"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "lt"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ci"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "0c931d700b2a492882249a319dad2e11",
+   "rings": null,
+   "slug": "loop-20261229-392",
+   "song": "Just Give Me a Reason (feat. Nate Ruess) - P!nk",
+   "sound": "Lirik_Soul_mp3.mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "sunset"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-29 19:03",
+   "duration": 60,
+   "extra": {
+    "drop_at": 13.9,
+    "flow_after_drop": true,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "f925d6c1a0f445b697335c5ffd7e6095",
+   "rings": 3000,
+   "slug": "loop-20261229-393",
+   "song": "Snowman - Sia",
+   "sound": "D_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "candy"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-29 19:03",
+   "duration": 60,
+   "extra": {
+    "drop_at": 13.9,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "cad6d4fb87184e9190c159b85fbe26bf",
+   "rings": 3000,
+   "slug": "loop-20261229-394",
+   "song": "Snowman - Sia",
+   "sound": "D_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "sunset"
+  },
+  {
+   "countries": [
+    "USA",
+    "Ivory Coast",
+    "Pakistan",
+    "Iceland",
+    "Senegal",
+    "Guinea",
+    "South Korea",
+    "UK",
+    "Jamaica",
+    "China",
+    "Romania",
+    "Philippines"
+   ],
+   "created": "2026-12-29 19:04",
+   "duration": 60,
+   "extra": {
+    "names": "USA, Ivory Coast, Pakistan, Iceland, Senegal, Guinea, South Korea, UK, Jamaica, China, Romania, Philippines"
+   },
+   "music_start": 0.0,
+   "render_id": "97fb3538665f41778afce7a94c4537c9",
+   "rings": null,
+   "slug": "loop-20261229-395",
+   "song": "Snowman - Sia",
+   "sound": "D_mp3.mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "synthwave"
+  },
+  {
+   "countries": [
+    "China",
+    "Norway",
+    "Japan",
+    "Switzerland"
+   ],
+   "created": "2026-12-29 19:04",
+   "duration": 60,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cn"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "no"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "jp"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ch"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "8b43c6fce46b4efea4653a5b687cfa45",
+   "rings": null,
+   "slug": "loop-20261229-396",
+   "song": "Snowman - Sia",
+   "sound": "D_mp3.mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "aurore"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-29 19:04",
+   "duration": 42,
+   "extra": {
+    "drop_at": 26.7,
+    "flow_after_drop": true,
+    "rings": 1000
+   },
+   "music_start": 0.0,
+   "render_id": "ed0b1c904286494683996c78bcac57de",
+   "rings": 1000,
+   "slug": "loop-20261229-397",
+   "song": "All I Want for Christmas Is You - Mariah Carey",
+   "sound": "your_personal_music_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "toxique"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-29 19:04",
+   "duration": 42,
+   "extra": {
+    "drop_at": 26.7,
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "231e7141d90d42bf92163fb834fa3576",
+   "rings": 3000,
+   "slug": "loop-20261229-398",
+   "song": "All I Want for Christmas Is You - Mariah Carey",
+   "sound": "your_personal_music_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "arctique"
+  },
+  {
+   "countries": [
+    "Sweden",
+    "Argentina",
+    "Senegal",
+    "DR Congo",
+    "Gabon",
+    "Costa Rica",
+    "Germany",
+    "Iceland",
+    "Denmark",
+    "Portugal",
+    "Belgium",
+    "Norway"
+   ],
+   "created": "2026-12-29 19:04",
+   "duration": 42,
+   "extra": {
+    "names": "Sweden, Argentina, Senegal, DR Congo, Gabon, Costa Rica, Germany, Iceland, Denmark, Portugal, Belgium, Norway"
+   },
+   "music_start": 0.0,
+   "render_id": "3b15f2c0526d4a1b867e240ffe4a65fa",
+   "rings": null,
+   "slug": "loop-20261229-399",
+   "song": "All I Want for Christmas Is You - Mariah Carey",
+   "sound": "your_personal_music_mp3.mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "cyber"
+  },
+  {
+   "countries": [
+    "Romania",
+    "Armenia",
+    "Bulgaria",
+    "Greece"
+   ],
+   "created": "2026-12-29 19:04",
+   "duration": 42,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ro"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "am"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "bg"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "gr"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "3c4acafc93cb4ba3a29945c083f83b50",
+   "rings": null,
+   "slug": "loop-20261229-400",
+   "song": "All I Want for Christmas Is You - Mariah Carey",
+   "sound": "your_personal_music_mp3.mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "cosmos"
   }
  ]
 }
