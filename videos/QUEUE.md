@@ -4,6 +4,16 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 
 | Slug | Video | Sound | Status | Posted (UTC) |
 |---|---|---|---|---|
+| loop-20261229-350 | Rings 5000 / neon | Stolen From Each Other - Nova Charisma | RENDERING |  |
+| loop-20261229-349 | Rings 5000 / cyber | Stolen From Each Other - Nova Charisma | RENDERING |  |
+| loop-20261229-348 | Thread Clash (Czechia, Argentina, South Korea, Colombia) / lava | Unstoppable (Slowed & Reverb) - Sia & Slater | RENDERING |  |
+| loop-20261229-347 | Elimination (Romania, Austria, Algeria, Jamaica, Italy…) / rosegold | Unstoppable (Slowed & Reverb) - Sia & Slater | RENDERING |  |
+| loop-20261229-346 | Rings 5000 / aurore | Unstoppable (Slowed & Reverb) - Sia & Slater | RENDERING |  |
+| loop-20261229-345 | Rings 1000 / candy | Unstoppable (Slowed & Reverb) - Sia & Slater | RENDERING |  |
+| loop-20261229-344 | Thread Clash (Gabon, Peru, Jamaica, Mexico) / rubis | lyricstiktok_mp3 (23).mp3 | RENDERING |  |
+| loop-20261229-343 | Elimination (Canada, Greece, Argentina, France, Morocco…) / lava | lyricstiktok_mp3 (23).mp3 | RENDERING |  |
+| loop-20261229-342 | Rings 3000 / forest | lyricstiktok_mp3 (23).mp3 | RENDERING |  |
+| loop-20261229-341 | Rings 5000 / aurore | lyricstiktok_mp3 (23).mp3 | RENDERING |  |
 | loop-20261228-340 | Thread Clash (Armenia, South Korea, Romania, Germany) / lava | lyricstiktok_mp3 (15).mp3 | RETIRED |  |
 | loop-20261228-339 | Elimination (Netherlands, Ireland, Cameroon, Greece, France…) / cyber | lyricstiktok_mp3 (15).mp3 | RETIRED |  |
 | loop-20261228-338 | Rings 3000 / neon | lyricstiktok_mp3 (15).mp3 | READY |  |

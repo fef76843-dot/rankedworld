@@ -294,3 +294,4 @@
 | 2026-12-29 01:10 | loop-20261228-269 | Rings/sunset/♪ Cheap Thrills - Sia | v_inbox_file~v2.7724525714170710030 | draft ok; length 38.7s; harvested 10; pregen stopped (20 files stored limit); waiting_for_drop 2 |
 | 2026-12-29 01:10 | loop-20261203-042 | D/Rings/♪ Prom Queen - Beach Bunny | v_inbox_file~v2.7724525824581634062 | draft ok |
 | 2026-12-29 04:11 | - | fill | - | submitted 0; harvested 0; stopped_by HypnoClip 20-file upload cap; waiting_for_drop 2, vault 33 |
+| 07:10 | - | fill | - | submitted 0; harvested 0; stopped_by 429 10 in progress; waiting_for_drop 2 |

@@ -4,13 +4,11 @@
   "Lirik_Soul_mp3.mp3",
   "Music_World_mp3.mp3",
   "Song_Lyrics_mp3.mp3",
-  "axhvsx_mp3.mp3",
   "lyrics_4_u_mp3.mp3",
   "lyricstiktok_mp3 (1).mp3",
   "lyricstiktok_mp3 (10).mp3",
   "lyricstiktok_mp3 (12).mp3",
   "lyricstiktok_mp3 (13).mp3",
-  "lyricstiktok_mp3 (14).mp3",
   "lyricstiktok_mp3 (16).mp3",
   "lyricstiktok_mp3 (17).mp3",
   "lyricstiktok_mp3 (18).mp3",
@@ -18,7 +16,6 @@
   "lyricstiktok_mp3 (2).mp3",
   "lyricstiktok_mp3 (20).mp3",
   "lyricstiktok_mp3 (21).mp3",
-  "lyricstiktok_mp3 (23).mp3",
   "lyricstiktok_mp3 (3).mp3",
   "lyricstiktok_mp3 (4).mp3",
   "lyricstiktok_mp3 (6).mp3",
@@ -36,70 +33,14 @@
  ],
  "drops_v2": "2026-12-05 18:06",
  "flags_used": [
-  "es",
-  "cr",
-  "cl",
-  "mg",
-  "gr",
-  "lt",
-  "dk",
-  "ca",
-  "pt",
-  "cm",
-  "gh",
-  "co",
-  "bg",
-  "th",
-  "gn",
-  "at",
-  "no",
-  "ml",
-  "ma",
-  "dz",
-  "se",
-  "id",
-  "tr",
-  "ph",
-  "ua",
-  "br",
-  "tn",
-  "fi",
-  "ci",
-  "pk",
-  "is",
-  "it",
-  "be",
-  "pe",
-  "cn",
-  "eng",
-  "vn",
-  "nl",
-  "za",
-  "bj",
-  "ar",
-  "hu",
-  "cg",
-  "cd",
-  "jm",
-  "ng",
-  "ee",
-  "ch",
-  "jp",
-  "ie",
-  "sn",
-  "bd",
-  "gb",
-  "mx",
-  "pl",
   "ga",
-  "us",
+  "pe",
+  "jm",
+  "mx",
   "cz",
-  "fr",
-  "in",
-  "am",
+  "ar",
   "kr",
-  "ro",
-  "de"
+  "co"
  ],
  "rings_only": "2026-12-06 17:55",
  "sounds": {
@@ -130,8 +71,9 @@
   "axhvsx_mp3.mp3": {
    "drop": 10.4,
    "duration": 21.6,
+   "round_from": 348,
    "song": "Stolen From Each Other - Nova Charisma",
-   "upload_id": "4413060bd40d48dfa910499f4c29ad82"
+   "upload_id": "d82f6c6867bd40c5a856524900008c1e"
   },
   "lyrics_4_u_mp3.mp3": {
    "drop": 17.2,
@@ -175,8 +117,9 @@
   "lyricstiktok_mp3 (14).mp3": {
    "drop": 12.4,
    "duration": 60.55,
+   "round_from": 344,
    "song": "Unstoppable (Slowed & Reverb) - Sia & Slater",
-   "upload_id": "4cdbdfe9eeec4b2aa85d447e776b11d7"
+   "upload_id": "5159de9ed0f64bd5ac846df88508f741"
   },
   "lyricstiktok_mp3 (15).mp3": {
    "drop": 23.8,
@@ -241,9 +184,10 @@
   "lyricstiktok_mp3 (23).mp3": {
    "drop": 1.6,
    "duration": 60.55,
+   "round_from": 340,
    "shazam_retried": true,
    "song": null,
-   "upload_id": "8686e466c9c649eb8c41f0b0ceb04f1c"
+   "upload_id": "3db074f88ce84c9fbc473e35469b1b1b"
   },
   "lyricstiktok_mp3 (3).mp3": {
    "drop": 31.7,
@@ -10821,6 +10765,273 @@
    "status": "retired",
    "template": "threadclash",
    "theme": "lava"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-29 07:10",
+   "duration": 61,
+   "extra": {
+    "rings": 5000
+   },
+   "music_start": 0.0,
+   "render_id": "27c575ffaaf542ab97fb00f6f375e454",
+   "rings": 5000,
+   "slug": "loop-20261229-341",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (23).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "aurore"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-29 07:10",
+   "duration": 61,
+   "extra": {
+    "rings": 3000
+   },
+   "music_start": 0.0,
+   "render_id": "34c08104f64447b0a5101c95758f85f3",
+   "rings": 3000,
+   "slug": "loop-20261229-342",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (23).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "forest"
+  },
+  {
+   "countries": [
+    "Canada",
+    "Greece",
+    "Argentina",
+    "France",
+    "Morocco",
+    "Jamaica",
+    "Belgium",
+    "Ghana",
+    "Indonesia",
+    "Mexico",
+    "DR Congo",
+    "Costa Rica"
+   ],
+   "created": "2026-12-29 07:10",
+   "duration": 61,
+   "extra": {
+    "names": "Canada, Greece, Argentina, France, Morocco, Jamaica, Belgium, Ghana, Indonesia, Mexico, DR Congo, Costa Rica"
+   },
+   "music_start": 0.0,
+   "render_id": "844e0b3aea2a46fc92df2befeccd3f8d",
+   "rings": null,
+   "slug": "loop-20261229-343",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (23).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "lava"
+  },
+  {
+   "countries": [
+    "Gabon",
+    "Peru",
+    "Jamaica",
+    "Mexico"
+   ],
+   "created": "2026-12-29 07:10",
+   "duration": 61,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ga"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "pe"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "jm"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "mx"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "94e1c16e438e436fb2e3dd8adb117075",
+   "rings": null,
+   "slug": "loop-20261229-344",
+   "song": null,
+   "sound": "lyricstiktok_mp3 (23).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "rubis"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-29 07:10",
+   "duration": 61,
+   "extra": {
+    "drop_at": 12.4,
+    "flow_after_drop": true,
+    "rings": 1000
+   },
+   "music_start": 0.0,
+   "render_id": "10ed2165509c410087f6de3587ac15d7",
+   "rings": 1000,
+   "slug": "loop-20261229-345",
+   "song": "Unstoppable (Slowed & Reverb) - Sia & Slater",
+   "sound": "lyricstiktok_mp3 (14).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "candy"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-29 07:10",
+   "duration": 61,
+   "extra": {
+    "drop_at": 12.4,
+    "rings": 5000
+   },
+   "music_start": 0.0,
+   "render_id": "bb7a621cecf349038dff295ef48b1799",
+   "rings": 5000,
+   "slug": "loop-20261229-346",
+   "song": "Unstoppable (Slowed & Reverb) - Sia & Slater",
+   "sound": "lyricstiktok_mp3 (14).mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "aurore"
+  },
+  {
+   "countries": [
+    "Romania",
+    "Austria",
+    "Algeria",
+    "Jamaica",
+    "Italy",
+    "Canada",
+    "Brazil",
+    "Colombia",
+    "Czechia",
+    "Turkey",
+    "Norway",
+    "Japan"
+   ],
+   "created": "2026-12-29 07:10",
+   "duration": 61,
+   "extra": {
+    "names": "Romania, Austria, Algeria, Jamaica, Italy, Canada, Brazil, Colombia, Czechia, Turkey, Norway, Japan"
+   },
+   "music_start": 0.0,
+   "render_id": "ec155a7d49464f648def19256d245b99",
+   "rings": null,
+   "slug": "loop-20261229-347",
+   "song": "Unstoppable (Slowed & Reverb) - Sia & Slater",
+   "sound": "lyricstiktok_mp3 (14).mp3",
+   "status": "rendering",
+   "template": "elimination",
+   "theme": "rosegold"
+  },
+  {
+   "countries": [
+    "Czechia",
+    "Argentina",
+    "South Korea",
+    "Colombia"
+   ],
+   "created": "2026-12-29 07:10",
+   "duration": 61,
+   "extra": {
+    "balls": [
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "cz"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "ar"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "kr"
+     },
+     {
+      "color": "",
+      "kind": "flag",
+      "label": "",
+      "value": "co"
+     }
+    ],
+    "image_rights": false,
+    "slow_motion": "strong"
+   },
+   "music_start": 0.0,
+   "render_id": "76ca0a310dd74277bcf5ee86f149772a",
+   "rings": null,
+   "slug": "loop-20261229-348",
+   "song": "Unstoppable (Slowed & Reverb) - Sia & Slater",
+   "sound": "lyricstiktok_mp3 (14).mp3",
+   "status": "rendering",
+   "template": "threadclash",
+   "theme": "lava"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-29 07:10",
+   "duration": 22,
+   "extra": {
+    "drop_at": 10.4,
+    "flow_after_drop": true,
+    "rings": 5000
+   },
+   "music_start": 0.0,
+   "render_id": "4e1b8c15cd654c26a489a7349f06c06d",
+   "rings": 5000,
+   "slug": "loop-20261229-349",
+   "song": "Stolen From Each Other - Nova Charisma",
+   "sound": "axhvsx_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "cyber"
+  },
+  {
+   "countries": null,
+   "created": "2026-12-29 07:10",
+   "duration": 22,
+   "extra": {
+    "drop_at": 10.4,
+    "flow_after_drop": true,
+    "rings": 5000
+   },
+   "music_start": 0.0,
+   "render_id": "fa635a8798d347349d3e79b79a94e023",
+   "rings": 5000,
+   "slug": "loop-20261229-350",
+   "song": "Stolen From Each Other - Nova Charisma",
+   "sound": "axhvsx_mp3.mp3",
+   "status": "rendering",
+   "template": "anneaux3000",
+   "theme": "neon"
   }
  ]
 }
