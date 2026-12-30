@@ -2148,12 +2148,16 @@
    "extra": {
     "rings": 1000
    },
+   "pool": "old",
+   "posted_at": "2026-12-30 15:06",
+   "posted_day": "2026-12-30",
+   "publish_id": "v_inbox_file~v2.7725113273339611150",
    "render_id": "553489cf53b4491992db49c7b4f2bbae",
    "rings": 1000,
    "slug": "loop-20261203-050",
    "song": "Firstsight - RAWINTHEVOID",
    "sound": "lyricstiktok_mp3 (11).mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "aurore"
   },
@@ -9174,13 +9178,17 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "pool": "main",
+   "posted_at": "2026-12-30 15:06",
+   "posted_day": "2026-12-30",
+   "publish_id": "v_inbox_file~v2.7725113317622286367",
    "raw_len": 30.58,
    "render_id": "516782aabf8d4e0295bbb369bef8ef1f",
    "rings": 3000,
    "slug": "loop-20261228-285",
    "song": null,
    "sound": "ssstik.io_1798435923325.mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "candy"
   },

@@ -309,3 +309,5 @@
 | 07:11 | - | fill | - | submitted 0; harvested 0; stopped_by HypnoClip track expired (kept 24h); waiting_for_drop 2 |
 | 10:11 | - | fill | - | submitted 0; harvested 0; stopped_by: track expired (kept 24 h) 400; waiting_for_drop 2; vault 17 |
 | 13:11 | - | fill | - | submitted 0; harvested 0; stopped_by track expired (24h); waiting_for_drop 2 |
+| 2026-12-30 15:10 | loop-20261228-285 | Rings/candy/♪ - | v_inbox_file~v2.7725113317622286367 | draft; 30.6s; harvested 0; pregen submitted 0 (track expired 400), waiting_for_drop 2 |
+| 2026-12-30 15:10 | loop-20261203-050 | D/Rings/♪ Firstsight - RAWINTHEVOID | v_inbox_file~v2.7725113273339611150 | draft; 77.4s |

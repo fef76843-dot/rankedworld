@@ -119,7 +119,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261228-288 | Thread Clash (Portugal, Cameroon, Ghana, Colombia) / synthwave | ssstik.io_1798435923325.mp3 | RETIRED |  |
 | loop-20261228-287 | Elimination (Spain, Portugal, Morocco, Mali, Ukraine…) / sunset | ssstik.io_1798435923325.mp3 | RETIRED |  |
 | loop-20261228-286 | Rings 3000 / holo | ssstik.io_1798435923325.mp3 | READY |  |
-| loop-20261228-285 | Rings 3000 / candy | ssstik.io_1798435923325.mp3 | READY |  |
+| loop-20261228-285 | Rings 3000 / candy | ssstik.io_1798435923325.mp3 | UPLOADED | 2026-12-30 15:06 |
 | loop-20261228-284 | Thread Clash (Greece, Lithuania, Denmark, Canada) / ocean | Duvet - Iman | RETIRED |  |
 | loop-20261228-283 | Elimination (Indonesia, Mexico, Senegal, Sweden, USA…) / glace | Duvet - Iman | RETIRED |  |
 | loop-20261228-282 | Rings 3000 / cosmos | Duvet - Iman | READY |  |
@@ -354,7 +354,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-053 | Rings 1000 / pastel | Umbrella - Rihanna Feat. Jay-Z | RETIRED |  |
 | loop-20261203-052 | Thread Clash (USA, Poland, Thailand, South Africa) / cyber | Firstsight - RAWINTHEVOID | RETIRED |  |
 | loop-20261203-051 | Elimination (Greece, Ukraine, Costa Rica, Portugal, Pakistan…) / arctique | Firstsight - RAWINTHEVOID | RETIRED |  |
-| loop-20261203-050 | Rings 1000 / aurore | Firstsight - RAWINTHEVOID | RETIRED |  |
+| loop-20261203-050 | Rings 1000 / aurore | Firstsight - RAWINTHEVOID | UPLOADED | 2026-12-30 15:06 |
 | loop-20261203-049 | Rings 3000 / synthwave | Firstsight - RAWINTHEVOID | UPLOADED | 2026-12-16 19:05 |
 | loop-20261203-048 | Thread Clash (Argentina, Netherlands, Sweden, Tunisia) / aurore | Just Give Me a Reason (feat. Nate Ruess) - P!nk | UPLOADED | 2026-12-16 15:03 |
 | loop-20261203-047 | Elimination (Germany, South Korea, India, Iceland, Brazil…) / neon | Just Give Me a Reason (feat. Nate Ruess) - P!nk | RETIRED |  |
