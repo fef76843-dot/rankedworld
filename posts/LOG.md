@@ -86,3 +86,4 @@
 | 2026-12-29 19:33 | youtube-users | DataReportal/Google ad reach (2025) via World Population Review | p_inbox_url~v2.7724811040227379213 | SEND_TO_USER_INBOX (Wikipedia list 404; secondary source) |
 | 2026-12-30 01:34 | slowest-internet | Ookla Speedtest Global Index (Mar 2026) via Wikipedia | p_inbox_url~v2.7724904049346299918 | SEND_TO_USER_INBOX (2 topics skipped: smartphone users – conflicting sources; internet users – Wikipedia table alphabetical/% only) |
 | 2026-12-30 15:32 | most-visited-cities | Euromonitor Top 100 City Destinations (2018) via Wikipedia | p_inbox_url~v2.7725120224437127181 | SEND_TO_USER_INBOX (2018 data; Wikipedia's 2025 table only had 10 rows) |
+| 2026-12-30 19:33 | most-livable-cities | EIU Global Liveability Index (2026) via Wikipedia | p_inbox_url~v2.7725182140681455630 | SEND_TO_USER_INBOX (top 10 only; 1 topic skipped: expensive cities – no Wikipedia table) |
