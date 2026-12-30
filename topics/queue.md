@@ -135,7 +135,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [~] Countries with the most smartphone users (skipped: sources conflict, no clean dated ranked table)
 - [~] Countries with the most internet users (skipped: Wikipedia table alphabetical, % only)
 - [x] Countries with the slowest internet (slowest-internet)
-- [ ] Most visited cities in the world
+- [x] Most visited cities in the world (most-visited-cities)
 - [ ] Most expensive cities to live in
 - [ ] Most livable cities in the world
 - [ ] Largest cities in the world by population

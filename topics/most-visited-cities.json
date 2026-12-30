@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🌆 TOP 30 MOST VISITED CITIES IN THE WORLD — 2018 ✈️",
+  "mascot": "🧳"
+ },
+ "chart": {
+  "headline": "Top 30 [most visited cities] in the world",
+  "subtitle": "International overnight visitors, 2018",
+  "intro": "",
+  "note": "**Did you know?** Hong Kong beat London, Paris and New York with over 29 million international visitors. Bangkok came second."
+ },
+ "badge": "flag",
+ "source": "Euromonitor International, Top 100 City Destinations (2018) via Wikipedia",
+ "caption": "Which city would you visit first? 🌆 Have you been to any of these? 👇",
+ "extra_hashtags": [
+  "#travel",
+  "#cities",
+  "#bucketlist",
+  "#traveltok",
+  "#wanderlust"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Hong Kong",
+   "code": "HK",
+   "value": "29.26M"
+  },
+  {
+   "rank": 2,
+   "name": "Bangkok",
+   "code": "TH",
+   "value": "24.18M"
+  },
+  {
+   "rank": 3,
+   "name": "London",
+   "code": "GB",
+   "value": "19.23M"
+  },
+  {
+   "rank": 4,
+   "name": "Macau",
+   "code": "MO",
+   "value": "18.93M"
+  },
+  {
+   "rank": 5,
+   "name": "Singapore",
+   "code": "SG",
+   "value": "18.55M"
+  },
+  {
+   "rank": 6,
+   "name": "Paris",
+   "code": "FR",
+   "value": "17.56M"
+  },
+  {
+   "rank": 7,
+   "name": "Dubai",
+   "code": "AE",
+   "value": "15.92M"
+  },
+  {
+   "rank": 8,
+   "name": "New York City",
+   "code": "US",
+   "value": "13.60M"
+  },
+  {
+   "rank": 9,
+   "name": "Kuala Lumpur",
+   "code": "MY",
+   "value": "13.43M"
+  },
+  {
+   "rank": 10,
+   "name": "Istanbul",
+   "code": "TR",
+   "value": "13.43M"
+  },
+  {
+   "rank": 11,
+   "name": "Delhi",
+   "code": "IN",
+   "value": "12.65M"
+  },
+  {
+   "rank": 12,
+   "name": "Antalya",
+   "code": "TR",
+   "value": "12.44M"
+  },
+  {
+   "rank": 13,
+   "name": "Shenzhen",
+   "code": "CN",
+   "value": "12.20M"
+  },
+  {
+   "rank": 14,
+   "name": "Mumbai",
+   "code": "IN",
+   "value": "10.59M"
+  },
+  {
+   "rank": 15,
+   "name": "Phuket",
+   "code": "TH",
+   "value": "10.55M"
+  },
+  {
+   "rank": 16,
+   "name": "Rome",
+   "code": "IT",
+   "value": "10.07M"
+  },
+  {
+   "rank": 17,
+   "name": "Tokyo",
+   "code": "JP",
+   "value": "9.99M"
+  },
+  {
+   "rank": 18,
+   "name": "Pattaya",
+   "code": "TH",
+   "value": "9.61M"
+  },
+  {
+   "rank": 19,
+   "name": "Taipei",
+   "code": "TW",
+   "value": "9.60M"
+  },
+  {
+   "rank": 20,
+   "name": "Mecca",
+   "code": "SA",
+   "value": "9.57M"
+  },
+  {
+   "rank": 21,
+   "name": "Guangzhou",
+   "code": "CN",
+   "value": "9.00M"
+  },
+  {
+   "rank": 22,
+   "name": "Prague",
+   "code": "CZ",
+   "value": "8.95M"
+  },
+  {
+   "rank": 23,
+   "name": "Medina",
+   "code": "SA",
+   "value": "8.55M"
+  },
+  {
+   "rank": 24,
+   "name": "Seoul",
+   "code": "KR",
+   "value": "8.43M"
+  },
+  {
+   "rank": 25,
+   "name": "Amsterdam",
+   "code": "NL",
+   "value": "8.35M"
+  },
+  {
+   "rank": 26,
+   "name": "Agra",
+   "code": "IN",
+   "value": "8.14M"
+  },
+  {
+   "rank": 27,
+   "name": "Miami",
+   "code": "US",
+   "value": "8.12M"
+  },
+  {
+   "rank": 28,
+   "name": "Osaka",
+   "code": "JP",
+   "value": "7.86M"
+  },
+  {
+   "rank": 29,
+   "name": "Los Angeles",
+   "code": "US",
+   "value": "7.50M"
+  },
+  {
+   "rank": 30,
+   "name": "Shanghai",
+   "code": "CN",
+   "value": "7.48M"
+  }
+ ]
+}
