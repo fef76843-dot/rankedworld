@@ -303,3 +303,5 @@
 | 2026-12-29 19:09 | loop-20261228-277 | Rings/amethyste/♪ Like That - Doja Cat | v_inbox_file~v2.7724803935730436126 | draft ok; length 26.6s; harvested 10; re-login done; waiting_for_drop 2 |
 | 2026-12-29 19:09 | loop-20261228-267 | D/Elimination/♪ NO - Meghan Trainor | v_inbox_file~v2.7724803960212850702 | draft ok |
 | 22:16 UTC | - | fill | - | submitted 0; harvested 10; stopped_by: track expired (kept 24h) on HypnoClip render; waiting_for_drop 2; vault 17 |
+| 2026-12-30 01:10 | loop-20261228-281 | Rings/toxique/♪ Duvet - Iman | v_inbox_file~v2.7724896621104171039 | draft; 45s; harvested 0; pregen stopped: track expired (24h), waiting_for_drop 2 |
+| 2026-12-30 01:10 | loop-20261228-272 | D/Thread Clash/♪ Cheap Thrills | v_inbox_file~v2.7724896715634968589 | draft |
