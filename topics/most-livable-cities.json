@@ -1,0 +1,25 @@
+{
+ "title_card": {"text": "🏙️ TOP 10 MOST LIVABLE CITIES IN THE WORLD — 2026 🌟", "mascot": "🏡"},
+ "chart": {
+  "headline": "Top 10 [most livable cities] in the world",
+  "subtitle": "Liveability score (out of 100), 2026",
+  "intro": "",
+  "note": "**Did you know?** Copenhagen takes the top spot with 98.0, ahead of Vienna and Melbourne. Australia places three cities in the top 10."
+ },
+ "badge": "flag",
+ "source": "Economist Intelligence Unit, Global Liveability Index (2026) via Wikipedia",
+ "caption": "Which city would you move to? 🏙️ Is your city on the list? 👇",
+ "extra_hashtags": ["#cities", "#travel", "#livability", "#moving", "#worldcities"],
+ "items": [
+  {"rank":1,"name":"Copenhagen","code":"DK","value":"98.0"},
+  {"rank":2,"name":"Vienna","code":"AT","value":"97.1"},
+  {"rank":3,"name":"Melbourne","code":"AU","value":"97.0"},
+  {"rank":4,"name":"Sydney","code":"AU","value":"96.6"},
+  {"rank":5,"name":"Zurich","code":"CH","value":"96.4"},
+  {"rank":6,"name":"Geneva","code":"CH","value":"96.1"},
+  {"rank":7,"name":"Osaka","code":"JP","value":"96.0"},
+  {"rank":8,"name":"Adelaide","code":"AU","value":"95.9"},
+  {"rank":9,"name":"Vancouver","code":"CA","value":"95.8"},
+  {"rank":10,"name":"Tokyo","code":"JP","value":"95.7"}
+ ]
+}

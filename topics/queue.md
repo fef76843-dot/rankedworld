@@ -136,8 +136,8 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [~] Countries with the most internet users (skipped: Wikipedia table alphabetical, % only)
 - [x] Countries with the slowest internet (slowest-internet)
 - [x] Most visited cities in the world (most-visited-cities)
-- [ ] Most expensive cities to live in
-- [ ] Most livable cities in the world
+- [~] Most expensive cities to live in (skipped: no ranked table on Wikipedia, EIU/Mercer need other domains)
+- [x] Most livable cities in the world (most-livable-cities)
 - [ ] Largest cities in the world by population
 - [ ] Safest cities in the world
 - [ ] Countries with the most official languages
