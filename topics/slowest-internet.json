@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🐌 TOP 30 SLOWEST INTERNET COUNTRIES IN THE WORLD — 2026 📶",
+  "mascot": "🐌"
+ },
+ "chart": {
+  "headline": "Top 30 [slowest internet] countries in the world",
+  "subtitle": "Median fixed broadband download speed (Mbps), Mar 2026",
+  "intro": "",
+  "note": "**Did you know?** Cuba is last of 153 countries with a median fixed broadband speed of just 3.83 Mbps — over 100x slower than the fastest."
+ },
+ "badge": "flag",
+ "source": "Ookla, Speedtest Global Index (Mar 2026) via Wikipedia",
+ "caption": "Would you survive on 4 Mbps? 🐌 Is your country on the slow list? 👇",
+ "extra_hashtags": [
+  "#internet",
+  "#wifi",
+  "#slowinternet",
+  "#technology",
+  "#countries"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Cuba",
+   "code": "cu",
+   "value": "3.83"
+  },
+  {
+   "rank": 2,
+   "name": "Syria",
+   "code": "sy",
+   "value": "4.24"
+  },
+  {
+   "rank": 3,
+   "name": "Afghanistan",
+   "code": "af",
+   "value": "4.93"
+  },
+  {
+   "rank": 4,
+   "name": "Ethiopia",
+   "code": "et",
+   "value": "11.17"
+  },
+  {
+   "rank": 5,
+   "name": "Libya",
+   "code": "ly",
+   "value": "11.65"
+  },
+  {
+   "rank": 6,
+   "name": "Yemen",
+   "code": "ye",
+   "value": "16.07"
+  },
+  {
+   "rank": 7,
+   "name": "Kenya",
+   "code": "ke",
+   "value": "16.48"
+  },
+  {
+   "rank": 8,
+   "name": "Namibia",
+   "code": "na",
+   "value": "17.01"
+  },
+  {
+   "rank": 9,
+   "name": "Cameroon",
+   "code": "cm",
+   "value": "17.41"
+  },
+  {
+   "rank": 10,
+   "name": "Guinea",
+   "code": "gn",
+   "value": "17.81"
+  },
+  {
+   "rank": 11,
+   "name": "Pakistan",
+   "code": "pk",
+   "value": "17.90"
+  },
+  {
+   "rank": 12,
+   "name": "Djibouti",
+   "code": "dj",
+   "value": "18.06"
+  },
+  {
+   "rank": 13,
+   "name": "Lebanon",
+   "code": "lb",
+   "value": "19.90"
+  },
+  {
+   "rank": 14,
+   "name": "Tunisia",
+   "code": "tn",
+   "value": "20.24"
+  },
+  {
+   "rank": 15,
+   "name": "Somalia",
+   "code": "so",
+   "value": "21.22"
+  },
+  {
+   "rank": 16,
+   "name": "Angola",
+   "code": "ao",
+   "value": "22.87"
+  },
+  {
+   "rank": 17,
+   "name": "Tanzania",
+   "code": "tz",
+   "value": "23.84"
+  },
+  {
+   "rank": 18,
+   "name": "Mali",
+   "code": "ml",
+   "value": "24.20"
+  },
+  {
+   "rank": 19,
+   "name": "Iran",
+   "code": "ir",
+   "value": "26.00"
+  },
+  {
+   "rank": 20,
+   "name": "Uganda",
+   "code": "ug",
+   "value": "30.25"
+  },
+  {
+   "rank": 21,
+   "name": "Zimbabwe",
+   "code": "zw",
+   "value": "30.40"
+  },
+  {
+   "rank": 22,
+   "name": "Benin",
+   "code": "bj",
+   "value": "30.60"
+  },
+  {
+   "rank": 23,
+   "name": "Myanmar",
+   "code": "mm",
+   "value": "30.94"
+  },
+  {
+   "rank": 24,
+   "name": "Madagascar",
+   "code": "mg",
+   "value": "32.50"
+  },
+  {
+   "rank": 25,
+   "name": "Zambia",
+   "code": "zm",
+   "value": "32.92"
+  },
+  {
+   "rank": 26,
+   "name": "Togo",
+   "code": "tg",
+   "value": "35.17"
+  },
+  {
+   "rank": 27,
+   "name": "Maldives",
+   "code": "mv",
+   "value": "36.72"
+  },
+  {
+   "rank": 28,
+   "name": "Bosnia & Herz.",
+   "code": "ba",
+   "value": "36.80"
+  },
+  {
+   "rank": 29,
+   "name": "Nigeria",
+   "code": "ng",
+   "value": "36.81"
+  },
+  {
+   "rank": 30,
+   "name": "Senegal",
+   "code": "sn",
+   "value": "38.06"
+  }
+ ]
+}

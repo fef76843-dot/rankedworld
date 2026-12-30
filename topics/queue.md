@@ -132,9 +132,9 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [~] Countries with the most Starbucks stores (skipped: Wikipedia counts undated and conflicting)
 - [~] Countries with the most IKEA stores (skipped: Wikipedia list URL 404)
 - [x] Countries with the most YouTube users (youtube-users)
-- [ ] Countries with the most smartphone users
-- [ ] Countries with the most internet users
-- [ ] Countries with the slowest internet
+- [~] Countries with the most smartphone users (skipped: sources conflict, no clean dated ranked table)
+- [~] Countries with the most internet users (skipped: Wikipedia table alphabetical, % only)
+- [x] Countries with the slowest internet (slowest-internet)
 - [ ] Most visited cities in the world
 - [ ] Most expensive cities to live in
 - [ ] Most livable cities in the world
