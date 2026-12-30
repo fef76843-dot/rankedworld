@@ -307,3 +307,4 @@
 | 2026-12-30 01:10 | loop-20261228-272 | D/Thread Clash/♪ Cheap Thrills | v_inbox_file~v2.7724896715634968589 | draft |
 | 2026-12-30 04:10 | - | fill | - | submitted 0; harvested 0; stopped_by track expired (24h); waiting_for_drop 2 |
 | 07:11 | - | fill | - | submitted 0; harvested 0; stopped_by HypnoClip track expired (kept 24h); waiting_for_drop 2 |
+| 10:11 | - | fill | - | submitted 0; harvested 0; stopped_by: track expired (kept 24 h) 400; waiting_for_drop 2; vault 17 |
