@@ -115,7 +115,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261228-292 | Thread Clash (Bulgaria, Thailand, Guinea, Austria) / arctique | My Ordinary Life - CursedSanity & GOJO | RETIRED |  |
 | loop-20261228-291 | Elimination (Canada, Congo, Romania, Algeria, Norway…) / cyber | My Ordinary Life - CursedSanity & GOJO | RETIRED |  |
 | loop-20261228-290 | Rings 3000 / rosegold | My Ordinary Life - CursedSanity & GOJO | READY |  |
-| loop-20261228-289 | Rings 3000 / rubis | My Ordinary Life - CursedSanity & GOJO | READY |  |
+| loop-20261228-289 | Rings 3000 / rubis | My Ordinary Life - CursedSanity & GOJO | UPLOADED | 2026-12-30 19:05 |
 | loop-20261228-288 | Thread Clash (Portugal, Cameroon, Ghana, Colombia) / synthwave | ssstik.io_1798435923325.mp3 | RETIRED |  |
 | loop-20261228-287 | Elimination (Spain, Portugal, Morocco, Mali, Ukraine…) / sunset | ssstik.io_1798435923325.mp3 | RETIRED |  |
 | loop-20261228-286 | Rings 3000 / holo | ssstik.io_1798435923325.mp3 | READY |  |
@@ -347,7 +347,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-060 | Thread Clash (Cameroon, Switzerland, Austria, Brazil) / forest | Another Love (slowed down) - Tom Odell | RETIRED |  |
 | loop-20261203-059 | Elimination (Nigeria, England, Vietnam, Argentina, Philippines…) / toxique | Another Love (slowed down) - Tom Odell | UPLOADED | 2026-12-17 15:04 |
 | loop-20261203-058 | Rings 3000 / lava | Another Love (slowed down) - Tom Odell | RETIRED |  |
-| loop-20261203-057 | Rings 3000 / glace | Another Love (slowed down) - Tom Odell | RETIRED |  |
+| loop-20261203-057 | Rings 3000 / glace | Another Love (slowed down) - Tom Odell | UPLOADED | 2026-12-30 19:05 |
 | loop-20261203-056 | Thread Clash (Finland, Ivory Coast, Hungary, Canada) / aurore | Umbrella - Rihanna Feat. Jay-Z | RETIRED |  |
 | loop-20261203-055 | Elimination (Switzerland, Costa Rica, Colombia, Argentina, Hungary…) / lava | Umbrella - Rihanna Feat. Jay-Z | RETIRED |  |
 | loop-20261203-054 | Rings 3000 / rubis | Umbrella - Rihanna Feat. Jay-Z | UPLOADED | 2026-12-17 01:04 |

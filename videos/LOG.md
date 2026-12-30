@@ -312,3 +312,5 @@
 | 2026-12-30 15:10 | loop-20261228-285 | Rings/candy/♪ - | v_inbox_file~v2.7725113317622286367 | draft; 30.6s; harvested 0; pregen submitted 0 (track expired 400), waiting_for_drop 2 |
 | 2026-12-30 15:10 | loop-20261203-050 | D/Rings/♪ Firstsight - RAWINTHEVOID | v_inbox_file~v2.7725113273339611150 | draft; 77.4s |
 | 17:11 | - | fill | - | submitted 0; harvested 0; stopped_by track expired (24h) 400; waiting_for_drop 2 |
+| 19:05 | loop-20261228-289 | Rings/rubis/♪ My Ordinary Life | v_inbox_file~v2.7725175155495815198 | draft; 30s; harvested 0; pregen failed: expired track (re-upload needed), 2 waiting_for_drop |
+| 19:05 | loop-20261203-057 | D/Rings/♪ Another Love | v_inbox_file~v2.7725175224001677325 | draft; 76s |

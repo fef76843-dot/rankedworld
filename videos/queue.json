@@ -2358,12 +2358,16 @@
    "extra": {
     "rings": 3000
    },
+   "pool": "old",
+   "posted_at": "2026-12-30 19:05",
+   "posted_day": "2026-12-30",
+   "publish_id": "v_inbox_file~v2.7725175224001677325",
    "render_id": "846aee1c7e0b49249a4375f1fdbba74b",
    "rings": 3000,
    "slug": "loop-20261203-057",
    "song": "Another Love (slowed down) - Tom Odell",
    "sound": "lyricstiktok_mp3 (12).mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "glace"
   },
@@ -9303,13 +9307,17 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "pool": "main",
+   "posted_at": "2026-12-30 19:05",
+   "posted_day": "2026-12-30",
+   "publish_id": "v_inbox_file~v2.7725175155495815198",
    "raw_len": 30.0,
    "render_id": "3cda3dae54a14eb0a258b5995bd710cd",
    "rings": 3000,
    "slug": "loop-20261228-289",
    "song": "My Ordinary Life - CursedSanity & GOJO",
    "sound": "ssstik.io_1798435614737.mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "rubis"
   },
