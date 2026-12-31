@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🛡️ TOP 30 SAFEST CITIES IN THE WORLD — 2026 🌆",
+  "mascot": "👮"
+ },
+ "chart": {
+  "headline": "Top 30 [safest cities] in the world",
+  "subtitle": "Safety Index (higher = safer), mid-2026",
+  "intro": "",
+  "note": "**Did you know?** 5 of the top 6 safest cities are in the United Arab Emirates, led by Ajman with a safety index of 88.8."
+ },
+ "badge": "flag",
+ "source": "Numbeo, Crime Index by City (2026 Mid-Year)",
+ "caption": "Would you feel safe living here? 🛡️ Is your city in the top 30? 👇",
+ "extra_hashtags": [
+  "#safestcities",
+  "#travel",
+  "#cities",
+  "#safety",
+  "#worldcities"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Ajman",
+   "code": "AE",
+   "value": "88.8"
+  },
+  {
+   "rank": 2,
+   "name": "Abu Dhabi",
+   "code": "AE",
+   "value": "88.6"
+  },
+  {
+   "rank": 3,
+   "name": "Ras al-Khaimah",
+   "code": "AE",
+   "value": "85.4"
+  },
+  {
+   "rank": 4,
+   "name": "Sharjah",
+   "code": "AE",
+   "value": "84.7"
+  },
+  {
+   "rank": 5,
+   "name": "Doha",
+   "code": "QA",
+   "value": "84.6"
+  },
+  {
+   "rank": 6,
+   "name": "Dubai",
+   "code": "AE",
+   "value": "83.8"
+  },
+  {
+   "rank": 7,
+   "name": "Taipei",
+   "code": "TW",
+   "value": "83.4"
+  },
+  {
+   "rank": 8,
+   "name": "Muscat",
+   "code": "OM",
+   "value": "81.4"
+  },
+  {
+   "rank": 9,
+   "name": "The Hague",
+   "code": "NL",
+   "value": "78.9"
+  },
+  {
+   "rank": 10,
+   "name": "Zagreb",
+   "code": "HR",
+   "value": "78.4"
+  },
+  {
+   "rank": 11,
+   "name": "Lugano",
+   "code": "CH",
+   "value": "78.3"
+  },
+  {
+   "rank": 12,
+   "name": "Tallinn",
+   "code": "EE",
+   "value": "78.3"
+  },
+  {
+   "rank": 13,
+   "name": "Munich",
+   "code": "DE",
+   "value": "78.3"
+  },
+  {
+   "rank": 14,
+   "name": "Ljubljana",
+   "code": "SI",
+   "value": "78.2"
+  },
+  {
+   "rank": 15,
+   "name": "Hong Kong",
+   "code": "HK",
+   "value": "78.2"
+  },
+  {
+   "rank": 16,
+   "name": "Tampere",
+   "code": "FI",
+   "value": "78.2"
+  },
+  {
+   "rank": 17,
+   "name": "Trondheim",
+   "code": "NO",
+   "value": "78.1"
+  },
+  {
+   "rank": 18,
+   "name": "Chiang Mai",
+   "code": "TH",
+   "value": "78.0"
+  },
+  {
+   "rank": 19,
+   "name": "Yerevan",
+   "code": "AM",
+   "value": "77.9"
+  },
+  {
+   "rank": 20,
+   "name": "Eindhoven",
+   "code": "NL",
+   "value": "77.8"
+  },
+  {
+   "rank": 21,
+   "name": "Singapore",
+   "code": "SG",
+   "value": "77.7"
+  },
+  {
+   "rank": 22,
+   "name": "Quebec City",
+   "code": "CA",
+   "value": "77.7"
+  },
+  {
+   "rank": 23,
+   "name": "Cluj-Napoca",
+   "code": "RO",
+   "value": "77.5"
+  },
+  {
+   "rank": 24,
+   "name": "Tartu",
+   "code": "EE",
+   "value": "77.4"
+  },
+  {
+   "rank": 25,
+   "name": "Rijeka",
+   "code": "HR",
+   "value": "76.9"
+  },
+  {
+   "rank": 26,
+   "name": "Merida",
+   "code": "MX",
+   "value": "76.1"
+  },
+  {
+   "rank": 27,
+   "name": "Groningen",
+   "code": "NL",
+   "value": "76.1"
+  },
+  {
+   "rank": 28,
+   "name": "Zurich",
+   "code": "CH",
+   "value": "75.9"
+  },
+  {
+   "rank": 29,
+   "name": "Tokyo",
+   "code": "JP",
+   "value": "75.9"
+  },
+  {
+   "rank": 30,
+   "name": "Shenzhen",
+   "code": "CN",
+   "value": "75.5"
+  }
+ ]
+}
