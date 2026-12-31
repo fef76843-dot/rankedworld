@@ -1,0 +1,150 @@
+{
+  "title_card": {
+    "text": "🗣️ COUNTRIES WITH THE MOST OFFICIAL LANGUAGES 🌍",
+    "mascot": "💬"
+  },
+  "chart": {
+    "headline": "Top 21 [countries] with the most official languages",
+    "subtitle": "Number of official languages (countries with 3+)",
+    "intro": "",
+    "note": "**Did you know?** Bolivia's constitution recognizes 36 indigenous languages plus Spanish. Ties share a rank."
+  },
+  "badge": "flag",
+  "source": "Wikipedia, List of countries by number of official languages (national sources)",
+  "caption": "Which country speaks the most official languages? 🗣️ Did you guess Bolivia? 👇",
+  "extra_hashtags": [
+    "#languages",
+    "#countries",
+    "#learnlanguages",
+    "#geography",
+    "#didyouknow"
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "name": "Bolivia",
+      "code": "BO",
+      "value": "37"
+    },
+    {
+      "rank": 2,
+      "name": "India",
+      "code": "IN",
+      "value": "22"
+    },
+    {
+      "rank": 3,
+      "name": "Zimbabwe",
+      "code": "ZW",
+      "value": "16"
+    },
+    {
+      "rank": 4,
+      "name": "Mali",
+      "code": "ML",
+      "value": "13"
+    },
+    {
+      "rank": 5,
+      "name": "South Africa",
+      "code": "ZA",
+      "value": "12"
+    },
+    {
+      "rank": 6,
+      "name": "Spain",
+      "code": "ES",
+      "value": "5"
+    },
+    {
+      "rank": 7,
+      "name": "Papua N. Guinea",
+      "code": "PG",
+      "value": "4"
+    },
+    {
+      "rank": 7,
+      "name": "Rwanda",
+      "code": "RW",
+      "value": "4"
+    },
+    {
+      "rank": 7,
+      "name": "Switzerland",
+      "code": "CH",
+      "value": "4"
+    },
+    {
+      "rank": 7,
+      "name": "Singapore",
+      "code": "SG",
+      "value": "4"
+    },
+    {
+      "rank": 7,
+      "name": "Burkina Faso",
+      "code": "BF",
+      "value": "4"
+    },
+    {
+      "rank": 12,
+      "name": "Belgium",
+      "code": "BE",
+      "value": "3"
+    },
+    {
+      "rank": 12,
+      "name": "Bosnia & Herz.",
+      "code": "BA",
+      "value": "3"
+    },
+    {
+      "rank": 12,
+      "name": "Burundi",
+      "code": "BI",
+      "value": "3"
+    },
+    {
+      "rank": 12,
+      "name": "Comoros",
+      "code": "KM",
+      "value": "3"
+    },
+    {
+      "rank": 12,
+      "name": "Eq. Guinea",
+      "code": "GQ",
+      "value": "3"
+    },
+    {
+      "rank": 12,
+      "name": "Fiji",
+      "code": "FJ",
+      "value": "3"
+    },
+    {
+      "rank": 12,
+      "name": "Luxembourg",
+      "code": "LU",
+      "value": "3"
+    },
+    {
+      "rank": 12,
+      "name": "New Zealand",
+      "code": "NZ",
+      "value": "3"
+    },
+    {
+      "rank": 12,
+      "name": "Seychelles",
+      "code": "SC",
+      "value": "3"
+    },
+    {
+      "rank": 12,
+      "name": "Vanuatu",
+      "code": "VU",
+      "value": "3"
+    }
+  ]
+}
