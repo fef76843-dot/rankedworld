@@ -111,7 +111,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261228-296 | Thread Clash (Norway, Mali, Morocco, Algeria) / aurore | Lucky - Lucky Twice | RETIRED |  |
 | loop-20261228-295 | Elimination (Belgium, Switzerland, Benin, South Africa, Pakistan…) / amethyste | Lucky - Lucky Twice | RETIRED |  |
 | loop-20261228-294 | Rings 3000 / rosegold | Lucky - Lucky Twice | READY |  |
-| loop-20261228-293 | Rings 1000 / cyber | Lucky - Lucky Twice | READY |  |
+| loop-20261228-293 | Rings 1000 / cyber | Lucky - Lucky Twice | UPLOADED | 2026-12-31 01:05 |
 | loop-20261228-292 | Thread Clash (Bulgaria, Thailand, Guinea, Austria) / arctique | My Ordinary Life - CursedSanity & GOJO | RETIRED |  |
 | loop-20261228-291 | Elimination (Canada, Congo, Romania, Algeria, Norway…) / cyber | My Ordinary Life - CursedSanity & GOJO | RETIRED |  |
 | loop-20261228-290 | Rings 3000 / rosegold | My Ordinary Life - CursedSanity & GOJO | READY |  |
@@ -129,7 +129,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261228-278 | Rings 1000 / cosmos | Like That (feat. Gucci Mane) - Doja Cat | READY |  |
 | loop-20261228-277 | Rings 1000 / amethyste | Like That (feat. Gucci Mane) - Doja Cat | UPLOADED | 2026-12-29 19:04 |
 | loop-20261228-276 | Thread Clash (Chile, Czechia, Argentina, Mexico) / rosegold | Crave You (feat. Giselle) - Flight Facilities | RETIRED |  |
-| loop-20261228-275 | Elimination (Ireland, Bangladesh, Ukraine, England, Finland…) / sunset | Crave You (feat. Giselle) - Flight Facilities | RETIRED |  |
+| loop-20261228-275 | Elimination (Ireland, Bangladesh, Ukraine, England, Finland…) / sunset | Crave You (feat. Giselle) - Flight Facilities | UPLOADED | 2026-12-31 01:05 |
 | loop-20261228-274 | Rings 3000 / neon | Crave You (feat. Giselle) - Flight Facilities | READY |  |
 | loop-20261228-273 | Rings 3000 / lava | Crave You (feat. Giselle) - Flight Facilities | UPLOADED | 2026-12-29 15:06 |
 | loop-20261228-272 | Thread Clash (Morocco, Greece, Italy, India) / rosegold | Cheap Thrills (feat. Sean Paul) - Sia | UPLOADED | 2026-12-30 01:04 |
