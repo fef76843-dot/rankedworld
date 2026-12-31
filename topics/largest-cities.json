@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "🌆 TOP 30 BIGGEST CITIES IN THE WORLD — 2025 🏙️",
+  "mascot": "🏙️"
+ },
+ "chart": {
+  "headline": "Top 30 [biggest cities] in the world",
+  "subtitle": "Population, UN World Urbanization Prospects 2025",
+  "intro": "",
+  "note": "**Did you know?** In the UN's 2025 ranking, Jakarta overtakes Tokyo as the world's most populous city, with about 41.9 million people."
+ },
+ "badge": "flag",
+ "source": "UN, World Urbanization Prospects (2025) via Wikipedia",
+ "caption": "The 30 biggest cities on Earth 🌆 Is your city in the top 30? 👇",
+ "extra_hashtags": [
+  "#cities",
+  "#biggestcities",
+  "#population",
+  "#worldfacts",
+  "#countries"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Jakarta",
+   "code": "ID",
+   "value": "41.9M"
+  },
+  {
+   "rank": 2,
+   "name": "Dhaka",
+   "code": "BD",
+   "value": "36.6M"
+  },
+  {
+   "rank": 3,
+   "name": "Tokyo",
+   "code": "JP",
+   "value": "33.4M"
+  },
+  {
+   "rank": 4,
+   "name": "Delhi",
+   "code": "IN",
+   "value": "30.2M"
+  },
+  {
+   "rank": 5,
+   "name": "Shanghai",
+   "code": "CN",
+   "value": "29.6M"
+  },
+  {
+   "rank": 6,
+   "name": "Guangzhou",
+   "code": "CN",
+   "value": "27.6M"
+  },
+  {
+   "rank": 7,
+   "name": "Cairo",
+   "code": "EG",
+   "value": "25.6M"
+  },
+  {
+   "rank": 8,
+   "name": "Manila",
+   "code": "PH",
+   "value": "24.7M"
+  },
+  {
+   "rank": 9,
+   "name": "Kolkata",
+   "code": "IN",
+   "value": "22.5M"
+  },
+  {
+   "rank": 10,
+   "name": "Seoul",
+   "code": "KR",
+   "value": "22.5M"
+  },
+  {
+   "rank": 11,
+   "name": "Karachi",
+   "code": "PK",
+   "value": "21.4M"
+  },
+  {
+   "rank": 12,
+   "name": "Mumbai",
+   "code": "IN",
+   "value": "20.2M"
+  },
+  {
+   "rank": 13,
+   "name": "São Paulo",
+   "code": "BR",
+   "value": "18.9M"
+  },
+  {
+   "rank": 14,
+   "name": "Bangkok",
+   "code": "TH",
+   "value": "18.2M"
+  },
+  {
+   "rank": 15,
+   "name": "Mexico City",
+   "code": "MX",
+   "value": "17.7M"
+  },
+  {
+   "rank": 16,
+   "name": "Beijing",
+   "code": "CN",
+   "value": "17.0M"
+  },
+  {
+   "rank": 17,
+   "name": "Lahore",
+   "code": "PK",
+   "value": "15.2M"
+  },
+  {
+   "rank": 18,
+   "name": "Istanbul",
+   "code": "TR",
+   "value": "15.0M"
+  },
+  {
+   "rank": 19,
+   "name": "Moscow",
+   "code": "RU",
+   "value": "14.5M"
+  },
+  {
+   "rank": 20,
+   "name": "Ho Chi Minh City",
+   "code": "VN",
+   "value": "14.1M"
+  },
+  {
+   "rank": 21,
+   "name": "Buenos Aires",
+   "code": "AR",
+   "value": "14.0M"
+  },
+  {
+   "rank": 22,
+   "name": "New York City",
+   "code": "US",
+   "value": "13.9M"
+  },
+  {
+   "rank": 23,
+   "name": "Shenzhen",
+   "code": "CN",
+   "value": "13.9M"
+  },
+  {
+   "rank": 24,
+   "name": "Bengaluru",
+   "code": "IN",
+   "value": "13.2M"
+  },
+  {
+   "rank": 25,
+   "name": "Osaka",
+   "code": "JP",
+   "value": "13.0M"
+  },
+  {
+   "rank": 26,
+   "name": "Lagos",
+   "code": "NG",
+   "value": "12.8M"
+  },
+  {
+   "rank": 27,
+   "name": "Los Angeles",
+   "code": "US",
+   "value": "12.7M"
+  },
+  {
+   "rank": 28,
+   "name": "Chennai",
+   "code": "IN",
+   "value": "11.2M"
+  },
+  {
+   "rank": 29,
+   "name": "Kinshasa",
+   "code": "CD",
+   "value": "10.9M"
+  },
+  {
+   "rank": 30,
+   "name": "Bogotá",
+   "code": "CO",
+   "value": "10.6M"
+  }
+ ]
+}

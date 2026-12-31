@@ -138,7 +138,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Most visited cities in the world (most-visited-cities)
 - [~] Most expensive cities to live in (skipped: no ranked table on Wikipedia, EIU/Mercer need other domains)
 - [x] Most livable cities in the world (most-livable-cities)
-- [ ] Largest cities in the world by population
+- [x] Largest cities in the world by population (largest-cities)
 - [ ] Safest cities in the world
 - [ ] Countries with the most official languages
 - [ ] Countries with the most women in the workforce
