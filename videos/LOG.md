@@ -323,3 +323,4 @@
 | 13:10 UTC 2026-12-31 | - | fill | - | submitted 0; harvested 0; stopped_by: track expired (kept 24h, re-upload needed); waiting_for_drop 2; vault 17 |
 | 2026-12-31 15:07 | loop-20261228-297 | Rings/forest/♪ Fancy | v_inbox_file~v2.7725484592286877710 | draft ok; len 18s; harvested 0; pregen stopped: track expired (24h) |
 | 2026-12-31 15:07 | loop-20261203-061 | D/Rings/♪ High Hopes | v_inbox_file~v2.7725484656514287647 | draft ok; len 153s |
+| 17:09 | - | fill | - | submitted 0; harvested 0; stopped_by: HypnoClip 400 track expired (kept 24h); waiting_for_drop 2; vault 17 |
