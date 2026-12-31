@@ -103,7 +103,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261228-304 | Thread Clash (Ukraine, Brazil, Tunisia, Finland) / cyber | Summer Bummer (Lights On) - RhyRhy | RETIRED |  |
 | loop-20261228-303 | Elimination (South Korea, France, Portugal, Jamaica, Thailand…) / glace | Summer Bummer (Lights On) - RhyRhy | RETIRED |  |
 | loop-20261228-302 | Rings 3000 / forest | Summer Bummer (Lights On) - RhyRhy | READY |  |
-| loop-20261228-301 | Rings 1000 / cosmos | Summer Bummer (Lights On) - RhyRhy | READY |  |
+| loop-20261228-301 | Rings 1000 / cosmos | Summer Bummer (Lights On) - RhyRhy | UPLOADED | 2026-12-31 19:12 |
 | loop-20261228-300 | Thread Clash (Sweden, Indonesia, Turkey, Philippines) / ocean | Fancy (feat. Charli XCX) - Iggy Azalea | RETIRED |  |
 | loop-20261228-299 | Elimination (Jamaica, Denmark, Philippines, Poland, Guinea…) / synthwave | Fancy (feat. Charli XCX) - Iggy Azalea | RETIRED |  |
 | loop-20261228-298 | Rings 1000 / neon | Fancy (feat. Charli XCX) - Iggy Azalea | READY |  |
@@ -124,7 +124,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261228-283 | Elimination (Indonesia, Mexico, Senegal, Sweden, USA…) / glace | Duvet - Iman | RETIRED |  |
 | loop-20261228-282 | Rings 3000 / cosmos | Duvet - Iman | READY |  |
 | loop-20261228-281 | Rings 5000 / toxique | Duvet - Iman | UPLOADED | 2026-12-30 01:04 |
-| loop-20261228-280 | Thread Clash (Spain, Costa Rica, Chile, Madagascar) / synthwave | Like That (feat. Gucci Mane) - Doja Cat | RETIRED |  |
+| loop-20261228-280 | Thread Clash (Spain, Costa Rica, Chile, Madagascar) / synthwave | Like That (feat. Gucci Mane) - Doja Cat | UPLOADED | 2026-12-31 19:12 |
 | loop-20261228-279 | Elimination (Estonia, Congo, Ivory Coast, Romania, Pakistan…) / sunset | Like That (feat. Gucci Mane) - Doja Cat | RETIRED |  |
 | loop-20261228-278 | Rings 1000 / cosmos | Like That (feat. Gucci Mane) - Doja Cat | READY |  |
 | loop-20261228-277 | Rings 1000 / amethyste | Like That (feat. Gucci Mane) - Doja Cat | UPLOADED | 2026-12-29 19:04 |
