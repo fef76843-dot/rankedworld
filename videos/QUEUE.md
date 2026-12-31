@@ -107,7 +107,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261228-300 | Thread Clash (Sweden, Indonesia, Turkey, Philippines) / ocean | Fancy (feat. Charli XCX) - Iggy Azalea | RETIRED |  |
 | loop-20261228-299 | Elimination (Jamaica, Denmark, Philippines, Poland, Guinea…) / synthwave | Fancy (feat. Charli XCX) - Iggy Azalea | RETIRED |  |
 | loop-20261228-298 | Rings 1000 / neon | Fancy (feat. Charli XCX) - Iggy Azalea | READY |  |
-| loop-20261228-297 | Rings 3000 / forest | Fancy (feat. Charli XCX) - Iggy Azalea | READY |  |
+| loop-20261228-297 | Rings 3000 / forest | Fancy (feat. Charli XCX) - Iggy Azalea | UPLOADED | 2026-12-31 15:06 |
 | loop-20261228-296 | Thread Clash (Norway, Mali, Morocco, Algeria) / aurore | Lucky - Lucky Twice | RETIRED |  |
 | loop-20261228-295 | Elimination (Belgium, Switzerland, Benin, South Africa, Pakistan…) / amethyste | Lucky - Lucky Twice | RETIRED |  |
 | loop-20261228-294 | Rings 3000 / rosegold | Lucky - Lucky Twice | READY |  |
@@ -343,7 +343,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-064 | Thread Clash (Jamaica, Madagascar, Spain, Lithuania) / toxique | High Hopes - Panic! At the Disco | UPLOADED | 2026-12-17 19:04 |
 | loop-20261203-063 | Elimination (Madagascar, Ghana, Netherlands, Mali, Germany…) / pastel | High Hopes - Panic! At the Disco | RETIRED |  |
 | loop-20261203-062 | Rings 3000 / rubis | High Hopes - Panic! At the Disco | RETIRED |  |
-| loop-20261203-061 | Rings 3000 / candy | High Hopes - Panic! At the Disco | RETIRED |  |
+| loop-20261203-061 | Rings 3000 / candy | High Hopes - Panic! At the Disco | UPLOADED | 2026-12-31 15:06 |
 | loop-20261203-060 | Thread Clash (Cameroon, Switzerland, Austria, Brazil) / forest | Another Love (slowed down) - Tom Odell | RETIRED |  |
 | loop-20261203-059 | Elimination (Nigeria, England, Vietnam, Argentina, Philippines…) / toxique | Another Love (slowed down) - Tom Odell | UPLOADED | 2026-12-17 15:04 |
 | loop-20261203-058 | Rings 3000 / lava | Another Love (slowed down) - Tom Odell | RETIRED |  |

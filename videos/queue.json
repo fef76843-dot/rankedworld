@@ -2475,12 +2475,16 @@
    "extra": {
     "rings": 3000
    },
+   "pool": "old",
+   "posted_at": "2026-12-31 15:06",
+   "posted_day": "2026-12-31",
+   "publish_id": "v_inbox_file~v2.7725484656514287647",
    "render_id": "d926d350a5bb408385abb02f777a0fa9",
    "rings": 3000,
    "slug": "loop-20261203-061",
    "song": "High Hopes - Panic! At the Disco",
    "sound": "Music_World_mp3.mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "candy"
   },
@@ -9561,13 +9565,17 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "pool": "main",
+   "posted_at": "2026-12-31 15:06",
+   "posted_day": "2026-12-31",
+   "publish_id": "v_inbox_file~v2.7725484592286877710",
    "raw_len": 18.02,
    "render_id": "867c0887ffd44070b804a1bde9b35747",
    "rings": 3000,
    "slug": "loop-20261228-297",
    "song": "Fancy (feat. Charli XCX) - Iggy Azalea",
    "sound": "ssstik.io_1798435541601.mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "forest"
   },
