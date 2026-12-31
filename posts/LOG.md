@@ -88,3 +88,4 @@
 | 2026-12-30 15:32 | most-visited-cities | Euromonitor Top 100 City Destinations (2018) via Wikipedia | p_inbox_url~v2.7725120224437127181 | SEND_TO_USER_INBOX (2018 data; Wikipedia's 2025 table only had 10 rows) |
 | 2026-12-30 19:33 | most-livable-cities | EIU Global Liveability Index (2026) via Wikipedia | p_inbox_url~v2.7725182140681455630 | SEND_TO_USER_INBOX (top 10 only; 1 topic skipped: expensive cities – no Wikipedia table) |
 | 2026-12-31 01:32 | largest-cities | UN World Urbanization Prospects (2025) via Wikipedia | p_inbox_url~v2.7725274834355406861 | SEND_TO_USER_INBOX |
+| 2026-12-31 15:33 | safest-cities | Numbeo Crime Index by City (2026 Mid-Year) | p_inbox_url~v2.7725491366754830350 | SEND_TO_USER_INBOX |
