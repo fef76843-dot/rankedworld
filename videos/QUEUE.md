@@ -91,7 +91,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261228-316 | Thread Clash (Vietnam, Netherlands, South Africa, Benin) / rubis | No Lie (feat. Dua Lipa) - Sean Paul | RETIRED |  |
 | loop-20261228-315 | Elimination (Benin, Madagascar, Senegal, Romania, Nigeria…) / candy | No Lie (feat. Dua Lipa) - Sean Paul | RETIRED |  |
 | loop-20261228-314 | Rings 3000 / glace | No Lie (feat. Dua Lipa) - Sean Paul | READY |  |
-| loop-20261228-313 | Rings 3000 / arctique | No Lie (feat. Dua Lipa) - Sean Paul | READY |  |
+| loop-20261228-313 | Rings 3000 / arctique | No Lie (feat. Dua Lipa) - Sean Paul | UPLOADED | 2027-01-01 19:04 |
 | loop-20261228-312 | Thread Clash (Belgium, Peru, China, England) / cyber | I Don't Know - Erika | RETIRED |  |
 | loop-20261228-311 | Elimination (Colombia, Madagascar, Spain, France, Mali…) / cosmos | I Don't Know - Erika | RETIRED |  |
 | loop-20261228-310 | Rings 3000 / synthwave | I Don't Know - Erika | READY |  |
@@ -121,7 +121,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261228-286 | Rings 3000 / holo | ssstik.io_1798435923325.mp3 | READY |  |
 | loop-20261228-285 | Rings 3000 / candy | ssstik.io_1798435923325.mp3 | UPLOADED | 2026-12-30 15:06 |
 | loop-20261228-284 | Thread Clash (Greece, Lithuania, Denmark, Canada) / ocean | Duvet - Iman | RETIRED |  |
-| loop-20261228-283 | Elimination (Indonesia, Mexico, Senegal, Sweden, USA…) / glace | Duvet - Iman | RETIRED |  |
+| loop-20261228-283 | Elimination (Indonesia, Mexico, Senegal, Sweden, USA…) / glace | Duvet - Iman | UPLOADED | 2027-01-01 19:04 |
 | loop-20261228-282 | Rings 3000 / cosmos | Duvet - Iman | READY |  |
 | loop-20261228-281 | Rings 5000 / toxique | Duvet - Iman | UPLOADED | 2026-12-30 01:04 |
 | loop-20261228-280 | Thread Clash (Spain, Costa Rica, Chile, Madagascar) / synthwave | Like That (feat. Gucci Mane) - Doja Cat | UPLOADED | 2026-12-31 19:12 |
