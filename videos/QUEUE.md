@@ -99,7 +99,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261228-308 | Thread Clash (Ivory Coast, Pakistan, Iceland, Italy) / aurore | Do I Wanna Know? - Arctic Monkeys | RETIRED |  |
 | loop-20261228-307 | Elimination (Canada, South Africa, Finland, Spain, Portugal…) / holo | Do I Wanna Know? - Arctic Monkeys | RETIRED |  |
 | loop-20261228-306 | Rings 1000 / cyber | Do I Wanna Know? - Arctic Monkeys | READY |  |
-| loop-20261228-305 | Rings 3000 / rubis | Do I Wanna Know? - Arctic Monkeys | READY |  |
+| loop-20261228-305 | Rings 3000 / rubis | Do I Wanna Know? - Arctic Monkeys | UPLOADED | 2027-01-01 01:04 |
 | loop-20261228-304 | Thread Clash (Ukraine, Brazil, Tunisia, Finland) / cyber | Summer Bummer (Lights On) - RhyRhy | RETIRED |  |
 | loop-20261228-303 | Elimination (South Korea, France, Portugal, Jamaica, Thailand…) / glace | Summer Bummer (Lights On) - RhyRhy | RETIRED |  |
 | loop-20261228-302 | Rings 3000 / forest | Summer Bummer (Lights On) - RhyRhy | READY |  |
@@ -334,7 +334,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261203-073 | Rings 3000 / forest | Headlock - Imogen Heap | UPLOADED | 2026-12-19 01:03 |
 | loop-20261203-072 | Thread Clash (Switzerland, UK, Chile, Bulgaria) / rubis | Demons (Slow + Reverb) - Ashton Wolf | RETIRED |  |
 | loop-20261203-071 | Elimination (Bulgaria, Pakistan, Estonia, Japan, Peru…) / pastel | Demons (Slow + Reverb) - Ashton Wolf | RETIRED |  |
-| loop-20261203-070 | Rings 1000 / glace | Demons (Slow + Reverb) - Ashton Wolf | RETIRED |  |
+| loop-20261203-070 | Rings 1000 / glace | Demons (Slow + Reverb) - Ashton Wolf | UPLOADED | 2027-01-01 01:04 |
 | loop-20261203-069 | Rings 3000 / rosegold | Demons (Slow + Reverb) - Ashton Wolf | UPLOADED | 2026-12-18 15:04 |
 | loop-20261203-068 | Thread Clash (Thailand, USA, Costa Rica, Cameroon) / candy | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RETIRED |  |
 | loop-20261203-067 | Elimination (Mexico, Iceland, Netherlands, Costa Rica, Thailand…) / amethyste | Dancin (feat. Luvli) [Krono Remix] - Aaron Smith | RETIRED |  |

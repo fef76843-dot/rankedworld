@@ -327,3 +327,5 @@
 | 2026-12-31 19:20 | loop-20261228-301 | Rings/cosmos/♪ Summer Bummer | v_inbox_file~v2.7725548133710563359 | draft ok; len 50s; harvested 0; pregen stopped: track expired (24h); waiting_for_drop 2 |
 | 2026-12-31 19:20 | loop-20261228-280 | D/Thread Clash/♪ Like That | v_inbox_file~v2.7725548133710678047 | draft ok; len 42s |
 | 2026-12-31 22:09 | - | fill | - | submitted 0; harvested 0; stopped_by: track expired (kept 24h) on POST /api/renders; waiting_for_drop 2; vault 17 |
+| 2027-01-01 01:04 | loop-20261228-305 | Rings/rubis/♪ Do I Wanna Know? - Arctic Monkeys | v_inbox_file~v2.7725638829004310542 | draft ok; 45s; harvested 0; pregen failed: track expired (24h); waiting_for_drop 2 |
+| 2027-01-01 01:04 | loop-20261203-070 | D/Rings/♪ Demons (Slow + Reverb) - Ashton Wolf | v_inbox_file~v2.7725638832145696781 | draft ok; 69.5s |

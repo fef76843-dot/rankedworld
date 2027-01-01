@@ -2725,12 +2725,16 @@
    "extra": {
     "rings": 1000
    },
+   "pool": "old",
+   "posted_at": "2027-01-01 01:04",
+   "posted_day": "2026-12-31",
+   "publish_id": "v_inbox_file~v2.7725638832145696781",
    "render_id": "b3b3682af4154e6ca066ae3325e7f4fb",
    "rings": 1000,
    "slug": "loop-20261203-070",
    "song": "Demons (Slow + Reverb) - Ashton Wolf",
    "sound": "lyricstiktok_mp3 (22).mp3",
-   "status": "retired",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "glace"
   },
@@ -9815,13 +9819,17 @@
     "rings": 3000
    },
    "music_start": 0.0,
+   "pool": "main",
+   "posted_at": "2027-01-01 01:04",
+   "posted_day": "2026-12-31",
+   "publish_id": "v_inbox_file~v2.7725638829004310542",
    "raw_len": 45.0,
    "render_id": "82a020543fb4493f888818c0bedc3b12",
    "rings": 3000,
    "slug": "loop-20261228-305",
    "song": "Do I Wanna Know? - Arctic Monkeys",
    "sound": "ssstik.io_1798435499846.mp3",
-   "status": "ready",
+   "status": "uploaded",
    "template": "anneaux3000",
    "theme": "rubis"
   },
