@@ -90,3 +90,4 @@
 | 2026-12-31 01:32 | largest-cities | UN World Urbanization Prospects (2025) via Wikipedia | p_inbox_url~v2.7725274834355406861 | SEND_TO_USER_INBOX |
 | 2026-12-31 15:33 | safest-cities | Numbeo Crime Index by City (2026 Mid-Year) | p_inbox_url~v2.7725491366754830350 | SEND_TO_USER_INBOX |
 | 2026-12-31 19:33 | most-official-languages | Wikipedia, List of countries by number of official languages (national sources) | p_inbox_url~v2.7725553274748995614 | SEND_TO_USER_INBOX (21 entries; table only lists countries with 3+) |
+| 2027-01-01 01:32 | women-in-workforce | ILO modelled estimates via World Bank (2026), Our World in Data | p_inbox_url~v2.7725646009740773389 | SEND_TO_USER_INBOX |
