@@ -1,0 +1,204 @@
+{
+ "title_card": {
+  "text": "📰 TOP 30 COUNTRIES WITH THE MOST PRESS FREEDOM — 2026 🗞️",
+  "mascot": "📰"
+ },
+ "chart": {
+  "headline": "Top 30 countries with the [most press freedom]",
+  "subtitle": "RSF World Press Freedom Index score (0-100), 2026",
+  "intro": "",
+  "note": "**Did you know?** Norway ranks 1st with a score of 92.72, ahead of the Netherlands (88.92) and Estonia (88.54)."
+ },
+ "badge": "flag",
+ "source": "Reporters Without Borders, World Press Freedom Index (2026) via Wikipedia",
+ "caption": "Which country has the freest press? 📰 Is yours in the top 30? 👇",
+ "extra_hashtags": [
+  "#pressfreedom",
+  "#news",
+  "#journalism",
+  "#countries",
+  "#ranking"
+ ],
+ "items": [
+  {
+   "rank": 1,
+   "name": "Norway",
+   "code": "NO",
+   "value": "92.72"
+  },
+  {
+   "rank": 2,
+   "name": "Netherlands",
+   "code": "NL",
+   "value": "88.92"
+  },
+  {
+   "rank": 3,
+   "name": "Estonia",
+   "code": "EE",
+   "value": "88.54"
+  },
+  {
+   "rank": 4,
+   "name": "Denmark",
+   "code": "DK",
+   "value": "88.47"
+  },
+  {
+   "rank": 5,
+   "name": "Sweden",
+   "code": "SE",
+   "value": "87.61"
+  },
+  {
+   "rank": 6,
+   "name": "Finland",
+   "code": "FI",
+   "value": "86.22"
+  },
+  {
+   "rank": 7,
+   "name": "Ireland",
+   "code": "IE",
+   "value": "85.93"
+  },
+  {
+   "rank": 8,
+   "name": "Switzerland",
+   "code": "CH",
+   "value": "84.83"
+  },
+  {
+   "rank": 9,
+   "name": "Luxembourg",
+   "code": "LU",
+   "value": "84.14"
+  },
+  {
+   "rank": 10,
+   "name": "Portugal",
+   "code": "PT",
+   "value": "83.71"
+  },
+  {
+   "rank": 11,
+   "name": "Czech Republic",
+   "code": "CZ",
+   "value": "83.01"
+  },
+  {
+   "rank": 12,
+   "name": "Iceland",
+   "code": "IS",
+   "value": "82.77"
+  },
+  {
+   "rank": 13,
+   "name": "Liechtenstein",
+   "code": "LI",
+   "value": "82.62"
+  },
+  {
+   "rank": 14,
+   "name": "Germany",
+   "code": "DE",
+   "value": "82.17"
+  },
+  {
+   "rank": 15,
+   "name": "Lithuania",
+   "code": "LT",
+   "value": "81.34"
+  },
+  {
+   "rank": 16,
+   "name": "Belgium",
+   "code": "BE",
+   "value": "81.17"
+  },
+  {
+   "rank": 17,
+   "name": "Latvia",
+   "code": "LV",
+   "value": "81.00"
+  },
+  {
+   "rank": 18,
+   "name": "United Kingdom",
+   "code": "GB",
+   "value": "79.45"
+  },
+  {
+   "rank": 19,
+   "name": "Austria",
+   "code": "AT",
+   "value": "79.43"
+  },
+  {
+   "rank": 20,
+   "name": "Canada",
+   "code": "CA",
+   "value": "78.76"
+  },
+  {
+   "rank": 21,
+   "name": "South Africa",
+   "code": "ZA",
+   "value": "77.95"
+  },
+  {
+   "rank": 22,
+   "name": "New Zealand",
+   "code": "NZ",
+   "value": "77.38"
+  },
+  {
+   "rank": 23,
+   "name": "Namibia",
+   "code": "NA",
+   "value": "76.97"
+  },
+  {
+   "rank": 24,
+   "name": "Fiji",
+   "code": "FJ",
+   "value": "76.76"
+  },
+  {
+   "rank": 25,
+   "name": "France",
+   "code": "FR",
+   "value": "76.68"
+  },
+  {
+   "rank": 26,
+   "name": "Jamaica",
+   "code": "JM",
+   "value": "75.87"
+  },
+  {
+   "rank": 27,
+   "name": "Poland",
+   "code": "PL",
+   "value": "75.52"
+  },
+  {
+   "rank": 28,
+   "name": "Taiwan",
+   "code": "TW",
+   "value": "75.44"
+  },
+  {
+   "rank": 29,
+   "name": "Spain",
+   "code": "ES",
+   "value": "75.42"
+  },
+  {
+   "rank": 30,
+   "name": "Timor-Leste",
+   "code": "TL",
+   "value": "75.29"
+  }
+ ]
+}

@@ -143,7 +143,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Countries with the most official languages (most-official-languages)
 - [x] Countries with the most women in the workforce (women-in-workforce)
 - [x] Countries closest to gender equality (gender-equality)
-- [ ] Countries with the most press freedom
+- [x] Countries with the most press freedom (press-freedom)
 - [ ] Least corrupt countries
 - [ ] Most corrupt countries
 - [ ] Most democratic countries
@@ -152,3 +152,33 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [ ] Countries with the most rail passengers per person
 - [ ] Countries with the most bikes per person
 - [ ] Countries with the most UNESCO intangible cultural heritage traditions
+- [ ] Countries with the highest Human Development Index
+- [ ] Countries that produce the most wheat
+- [ ] Countries that produce the most potatoes
+- [ ] Countries that produce the most tea
+- [ ] Countries that produce the most olive oil
+- [ ] Countries that produce the most honey
+- [ ] Countries that produce the most steel
+- [ ] Countries that produce the most cars
+- [ ] Countries with the highest total CO2 emissions
+- [ ] Countries with the highest CO2 emissions per person
+- [ ] Longest rivers in the world
+- [ ] Largest lakes in the world
+- [ ] Largest islands in the world
+- [ ] Largest deserts in the world
+- [ ] Tallest waterfalls in the world
+- [ ] Deepest lakes in the world
+- [ ] Countries that eat the most cheese
+- [ ] Countries with the most dogs
+- [ ] Largest stadiums in the world
+- [ ] Longest bridges in the world
+- [ ] Largest companies in the world by revenue
+- [ ] Most valuable brands in the world
+- [ ] Richest people in the world
+- [ ] Most-subscribed YouTube channels
+- [ ] Highest-grossing films of all time
+- [ ] Best-selling video games of all time
+- [ ] Best-selling music artists of all time
+- [ ] Largest airlines in the world by passengers
+- [ ] Busiest container ports in the world
+- [ ] Most expensive paintings ever sold
