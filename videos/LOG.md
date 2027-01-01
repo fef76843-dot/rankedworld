@@ -330,3 +330,4 @@
 | 2027-01-01 01:04 | loop-20261228-305 | Rings/rubis/♪ Do I Wanna Know? - Arctic Monkeys | v_inbox_file~v2.7725638829004310542 | draft ok; 45s; harvested 0; pregen failed: track expired (24h); waiting_for_drop 2 |
 | 2027-01-01 01:04 | loop-20261203-070 | D/Rings/♪ Demons (Slow + Reverb) - Ashton Wolf | v_inbox_file~v2.7725638832145696781 | draft ok; 69.5s |
 | 2027-01-01 04:09 | - | fill | - | submitted 0; harvested 0; stopped_by: HypnoClip 400 track expired (kept 24h); 17 sounds in vault, 2 waiting_for_drop |
+| 2027-01-01 07:09 | - | fill | - | submitted 0; harvested 0; stopped_by: HypnoClip 400 track expired (kept 24h), re-upload needed; waiting_for_drop 2, vault 17 |
