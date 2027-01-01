@@ -142,7 +142,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Safest cities in the world (safest-cities)
 - [x] Countries with the most official languages (most-official-languages)
 - [x] Countries with the most women in the workforce (women-in-workforce)
-- [ ] Countries closest to gender equality
+- [x] Countries closest to gender equality (gender-equality)
 - [ ] Countries with the most press freedom
 - [ ] Least corrupt countries
 - [ ] Most corrupt countries
