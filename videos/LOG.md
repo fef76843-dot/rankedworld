@@ -333,3 +333,5 @@
 | 2027-01-01 07:09 | - | fill | - | submitted 0; harvested 0; stopped_by: HypnoClip 400 track expired (kept 24h), re-upload needed; waiting_for_drop 2, vault 17 |
 | 10:09 | - | fill | - | submitted 0; harvested 0; HypnoClip 400 track expired (kept 24h); waiting_for_drop 2 |
 | 13:10 | - | fill | - | submitted 0; harvested 0; stopped_by track expired (kept 24h, re-upload needed); waiting_for_drop 2 |
+| 15:04 | loop-20261228-309 | Rings/sunset/♪ I Don't Know - Erika | v_inbox_file~v2.7725855185087547406 | draft posted (satisfy); 52s; LOGIN ok on 2nd step; pregen: track expired 400; waiting_for_drop 2 |
+| 15:04 | loop-20261204-081 | D/Rings/♪ 平日の喧騒 - Anna marie izquierdo | v_inbox_file~v2.7725855117651937293 | draft posted (d); 72s |

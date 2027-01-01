@@ -95,7 +95,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261228-312 | Thread Clash (Belgium, Peru, China, England) / cyber | I Don't Know - Erika | RETIRED |  |
 | loop-20261228-311 | Elimination (Colombia, Madagascar, Spain, France, Mali…) / cosmos | I Don't Know - Erika | RETIRED |  |
 | loop-20261228-310 | Rings 3000 / synthwave | I Don't Know - Erika | READY |  |
-| loop-20261228-309 | Rings 3000 / sunset | I Don't Know - Erika | READY |  |
+| loop-20261228-309 | Rings 3000 / sunset | I Don't Know - Erika | UPLOADED | 2027-01-01 15:04 |
 | loop-20261228-308 | Thread Clash (Ivory Coast, Pakistan, Iceland, Italy) / aurore | Do I Wanna Know? - Arctic Monkeys | RETIRED |  |
 | loop-20261228-307 | Elimination (Canada, South Africa, Finland, Spain, Portugal…) / holo | Do I Wanna Know? - Arctic Monkeys | RETIRED |  |
 | loop-20261228-306 | Rings 1000 / cyber | Do I Wanna Know? - Arctic Monkeys | READY |  |
@@ -323,7 +323,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261204-084 | Thread Clash (Pakistan, Argentina, Peru, DR Congo) / cosmos | 平日の喧騒 - Anna marie izquierdo | RETIRED |  |
 | loop-20261204-083 | Elimination (Netherlands, Guinea, Canada, Brazil, Costa Rica…) / rosegold | 平日の喧騒 - Anna marie izquierdo | UPLOADED | 2026-12-18 19:04 |
 | loop-20261204-082 | Rings 1000 / glace | 平日の喧騒 - Anna marie izquierdo | RETIRED |  |
-| loop-20261204-081 | Rings 3000 / rubis | 平日の喧騒 - Anna marie izquierdo | RETIRED |  |
+| loop-20261204-081 | Rings 3000 / rubis | 平日の喧騒 - Anna marie izquierdo | UPLOADED | 2027-01-01 15:04 |
 | loop-20261204-080 | Thread Clash (Tunisia, South Korea, Netherlands, South Africa) / ocean | lyricstiktok_mp3 (10).mp3 | UPLOADED | 2026-12-19 15:04 |
 | loop-20261204-079 | Elimination (Brazil, Thailand, Belgium, Mexico, Turkey…) / pastel | lyricstiktok_mp3 (10).mp3 | RETIRED |  |
 | loop-20261204-078 | Rings 1000 / amethyste | lyricstiktok_mp3 (10).mp3 | RETIRED |  |
