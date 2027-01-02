@@ -93,3 +93,4 @@
 | 2027-01-01 01:32 | women-in-workforce | ILO modelled estimates via World Bank (2026), Our World in Data | p_inbox_url~v2.7725646009740773389 | SEND_TO_USER_INBOX |
 | 2027-01-01 15:33 | gender-equality | WEF Global Gender Gap Report (2026) via Wikipedia | p_inbox_url~v2.7725862461227812878 | SEND_TO_USER_INBOX |
 | 2027-01-01 19:33 | press-freedom | RSF World Press Freedom Index (2026) via Wikipedia | p_inbox_url~v2.7725924245523712014 | SEND_TO_USER_INBOX |
+| 2027-01-02 01:32 | least-corrupt-countries | Transparency International CPI 2025 via Wikipedia | p_inbox_url~v2.7726016962278508557 | SEND_TO_USER_INBOX |
