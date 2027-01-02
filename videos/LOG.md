@@ -339,3 +339,5 @@
 | 2027-01-01 19:10 | loop-20261228-313 | Rings/arctique/♪ No Lie | v_inbox_file~v2.7725917002078210061 | uploaded draft; length 29.9s; harvested 0; pregen stopped: track expired (24h); waiting_for_drop 2 |
 | 2027-01-01 19:10 | loop-20261228-283 | D/Elimination/♪ Duvet | v_inbox_file~v2.7725917016976001038 | uploaded draft (d) |
 | 22:09 UTC | - | fill | - | submitted 0; harvested 0; stopped_by track expired (kept 24h); waiting_for_drop 2 |
+| 01:04 | loop-20261228-333 | Rings/amethyste/♪ Demons (Slow + Reverb) - Ashton Wolf | v_inbox_file~v2.7726009798197528589 | draft posted; 50.7s; harvested 0; pregen stopped: track expired (24h); waiting_for_drop 2 |
+| 01:04 | loop-20261228-288 | D/Thread Clash/♪ - | v_inbox_file~v2.7726009809409050654 | draft posted (d); 34.2s |

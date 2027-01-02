@@ -71,7 +71,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261228-336 | Thread Clash (USA, Czechia, France, India) / candy | Demons (Slow + Reverb) - Ashton Wolf | RETIRED |  |
 | loop-20261228-335 | Elimination (Netherlands, Brazil, Philippines, Germany, Guinea…) / lava | Demons (Slow + Reverb) - Ashton Wolf | RETIRED |  |
 | loop-20261228-334 | Rings 3000 / forest | Demons (Slow + Reverb) - Ashton Wolf | READY |  |
-| loop-20261228-333 | Rings 3000 / amethyste | Demons (Slow + Reverb) - Ashton Wolf | READY |  |
+| loop-20261228-333 | Rings 3000 / amethyste | Demons (Slow + Reverb) - Ashton Wolf | UPLOADED | 2027-01-02 01:04 |
 | loop-20261228-332 | Thread Clash (UK, Mexico, Poland, Gabon) / arctique | Love Yourself (Slowed) [Remix] - Music Factory | RETIRED |  |
 | loop-20261228-331 | Elimination (Spain, Poland, Romania, Netherlands, Denmark…) / synthwave | Love Yourself (Slowed) [Remix] - Music Factory | RETIRED |  |
 | loop-20261228-330 | Rings 3000 / aurore | Love Yourself (Slowed) [Remix] - Music Factory | READY |  |
@@ -116,7 +116,7 @@ RENDERING = on HypnoClip. READY = compressed in loopify-videos/ready, waiting fo
 | loop-20261228-291 | Elimination (Canada, Congo, Romania, Algeria, Norway…) / cyber | My Ordinary Life - CursedSanity & GOJO | RETIRED |  |
 | loop-20261228-290 | Rings 3000 / rosegold | My Ordinary Life - CursedSanity & GOJO | READY |  |
 | loop-20261228-289 | Rings 3000 / rubis | My Ordinary Life - CursedSanity & GOJO | UPLOADED | 2026-12-30 19:05 |
-| loop-20261228-288 | Thread Clash (Portugal, Cameroon, Ghana, Colombia) / synthwave | ssstik.io_1798435923325.mp3 | RETIRED |  |
+| loop-20261228-288 | Thread Clash (Portugal, Cameroon, Ghana, Colombia) / synthwave | ssstik.io_1798435923325.mp3 | UPLOADED | 2027-01-02 01:04 |
 | loop-20261228-287 | Elimination (Spain, Portugal, Morocco, Mali, Ukraine…) / sunset | ssstik.io_1798435923325.mp3 | RETIRED |  |
 | loop-20261228-286 | Rings 3000 / holo | ssstik.io_1798435923325.mp3 | READY |  |
 | loop-20261228-285 | Rings 3000 / candy | ssstik.io_1798435923325.mp3 | UPLOADED | 2026-12-30 15:06 |
