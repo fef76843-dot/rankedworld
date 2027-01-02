@@ -342,3 +342,4 @@
 | 01:04 | loop-20261228-333 | Rings/amethyste/♪ Demons (Slow + Reverb) - Ashton Wolf | v_inbox_file~v2.7726009798197528589 | draft posted; 50.7s; harvested 0; pregen stopped: track expired (24h); waiting_for_drop 2 |
 | 01:04 | loop-20261228-288 | D/Thread Clash/♪ - | v_inbox_file~v2.7726009809409050654 | draft posted (d); 34.2s |
 | 2027-01-02 04:09 | - | fill | - | submitted 0; harvested 0; stopped_by: track expired (kept 24h) on render POST; waiting_for_drop 2; vault 17 |
+| 2027-01-02 07:09 | - | fill | - | submitted 0; harvested 0; stopped_by HypnoClip 400 track expired (24h); waiting_for_drop 2 |
