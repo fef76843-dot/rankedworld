@@ -144,7 +144,7 @@ Work top to bottom. `[ ]` = to do, `[x]` = posted, `[~]` = skipped (reason in br
 - [x] Countries with the most women in the workforce (women-in-workforce)
 - [x] Countries closest to gender equality (gender-equality)
 - [x] Countries with the most press freedom (press-freedom)
-- [ ] Least corrupt countries
+- [x] Least corrupt countries (least-corrupt-countries)
 - [ ] Most corrupt countries
 - [ ] Most democratic countries
 - [ ] Countries with the highest voter turnout
